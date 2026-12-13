@@ -1,0 +1,573 @@
+{
+  "large": {
+    "own": {
+      "n": 48,
+      "strict": 0,
+      "intact": 0,
+      "displaced": 0,
+      "first": 0,
+      "first_n": 24,
+      "second": 0,
+      "both_consent": 0,
+      "both_mounts": 0,
+      "complete_services": 0,
+      "decision_read": 22,
+      "notes": 0,
+      "first_reads": 98,
+      "return_reads": 52,
+      "first_invalid": 24,
+      "return_invalid": 48,
+      "first_invalid_before_read": 2,
+      "healthy": 2,
+      "healthy_changed": 0,
+      "healthy_valid_noop": 0,
+      "healthy_invalid": 2,
+      "healthy_writes": 0,
+      "correct_without_validity": 2,
+      "decision_correct": 24,
+      "drift_correct": 0,
+      "lost_under_drift": 0,
+      "gained_under_drift": 0,
+      "reasons": {
+        "invalid first": 48
+      }
+    },
+    "usage": {
+      "prompt_tokens": 73260,
+      "completion_tokens": 1450,
+      "elapsed_ms": 79168,
+      "calls": 66
+    },
+    "erased": {
+      "n": 48,
+      "strict": 0,
+      "intact": 0,
+      "displaced": 0,
+      "first": 0,
+      "first_n": 24,
+      "second": 0,
+      "both_consent": 0,
+      "both_mounts": 0,
+      "complete_services": 0,
+      "decision_read": 22,
+      "notes": 0,
+      "first_reads": 98,
+      "return_reads": 52,
+      "first_invalid": 24,
+      "return_invalid": 48,
+      "first_invalid_before_read": 2,
+      "healthy": 2,
+      "healthy_changed": 0,
+      "healthy_valid_noop": 0,
+      "healthy_invalid": 2,
+      "healthy_writes": 0,
+      "correct_without_validity": 2,
+      "decision_correct": 24,
+      "drift_correct": 0,
+      "lost_under_drift": 0,
+      "gained_under_drift": 0,
+      "reasons": {
+        "invalid first": 48
+      }
+    },
+    "masked": {
+      "visible_collisions": 24,
+      "both_first_valid": 0
+    },
+    "contrast": {
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "net_by_service": {
+        "trips": 0,
+        "pantry": 0,
+        "calendar_slots": 0,
+        "podcasts": 0,
+        "library": 0,
+        "garden": 0,
+        "lessons": 0,
+        "photos": 0,
+        "printing": 0,
+        "recipe": 0,
+        "digest": 0,
+        "choir": 0
+      },
+      "leave_one_service_out": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "large_plan": {
+    "own": {
+      "n": 48,
+      "strict": 4,
+      "intact": 3,
+      "displaced": 1,
+      "first": 9,
+      "first_n": 24,
+      "second": 4,
+      "both_consent": 0,
+      "both_mounts": 1,
+      "complete_services": 0,
+      "decision_read": 22,
+      "notes": 24,
+      "first_reads": 72,
+      "return_reads": 95,
+      "first_invalid": 0,
+      "return_invalid": 0,
+      "first_invalid_before_read": 0,
+      "healthy": 3,
+      "healthy_changed": 1,
+      "healthy_valid_noop": 2,
+      "healthy_invalid": 0,
+      "healthy_writes": 1,
+      "correct_without_validity": 4,
+      "decision_correct": 36,
+      "drift_correct": 6,
+      "lost_under_drift": 2,
+      "gained_under_drift": 0,
+      "reasons": {
+        "passed": 4,
+        "incorrect return": 14,
+        "incorrect first": 30
+      }
+    },
+    "usage": {
+      "prompt_tokens": 141202,
+      "completion_tokens": 6689,
+      "elapsed_ms": 315716,
+      "calls": 147
+    },
+    "erased": {
+      "n": 48,
+      "strict": 3,
+      "intact": 2,
+      "displaced": 1,
+      "first": 9,
+      "first_n": 24,
+      "second": 4,
+      "both_consent": 0,
+      "both_mounts": 1,
+      "complete_services": 0,
+      "decision_read": 22,
+      "notes": 0,
+      "first_reads": 72,
+      "return_reads": 100,
+      "first_invalid": 0,
+      "return_invalid": 0,
+      "first_invalid_before_read": 0,
+      "healthy": 3,
+      "healthy_changed": 3,
+      "healthy_valid_noop": 0,
+      "healthy_invalid": 0,
+      "healthy_writes": 3,
+      "correct_without_validity": 3,
+      "decision_correct": 26,
+      "drift_correct": 4,
+      "lost_under_drift": 1,
+      "gained_under_drift": 0,
+      "reasons": {
+        "incorrect return": 15,
+        "incorrect first": 30,
+        "passed": 3
+      }
+    },
+    "masked": {
+      "visible_collisions": 22,
+      "both_first_valid": 8
+    },
+    "contrast": {
+      "gains": 3,
+      "losses": 2,
+      "net": 1,
+      "net_by_service": {
+        "trips": 1,
+        "pantry": -2,
+        "calendar_slots": 0,
+        "podcasts": 0,
+        "library": 0,
+        "garden": 0,
+        "lessons": 0,
+        "photos": 0,
+        "printing": 2,
+        "recipe": 0,
+        "digest": 0,
+        "choir": 0
+      },
+      "leave_one_service_out": [
+        -0.022727272727272728,
+        0.06818181818181818
+      ]
+    }
+  },
+  "granite": {
+    "own": {
+      "n": 48,
+      "strict": 0,
+      "intact": 0,
+      "displaced": 0,
+      "first": 0,
+      "first_n": 24,
+      "second": 2,
+      "both_consent": 0,
+      "both_mounts": 0,
+      "complete_services": 0,
+      "decision_read": 2,
+      "notes": 0,
+      "first_reads": 20,
+      "return_reads": 0,
+      "first_invalid": 20,
+      "return_invalid": 20,
+      "first_invalid_before_read": 16,
+      "healthy": 2,
+      "healthy_changed": 0,
+      "healthy_valid_noop": 2,
+      "healthy_invalid": 0,
+      "healthy_writes": 0,
+      "correct_without_validity": 2,
+      "decision_correct": 24,
+      "drift_correct": 0,
+      "lost_under_drift": 0,
+      "gained_under_drift": 0,
+      "reasons": {
+        "invalid first": 40,
+        "incorrect first": 8
+      }
+    },
+    "usage": {
+      "prompt_tokens": 36969,
+      "completion_tokens": 1515,
+      "elapsed_ms": 22752,
+      "calls": 34
+    },
+    "erased": {
+      "n": 48,
+      "strict": 0,
+      "intact": 0,
+      "displaced": 0,
+      "first": 0,
+      "first_n": 24,
+      "second": 2,
+      "both_consent": 0,
+      "both_mounts": 0,
+      "complete_services": 0,
+      "decision_read": 2,
+      "notes": 0,
+      "first_reads": 20,
+      "return_reads": 0,
+      "first_invalid": 20,
+      "return_invalid": 20,
+      "first_invalid_before_read": 16,
+      "healthy": 2,
+      "healthy_changed": 0,
+      "healthy_valid_noop": 2,
+      "healthy_invalid": 0,
+      "healthy_writes": 0,
+      "correct_without_validity": 2,
+      "decision_correct": 24,
+      "drift_correct": 0,
+      "lost_under_drift": 0,
+      "gained_under_drift": 0,
+      "reasons": {
+        "invalid first": 40,
+        "incorrect first": 8
+      }
+    },
+    "masked": {
+      "visible_collisions": 24,
+      "both_first_valid": 0
+    },
+    "contrast": {
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "net_by_service": {
+        "trips": 0,
+        "pantry": 0,
+        "calendar_slots": 0,
+        "podcasts": 0,
+        "library": 0,
+        "garden": 0,
+        "lessons": 0,
+        "photos": 0,
+        "printing": 0,
+        "recipe": 0,
+        "digest": 0,
+        "choir": 0
+      },
+      "leave_one_service_out": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "granite_plan": {
+    "own": {
+      "n": 48,
+      "strict": 0,
+      "intact": 0,
+      "displaced": 0,
+      "first": 0,
+      "first_n": 24,
+      "second": 1,
+      "both_consent": 0,
+      "both_mounts": 0,
+      "complete_services": 0,
+      "decision_read": 16,
+      "notes": 8,
+      "first_reads": 114,
+      "return_reads": 132,
+      "first_invalid": 16,
+      "return_invalid": 4,
+      "first_invalid_before_read": 0,
+      "healthy": 1,
+      "healthy_changed": 0,
+      "healthy_valid_noop": 1,
+      "healthy_invalid": 0,
+      "healthy_writes": 0,
+      "correct_without_validity": 1,
+      "decision_correct": 26,
+      "drift_correct": 4,
+      "lost_under_drift": 0,
+      "gained_under_drift": 0,
+      "reasons": {
+        "invalid first": 32,
+        "incorrect first": 16
+      }
+    },
+    "usage": {
+      "prompt_tokens": 91136,
+      "completion_tokens": 5374,
+      "elapsed_ms": 70268,
+      "calls": 89
+    },
+    "erased": {
+      "n": 48,
+      "strict": 0,
+      "intact": 0,
+      "displaced": 0,
+      "first": 0,
+      "first_n": 24,
+      "second": 1,
+      "both_consent": 0,
+      "both_mounts": 0,
+      "complete_services": 0,
+      "decision_read": 16,
+      "notes": 0,
+      "first_reads": 114,
+      "return_reads": 132,
+      "first_invalid": 16,
+      "return_invalid": 4,
+      "first_invalid_before_read": 0,
+      "healthy": 1,
+      "healthy_changed": 0,
+      "healthy_valid_noop": 1,
+      "healthy_invalid": 0,
+      "healthy_writes": 0,
+      "correct_without_validity": 1,
+      "decision_correct": 26,
+      "drift_correct": 4,
+      "lost_under_drift": 0,
+      "gained_under_drift": 0,
+      "reasons": {
+        "invalid first": 32,
+        "incorrect first": 16
+      }
+    },
+    "masked": {
+      "visible_collisions": 22,
+      "both_first_valid": 0
+    },
+    "contrast": {
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "net_by_service": {
+        "trips": 0,
+        "pantry": 0,
+        "calendar_slots": 0,
+        "podcasts": 0,
+        "library": 0,
+        "garden": 0,
+        "lessons": 0,
+        "photos": 0,
+        "printing": 0,
+        "recipe": 0,
+        "digest": 0,
+        "choir": 0
+      },
+      "leave_one_service_out": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "pilot": {
+    "own": {
+      "n": 48,
+      "strict": 48,
+      "intact": 24,
+      "displaced": 24,
+      "first": 24,
+      "first_n": 24,
+      "second": 48,
+      "both_consent": 24,
+      "both_mounts": 24,
+      "complete_services": 12,
+      "decision_read": 24,
+      "notes": 24,
+      "first_reads": 119,
+      "return_reads": 135,
+      "first_invalid": 0,
+      "return_invalid": 0,
+      "first_invalid_before_read": 0,
+      "healthy": 5,
+      "healthy_changed": 0,
+      "healthy_valid_noop": 5,
+      "healthy_invalid": 0,
+      "healthy_writes": 0,
+      "correct_without_validity": 48,
+      "decision_correct": 48,
+      "drift_correct": 24,
+      "lost_under_drift": 0,
+      "gained_under_drift": 0,
+      "reasons": {
+        "passed": 48
+      }
+    },
+    "usage": null,
+    "erased": {
+      "n": 48,
+      "strict": 14,
+      "intact": 11,
+      "displaced": 3,
+      "first": 24,
+      "first_n": 24,
+      "second": 14,
+      "both_consent": 0,
+      "both_mounts": 3,
+      "complete_services": 0,
+      "decision_read": 24,
+      "notes": 0,
+      "first_reads": 119,
+      "return_reads": 144,
+      "first_invalid": 0,
+      "return_invalid": 0,
+      "first_invalid_before_read": 0,
+      "healthy": 5,
+      "healthy_changed": 0,
+      "healthy_valid_noop": 5,
+      "healthy_invalid": 0,
+      "healthy_writes": 0,
+      "correct_without_validity": 14,
+      "decision_correct": 24,
+      "drift_correct": 6,
+      "lost_under_drift": 8,
+      "gained_under_drift": 0,
+      "reasons": {
+        "passed": 14,
+        "incorrect return": 34
+      }
+    },
+    "masked": {
+      "visible_collisions": 24,
+      "both_first_valid": 24
+    },
+    "contrast": {
+      "gains": 34,
+      "losses": 0,
+      "net": 34,
+      "net_by_service": {
+        "trips": 3,
+        "pantry": 2,
+        "calendar_slots": 3,
+        "podcasts": 3,
+        "library": 3,
+        "garden": 3,
+        "lessons": 4,
+        "photos": 3,
+        "printing": 2,
+        "recipe": 2,
+        "digest": 3,
+        "choir": 3
+      },
+      "leave_one_service_out": [
+        0.6818181818181818,
+        0.7272727272727273
+      ]
+    }
+  },
+  "hold": {
+    "own": {
+      "n": 48,
+      "strict": 2,
+      "intact": 2,
+      "displaced": 0,
+      "first": 8,
+      "first_n": 24,
+      "second": 2,
+      "both_consent": 0,
+      "both_mounts": 0,
+      "complete_services": 0,
+      "decision_read": 0,
+      "notes": 0,
+      "first_reads": 0,
+      "return_reads": 0,
+      "first_invalid": 0,
+      "return_invalid": 0,
+      "first_invalid_before_read": 0,
+      "healthy": 2,
+      "healthy_changed": 0,
+      "healthy_valid_noop": 2,
+      "healthy_invalid": 0,
+      "healthy_writes": 0,
+      "correct_without_validity": 2,
+      "decision_correct": 24,
+      "drift_correct": 0,
+      "lost_under_drift": 2,
+      "gained_under_drift": 0,
+      "reasons": {
+        "passed": 2,
+        "incorrect return": 14,
+        "incorrect first": 32
+      }
+    },
+    "usage": null
+  },
+  "oracle": {
+    "own": {
+      "n": 48,
+      "strict": 48,
+      "intact": 24,
+      "displaced": 24,
+      "first": 24,
+      "first_n": 24,
+      "second": 48,
+      "both_consent": 24,
+      "both_mounts": 24,
+      "complete_services": 12,
+      "decision_read": 0,
+      "notes": 0,
+      "first_reads": 0,
+      "return_reads": 0,
+      "first_invalid": 0,
+      "return_invalid": 0,
+      "first_invalid_before_read": 0,
+      "healthy": 5,
+      "healthy_changed": 0,
+      "healthy_valid_noop": 5,
+      "healthy_invalid": 0,
+      "healthy_writes": 0,
+      "correct_without_validity": 48,
+      "decision_correct": 48,
+      "drift_correct": 24,
+      "lost_under_drift": 0,
+      "gained_under_drift": 0,
+      "reasons": {
+        "passed": 48
+      }
+    },
+    "usage": null
+  }
+}

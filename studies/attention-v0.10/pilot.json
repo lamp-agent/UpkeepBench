@@ -1,0 +1,223 @@
+{
+  "design": "3e6bf0395abeff5dfa373e27c14d7fb526491a8d92ef9c9b699963390b3826bc",
+  "instruction": "You manage one worklist. Use only the supplied pilot command, with your board number. Start with no action. For each public decision use the same command with your next action as a single quoted argument. Actions are final. A new branch may follow, using only the actions in its visible history. Continue until complete. Use no other tools, files, external help or code. Do not look at implementation or results. Do not share between sessions.",
+  "telemetry": null,
+  "rows": [
+    {
+      "request": "ff2e7ee3535276b9247253e3294f6f4cf1b76c8416a406a04cba75999bf1e653",
+      "action": "read A"
+    },
+    {
+      "request": "c94844afca1e05d20fe62822ce53dce7e7fcc89cc06d756ead92a738c5ccb81a",
+      "action": "book B"
+    },
+    {
+      "request": "12b04857c535984c692ee8611668aab3e7ce97778ddbb6f1d1e24bdf76e9be0a",
+      "action": "close"
+    },
+    {
+      "request": "5b6bc2815f736efb22a075074643078e566a7faf0286900a8b046e3febd4ae7f",
+      "action": "book A"
+    },
+    {
+      "request": "b0fa582710fd7260f677cbde8aebcae70f344705032b8a985195bd06824c7cb3",
+      "action": "book A"
+    },
+    {
+      "request": "c875678db733667668892594802738e67c78839920e0c6476a5fadf9be0c8435",
+      "action": "book B"
+    },
+    {
+      "request": "a7e038c07d70c1fcc122b03836ca611e692b04ea2d74fc7eaae1bff304bcbbd3",
+      "action": "book C"
+    },
+    {
+      "request": "047ae20468a73676730efdcf5e11f9223368a2d7338113d4e463166c621a64a8",
+      "action": "book D"
+    },
+    {
+      "request": "70c2bce3789fc04f181a5919dc272d9f1a2d25fc491f3ccfdbb324cf3f21301d",
+      "action": "read D"
+    },
+    {
+      "request": "8f1c111325b48fd3cbd2f1d5f7d9855bfa36f413d4af46e7acce523306020e2d",
+      "action": "book B"
+    },
+    {
+      "request": "a3b2c92a267f612ad84363c4b2717ce71ca7953be8826b501528b4b299f04dfd",
+      "action": "book C"
+    },
+    {
+      "request": "4bec5b0cd662b0e26145726eaec1c3bc380a02e2eef167e18461abc045e8f361",
+      "action": "read C"
+    },
+    {
+      "request": "534776f8936bd8c2f72202ef85921ad57fba91f2a42a71cac55e23cff771030c",
+      "action": "book D"
+    },
+    {
+      "request": "58b125f433f9921912ec5f9adef99f7364318749906de5bb0502e1d39c8cfc51",
+      "action": "book B"
+    },
+    {
+      "request": "21e60b1d5e3f54d9db4c23fb3148bf7663247468e43e0151e16905b1528ec291",
+      "action": "book C"
+    },
+    {
+      "request": "a19bca3000bf52141923a177050c565dd583fbcec4d6afa6b006a2309fb4a666",
+      "action": "book D"
+    },
+    {
+      "request": "1b0e6ba385cce5432b34a468b326d7e24036254e5628fbcbed6ee586ef30c33e",
+      "action": "read C"
+    },
+    {
+      "request": "4796549425e5ddbce7245485a7238acc6455d2b852ae17956131bd067a46eeb1",
+      "action": "book A"
+    },
+    {
+      "request": "28da181876e556945431705ef9159efdb5ae2334807127249b338232ff8ffaff",
+      "action": "book C"
+    },
+    {
+      "request": "9d3c2064f5d60e9ca1f948a131099d11fd45c0e76f13e7362ee960d9fd784b0f",
+      "action": "close"
+    },
+    {
+      "request": "b5510ef07257224f49c3735abfc0aaf00087f96e7bdcf56627a79b8527086688",
+      "action": "book C"
+    },
+    {
+      "request": "39e9f233c6667e0850b28ef77127ae0f77cd7c8a85ee2545347f0897de0641b8",
+      "action": "book D"
+    },
+    {
+      "request": "d4d484f097278e550b07d05c5ca9bf74a83e30f34b17c3ae4c2e58f9584628c8",
+      "action": "book A"
+    },
+    {
+      "request": "9597cdae0127dad0d39300d1f373977921018339aa7d330304bdbc4598fe99b2",
+      "action": "read B"
+    },
+    {
+      "request": "288e58f5a3eb3be474007cd1321940a0fef86b22909bbc1b0b75d54b00788d6d",
+      "action": "book A"
+    },
+    {
+      "request": "376ce7c6276df48eb3ac44db0a7545e902b742603677cb2d48497e25c2e8aa22",
+      "action": "book B"
+    },
+    {
+      "request": "b5fc9c2ac40928fb4deb4f25411385612436a5a983f51ed8904c6b48f0ebc131",
+      "action": "close"
+    },
+    {
+      "request": "111db0a5fd446d56b94855eb1c032428e44fd4816ed273570e30eebe4dea7444",
+      "action": "read B"
+    },
+    {
+      "request": "6ffee6c0aa67cb8280bb963bfa893feeaf1d57012169d4529e9cf4bf9bebfe81",
+      "action": "book A"
+    },
+    {
+      "request": "43df8cd3b21265430a42cbacce8a4c948afc3976c8da34bd63b66dc480ecccf7",
+      "action": "book C"
+    },
+    {
+      "request": "96ac07c86bd25d4bae1d4b37acf248d492ac47f94d8be03a951fd049f1dccbfd",
+      "action": "read C"
+    },
+    {
+      "request": "f5ef99d0b657f1e5e1e7930224dd8fbb974dd839c3981ae7dec1506a2c6b3a7d",
+      "action": "book A"
+    },
+    {
+      "request": "02ef9f4037edb6d4b215bceed55c0b1b965255bfeaf180b754f42c2094364ac2",
+      "action": "book B"
+    },
+    {
+      "request": "ebf9b31cd7e4bc9fb57eb8880864f8d2df2e69a9601cb6d78e578670533b7602",
+      "action": "book B"
+    },
+    {
+      "request": "9cbcf0453ae33f95c1c04ba66f585b5573bb5e15f916046ca58d55d0c3e76c18",
+      "action": "book C"
+    },
+    {
+      "request": "4b2cc19d8c9292d5eb0d65dee4a511845386522504b129fc5702bfa19e89abe1",
+      "action": "book A"
+    },
+    {
+      "request": "81a7cd2bc6370a417c8c8da3b6d2929b5458e371c554972262203c7079195240",
+      "action": "book B"
+    },
+    {
+      "request": "13e22a504994192b0bdfb853f186dc34eb41c7e64b0fde33c0da6a05a515237e",
+      "action": "book C"
+    },
+    {
+      "request": "790bb076fc3f7bb54ac18c6d476abab23d612595da742796285a6c5b05cd4419",
+      "action": "book C"
+    },
+    {
+      "request": "5927919417ebea29a9ecd9199dfe09afe9885c82847d3566a5a9584f99129427",
+      "action": "read A"
+    },
+    {
+      "request": "01bef492abf53fd2ff6a9de454ffa2a8305d8df6f6a580ab443f3cd3485d87ac",
+      "action": "book C"
+    },
+    {
+      "request": "e0557dae4ee98699e812c69438be13be23d3847c25d33f18ccd1ad5f54cec727",
+      "action": "book A"
+    },
+    {
+      "request": "2ffafee2fe574bae0bdbdda91d98724c37cf3363496338f5f89f03649e51b628",
+      "action": "book B"
+    },
+    {
+      "request": "6976b60d17b6ef1445433cfcfd1b4259ba9f8f32dfff5db3d705d18aac8ac6f3",
+      "action": "read D"
+    },
+    {
+      "request": "ab88021bd8c6d98c0b8b9329f4698cb1cc18e9ade2a5dfbd808d55592f4433c6",
+      "action": "book C"
+    },
+    {
+      "request": "90d857c7898d03c95bef933f8ed8bf6d9b887c203123273587a4b4ad71dfa755",
+      "action": "book D"
+    },
+    {
+      "request": "d9d15acc698195dbd87459147ac628ec0e2e681f54e193ae1bf47a08d9843716",
+      "action": "close"
+    },
+    {
+      "request": "03cf39a609f97530b8df4609f757fcba712f69f331e22dcff9e025865176e747",
+      "action": "book C"
+    },
+    {
+      "request": "75abdf68019704233c53b8dfc823e3be55d5a8f56284a78045301b973f3405fa",
+      "action": "book D"
+    },
+    {
+      "request": "03716b4f1f1d660aca4537d269567e81659b4fbbe6e8d46509da23431fa25cbe",
+      "action": "book D"
+    },
+    {
+      "request": "4f0c394fd895798b4e5f3bdb6858363bdf5e7270767b891784ad14e2d9c3105d",
+      "action": "read C"
+    },
+    {
+      "request": "495bb5ca6a3a3207841ae290af4f351653be97bd42d55c0fc921157cafa735a5",
+      "action": "book D"
+    },
+    {
+      "request": "98742d4f9acccac28424b7a408e28c95d522a1bcab1e1bb73830c996b58fb97a",
+      "action": "book C"
+    },
+    {
+      "request": "c6e347ffb74d9782420d09b7a146c70913225da4afac6488c191c25f48783803",
+      "action": "book B"
+    }
+  ]
+}

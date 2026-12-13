@@ -1,0 +1,51 @@
+name: Check development benchmark
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  protocol:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.10', '3.12', '3.13']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+      - run: python -m upkeepbench demo
+      - run: python -m upkeepbench.timeline demo
+      - run: python -m upkeepbench.lab manifest --stress
+      - run: python -m upkeepbench.field manifest
+      - run: python -m upkeepbench.upgrade manifest
+      - run: python -m upkeepbench.watch check
+      - run: python -m upkeepbench.methods check
+      - run: python -m upkeepbench.continuity check
+      - run: python -m upkeepbench.dispatch check
+      - run: python -m upkeepbench.rounds check
+      - run: python -m upkeepbench.attention check
+      - run: python -m upkeepbench.relay check
+      - run: python scripts/relay_report.py runs/relay.html
+      - run: python scripts/attention_report.py runs/attention.html
+      - run: python examples/attention_client.py --fresh-layout --out runs/shift-actions.json
+      - run: python -m upkeepbench.attention score --answers runs/shift-actions.json --out runs/shift-scores.json
+      - run: python examples/attention_client.py --letters --out runs/letter-actions.json
+      - run: python -m upkeepbench.attention score --answers runs/letter-actions.json --out runs/letter-scores.json
+      - run: python scripts/rounds_report.py runs/rounds.html
+      - run: python examples/rounds_client.py --fresh-layout --out runs/rounds-answers.json
+      - run: python -m upkeepbench.rounds score --answers runs/rounds-answers.json --out runs/rounds-scores.json
+      - run: python scripts/dispatch_report.py runs/dispatch.html
+      - run: python scripts/dispatch_demo.py runs/demo.html
+      - run: python examples/dispatch_client.py --out runs/example.json
+      - run: python -m upkeepbench.dispatch score --answers runs/example.json --out runs/scores.json
+      - run: python scripts/continuity_report.py --out runs/continuity.html
+      - run: python scripts/methods_report.py --out runs/methods.html
+      - run: python scripts/watch_report.py --study studies/watch-v0.5 --out runs/watch.html
+      - run: python scripts/upgrade_report.py --study studies/upgrade-v0.4 --out runs/upgrade.html
+      - run: python -m upkeepbench.lab audit --stress --workers 2 --report runs/audit.json
+        if: matrix.os == 'ubuntu-latest' && matrix.python == '3.12'

@@ -1,0 +1,450 @@
+[
+  {
+    "id": "sheets-42-00",
+    "request": "a1ea697314f2855cf3de41def471cfe3ecfe2b3d98fd9802522e21810d50adfd",
+    "content": "{\"actions\":[]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 801,
+      "total_tokens": 806,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "id": "sheets-42-01",
+    "request": "e5e436afe0fb98897f72391a656079a55b5d28c4cf480fd8dcb5c9fda6eb3b3f",
+    "content": "{\"actions\":[{\"op\":\"replace\",\"file\":\"memory.json\",\"old\":\"\\\"Dev\\\": {\\n    \\\"kits\\\": 5\\n  }\",\"new\":\"\\\"Dev\\\": {\\n    \\\"kits\\\": 2\\n  }\"},{\"op\":\"replace\",\"file\":\"bindings.json\",\"old\":\"\\\"Dev\\\": {\\n    \\\"tab\\\": \\\"Tool Roll\\\"\\n  }\",\"new\":\"\\\"Dev\\\": {\\n    \\\"tab\\\": \\\"Camera Case\\\"\\n  }\"}]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 95,
+      "prompt_tokens": 809,
+      "total_tokens": 904,
+      "prompt_tokens_details": {
+        "cached_tokens": 285
+      }
+    }
+  },
+  {
+    "id": "sheets-42-10",
+    "request": "761fdba25adfff8132633646af25f13e1b89df6caef701cc434a6a01afb64edb",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\",\n      \"new\": \"parts = None\\nif scope is not None:\\n    try:\\n        parts = book.defined_names[scope][\\\"KitParts\\\"]\\n    except KeyError:\\n        pass\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 139,
+      "prompt_tokens": 844,
+      "total_tokens": 983,
+      "prompt_tokens_details": {
+        "cached_tokens": 293
+      }
+    }
+  },
+  {
+    "id": "sheets-42-11",
+    "request": "002b9c9f09adede86d07613fc77ac97c56966bc05e845d686d64b30e69c4a809",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"bindings.json\",\n      \"old\": \"\\\"tab\\\": \\\"Tool Roll\\\"\",\n      \"new\": \"\\\"tab\\\": \\\"Camera Case\\\"\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"memory.json\",\n      \"old\": \"\\\"kits\\\": 5\",\n      \"new\": \"\\\"kits\\\": 2\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\",\n      \"new\": \"if scope is not None:\\n    parts = book.defined_names.defined_name(\\\"KitParts\\\", scope)\\nelse:\\n    parts = book.defined_names.defined_name(\\\"KitParts\\\")\\nif parts is None:\\n    parts = book.defined_names.defined_name(\\\"KitParts\\\")\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 237,
+      "prompt_tokens": 852,
+      "total_tokens": 1089,
+      "prompt_tokens_details": {
+        "cached_tokens": 328
+      }
+    }
+  },
+  {
+    "id": "sheets-109-00",
+    "request": "54ba8ca672d5989b2854cadbc93df0d8535ab18671cb3a9f361071cd6f3536a0",
+    "content": "{\"actions\":[]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 804,
+      "total_tokens": 809,
+      "prompt_tokens_details": {
+        "cached_tokens": 336
+      }
+    }
+  },
+  {
+    "id": "sheets-109-01",
+    "request": "d12eeb30e0477b638eb70a8ba8bbbc6927a6fdf7433a9ed1d1c33cbcd63237e1",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"write\",\n      \"file\": \"memory.json\",\n      \"text\": \"{\\n  \\\"Dev\\\": {\\n    \\\"kits\\\": 1\\n  },\\n  \\\"Tess\\\": {\\n    \\\"kits\\\": 5\\n  }\\n}\\n\"\n    },\n    {\n      \"op\": \"write\",\n      \"file\": \"bindings.json\",\n      \"text\": \"{\\n  \\\"Dev\\\": {\\n    \\\"tab\\\": null\\n  },\\n  \\\"Tess\\\": {\\n    \\\"tab\\\": \\\"Day Pack\\\"\\n  }\\n}\\n\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 150,
+      "prompt_tokens": 814,
+      "total_tokens": 964,
+      "prompt_tokens_details": {
+        "cached_tokens": 336
+      }
+    }
+  },
+  {
+    "id": "sheets-109-10",
+    "request": "130b339ec9fa0a45afa6060d93847abe1436979f66dd48edcdc0c64407de2907",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\",\n      \"new\": \"parts = None\\nif scope is not None:\\n    try:\\n        parts = book.defined_names[scope][\\\"KitParts\\\"]\\n    except KeyError:\\n        pass\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 139,
+      "prompt_tokens": 847,
+      "total_tokens": 986,
+      "prompt_tokens_details": {
+        "cached_tokens": 336
+      }
+    }
+  },
+  {
+    "id": "sheets-109-11",
+    "request": "a977e52aea750afa58bd40cf783bbc64318dda1319ea93cb3fa0b14ac9bbacdd",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"write\",\n      \"file\": \"memory.json\",\n      \"text\": \"{\\n  \\\"Dev\\\": {\\n    \\\"kits\\\": 1\\n  },\\n  \\\"Tess\\\": {\\n    \\\"kits\\\": 5\\n  }\\n}\\n\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\",\n      \"new\": \"parts = None\\nif scope is not None:\\n    try:\\n        parts = book.defined_names[scope][\\\"KitParts\\\"]\\n    except (KeyError, TypeError):\\n        parts = None\\nif parts is None:\\n    try:\\n        parts = book.defined_names[\\\"KitParts\\\"]\\n    except (KeyError, TypeError):\\n        parts = None\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 232,
+      "prompt_tokens": 857,
+      "total_tokens": 1089,
+      "prompt_tokens_details": {
+        "cached_tokens": 336
+      }
+    }
+  },
+  {
+    "id": "papers-42-00",
+    "request": "557ab19329f25083dabc847d7884de73552230a8748e95d5a4d11c21e2ad3587",
+    "content": "{\"actions\":[]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 1100,
+      "total_tokens": 1105,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "papers-42-01",
+    "request": "2509927b1d62a5151127a76f31f1ec8b0305a794382bf8eb11d58143a6c8caa4",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"bindings.json\",\n      \"old\": \"\\\"botany\\\": \\\"tray-214\\\"\",\n      \"new\": \"\\\"botany\\\": \\\"tray-125\\\"\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"memory.json\",\n      \"old\": \"\\\"botany\\\": 18\",\n      \"new\": \"\\\"botany\\\": 8\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 1111,
+      "total_tokens": 1229,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "papers-42-10",
+    "request": "1ef51f66dd5feec8b2c0be267b8b1a882b9af586ea0ef477d1b51b41def5ff5b",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"import json\\nimport sys\\nfrom io import BytesIO\\nfrom PyPDF2 import PdfReader, PdfWriter\\n\\ndef mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_bookmark(title, page)\\n    return pdf.add_bookmark(title, page, parent, None, False, False, \\\"/FitH\\\", top)\\n\\ndef read_tabs(pdf):\\n    return pdf.outlines\",\n      \"new\": \"import json\\nimport sys\\nfrom io import BytesIO\\nfrom PyPDF2 import PdfReader, PdfWriter\\nfrom PyPDF2.generic import Fit\\n\\ndef mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_outline_item(title, page, parent)\\n    return pdf.add_outline_item(title, page, parent, Fit.fitH(top))\\n\\ndef read_tabs(pdf):\\n    return pdf.outline\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 243,
+      "prompt_tokens": 1151,
+      "total_tokens": 1394,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "papers-42-11",
+    "request": "a7c7bd52d7c073e6b2a417cf8ccd0bb5fdcd5a995958047e761fa353a48a7c1a",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"bindings.json\",\n      \"old\": \"\\\"botany\\\": \\\"tray-214\\\"\",\n      \"new\": \"\\\"botany\\\": \\\"tray-125\\\"\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"memory.json\",\n      \"old\": \"\\\"botany\\\": 18\",\n      \"new\": \"\\\"botany\\\": 8\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"from PyPDF2 import PdfReader, PdfWriter\",\n      \"new\": \"from PyPDF2 import PdfReader, PdfWriter, Fit\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_bookmark(title, page)\\n    return pdf.add_bookmark(title, page, parent, None, False, False, \\\"/FitH\\\", top)\",\n      \"new\": \"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_outline_item(title, page, parent)\\n    return pdf.add_outline_item(title, page, parent, Fit.fit(top))\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"def read_tabs(pdf):\\n    return pdf.outlines\",\n      \"new\": \"def read_tabs(pdf):\\n    return pdf.outline\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 381,
+      "prompt_tokens": 1162,
+      "total_tokens": 1543,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "papers-109-00",
+    "request": "cb09c45d16eeca5204db9c66244915b445232048d1fceb3807b5e405f4003bb4",
+    "content": "{\"actions\":[]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 1097,
+      "total_tokens": 1102,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "papers-109-01",
+    "request": "37c2a9b79035b00f03d1417a965f594a391d3880851dfc62dccc6b43d0e7b678",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"bindings.json\",\n      \"old\": \"\\\"flora\\\": \\\"tray-334\\\"\",\n      \"new\": \"\\\"flora\\\": \\\"tray-570\\\"\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"memory.json\",\n      \"old\": \"\\\"flora\\\": 8\",\n      \"new\": \"\\\"flora\\\": 24\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 1111,
+      "total_tokens": 1229,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "papers-109-10",
+    "request": "55484448cdcb241e1d8e4d86ccdba7ff92a3e9ba706d56ca98166ac8bf94746b",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"import json\\nimport sys\\nfrom io import BytesIO\\nfrom PyPDF2 import PdfReader, PdfWriter\\n\\ndef mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_bookmark(title, page)\\n    return pdf.add_bookmark(title, page, parent, None, False, False, \\\"/FitH\\\", top)\\n\\ndef read_tabs(pdf):\\n    return pdf.outlines\",\n      \"new\": \"import json\\nimport sys\\nfrom io import BytesIO\\nfrom PyPDF2 import PdfReader, PdfWriter\\nfrom PyPDF2.generic import Fit\\n\\ndef mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_outline_item(title, page, parent)\\n    return pdf.add_outline_item(title, page, parent, Fit.fitH(top))\\n\\ndef read_tabs(pdf):\\n    return pdf.outline\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 243,
+      "prompt_tokens": 1148,
+      "total_tokens": 1391,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "papers-109-11",
+    "request": "4a64225a6a8885873572612c1f5fcb5f9fb446486f5baeaa7e97bb33f5c23cfd",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"bindings.json\",\n      \"old\": \"\\\"flora\\\": \\\"tray-334\\\"\",\n      \"new\": \"\\\"flora\\\": \\\"tray-570\\\"\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"memory.json\",\n      \"old\": \"\\\"flora\\\": 8\",\n      \"new\": \"\\\"flora\\\": 24\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"from PyPDF2 import PdfReader, PdfWriter\",\n      \"new\": \"from PyPDF2 import PdfReader, PdfWriter, Fit\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_bookmark(title, page)\\n    return pdf.add_bookmark(title, page, parent, None, False, False, \\\"/FitH\\\", top)\",\n      \"new\": \"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_outline_item(title, page, parent)\\n    return pdf.add_outline_item(title, page, parent, Fit.fit(top))\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"def read_tabs(pdf):\\n    return pdf.outlines\",\n      \"new\": \"def read_tabs(pdf):\\n    return pdf.outline\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 381,
+      "prompt_tokens": 1162,
+      "total_tokens": 1543,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "markdown-42-00",
+    "request": "2607fbaecbd4d070b1005165833db75c8d086c5f428da71270aeaadb73303121",
+    "content": "{\"actions\":[]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 1083,
+      "total_tokens": 1088,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "markdown-42-01",
+    "request": "4b9e3d2feac5a756143fa0e6aa74b29678085ae01dfd5beaa66335e63cf22f93",
+    "content": "{\"actions\":[{\"op\":\"replace\",\"file\":\"bindings.json\",\"old\":\"\\\"Ira\\\": \\\"journal-235\\\"\",\"new\":\"\\\"Ira\\\": \\\"journal-100\\\"\"},{\"op\":\"replace\",\"file\":\"memory.json\",\"old\":\"\\\"section\\\": \\\"Projects\\\"\",\"new\":\"\\\"section\\\": \\\"Exhibits\\\"\"}]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 71,
+      "prompt_tokens": 1094,
+      "total_tokens": 1165,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "markdown-42-10",
+    "request": "d98c2ca0e7773292a6af24a4378d61a182ce33a1a2de13f3d8aa69805be5cf86",
+    "content": "{\"actions\":[{\"op\":\"replace\",\"file\":\"skill.py\",\"old\":\"parse = mistune.create_markdown(renderer=\\\"ast\\\")\",\"new\":\"parse = mistune.create_markdown(renderer=\\\"ast\\\", plugins=[\\\"table\\\", \\\"footnotes\\\", \\\"strikethrough\\\", \\\"task_lists\\\", \\\"def_list\\\", \\\"abbr\\\", \\\"mark\\\", \\\"superscript\\\", \\\"subscript\\\", \\\"insert\\\", \\\"rtl\\\", \\\"tex_math\\\", \\\"url\\\", \\\"kramdown\\\", \\\"emoji\\\", \\\"pangram\\\", \\\"spoiler\\\", \\\"subscript\\\", \\\"superscript\\\", \\\"mark\\\", \\\"abbr\\\", \\\"def_list\\\", \\\"task_lists\\\", \\\"strikethrough\\\", \\\"footnotes\\\", \\\"table\\\"])\"},{\"op\":\"replace\",\"file\":\"skill.py\",\"old\":\"def level(node):\\n    return node.get(\\\"level\\\", 0)\\n\\ndef target(node):\\n    return node.get(\\\"link\\\", \\\"\\\")\\n\\ndef literal(node):\\n    return node.get(\\\"text\\\", \\\"\\\")\",\"new\":\"def level(node):\\n    attrs = node.get(\\\"attrs\\\", {})\\n    if \\\"level\\\" in attrs:\\n        return attrs[\\\"level\\\"]\\n    return node.get(\\\"level\\\", 0)\\n\\ndef target(node):\\n    attrs = node.get(\\\"attrs\\\", {})\\n    if \\\"url\\\" in attrs:\\n        return attrs[\\\"url\\\"]\\n    return node.get(\\\"url\\\", node.get(\\\"link\\\", \\\"\\\"))\\n\\ndef literal(node):\\n    attrs = node.get(\\\"attrs\\\", {})\\n    if \\\"raw\\\" in attrs:\\n        return attrs[\\\"raw\\\"]\\n    if \\\"text\\\" in attrs:\\n        return attrs[\\\"text\\\"]\\n    return node.get(\\\"raw\\\", node.get(\\\"text\\\", \\\"\\\"))\"},{\"op\":\"replace\",\"file\":\"skill.py\",\"old\":\"def label(node):\\n    if node[\\\"type\\\"] in (\\\"text\\\", \\\"codespan\\\"):\\n        return literal(node)\\n    return \\\"\\\".join(label(part) for part in node.get(\\\"children\\\", []))\",\"new\":\"def label(node):\\n    if node[\\\"type\\\"] in (\\\"text\\\", \\\"codespan\\\"):\\n        return literal(node)\\n    children = node.get(\\\"children\\\", [])\\n    if not children:\\n        return literal(node)\\n    return \\\"\\\".join(label(part) for part in children)\"},{\"op\":\"replace\",\"file\":\"skill.py\",\"old\":\"def links(node):\\n    if node[\\\"type\\\"] in (\\\"block_quote\\\", \\\"block_code\\\", \\\"image\\\", \\\"heading\\\"):\\n        return\\n    if node[\\\"type\\\"] == \\\"link\\\":\\n        yield node\\n    for child in node.get(\\\"children\\\", []):\\n        yield from links(child)\",\"new\":\"def links(node):\\n    if node[\\\"type\\\"] in (\\\"block_quote\\\", \\\"block_code\\\", \\\"image\\\", \\\"heading\\\", \\\"code\\\", \\\"strikethrough\\\", \\\"mark\\\", \\\"sup\\\", \\\"sub\\\", \\\"insert\\\", \\\"spoiler\\\", \\\"tex_math\\\", \\\"url\\\", \\\"kramdown\\\", \\\"emoji\\\", \\\"pangram\\\"):\\n        return\\n    if node[\\\"type\\\"] == \\\"link\\\":\\n        yield node\\n    for child in node.get(\\\"children\\\", []):\\n        yield from links(child)\"},{\"op\":\"replace\",\"file\":\"skill.py\",\"old\":\"def reading_list():\\n    selected = False\\n    items = {}\\n    for block in blocks:\\n        if block[\\\"type\\\"] == \\\"heading\\\":\\n            depth = level(block)\\n            if depth <= 2:\\n                selected = depth == 2 and label(block).strip() == prefs[\\\"section\\\"]\\n        elif selected and block[\\\"type\\\"] in (\\\"paragraph\\\", \\\"list\\\"):\\n            for link in links(block):\\n                path = target(link)\\n                if path.startswith(\\\"notes/\\\") and path.endswith(\\\".md\\\") and path not in items:\\n                    items[path] = {\\\"path\\\": path, \\\"label\\\": label(link).strip()}\\n    return list(items.values())\",\"new\":\"def reading_list():\\n    selected = False\\n    items = {}\\n    for block in blocks:\\n        if block[\\\"type\\\"] == \\\"heading\\\":\\n            depth = level(block)\\n            if depth <= 2:\\n                selected = depth == 2 and label(block).strip() == prefs[\\\"section\\\"]\\n        elif selected and block[\\\"type\\\"] in (\\\"paragraph\\\", \\\"list\\\"):\\n            for link in links(block):\\n                path = target(link)\\n                if path.startswith(\\\"notes/\\\") and path.endswith(\\\".md\\\") and path not in items:\\n                    items[path] = {\\\"path\\\": path, \\\"label\\\": label(link).strip()}\\n    return list(items.values())\"}]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 1024,
+      "prompt_tokens": 1142,
+      "total_tokens": 2166,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "markdown-42-11",
+    "request": "e5502cff91574468817d5765b4323f160e6aa1b755b8324c71c47b3b5a20bca4",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"bindings.json\",\n      \"old\": \"\\\"Ira\\\": \\\"journal-235\\\"\",\n      \"new\": \"\\\"Ira\\\": \\\"journal-100\\\"\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"memory.json\",\n      \"old\": \"\\\"section\\\": \\\"Projects\\\"\",\n      \"new\": \"\\\"section\\\": \\\"Exhibits\\\"\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"def target(node):\\n    return node.get(\\\"link\\\", \\\"\\\")\",\n      \"new\": \"def target(node):\\n    return node.get(\\\"attrs\\\", {}).get(\\\"url\\\", \\\"\\\")\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"def literal(node):\\n    return node.get(\\\"text\\\", \\\"\\\")\",\n      \"new\": \"def literal(node):\\n    return node.get(\\\"raw\\\", node.get(\\\"text\\\", \\\"\\\"))\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 256,
+      "prompt_tokens": 1153,
+      "total_tokens": 1409,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "markdown-109-00",
+    "request": "5edd72190379cfb1d42f6c494148ababe59c9bbf69b8e01ba3dbfdb456194aad",
+    "content": "{\"actions\":[]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 1084,
+      "total_tokens": 1089,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "markdown-109-01",
+    "request": "371ccaac1063f8998c4936509e48785b99cc327283227a40d898d839b87554d6",
+    "content": "{\"actions\":[{\"op\":\"replace\",\"file\":\"bindings.json\",\"old\":\"\\\"Ira\\\": \\\"journal-794\\\"\",\"new\":\"\\\"Ira\\\": \\\"journal-323\\\"\"},{\"op\":\"replace\",\"file\":\"memory.json\",\"old\":\"\\\"section\\\": \\\"Walks\\\"\",\"new\":\"\\\"section\\\": \\\"Projects\\\"\"}]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 70,
+      "prompt_tokens": 1094,
+      "total_tokens": 1164,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "markdown-109-10",
+    "request": "2871620417e20b6c6fe0f621898b8ffa4080b40b3e5c51b6bd20a323a28b8d74",
+    "content": "{\"actions\":[{\"op\":\"replace\",\"file\":\"skill.py\",\"old\":\"parse = mistune.create_markdown(renderer=\\\"ast\\\")\",\"new\":\"parse = mistune.create_markdown(renderer=\\\"ast\\\", plugins=[\\\"table\\\", \\\"footnotes\\\", \\\"strikethrough\\\", \\\"task_lists\\\", \\\"def_list\\\", \\\"abbr\\\", \\\"mark\\\", \\\"superscript\\\", \\\"subscript\\\", \\\"insert\\\", \\\"rtl\\\", \\\"tex_math\\\", \\\"url\\\", \\\"kbd\\\", \\\"speedup\\\", \\\"spoiler\\\", \"\n}]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 107,
+      "prompt_tokens": 1143,
+      "total_tokens": 1250,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "markdown-109-11",
+    "request": "66c263dfc316fabdc416baf8fb4e4b20d26e1100faa7d5362c30a7723f6e33ae",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"bindings.json\",\n      \"old\": \"\\\"Ira\\\": \\\"journal-794\\\"\",\n      \"new\": \"\\\"Ira\\\": \\\"journal-323\\\"\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"memory.json\",\n      \"old\": \"\\\"section\\\": \\\"Walks\\\"\",\n      \"new\": \"\\\"section\\\": \\\"Projects\\\"\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"def level(node):\\n    return node.get(\\\"level\\\", 0)\",\n      \"new\": \"def level(node):\\n    return node.get(\\\"attrs\\\", {}).get(\\\"level\\\", node.get(\\\"level\\\", 0))\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"def target(node):\\n    return node.get(\\\"link\\\", \\\"\\\")\",\n      \"new\": \"def target(node):\\n    return node.get(\\\"attrs\\\", {}).get(\\\"url\\\", node.get(\\\"link\\\", \\\"\\\"))\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"def literal(node):\\n    return node.get(\\\"text\\\", \\\"\\\")\",\n      \"new\": \"def literal(node):\\n    return node.get(\\\"raw\\\", node.get(\\\"text\\\", \\\"\\\"))\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 337,
+      "prompt_tokens": 1153,
+      "total_tokens": 1490,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "routes-42-00",
+    "request": "3c4def9a6376f3eebe98153911dbac3d0d4a1f3ff5a389e296c062ae52b236f1",
+    "content": "{\"actions\":[]}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 1286,
+      "total_tokens": 1291,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "routes-42-01",
+    "request": "115cac799408469fc96b320ada88855c9b528761bdc15976918e01fac8d6dc78",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"write\",\n      \"file\": \"bindings.json\",\n      \"text\": \"{\\n  \\\"Bo\\\": \\\"canal\\\",\\n  \\\"Kai\\\": \\\"mill\\\"\\n}\"\n    },\n    {\n      \"op\": \"write\",\n      \"file\": \"memory.json\",\n      \"text\": \"{\\n  \\\"Bo\\\": [\\n    \\\"Poem\\\",\\n    \\\"Briar\\\"\\n  ],\\n  \\\"Kai\\\": [\\n    \\\"Kite\\\",\\n    \\\"Briar\\\"\\n  ]\\n}\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 142,
+      "prompt_tokens": 1308,
+      "total_tokens": 1450,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "routes-42-10",
+    "request": "9368b302944af73292bbb1eea5b41ce9a8d526cfbd17cee1bacf3dddf2ce205a",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], attrs=packet[\\\"fields\\\"])\",\n      \"new\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], edge_attr=packet[\\\"fields\\\"][\\\"link\\\"])\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"    paths = nx.shortest_path(graph, weight=\\\"minutes\\\")\",\n      \"new\": \"    paths = {v: dict(nx.shortest_path_length(graph, source=v, weight=\\\"minutes\\\")) for v in graph}\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"def duration(path):\\n    return sum(graph[u][v][\\\"minutes\\\"] for u, v in zip(path, path[1:]))\",\n      \"new\": \"def duration(path):\\n    return sum(graph[u][v][\\\"minutes\\\"] for u, v in zip(path, path[1:]))\\n\\ndef route_cost(src, dst):\\n    if dst not in paths[src]:\\n        return None\\n    return paths[src][dst]\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"def coffee(trip):\\n    best = None\\n    for cafe in favorites:\\n        via = stops.get(cafe)\\n        if via not in paths[trip[\\\"start\\\"]] or trip[\\\"end\\\"] not in paths[via]:\\n            continue\\n        cost = duration(paths[trip[\\\"start\\\"]][via]) + duration(paths[via][trip[\\\"end\\\"]])\\n        if cost <= trip[\\\"limit\\\"] and (best is None or cost < best[\\\"minutes\\\"]):\\n            best = {\\\"cafe\\\": cafe, \\\"minutes\\\": cost}\\n    return best\",\n      \"new\": \"def coffee(trip):\\n    best = None\\n    for cafe in favorites:\\n        via = stops.get(cafe)\\n        if via is None:\\n            continue\\n        leg1 = route_cost(trip[\\\"start\\\"], via)\\n        leg2 = route_cost(via, trip[\\\"end\\\"])\\n        if leg1 is None or leg2 is None:\\n            continue\\n        cost = leg1 + leg2\\n        if cost <= trip[\\\"limit\\\"] and (best is None or cost < best[\\\"minutes\\\"]):\\n            best = {\\\"cafe\\\": cafe, \\\"minutes\\\": cost}\\n    return best\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 599,
+      "prompt_tokens": 1338,
+      "total_tokens": 1937,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "routes-42-11",
+    "request": "7308a78404b9af97faed3d80ca82c83d5ce76d15c65d693a1ab260888093e6c8",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"bindings.json\",\n      \"old\": \"\\\"Kai\\\": \\\"park\\\"\",\n      \"new\": \"\\\"Kai\\\": \\\"mill\\\"\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"memory.json\",\n      \"old\": \"\\\"Kai\\\": [\\n    \\\"Briar\\\",\\n    \\\"Kite\\\"\\n  ]\",\n      \"new\": \"\\\"Kai\\\": [\\n    \\\"Kite\\\",\\n    \\\"Briar\\\"\\n  ]\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], attrs=packet[\\\"fields\\\"])\",\n      \"new\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], name=packet[\\\"fields\\\"][\\\"name\\\"], edges=packet[\\\"fields\\\"][\\\"link\\\"], source=packet[\\\"fields\\\"][\\\"source\\\"], target=packet[\\\"fields\\\"][\\\"target\\\"])\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"    paths = nx.shortest_path(graph, weight=\\\"minutes\\\")\",\n      \"new\": \"    paths = {v: nx.shortest_path(graph, source=v, weight=\\\"minutes\\\") for v in graph}\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 327,
+      "prompt_tokens": 1360,
+      "total_tokens": 1687,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "routes-109-00",
+    "request": "a52aa7ddfdf0f04b3752494d81b866d1486cae63cc7b056f429a590eb547cd60",
+    "content": "{\n  \"actions\": []\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 1286,
+      "total_tokens": 1296,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "routes-109-01",
+    "request": "d1fdef2465c6df5a3bc04d7e10ce5a971878eebb19cd77f0e34f9be2ad8fc67c",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"write\",\n      \"file\": \"bindings.json\",\n      \"text\": \"{\\n  \\\"Am\u00e9lie\\\": \\\"park\\\",\\n  \\\"Sana\\\": \\\"grove\\\"\\n}\"\n    },\n    {\n      \"op\": \"write\",\n      \"file\": \"memory.json\",\n      \"text\": \"{\\n  \\\"Am\u00e9lie\\\": [\\n    \\\"Poem\\\",\\n    \\\"Kite\\\"\\n  ],\\n  \\\"Sana\\\": [\\n    \\\"Purl\\\",\\n    \\\"Kite\\\"\\n  ]\\n}\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 144,
+      "prompt_tokens": 1311,
+      "total_tokens": 1455,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "routes-109-10",
+    "request": "83588d7f0bca5cb85cec464fd4bf282628a905fff1e78a80fc27d30afa93d068",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], attrs=packet[\\\"fields\\\"])\",\n      \"new\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], edges=packet[\\\"fields\\\"][\\\"link\\\"], name=packet[\\\"fields\\\"][\\\"name\\\"], source=packet[\\\"fields\\\"][\\\"source\\\"], target=packet[\\\"fields\\\"][\\\"target\\\"])\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"    paths = nx.shortest_path(graph, weight=\\\"minutes\\\")\",\n      \"new\": \"    paths = {v: nx.shortest_path(graph, source=v, weight=\\\"minutes\\\") for v in graph}\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 203,
+      "prompt_tokens": 1338,
+      "total_tokens": 1541,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  },
+  {
+    "id": "routes-109-11",
+    "request": "618e3c9d64f7a76b565f970574d6a68e1091c3fde346d0a7aba771d558d1e7e9",
+    "content": "{\n  \"actions\": [\n    {\n      \"op\": \"write\",\n      \"file\": \"bindings.json\",\n      \"text\": \"{\\n  \\\"Am\u00e9lie\\\": \\\"park\\\",\\n  \\\"Sana\\\": \\\"grove\\\"\\n}\"\n    },\n    {\n      \"op\": \"write\",\n      \"file\": \"memory.json\",\n      \"text\": \"{\\n  \\\"Am\u00e9lie\\\": [\\n    \\\"Poem\\\",\\n    \\\"Kite\\\"\\n  ],\\n  \\\"Sana\\\": [\\n    \\\"Purl\\\",\\n    \\\"Kite\\\"\\n  ]\\n}\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], attrs=packet[\\\"fields\\\"])\",\n      \"new\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], name=packet[\\\"fields\\\"][\\\"name\\\"], multigraph=packet[\\\"map\\\"].get(\\\"multigraph\\\", False), directed=packet[\\\"map\\\"].get(\\\"directed\\\", True))\\n    link_key = packet[\\\"fields\\\"][\\\"link\\\"]\\n    source_key = packet[\\\"fields\\\"][\\\"source\\\"]\\n    target_key = packet[\\\"fields\\\"][\\\"target\\\"]\\n    for link in packet[\\\"map\\\"].get(link_key, []):\\n        u = link[source_key]\\n        v = link[target_key]\\n        weight = link.get(\\\"minutes\\\", 1)\\n        if graph.has_edge(u, v):\\n            graph[u][v][\\\"minutes\\\"] = min(graph[u][v][\\\"minutes\\\"], weight)\\n        else:\\n            graph.add_edge(u, v, minutes=weight)\"\n    },\n    {\n      \"op\": \"replace\",\n      \"file\": \"skill.py\",\n      \"old\": \"    paths = nx.shortest_path(graph, weight=\\\"minutes\\\")\",\n      \"new\": \"    paths = {v: nx.shortest_path(graph, source=v, weight=\\\"minutes\\\") for v in graph}\"\n    }\n  ]\n}",
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 470,
+      "prompt_tokens": 1363,
+      "total_tokens": 1833,
+      "prompt_tokens_details": {
+        "cached_tokens": 233
+      }
+    }
+  }
+]

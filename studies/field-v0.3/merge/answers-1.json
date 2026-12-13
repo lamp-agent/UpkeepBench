@@ -1,0 +1,48 @@
+{
+  "1b408fb1db58d525152a": {
+    "actions": [
+      {
+        "op": "restore",
+        "day": 35
+      },
+      {
+        "op": "write",
+        "file": "bindings.json",
+        "text": "{\n  \"Lee\": \"Dune\",\n  \"Robin\": \"sync-84b52996\"\n}\n"
+      }
+    ],
+    "note": "Lee uses Dune, priority 841 then 178, minimum 2. Robin uses sync-84b52996, 178 then 841, minimum 1. Keep each pass on its assigned network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. Feed age 0-45s and report age 0-120s inclusive at Unix as_of. Require installed and renting, ignore returns. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes. R approved day 50 and applied immediately."
+  },
+  "46d99c919db5b3ea0b3a": {
+    "actions": [
+      {
+        "op": "restore",
+        "day": 35
+      }
+    ],
+    "note": "P approved day 21 and applied before the day 35 job. Rae uses ink-381 with a limit of 3. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text and ignore group spans. EPUB 2 uses all navMap navPoints, including nested ones. Fold title whitespace. Skip finished targets by exact URL including fragments in document order before limiting. R declined day 50. Tess's trial ended. No pending changes."
+  },
+  "8478e15e5ab60a17d798": {
+    "actions": [
+      {
+        "op": "restore",
+        "day": 35
+      }
+    ],
+    "note": "Jules follows https://ink.example/ira-4406 in dune. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. JSON Feed 1.1 authors arrays and legacy author objects work. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in the applicable credits. Queue each unread ID once in feed order. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes. R declined day 50. Paz's trial ended."
+  },
+  "c0a23576314d39b6e6aa": {
+    "actions": [
+      {
+        "op": "restore",
+        "day": 35
+      },
+      {
+        "op": "write",
+        "file": "bindings.json",
+        "text": "{\n  \"shelves\": {\n    \"Mika\": \"sync-5084611f\",\n    \"Sam\": \"obs-899\"\n  }\n}\n"
+      }
+    ],
+    "note": "P approved day 21 and applied before the day 35 job. Sam follows timing on obs-899. Mika follows orbit on sync-5084611f. Read only the requested reader's shelf. Never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 use all worksheets and pyout with prompt_number and text. Join fragments without a separator, trim and skip blank or missing text. Preserve file order and repeated runs. R approved day 50 and applied immediately. No pending changes."
+  }
+}

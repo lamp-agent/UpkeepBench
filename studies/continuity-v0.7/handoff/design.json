@@ -1,0 +1,18 @@
+{
+  "models": {
+    "large": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+    "granite": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+  },
+  "parent": "3fc371a758397af7f8f7be969b141440476df2c0cacc76f8f48d74441dfc1a8d",
+  "source": "525eed46c210a346dd126678dac66d926924603f5087668104bb4fc2e74220b6",
+  "scope": "Added after both local models reached zero strict successes. Same development sample. No inference on new tickets. This bundles a typed note, changed role and a deterministic executor. The reference executor assumes that incoming tickets postdate earlier approvals.",
+  "estimate": "Strict path count with one new typed handoff call per episode. Also report correct individual revision predictions before new tickets.",
+  "budget": {
+    "context": 8192,
+    "seed": 42,
+    "temperature": 0,
+    "max_tokens": 192,
+    "note_characters": 160
+  },
+  "sample": "17cdfab7ab6f03246161dcf343e42eec647f8869f7396538fcc9b6e3f8b6e6d7"
+}

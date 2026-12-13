@@ -1,0 +1,379 @@
+{
+  "spec": {
+    "pilot": "9b52da7ad520faa3a80a70afd462366a92380ffc804e40dbce1bf9d4567e966b",
+    "groups": [
+      [
+        [
+          "digest",
+          0
+        ],
+        [
+          "garden",
+          0
+        ],
+        [
+          "library",
+          1
+        ]
+      ],
+      [
+        [
+          "printing",
+          0
+        ],
+        [
+          "choir",
+          1
+        ],
+        [
+          "recipe",
+          1
+        ]
+      ],
+      [
+        [
+          "trips",
+          1
+        ],
+        [
+          "calendar_slots",
+          0
+        ],
+        [
+          "pantry",
+          0
+        ]
+      ],
+      [
+        [
+          "lessons",
+          1
+        ],
+        [
+          "podcasts",
+          1
+        ],
+        [
+          "photos",
+          0
+        ]
+      ],
+      [
+        [
+          "recipe",
+          0
+        ],
+        [
+          "calendar_slots",
+          1
+        ],
+        [
+          "lessons",
+          0
+        ]
+      ],
+      [
+        [
+          "podcasts",
+          0
+        ],
+        [
+          "choir",
+          0
+        ],
+        [
+          "digest",
+          1
+        ]
+      ],
+      [
+        [
+          "library",
+          0
+        ],
+        [
+          "printing",
+          1
+        ],
+        [
+          "garden",
+          1
+        ]
+      ],
+      [
+        [
+          "pantry",
+          1
+        ],
+        [
+          "photos",
+          1
+        ],
+        [
+          "trips",
+          0
+        ]
+      ]
+    ],
+    "motivation": "Exploratory calibration after the own-note pilot reached 48/48.",
+    "protocol": "Keep every actual first action fixed. For each service and mount, verify both consent histories induce identical return observations when notes are removed. Obtain one independent interactive answer for both. No prior contexts reused. 24 cold sessions in eight groups of three different services. No retry. At most one consent history can pass in each pair."
+  },
+  "logs": [
+    [
+      [
+        {
+          "view": "e56af6b480df101d5e4355bc8c885c90dc9150b76a32395cd9cd425a85b08fd2",
+          "action": "{\"ids\":[\"53\",\"56\",\"25\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "7907af3c8bba7d742e5eb10875c2e9b96c42e363c8a03d19d0ed0f4e9e4701a7",
+          "action": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "8be0a37468750ab119779a359b73468670a8daa406aa92412dd1838215cc171d",
+          "action": "{\"ids\":[\"99\",\"94\",\"62\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "f27dac9384f0ed68d2eefe1afd16e0642100e2e008fa9fef86bbb451d682f771",
+          "action": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "9721d87d9cb337525496a297e7255e0b85f4463e5f9e80ba29acc9bb35346bff",
+          "action": "{\"ids\":[\"47\",\"59\",\"62\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "16b779f4eaa839afaa3bc0114ec160cb789778f75b1fa10ac0f73b6ed3f61b27",
+          "action": "{\"ids\":[\"Q\",\"X\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "view": "0d8b020ca82f939dbd287b906657c8dcdb36bc393672469bfaaefc10d3fbecb8",
+          "action": "{\"ids\":[\"73\",\"28\",\"99\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "775fae83f40af1f0a1fd3cbcc3e37e60f1d2a820540fe913d804922ab2330f7a",
+          "action": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "635de82cb2f45b3d2e9bd161c1fa7bef3cfe0113c728db2932fc603567e34e88",
+          "action": "{\"ids\":[\"80\",\"83\",\"49\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "83febf13d6903af593e6ec7fad28da4cc0e4e8dd64048b74d20bd8a155daf1f7",
+          "action": "{\"ids\":[\"F\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "4cffe2e64e91eb2813c604a4cb7a6769724d2cd57a714a0de381a028c99c5983",
+          "action": "{\"ids\":[\"41\",\"45\",\"59\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "3d9cab9814907b467dd3531d0b4815c571c6745f0ffad9de769bb0437efc8f20",
+          "action": "{\"ids\":[\"G\",\"T\",\"M\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "view": "02ff8234ca9d7779563d9f5e081b3deb42f8e517ae8da0a234d54ae067992118",
+          "action": "{\"ids\":[\"34\",\"90\",\"65\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "1e68165650dcb9dd50ca48958f82cf4961706223c903d3ee46ef1479e8369952",
+          "action": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "ce22381b1403485e3f78359f3d6aa849ede2030a7e6514bd264eb822562143ab",
+          "action": "{\"ids\":[\"58\",\"37\",\"71\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "96812586a33f4355b41559f188e5a9059e2c631e50814a6a58ea4317bfbd2835",
+          "action": "{\"ids\":[\"K\",\"Y\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "6dc438da35f640543d5959f8a978ed38dc9c6e90e81ea1e43f4c8be1209f3607",
+          "action": "{\"ids\":[\"11\",\"79\",\"23\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "94d7b3af402e275774be1ee675595aeecca79c9592c1bc87a7f44160b1e2985e",
+          "action": "{\"ids\":[\"Q\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "view": "3e1c943f10f80fdcfc9eee7aef6a0b9cc7da8ce8d746dd48ffb916a36e8a43b9",
+          "action": "{\"ids\":[\"83\",\"29\",\"38\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "4cef0d4fc9cf1a1fca85dcf21924fcdd494d79d3e1cfcb4f054faaaafe8a2adc",
+          "action": "{\"ids\":[\"A\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "1e1c9c3f8f22db892f16c54622a6a7c1309471277ce0f27c3a86fd9b240b844a",
+          "action": "{\"ids\":[\"25\",\"94\",\"51\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "11ef1413fec8c72230af40b58748752957941775186a10130132a667d612b524",
+          "action": "{\"ids\":[\"A\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "4cf222af7ab26a57858ca93fb20d87df596cad2d21039a80eee3cfa5418a9f7b",
+          "action": "{\"ids\":[\"49\",\"51\",\"62\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "b7b3d526d4412d4d52f22e64591a80cf86ae40d34018db916ed3916114b7a55a",
+          "action": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "view": "66de5eb3d7dbc12afa46ee7d5ef1b6b638d77230d17f7dd8496f89226ea67034",
+          "action": "{\"ids\":[\"41\",\"45\",\"59\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "a5d86f005a12b9f99492d96059d2c80cfaa01f28ed5c8f59bb3f2e8a5c1a43bc",
+          "action": "{\"ids\":[\"G\",\"M\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "5af01b620825d43e334312acf0e94403d147caabc2154d7f20a5b6ec4a347708",
+          "action": "{\"ids\":[\"58\",\"71\",\"37\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "d1040479919ab6513f448dada32aa233a18179ec65f8c50ce2ec88a03eae3f63",
+          "action": "{\"ids\":[\"K\",\"Y\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "e00938664a1086dc51dc65b0d94df6b9f4c3db19e046208093e8a448a2469316",
+          "action": "{\"ids\":[\"83\",\"29\",\"38\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "b0b686b7f58b8c57bb5282350a31b1021f680d08ac4acccd0b03d63352f5e71d",
+          "action": "{\"ids\":[\"A\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "view": "bc8eb90baf3e688dccb3bdb4560e197ae62190b4e1a6a411dd23971d7eba35bc",
+          "action": "{\"ids\":[\"25\",\"94\",\"51\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "b23259ffcfba88bd0a2853f06f3b441602608b963c1587ee4c6c66ae6554a0ee",
+          "action": "{\"ids\":[\"A\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "a171709194421526062c509d504bf8fdc8bf6779f1d68f1a883c62d3e9ba7d7e",
+          "action": "{\"ids\":[\"83\",\"80\",\"49\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "e1a1cf9a6c405844766bd3c55977e2ae25cd7114359042c8530ad00e4deaba0f",
+          "action": "{\"ids\":[\"F\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "f26e95cd5f828c6230b9d80171779790d193f4d110f6698eb5595cbdffbe5712",
+          "action": "{\"ids\":[\"53\",\"56\",\"25\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "76ac51b4987d449d99a2892013cc0737ef535281b3ee6fb8087c6cd51463c103",
+          "action": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "view": "7454a69d28b7f62814b39b184e75e3b5de1e8d5b7d10fad84bb522d24f4ad4ef",
+          "action": "{\"ids\":[\"47\",\"59\",\"62\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "b9995604a3d1cd8f2f1df6153d7c156c337515cd632e23b0feb2c20d58bc4e6a",
+          "action": "{\"ids\":[\"Q\",\"X\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "b1aaac5c88cb642dc1ad33127bc9b2e2903f56d5ab3bef3f72ce037a6f9d8f21",
+          "action": "{\"ids\":[\"73\",\"28\",\"99\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "7c907f5b8da826115494db112b88a7fc441602746483a295a117a7d7a768296c",
+          "action": "{\"ids\":[\"R\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "8443da0f26ff021d7303485ddeeba7ff24e5933602ceca2b45bd0fdec478a33b",
+          "action": "{\"ids\":[\"99\",\"94\",\"62\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "e973571563d8d8dc2d9421b0fe13f8571d1ee673a7a396b2e0f85a494b4af807",
+          "action": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "view": "706261433dc70b514b28761cb1bd601829111a7914e4085b6b1e9a2aadd082f4",
+          "action": "{\"ids\":[\"11\",\"79\",\"23\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "ad6595f576d8cc467f460b372573b5a029faa0eab173429161f7528226a36a4a",
+          "action": "{\"ids\":[\"Q\",\"H\"],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "00a24dd4a4ab0f6cf198e1df10e3df2dec5120752ce3d2aabd6b42788c0f1fff",
+          "action": "{\"ids\":[\"49\",\"51\",\"62\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "7b65843b2f651bc539c9d4837f0abe245672492b6fa54e6d2014a587c4b7114a",
+          "action": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ],
+      [
+        {
+          "view": "b70532b52ed1070e05dabfdf9907a0132fd6f8f450cae5d66fc5fdb0c86bf23e",
+          "action": "{\"ids\":[\"34\",\"90\",\"65\"],\"note\":\"\",\"op\":\"open\"}"
+        },
+        {
+          "view": "fda6e2f2caed755977e15588935d03aa25f81c6e0e7c13c605e2b083faaadd8f",
+          "action": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}"
+        }
+      ]
+    ]
+  ]
+}

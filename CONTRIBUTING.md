@@ -1,0 +1,95 @@
+# Contributing a maintenance incident
+
+UpkeepBench is a public development preview. [Open an issue](https://github.com/lamp-agent/UpkeepBench/issues/new)
+to report a reproducible failure or propose a public example. For a code or
+fixture change, open a pull request with the expected behavior and test results.
+Keep prospective blind cases out of issues, pull requests and shared logs.
+Do not include real mail, user identifiers, credentials, proprietary logs or
+production database contents.
+
+The project's original code and fixtures use [Apache-2.0](LICENSE).
+The archived model responses provide evidence for reproducing the studies.
+The repository does not bundle third-party packages or model weights.
+For adapted material, identify its source and explain your right to share it.
+
+## A useful case
+
+Start from a recurring job that once worked. Describe what the owner
+requested, what changed, what the assistant could know at the time and
+which unrelated jobs must keep working. The strongest contributions
+separate a lasting change from a temporary exception with an identical
+observed complaint. Include a plausible quick fix that appears to work and
+a future job that exposes it.
+
+Record the following with each proposal.
+
+| Field | Evidence to retain |
+|---|---|
+| Origin | Author, synthetic or adapted, source revision, permission to redistribute, redaction review |
+| Independence | Upstream application, change family, links to any related development examples |
+| Inputs | Effective dates, allowed files, ordinary task, visible records and prior receipt |
+| Outcomes | Hand-derived expected output for original, future, unaffected and recurring jobs |
+| Controls | Healthy and transient worlds, reviewed reference edits, incomplete fix and reason for failure |
+| Review | Ambiguities, alternative correct implementations, reviewer, rejected conditions and rationale |
+
+## Contributing to Relay
+
+Start with the [Relay protocol](upkeepbench/relay/protocol.py) and
+[example client](examples/relay_client.py). For a new service, describe
+which old behavior must survive a worker upgrade, which owner settings may
+change and which peer jobs must still succeed. Include an order that exposes
+an incomplete repair even when the visible first order passes.
+
+Run these checks from the repository root with Python 3.10 or later.
+They use the archived records and do not require a model or Docker.
+
+```sh
+python -m unittest discover -s tests -p "test_relay*.py" -v
+python -m upkeepbench.relay check
+```
+
+The study binds the protocol and service definitions to their original
+digests. Put changes to a frozen task in a new study version so that readers
+can still replay the original decisions.
+
+## Contributing to Watch
+
+Use the [Watch protocol](docs/WATCH.md) and [migration data model](upkeepbench/upgrade/spec.py).
+Choose a documented upstream change. Build a self-contained recurring job
+whose expected values can be calculated independently. Derive both profiles
+from exactly the same requests. Include unrelated jobs, an original skill,
+a compatible reference and separate memory and binding changes. Verify both
+versions with the fixture audit. Inspect the original error to make sure the
+breakage comes from the intended change. Include the source and limitations.
+
+Keep evaluation cases in a separate custody location. Share only a commitment
+until they are retired. Existing development and internal pilot cases are
+ineligible for a fresh blind comparison.
+
+## Lab implementation and checks
+
+1. Read [the contract](upkeepbench/lab/spec.py) and [the Lab guide](docs/LAB.md).
+   Use a separate generator with local, deterministic randomness. Never use
+   the candidate program to generate expected outputs.
+2. Keep every workflow in exactly one split. Generate all six branches.
+   Every batch runs from JSON input with only the three installation files.
+   Keep references, labels, private checks and results inside the evaluator.
+3. Write at least one mutation test. The weak fix should pass the visible
+   replay and fail on a new job. Test an equivalent implementation too.
+   Verify that the untreated task preserves the protected workloads.
+4. Treat an executed program, including any proposed fixture, as code
+   requiring review. Never run unreviewed programs using the host fixture
+   path. Check the [execution limits](docs/LAB.md#deployment-limits).
+5. After review, run the full tests and both evaluator audits. Use fresh
+   output paths. Keep study manifests versioned. Preserve earlier results
+   if the tasks, budgets or probe batteries change.
+
+```sh
+python -m unittest discover -s tests -v
+python -m upkeepbench.lab audit --workers 4 --report runs/review-base.json
+python -m upkeepbench.lab audit --stress --workers 4 --report runs/review-extra.json
+```
+
+Report the smallest reproducible failure, Python version, panel digest,
+seed and case ID. Explicitly distinguish observed behavior from inferred
+causes. Do not copy an entire private run into a public report.

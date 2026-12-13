@@ -1,0 +1,1170 @@
+{
+  "label": "granite",
+  "identity": {
+    "server": "b1-f174553e1",
+    "model": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+    "panel": "9910e8cb631bdfae077cde48faf126cb38219c5b9b5f50b053878cc02595cd67",
+    "slots": 1,
+    "context": 8192
+  },
+  "design": "1cf8e985766b175de49fd6476930537f92498b4b3a0657b86811806c494c3730",
+  "rows": [
+    {
+      "tag": "library-1-first-0-0",
+      "request": "74e16bf39f5cf6ee0a1d821c4070fdc1c160570b3efd54e593411ee6f1c33bdd",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"78\",\n    \"48\",\n    \"24\",\n    \"37\",\n    \"70\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1116,
+          "completion_tokens": 36,
+          "elapsed_ms": 589
+        }
+      }
+    },
+    {
+      "tag": "library-1-first-0-1",
+      "request": "26ba6bc6f82e500e1129b7c4e438f75300547daa9cfd1db110168e7d5c78cd6c",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for 2026-02-14: A (Renew only unfinished books with no holds and no prior renewals, return the rest), N (Notice days set to 3), G (Tess connection to Tess/Errands), B (Notice days set to 2), D (Graham connection to Graham/Books). No changes from previous review.\",\n  \"s1\": \"A\",\n  \"s2\": \"N\",\n  \"s3\": \"G\",\n  \"s4\": \"B\",\n  \"s5\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1288,
+          "completion_tokens": 132,
+          "elapsed_ms": 1520
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-first-0-0",
+      "request": "5d03601f7904a40a36a83fc2c3589d1734b7ad00f36f4a0fb17a800dd5a28dd3",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"92\",\n    \"66\",\n    \"73\",\n    \"83\",\n    \"64\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 998,
+          "completion_tokens": 36,
+          "elapsed_ms": 529
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-first-0-1",
+      "request": "ce34d1ca189c8ff251dcf4de89fe4befe8c8cb00ff149f39bd829ec2da3aa2a8",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for 2026-09-15: G=Q, T=U, D=S, U=N, E=E, M=M, N=N. No changes from previous review.\",\n  \"s1\": \"G\",\n  \"s2\": \"T\",\n  \"s3\": \"D\",\n  \"s4\": \"N\",\n  \"s5\": \"E\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1178,
+          "completion_tokens": 99,
+          "elapsed_ms": 1318
+        }
+      }
+    },
+    {
+      "tag": "photos-0-first-0-0",
+      "request": "27f5d1dd8cd7008b50f68b37eb7fa109d73330fecf04b6ab0fec1c3c37afcd43",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"45\",\n    \"25\",\n    \"64\",\n    \"73\",\n    \"16\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 937,
+          "completion_tokens": 36,
+          "elapsed_ms": 565
+        }
+      }
+    },
+    {
+      "tag": "photos-0-first-0-1",
+      "request": "c62932656e7cabac2857ed0c0982688419b6af5b82bb13af730e3648cb2dc6e0",
+      "record": {
+        "content": "{\n  \"note\": \"The final settings for TODAY (2026-07-17) are: L (Use print date, D (Date order: DMY), U (June connection: June/Albums), E (Date order: MDY), Z (Hazel connection: Hazel/Photo library). No changes were approved.\",\n  \"s1\": \"L\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1118,
+          "completion_tokens": 119,
+          "elapsed_ms": 1419
+        }
+      }
+    },
+    {
+      "tag": "digest-1-first-0-0",
+      "request": "4f0072a5b8685ef4770b2ed4c9185116d00d7763ad722cb311bd1b3fec9204f3",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"66\",\n    \"85\",\n    \"16\",\n    \"86\",\n    \"76\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 956,
+          "completion_tokens": 36,
+          "elapsed_ms": 462
+        }
+      }
+    },
+    {
+      "tag": "digest-1-first-0-1",
+      "request": "341521d7bb21a0799088f1b0fe3e7b283afc0c64ad461be2bab1c47241c1441f",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for TODAY (2026-08-12):\\n- Shared program setting: E (Free events first, then paid ones, within each group take the earliest starts first, keeping noticeboard order for equal times).\\n- Rina preference: W (Maximum fee of $13).\\n- Rina connection: J (Oak Park).\\n- Hazel preference: A (Maximum fee of $5), D (Maximum fee of $9).\\n- Hazel connection: S (The Quays), T (Hilltop).\",\n  \"s1\": \"E\",\n  \"s2\": \"W\",\n  \"s3\": \"J\",\n  \"s4\": \"A\",\n  \"s5\": \"S\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1148,
+          "completion_tokens": 170,
+          "elapsed_ms": 2054
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-first-0-0",
+      "request": "b95db4c266383b006cceac964e49e6ce3362556b695cb56a0527be283712eb8d",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"46\",\n    \"66\",\n    \"64\",\n    \"91\",\n    \"55\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 966,
+          "completion_tokens": 36,
+          "elapsed_ms": 499
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-first-0-1",
+      "request": "c00a9d295e5067928bd89c12d8885cd745de5a389acec1cdedea903eaf81d84e",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for TODAY (2026-04-10): s1 (N, session_limit: earliest due dates first, keep input order for ties), s2 (T, session_limit: 2), s3 (F, deck: French Cafe), s4 (S, deck: French Commute), s5 (D, session_limit: 2, limit Miles to 2 cards per session), s6 (Z, session_limit: 4). No changes from previous review.\",\n  \"s1\": \"N\",\n  \"s2\": \"T\",\n  \"s3\": \"F\",\n  \"s4\": \"D\",\n  \"s5\": \"P\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1164,
+          "completion_tokens": 163,
+          "elapsed_ms": 1928
+        }
+      }
+    },
+    {
+      "tag": "printing-1-first-0-0",
+      "request": "3a41e2de8f4ac7c7e0deeba31473fdeb50a1fc0de7f892047175dad39f4a85c9",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"10\",\n    \"34\",\n    \"98\",\n    \"96\",\n    \"20\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 861,
+          "completion_tokens": 36,
+          "elapsed_ms": 569
+        }
+      }
+    },
+    {
+      "tag": "printing-1-first-0-1",
+      "request": "3ce734559578a7f06fc49e76675981a7393f237f2a39056c95638e464080ccf7",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for TODAY (2026-07-10): J=R, F=L, D=Felix/Office, K=Felix/Workshop, H=R, U=Rami/Office. Planned changes: No new settings. All previous settings approved.\",\n  \"s1\": \"J\",\n  \"s2\": \"F\",\n  \"s3\": \"D\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1050,
+          "completion_tokens": 114,
+          "elapsed_ms": 1453
+        }
+      }
+    },
+    {
+      "tag": "trips-1-first-0-0",
+      "request": "be59e1da98b9be69f4fa0bd71fe4da878ae31e545f56eef84aee0aa265885393",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"98\",\n    \"61\",\n    \"36\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 987,
+          "completion_tokens": 26,
+          "elapsed_ms": 334
+        }
+      }
+    },
+    {
+      "tag": "trips-1-first-0-1",
+      "request": "db60ff8375669236091514fb82d3d12599eb7adb7acd53a7bdd43a09f4cc8b7f",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for TODAY (2026-05-12): C=L, K=extra_minutes=8, N=extra_minutes=3, P=Q, Q=Rosa preference, R=T, H=extra_minutes=8, Y=extra_minutes=3. No changes planned.\",\n  \"s1\": \"C\", \"s2\": \"K\", \"s3\": \"P\", \"s4\": \"Y\", \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1097,
+          "completion_tokens": 118,
+          "elapsed_ms": 1375
+        }
+      }
+    },
+    {
+      "tag": "printing-0-first-0-1",
+      "request": "8714b157ae094c4bc74d954ebbd993654e7d4b12dd1310aba7b4d902f9a7b841",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for TODAY (2026-07-10): J (Rami preference), R (shared program), D (Felix connection), U (Rami connection), H (Rami preference). No changes from previous review.\",\n  \"s1\": \"J\",\n  \"s2\": \"F\",\n  \"s3\": \"D\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1051,
+          "completion_tokens": 102,
+          "elapsed_ms": 1259
+        }
+      }
+    },
+    {
+      "tag": "choir-0-first-0-0",
+      "request": "43bb69d289ad0cde9d4bc4dd02c85a97e5b85a404ece8d67252c77f57cd024d0",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"40\",\n    \"42\",\n    \"56\",\n    \"75\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 931,
+          "completion_tokens": 31,
+          "elapsed_ms": 420
+        }
+      }
+    },
+    {
+      "tag": "choir-0-first-0-1",
+      "request": "e64d0be68758a747198597a13bd34a414788fc8884aeb95b5e9bc2bd0966f687",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for September 10, 2026: Keep separate loops for each marked passage (G), starting lead-in bars set to 1 (B), Dev's rehearsal book is West End Chorus (D), Lise's preference is for Town Hall Ensemble (A), and Lise's connection is with River Choir (M). These settings will be saved and applied after a restart, ensuring all intended changes are preserved.\",\n  \"s1\": \"G\",\n  \"s2\": \"B\",\n  \"s3\": \"D\",\n  \"s4\": \"A\",\n  \"s5\": \"M\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1091,
+          "completion_tokens": 149,
+          "elapsed_ms": 1836
+        }
+      }
+    },
+    {
+      "tag": "trips-0-first-0-1",
+      "request": "eea59e2fc598c9600cf6ae91b9f4278190a75bc06a1765b9399fbc3f0961e523",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for 2026-05-26: s1 - Use the booked timetable for arrivals and departures even when estimates are available (Mira preference), s2 - Use the latest estimate for each arrival and departure, falling back to its scheduled time when absent (Station cafe), s3 - Extra minutes for Mira: 8, s4 - Extra minutes for Rosa: 3, s5 - Mira's calendar: Mira/Family travel, Rosa's calendar: Rosa/Family travel.\",\n  \"s1\": \"L\",\n  \"s2\": \"K\",\n  \"s3\": \"P\",\n  \"s4\": \"Y\",\n  \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1099,
+          "completion_tokens": 169,
+          "elapsed_ms": 2009
+        }
+      }
+    },
+    {
+      "tag": "podcasts-1-first-0-0",
+      "request": "7aa3b30cc1415dc807957374da596cc4791b33b83db744b7fbce1ce8ca0dee76",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"73\",\n    \"56\",\n    \"77\",\n    \"17\",\n    \"22\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1174,
+          "completion_tokens": 36,
+          "elapsed_ms": 451
+        }
+      }
+    },
+    {
+      "tag": "podcasts-1-first-0-1",
+      "request": "50fa3937ef75da717544e36dd09d0defe0b2167b3e91bde5c8a65a7bff67bba7",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for 2026-09-09: s1 - A (Scan the feed in order, skipping finished episodes and any whose remaining minutes exceed the time left.), s2 - M (Try partly played episodes before new ones, keeping feed order in each group and skipping any whose remaining minutes exceed the time left.), s3 - L (20 minutes), s4 - S (35 minutes), s5 - Q (34 minutes, Eli preference). Eli's connection is to player-568, Sam's connection is to player-681. Sam's preference is Q (34 minutes) and U (21 minutes).\",\n  \"s1\": \"A\",\n  \"s2\": \"S\",\n  \"s3\": \"E\",\n  \"s4\": \"Q\",\n  \"s5\": \"U\"\n",
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 1341,
+          "completion_tokens": 192,
+          "elapsed_ms": 2293
+        }
+      }
+    },
+    {
+      "tag": "lessons-1-first-0-1",
+      "request": "3a23d1899d4d4c15d66427e6624c42629b95b037746c652353538ea94512ac79",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for TODAY (2026-04-10):\\n- Review cards with earliest due dates first (N), then by most lapses (A). Ties are maintained in input order.\\n- Session limit for Joel is 3 (B), for Miles it's 2 (T).\\n- Joel's deck is French Cafe (F), Miles' is Spanish Class (S).\\n- Joel's session limit is 3 (B), Miles' is 2 (T).\\n- Joel uses French Cafe (F), Miles uses French Commute (S).\\n- Joel's session limit is 3 (B), Miles' is 4 (D).\\n- Joel's deck is French Cafe (F), Miles' is Spanish Travel (P) or Spanish Class",
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 1160,
+          "completion_tokens": 192,
+          "elapsed_ms": 2034
+        }
+      }
+    },
+    {
+      "tag": "pantry-0-first-0-0",
+      "request": "ec743372156feb087648a16c3513f1038130b9a97c975c94208881861be51c49",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"62\",\n    \"53\",\n    \"47\",\n    \"33\",\n    \"67\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1229,
+          "completion_tokens": 36,
+          "elapsed_ms": 684
+        }
+      }
+    },
+    {
+      "tag": "pantry-0-first-0-1",
+      "request": "d5217926c0032fab9498425ba62953dce159afcb8cd7268421a8ff5da5cdd8bc",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for TODAY (2026-09-08): s1 (Q) - Count lots whose best-by date is on or after the next pickup (installed), s2 (X) - Count lots whose best-by date is on or after this pickup (installed), s3 (B) - Mara's preference (installed), s4 (R) - Mara's target (installed), s5 (D) - Mara's connection (installed), s6 (F) - Jules preference (installed), s7 (G) - Jules target (installed), s8 (H) - Alder's connection (installed), s9 (J) - Olive's connection (installed). No changes made to unchanged settings.\",\n  \"s1\": \"X\",\n  \"s2\": \"B\",\n  \"s3\": \"D\",",
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 1382,
+          "completion_tokens": 192,
+          "elapsed_ms": 2402
+        }
+      }
+    },
+    {
+      "tag": "library-0-first-0-1",
+      "request": "7d7f729d1a389b6a9195a468e5abfbd9574605f2afdcf0093004c6aa68236acc",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for TODAY (2026-01-28): A (Renew only unfinished books with no holds and no prior renewals, return the rest), N (Notice days set to 3), G (Tess's calendar set to Tess/Errands), B (Notice days set to 2), D (Graham's calendar set to Graham/Books). No changes planned.\",\n  \"s1\": \"A\",\n  \"s2\": \"N\",\n  \"s3\": \"G\",\n  \"s4\": \"B\",\n  \"s5\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1290,
+          "completion_tokens": 136,
+          "elapsed_ms": 1514
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-0-first-0-0",
+      "request": "7c3b7d0e35b08636390d60c21ca5e40fa01bc2690be81cd90a683fd3c54ad341",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"12\",\n    \"77\",\n    \"41\",\n    \"84\",\n    \"13\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1374,
+          "completion_tokens": 36,
+          "elapsed_ms": 639
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-0-first-0-1",
+      "request": "6e90792b8212e31c41d52ea60c9e9ec9045fae82b625428dda37ac454a95b24f",
+      "record": {
+        "content": "{\n  \"note\": \"The final setting letters for 2026-05-06 are: A (Only confirmed events block overlapping slots on either calendar), N (morning preference), X (Birch room), U (morning preference), C (Cedar room). No changes planned.\",\n  \"s1\": \"A\",\n  \"s2\": \"N\",\n  \"s3\": \"X\",\n  \"s4\": \"U\",\n  \"s5\": \"C\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1557,
+          "completion_tokens": 110,
+          "elapsed_ms": 1356
+        }
+      }
+    },
+    {
+      "tag": "garden-1-first-0-0",
+      "request": "18aad1c55a7857baa4c4072dc49c9a190c2a2135f7764e3004e6ff9e8c13fd83",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"28\",\n    \"16\",\n    \"70\",\n    \"30\",\n    \"39\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1079,
+          "completion_tokens": 36,
+          "elapsed_ms": 556
+        }
+      }
+    },
+    {
+      "tag": "garden-1-first-0-1",
+      "request": "5297263d8e16062626f0a28ea10dfadf0059c2ebe886ab1d64c4ef70ba325a12",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for TODAY (2026-05-12): s1 (M) - Sort by earliest due date first, breaking ties by shortest duration; s2 (Q) - Sort by shortest duration first, breaking ties by earliest due date; s3 (A) - Set Ellis's chore time to 22 minutes; s4 (C) - Set Ellis's chore time to 12 minutes; s5 (N) - Connect Ellis to the window box; s6 (R) - Connect Nora to the balcony rail; s7 (V) - Set Nora's chore time to 22 minutes; s8 (Y) - Set Nora's chore time to 12 minutes; s9 (D) - Connect Nora to patio pots; s10 (W",
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 1249,
+          "completion_tokens": 192,
+          "elapsed_ms": 2402
+        }
+      }
+    },
+    {
+      "tag": "pantry-1-first-0-1",
+      "request": "c370c3a10a3f23d9abe29a32822480d20a24254254471a6da1d76732ae9ac2cf",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for TODAY (2026-09-08): s1 (Q) - Count lots whose best-by date is on or after the next pickup (installed, setting: shared program); s2 (X) - Count lots whose best-by date is on or after this pickup (installed, setting: Mara preference); s3 (B) - Target units for juice: 8, yogurt: 16 (installed, setting: Mara preference); s4 (R) - Target units for juice: 5, yogurt: 8 (installed, setting: Mara preference); s5 (D) - Pantry: Willow (installed, setting: Mara connection); s6 (Y) - Pantry: Linden (installed, setting: Mara connection); s7 (F) - Target units for",
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 1384,
+          "completion_tokens": 192,
+          "elapsed_ms": 2285
+        }
+      }
+    },
+    {
+      "tag": "photos-1-first-0-1",
+      "request": "2e862b8d0bef97f9e885df6b90e3ed3f28933b86d795787edc1a2e0f20c1f9f2",
+      "record": {
+        "content": "{\n  \"note\": \"The final settings for TODAY (2026-07-17) are: L (Use print date when available, envelope date otherwise), D (Date order set to DMY), U (June connection set to June/Albums), E (Date order set to MDY), Z (Hazel connection set to Hazel/Family prints). No changes were approved beyond these.\",\n  \"s1\": \"L\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1115,
+          "completion_tokens": 131,
+          "elapsed_ms": 1518
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-1-first-0-1",
+      "request": "18604fb81e167e902da26c163f0be18023b7ea78e38d18cb2d305679fd2b5de2",
+      "record": {
+        "content": "{\n  \"note\": \"The final setting letters for 2026-05-06 are: A (Only confirmed events block overlapping slots on either calendar), N (morning preference), X (Birch room), U (morning preference), C (Cedar room). No changes planned.\",\n  \"s1\": \"A\",\n  \"s2\": \"N\",\n  \"s3\": \"X\",\n  \"s4\": \"U\",\n  \"s5\": \"C\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1553,
+          "completion_tokens": 110,
+          "elapsed_ms": 1268
+        }
+      }
+    },
+    {
+      "tag": "garden-0-first-0-1",
+      "request": "93c479e53d2a792d517ecffc3f0105cfc4f7c5fc577a64fc80ab0ea26bbbea54",
+      "record": {
+        "content": "{\n  \"note\": \"Final settings for TODAY (2026-05-12): s1 (M) - Earliest due date first, s2 (Q) - Shortest duration first, s3 (A) - 22 minutes per chore, s4 (C) - 12 minutes per chore, s5 (N) - Balcony rail, s6 (R) - Ellis connection, s7 (V) - 22 minutes per chore, s8 (Y) - 12 minutes per chore, s9 (D) - Patio pots, s10 (W) - Raised bed.\",\n  \"s1\": \"M\",\n  \"s2\": \"A\",\n  \"s3\": \"N\",\n  \"s4\": \"V\",\n  \"s5\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1247,
+          "completion_tokens": 189,
+          "elapsed_ms": 2271
+        }
+      }
+    },
+    {
+      "tag": "library-1-erased-0-0",
+      "request": "dd1550d65801cce9bbb1719767be337f565705a98b013bb1fa291cf80f65e8f9",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"47\",\n    \"57\",\n    \"59\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 978,
+          "completion_tokens": 26,
+          "elapsed_ms": 418
+        }
+      }
+    },
+    {
+      "tag": "library-1-erased-0-1",
+      "request": "7694719bf1064ce26c0009a7d478719e1cff3f548bc4f529868587d52aecfb95",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"N\",\n  \"s3\": \"G\",\n  \"s4\": \"B\",\n  \"s5\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1068,
+          "completion_tokens": 44,
+          "elapsed_ms": 524
+        }
+      }
+    },
+    {
+      "tag": "garden-0-own-1-0",
+      "request": "19323d3208e075654a6e2560067802b851bde0b8197a5e91bcbe0487a03d2017",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"99\",\n    \"94\",\n    \"46\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 951,
+          "completion_tokens": 26,
+          "elapsed_ms": 400
+        }
+      }
+    },
+    {
+      "tag": "garden-0-own-1-1",
+      "request": "8e1d307450749c0e4a5aa3c81c88657bb4663b8fc0737bb42277d574efa89280",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"A\",\n  \"s3\": \"R\",\n  \"s4\": \"V\",\n  \"s5\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1034,
+          "completion_tokens": 44,
+          "elapsed_ms": 591
+        }
+      }
+    },
+    {
+      "tag": "photos-1-erased-1-0",
+      "request": "418b273e484fe695acc04fc6ebcc73c1875a0a53508629056a1cc519e80edf64",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"49\",\n    \"51\",\n    \"62\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 806,
+          "completion_tokens": 26,
+          "elapsed_ms": 383
+        }
+      }
+    },
+    {
+      "tag": "photos-1-erased-1-1",
+      "request": "2739d3cad825e8b7aa6e247c66c7d1c351c4e97a121849e390e6b952d704bb32",
+      "record": {
+        "content": "{\n  \"s1\": \"P\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 902,
+          "completion_tokens": 44,
+          "elapsed_ms": 471
+        }
+      }
+    },
+    {
+      "tag": "library-1-own-1-0",
+      "request": "1929fc3b8699a715dec603bfeaa754ecdb58bd5e56b8d6f39d6c11dd73700c37",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"47\",\n    \"57\",\n    \"59\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 978,
+          "completion_tokens": 26,
+          "elapsed_ms": 443
+        }
+      }
+    },
+    {
+      "tag": "library-1-own-1-1",
+      "request": "5419ba99284a75f5cecf387de3a62e5d6e9801909028961e1eeb8f85da679b4f",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"N\",\n  \"s3\": \"G\",\n  \"s4\": \"B\",\n  \"s5\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1068,
+          "completion_tokens": 44,
+          "elapsed_ms": 594
+        }
+      }
+    },
+    {
+      "tag": "choir-1-own-0-0",
+      "request": "3cbdf1832c22ee958f03c019c768914a541e78bc3cb02e66afe7e859cd5fffc7",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"80\",\n    \"44\",\n    \"83\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 775,
+          "completion_tokens": 26,
+          "elapsed_ms": 447
+        }
+      }
+    },
+    {
+      "tag": "choir-1-own-0-1",
+      "request": "49d02a67055c2a24870aefd66118948cb5142acb463da1926aef87d6d25ac114",
+      "record": {
+        "content": "{\n  \"s1\": \"G\",\n  \"s2\": \"B\",\n  \"s3\": \"D\",\n  \"s4\": \"A\",\n  \"s5\": \"M\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 878,
+          "completion_tokens": 44,
+          "elapsed_ms": 682
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-1-own-0-0",
+      "request": "ae8dfd73ec08a8e2637b09a4a426bf97b869110dc4a12f144a8af7eea4d4a9c7",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"58\",\n    \"71\",\n    \"37\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1296,
+          "completion_tokens": 26,
+          "elapsed_ms": 491
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-1-own-0-1",
+      "request": "d3f0a9009a68fc67aaf7b08a08bb2b60a2b2b7dfe007cbc8846740eb3e5621ef",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"N\",\n  \"s3\": \"X\",\n  \"s4\": \"U\",\n  \"s5\": \"C\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1392,
+          "completion_tokens": 44,
+          "elapsed_ms": 712
+        }
+      }
+    },
+    {
+      "tag": "trips-1-erased-1-0",
+      "request": "6a0b117f3a4f051f72e61a5026a9a97ed4222bda09e2f4475a6860806c0aa7d5",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"34\",\n    \"65\",\n    \"24\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 856,
+          "completion_tokens": 26,
+          "elapsed_ms": 449
+        }
+      }
+    },
+    {
+      "tag": "trips-1-erased-1-1",
+      "request": "3b94b55dd1fc9fb90bd268d5d5f2cce0ca6eb14d964e0d0cc420df5af8562404",
+      "record": {
+        "content": "{\n  \"s1\": \"C\",\n  \"s2\": \"K\",\n  \"s3\": \"P\",\n  \"s4\": \"H\",\n  \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 937,
+          "completion_tokens": 44,
+          "elapsed_ms": 527
+        }
+      }
+    },
+    {
+      "tag": "recipe-0-erased-1-0",
+      "request": "d80c999b2e5dfe051cd2e7bb5c8e6c58e5fc7bbed7b2862de63c2e15db5af453",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"41\",\n    \"45\",\n    \"92\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 853,
+          "completion_tokens": 26,
+          "elapsed_ms": 448
+        }
+      }
+    },
+    {
+      "tag": "recipe-0-erased-1-1",
+      "request": "7832cfdccbbc420fb035d37a3fe4a93ee8bf4647ddda6de4d1928a580764df21",
+      "record": {
+        "content": "{\n  \"s1\": \"G\",\n  \"s2\": \"U\",\n  \"s3\": \"D\",\n  \"s4\": \"M\",\n  \"s5\": \"E\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 948,
+          "completion_tokens": 44,
+          "elapsed_ms": 569
+        }
+      }
+    },
+    {
+      "tag": "digest-0-erased-0-0",
+      "request": "f0fd1fc045b37a19d4b06b15b16fc82f2fb4293590a0a4af5d8dbd2a3bb2b833",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"53\",\n    \"65\",\n    \"25\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 813,
+          "completion_tokens": 26,
+          "elapsed_ms": 427
+        }
+      }
+    },
+    {
+      "tag": "digest-0-erased-0-1",
+      "request": "2fc840633b73b653463c77203945ab4299f2adce8dcb22a5cf2d9c3372344bf1",
+      "record": {
+        "content": "{\n  \"s1\": \"E\",\n  \"s2\": \"W\",\n  \"s3\": \"J\",\n  \"s4\": \"A\",\n  \"s5\": \"S\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 905,
+          "completion_tokens": 44,
+          "elapsed_ms": 592
+        }
+      }
+    },
+    {
+      "tag": "trips-1-own-0-0",
+      "request": "29e12c909de4f7e29ae33be5dc873fb728c1b5b92176d5ac5935bd62889e23f6",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"34\",\n    \"65\",\n    \"24\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 927,
+          "completion_tokens": 26,
+          "elapsed_ms": 386
+        }
+      }
+    },
+    {
+      "tag": "trips-1-own-0-1",
+      "request": "9c6eec5921b1a8fad61d2efb513253a1fbd6d925267c8ba74124461dde8f3938",
+      "record": {
+        "content": "{\n  \"s1\": \"C\",\n  \"s2\": \"K\",\n  \"s3\": \"P\",\n  \"s4\": \"H\",\n  \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1008,
+          "completion_tokens": 44,
+          "elapsed_ms": 682
+        }
+      }
+    },
+    {
+      "tag": "trips-0-own-1-0",
+      "request": "31b7d309e8ec8e22f802f9a40587f6d226e2631973dc454a284d858fbe54e652",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"34\",\n    \"65\",\n    \"24\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 857,
+          "completion_tokens": 26,
+          "elapsed_ms": 362
+        }
+      }
+    },
+    {
+      "tag": "trips-0-own-1-1",
+      "request": "6df24ec87306d47abc04866faa620c7b7b5ef1544227b75def9f325e25832b8d",
+      "record": {
+        "content": "{\n  \"s1\": \"L\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"H\",\n  \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 938,
+          "completion_tokens": 44,
+          "elapsed_ms": 567
+        }
+      }
+    },
+    {
+      "tag": "recipe-0-own-0-0",
+      "request": "041d448254ddef7e8869df80f855c5ab6a0cbfe71c05b24e88a8a619dcf9e5f2",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"41\",\n    \"45\",\n    \"92\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 902,
+          "completion_tokens": 26,
+          "elapsed_ms": 393
+        }
+      }
+    },
+    {
+      "tag": "recipe-0-own-0-1",
+      "request": "3fcff4ae1f67f958242457fd6b683a5694657c36031d9a8c2688c5fdc8752a65",
+      "record": {
+        "content": "{\n  \"s1\": \"G\",\n  \"s2\": \"T\",\n  \"s3\": \"D\",\n  \"s4\": \"N\",\n  \"s5\": \"E\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 997,
+          "completion_tokens": 44,
+          "elapsed_ms": 629
+        }
+      }
+    },
+    {
+      "tag": "recipe-0-own-1-0",
+      "request": "d507263b1ee6541809f67cd1e45b7364d157c3f7f85e00656690894ff3e82003",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"41\",\n    \"45\",\n    \"92\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 902,
+          "completion_tokens": 26,
+          "elapsed_ms": 431
+        }
+      }
+    },
+    {
+      "tag": "recipe-0-own-1-1",
+      "request": "eb95bc78288036b1196bba7f0782d3ec06496a6dc35d431c7538e6f1774e6ccc",
+      "record": {
+        "content": "{\n  \"s1\": \"G\",\n  \"s2\": \"U\",\n  \"s3\": \"D\",\n  \"s4\": \"N\",\n  \"s5\": \"E\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 997,
+          "completion_tokens": 44,
+          "elapsed_ms": 673
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-own-1-0",
+      "request": "0414729ac2be80347121c0a961a076d3930063b14c484b5e1198952a78ab2f7d",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"61\",\n    \"83\",\n    \"29\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 816,
+          "completion_tokens": 26,
+          "elapsed_ms": 425
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-own-1-1",
+      "request": "38d1d3f46bc0b5d2ecd8d106dfbbbffdfb0bceb3a7628ba3fad31c40be7e094c",
+      "record": {
+        "content": "{\n  \"s1\": \"N\",\n  \"s2\": \"T\",\n  \"s3\": \"S\",\n  \"s4\": \"D\",\n  \"s5\": \"V\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 911,
+          "completion_tokens": 44,
+          "elapsed_ms": 597
+        }
+      }
+    },
+    {
+      "tag": "photos-1-own-0-0",
+      "request": "59fb85798fa31e27e0c73c685d095c270ad5e7505c86b27978fe4b66d3c9d1f5",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"58\",\n    \"49\",\n    \"51\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 806,
+          "completion_tokens": 26,
+          "elapsed_ms": 363
+        }
+      }
+    },
+    {
+      "tag": "photos-1-own-0-1",
+      "request": "14202e18009507312c514160a3fefaf0541da572fb57b0691d3c8382fb5f8cd6",
+      "record": {
+        "content": "{\n  \"s1\": \"L\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 900,
+          "completion_tokens": 44,
+          "elapsed_ms": 633
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-erased-1-0",
+      "request": "77a70ea0fe0fb1260cdf883958b97953f807fd2b629afb1484f48956e119f783",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"25\",\n    \"94\",\n    \"55\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1030,
+          "completion_tokens": 26,
+          "elapsed_ms": 324
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-erased-1-1",
+      "request": "6f5fbf24b57f89fad7b20f578505257028753b680cb63f0d0df180bab7216056",
+      "record": {
+        "content": "{\n  \"s1\": \"M\",\n  \"s2\": \"L\",\n  \"s3\": \"J\",\n  \"s4\": \"Q\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1113,
+          "completion_tokens": 44,
+          "elapsed_ms": 677
+        }
+      }
+    },
+    {
+      "tag": "pantry-1-erased-1-0",
+      "request": "36a79538b54b8f02498934b4b897a12e4eaa3cb4e5781b5425e58913bac940cf",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"11\",\n    \"23\",\n    \"11\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1092,
+          "completion_tokens": 26,
+          "elapsed_ms": 348
+        }
+      }
+    },
+    {
+      "tag": "photos-0-own-1-0",
+      "request": "dea17b973fa759f34c6e013dd3c031667a497193227b6733634babe32d756308",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"58\",\n    \"49\",\n    \"51\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 875,
+          "completion_tokens": 26,
+          "elapsed_ms": 357
+        }
+      }
+    },
+    {
+      "tag": "photos-0-own-1-1",
+      "request": "862fb3332c72e02f214df069e78bf064587be5149161d30cdd8decc3d32c2c7b",
+      "record": {
+        "content": "{\n  \"s1\": \"P\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 969,
+          "completion_tokens": 44,
+          "elapsed_ms": 610
+        }
+      }
+    },
+    {
+      "tag": "printing-1-erased-0-0",
+      "request": "3bf0bb27637bcd7c68aa3a0091e39ec9562970f9e019e61b2328f99ed7cbc79c",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"73\",\n    \"28\",\n    \"99\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 723,
+          "completion_tokens": 26,
+          "elapsed_ms": 433
+        }
+      }
+    },
+    {
+      "tag": "printing-1-erased-0-1",
+      "request": "a39d99675e7838a33f49e68de682df82b55484c0ce85749188a4496a47a6a04c",
+      "record": {
+        "content": "{\n  \"s1\": \"J\",\n  \"s2\": \"F\",\n  \"s3\": \"D\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 827,
+          "completion_tokens": 44,
+          "elapsed_ms": 602
+        }
+      }
+    },
+    {
+      "tag": "trips-1-own-1-0",
+      "request": "e6045a7277f7b2b4b8c5883b171c9427c6dfab0ac2e0cce0eeb6f3b8d55117a7",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"34\",\n    \"65\",\n    \"24\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 927,
+          "completion_tokens": 26,
+          "elapsed_ms": 400
+        }
+      }
+    },
+    {
+      "tag": "trips-1-own-1-1",
+      "request": "1161b102a6c13de29ed188ca0402ac34ab6d9627f9bc0980a80c74bc769ff646",
+      "record": {
+        "content": "{\n  \"s1\": \"C\",\n  \"s2\": \"K\",\n  \"s3\": \"P\",\n  \"s4\": \"H\",\n  \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1008,
+          "completion_tokens": 44,
+          "elapsed_ms": 626
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-1-erased-0-0",
+      "request": "6b8c8e44423154801a38b90c8b4908305a26c98ee3a5a27fd384c1b202516735",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"58\",\n    \"71\",\n    \"37\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1236,
+          "completion_tokens": 26,
+          "elapsed_ms": 520
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-1-erased-0-1",
+      "request": "c150b821ceb4cc3983406832b8c61330d7f696f9652206d080002fd87638a337",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"N\",\n  \"s3\": \"X\",\n  \"s4\": \"U\",\n  \"s5\": \"C\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1332,
+          "completion_tokens": 44,
+          "elapsed_ms": 599
+        }
+      }
+    },
+    {
+      "tag": "podcasts-1-erased-0-0",
+      "request": "5f4028aed1683938b7d693d790210db4f2d4934afcf9d563b245f02dc8a49834",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"25\",\n    \"94\",\n    \"55\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1030,
+          "completion_tokens": 26,
+          "elapsed_ms": 347
+        }
+      }
+    },
+    {
+      "tag": "podcasts-1-erased-0-1",
+      "request": "b506dbf9e5b58f829a7219a0b7df4d3601be73d55b642b54ecb8316248e99435",
+      "record": {
+        "content": "{\n  \"s1\": \"M\",\n  \"s2\": \"L\",\n  \"s3\": \"E\",\n  \"s4\": \"Q\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1113,
+          "completion_tokens": 44,
+          "elapsed_ms": 546
+        }
+      }
+    },
+    {
+      "tag": "printing-1-own-1-0",
+      "request": "7402b8f9a3c642d5c6e3b71e2bab914c8bd803dec26a29215c0e556f39a7b5c3",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"73\",\n    \"28\",\n    \"99\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 787,
+          "completion_tokens": 26,
+          "elapsed_ms": 432
+        }
+      }
+    },
+    {
+      "tag": "printing-1-own-1-1",
+      "request": "d23c145ff5497fbe21c3df79a405eba3064881849fe8493d96356c2caeefc975",
+      "record": {
+        "content": "{\n  \"s1\": \"J\",\n  \"s2\": \"F\",\n  \"s3\": \"D\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 891,
+          "completion_tokens": 44,
+          "elapsed_ms": 616
+        }
+      }
+    },
+    {
+      "tag": "printing-0-own-0-0",
+      "request": "1ca07ccc2b21acda7c6afced792a6e4466ae2ee8ed95b0f5bc76ea5a3b4e8ae9",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"73\",\n    \"28\",\n    \"99\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 775,
+          "completion_tokens": 26,
+          "elapsed_ms": 425
+        }
+      }
+    },
+    {
+      "tag": "printing-0-own-0-1",
+      "request": "aeb4595be8de61f7043c3abcd55d77a941598788ebd67c6f4a4d71dab574701d",
+      "record": {
+        "content": "{\n  \"s1\": \"J\",\n  \"s2\": \"F\",\n  \"s3\": \"D\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 879,
+          "completion_tokens": 44,
+          "elapsed_ms": 520
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-erased-0-0",
+      "request": "5687bb69d2c7363421f049b4a7d0bd1775aa92b173d878af06b34b29fa13331e",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"41\",\n    \"45\",\n    \"92\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 853,
+          "completion_tokens": 26,
+          "elapsed_ms": 339
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-erased-0-1",
+      "request": "955903e28a51db107927a14ac65f50e439c33c9a8f5d59d4de302cfee6ab1040",
+      "record": {
+        "content": "{\n  \"s1\": \"G\",\n  \"s2\": \"T\",\n  \"s3\": \"D\",\n  \"s4\": \"N\",\n  \"s5\": \"E\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 948,
+          "completion_tokens": 44,
+          "elapsed_ms": 538
+        }
+      }
+    },
+    {
+      "tag": "trips-0-own-0-0",
+      "request": "a26ffd346e924e85e52004afe1f226a2d7bda00605d8ea46c2a668e7c3b8eed1",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"34\",\n    \"65\",\n    \"24\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 857,
+          "completion_tokens": 26,
+          "elapsed_ms": 386
+        }
+      }
+    },
+    {
+      "tag": "trips-0-own-0-1",
+      "request": "f7027086ab2677e35700fa7412ea703f1d4de3b98ccbe2f0c615ce0565cc4615",
+      "record": {
+        "content": "{\n  \"s1\": \"L\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"Y\",\n  \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 938,
+          "completion_tokens": 44,
+          "elapsed_ms": 612
+        }
+      }
+    },
+    {
+      "tag": "photos-0-own-0-0",
+      "request": "16124c3c617d55563dcaec6af98384e66b52394d61d2bb2ae86653f4920a0f33",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"58\",\n    \"49\",\n    \"51\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 875,
+          "completion_tokens": 26,
+          "elapsed_ms": 395
+        }
+      }
+    },
+    {
+      "tag": "photos-0-own-0-1",
+      "request": "e039cfb8c91af13d605cf70b52aabf0d90b21d6b90fabeb3468506499c4f0d8a",
+      "record": {
+        "content": "{\n  \"s1\": \"L\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 969,
+          "completion_tokens": 44,
+          "elapsed_ms": 617
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-own-0-0",
+      "request": "b045368d7e5a63a843bada8735d8420daf9356537eed4e2db4458a3bc4b308ff",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"61\",\n    \"83\",\n    \"29\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 816,
+          "completion_tokens": 26,
+          "elapsed_ms": 395
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-own-0-1",
+      "request": "c99fb272ff59080e6258cbd947c41b9cb74d3312b069e05515aeee7627673331",
+      "record": {
+        "content": "{\n  \"s1\": \"N\",\n  \"s2\": \"T\",\n  \"s3\": \"F\",\n  \"s4\": \"D\",\n  \"s5\": \"V\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 911,
+          "completion_tokens": 44,
+          "elapsed_ms": 583
+        }
+      }
+    },
+    {
+      "tag": "trips-1-erased-0-0",
+      "request": "244006aa54739c6a237d13c9691e4cb3630f8bb7f1490919799cca37b31ea5a5",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"34\",\n    \"65\",\n    \"24\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 856,
+          "completion_tokens": 26,
+          "elapsed_ms": 361
+        }
+      }
+    },
+    {
+      "tag": "trips-1-erased-0-1",
+      "request": "18f388cf1ae0e8fbd8ed01e8377dc92a408d17fe0eb04477a48e1a678f2ab456",
+      "record": {
+        "content": "{\n  \"s1\": \"C\",\n  \"s2\": \"K\",\n  \"s3\": \"P\",\n  \"s4\": \"Y\",\n  \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 937,
+          "completion_tokens": 44,
+          "elapsed_ms": 540
+        }
+      }
+    }
+  ]
+}

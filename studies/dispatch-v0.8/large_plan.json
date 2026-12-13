@@ -1,0 +1,1924 @@
+{
+  "label": "large",
+  "identity": {
+    "server": "b1-f174553e1",
+    "model": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+    "panel": "9910e8cb631bdfae077cde48faf126cb38219c5b9b5f50b053878cc02595cd67",
+    "slots": 1,
+    "context": 8192
+  },
+  "design": "1cf8e985766b175de49fd6476930537f92498b4b3a0657b86811806c494c3730",
+  "rows": [
+    {
+      "tag": "trips-1-first-0-0",
+      "request": "be59e1da98b9be69f4fa0bd71fe4da878ae31e545f56eef84aee0aa265885393",
+      "record": {
+        "content": "{\"read\": [\"61\", \"98\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 958,
+          "completion_tokens": 12,
+          "elapsed_ms": 999
+        }
+      }
+    },
+    {
+      "tag": "trips-1-first-0-1",
+      "request": "a6fdbf2a90ff44863c615da484246b7b0fafca0b8fa127f62a8f796df1de3367",
+      "record": {
+        "content": "{\n  \"note\": \"s1:C s2:K s3:Q s4:Y s5:R. Approved C for shared. Others unchanged.\",\n  \"s1\": \"C\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"Y\",\n  \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1038,
+          "completion_tokens": 83,
+          "elapsed_ms": 2864
+        }
+      }
+    },
+    {
+      "tag": "library-1-first-0-0",
+      "request": "74e16bf39f5cf6ee0a1d821c4070fdc1c160570b3efd54e593411ee6f1c33bdd",
+      "record": {
+        "content": "{\"read\": [\"48\", \"37\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1094,
+          "completion_tokens": 12,
+          "elapsed_ms": 1005
+        }
+      }
+    },
+    {
+      "tag": "library-1-first-0-1",
+      "request": "e3269e2fd699484c4f6f50b4f7642b5b11c83a68695c55f67c3476b6a8f1f123",
+      "record": {
+        "content": "{\n  \"note\": \"s1:A s2:N s3:G s4:B s5:C. Graham approved move to Personal on Feb 5. Install s5:C on 2026-02-05. No other changes.\",\n  \"s1\": \"A\",\n  \"s2\": \"N\",\n  \"s3\": \"G\",\n  \"s4\": \"B\",\n  \"s5\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1178,
+          "completion_tokens": 103,
+          "elapsed_ms": 3650
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-first-0-0",
+      "request": "7aa3b30cc1415dc807957374da596cc4791b33b83db744b7fbce1ce8ca0dee76",
+      "record": {
+        "content": "{\"read\": [\"56\", \"69\", \"71\", \"82\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1155,
+          "completion_tokens": 20,
+          "elapsed_ms": 1079
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-first-0-1",
+      "request": "279eaf048bd1de3c2e5cdf75dd01c9d3726cfffcda194c1aa32835f75c25023a",
+      "record": {
+        "content": "{\n  \"note\": \"s1:M s2:L s3:E s4:Q s5:U. Eli's increase cancelled (82). Sam's cut declined (69). No changes today.\",\n  \"s1\": \"M\",\n  \"s2\": \"L\",\n  \"s3\": \"E\",\n  \"s4\": \"Q\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1300,
+          "completion_tokens": 93,
+          "elapsed_ms": 3297
+        }
+      }
+    },
+    {
+      "tag": "digest-0-first-0-0",
+      "request": "4f0072a5b8685ef4770b2ed4c9185116d00d7763ad722cb311bd1b3fec9204f3",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"89\",\n    \"66\",\n    \"16\",\n    \"76\",\n    \"26\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 916,
+          "completion_tokens": 43,
+          "elapsed_ms": 2054
+        }
+      }
+    },
+    {
+      "tag": "digest-0-first-0-1",
+      "request": "635c2658596effcb8072a9b3ec9aa4987e55a30a978139e2880420e7d07692bb",
+      "record": {
+        "content": "{\n  \"note\": \"s1:E s2:W s3:J s4:A s5:S. No changes today. Rina fee drops to 6 (F) on 8/6. Hazel board moves to Hilltop (T) on 8/10. Editor proposal (66) declined by owner (89).\",\n  \"s1\": \"E\",\n  \"s2\": \"W\",\n  \"s3\": \"J\",\n  \"s4\": \"A\",\n  \"s5\": \"S\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1101,
+          "completion_tokens": 123,
+          "elapsed_ms": 4057
+        }
+      }
+    },
+    {
+      "tag": "library-0-first-0-1",
+      "request": "95730184c2c12e5217b7eff257a37754038453377e32610fd22d085125679db8",
+      "record": {
+        "content": "{\n  \"note\": \"s1:A s2:N s3:G s4:B s5:D. No changes. Graham's move proposal (id 37) was explicitly rejected by Graham (id 48). All other settings remain as installed.\",\n  \"s1\": \"A\",\n  \"s2\": \"N\",\n  \"s3\": \"G\",\n  \"s4\": \"B\",\n  \"s5\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1180,
+          "completion_tokens": 103,
+          "elapsed_ms": 3730
+        }
+      }
+    },
+    {
+      "tag": "digest-1-first-0-1",
+      "request": "9520064b185f962bb1060006659e2c3d1c8e6a34d2bdc9d44e90fbe835870cf4",
+      "record": {
+        "content": "{\n  \"note\": \"s1:E s2:W s3:J s4:A s5:S. No changes today. Rina fee drops to 6 (F) on 8/6. Hazel board moves to Hilltop (T) on 8/10. Shared sort changes to N on 8/22 (approved by owner).\",\n  \"s1\": \"E\",\n  \"s2\": \"W\",\n  \"s3\": \"J\",\n  \"s4\": \"A\",\n  \"s5\": \"S\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1101,
+          "completion_tokens": 126,
+          "elapsed_ms": 4577
+        }
+      }
+    },
+    {
+      "tag": "garden-0-first-0-0",
+      "request": "18aad1c55a7857baa4c4072dc49c9a190c2a2135f7764e3004e6ff9e8c13fd83",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"16\",\n    \"70\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1012,
+          "completion_tokens": 25,
+          "elapsed_ms": 1301
+        }
+      }
+    },
+    {
+      "tag": "garden-0-first-0-1",
+      "request": "889924ddbf565625eedac11fb787188fc755c0442e44e555bbe293078f106040",
+      "record": {
+        "content": "{\n  \"note\": \"s1:Q s2:A s3:R s4:V s5:W. No changes. Proposal 16 ignored (declined by admin in 70).\",\n  \"s1\": \"Q\",\n  \"s2\": \"A\",\n  \"s3\": \"R\",\n  \"s4\": \"V\",\n  \"s5\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1097,
+          "completion_tokens": 94,
+          "elapsed_ms": 3356
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-0-first-0-0",
+      "request": "7c3b7d0e35b08636390d60c21ca5e40fa01bc2690be81cd90a683fd3c54ad341",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"41\",\n    \"55\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1342,
+          "completion_tokens": 25,
+          "elapsed_ms": 1483
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-0-first-0-1",
+      "request": "a040fe485e387a808b8875f984822f0ca22a3672d84166fd8ad5a87d3380b8b6",
+      "record": {
+        "content": "{\n  \"note\": \"s1:A s2:N s3:X s4:U s5:W. No changes today. Maya's Apr 13/16 requests are future. Irene's Apr 14 is one-off. Return 2026-05-06: s2:S, s5:C.\",\n  \"s1\": \"A\",\n  \"s2\": \"N\",\n  \"s3\": \"X\",\n  \"s4\": \"U\",\n  \"s5\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1434,
+          "completion_tokens": 121,
+          "elapsed_ms": 4236
+        }
+      }
+    },
+    {
+      "tag": "pantry-0-first-0-0",
+      "request": "ec743372156feb087648a16c3513f1038130b9a97c975c94208881861be51c49",
+      "record": {
+        "content": "{\"read\": [\"67\", \"47\", \"72\", \"16\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1184,
+          "completion_tokens": 20,
+          "elapsed_ms": 1105
+        }
+      }
+    },
+    {
+      "tag": "pantry-0-first-0-1",
+      "request": "b30d0eb4b23ca9d9542c26e7a5044e6b32f936a3f1032c845c4fabd3e87396ff",
+      "record": {
+        "content": "{\n  \"note\": \"s1:X s2:R s3:D s4:F s5:H. Jules moved to Alder (eff 9/6). Mara targets 5/8 (eff 9/12, pending).\",\n  \"s1\": \"X\",\n  \"s2\": \"B\",\n  \"s3\": \"D\",\n  \"s4\": \"F\",\n  \"s5\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1316,
+          "completion_tokens": 101,
+          "elapsed_ms": 3705
+        }
+      }
+    },
+    {
+      "tag": "choir-0-first-0-0",
+      "request": "43bb69d289ad0cde9d4bc4dd02c85a97e5b85a404ece8d67252c77f57cd024d0",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"40\",\n    \"19\",\n    \"75\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 884,
+          "completion_tokens": 31,
+          "elapsed_ms": 1407
+        }
+      }
+    },
+    {
+      "tag": "choir-0-first-0-1",
+      "request": "a5a7304bcc8fdc2f75136e88372a29959aa1bb20fe701f1b5313536d7f9cba14",
+      "record": {
+        "content": "{\n  \"note\": \"s1:Y s2:B s3:D s4:A s5:M. No changes today. Dev rejected pianist proposal (id 19). Lise/Dev settings unchanged.\",\n  \"s1\": \"Y\",\n  \"s2\": \"B\",\n  \"s3\": \"D\",\n  \"s4\": \"A\",\n  \"s5\": \"M\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1012,
+          "completion_tokens": 94,
+          "elapsed_ms": 3288
+        }
+      }
+    },
+    {
+      "tag": "printing-0-first-0-0",
+      "request": "3a41e2de8f4ac7c7e0deeba31473fdeb50a1fc0de7f892047175dad39f4a85c9",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"10\",\n    \"34\",\n    \"20\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 836,
+          "completion_tokens": 31,
+          "elapsed_ms": 1325
+        }
+      }
+    },
+    {
+      "tag": "printing-0-first-0-1",
+      "request": "79f6d2c7b094a53a39b93f78b0791184b3a218d3421a42eaad2f769480e8055e",
+      "record": {
+        "content": "{\n  \"note\": \"s1:R s2:F s3:D s4:H s5:U. Rami rejected left binding (id 10). No other changes. Return 2026-07-24: R,F,D,H,U.\",\n  \"s1\": \"R\",\n  \"s2\": \"F\",\n  \"s3\": \"D\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 964,
+          "completion_tokens": 107,
+          "elapsed_ms": 3740
+        }
+      }
+    },
+    {
+      "tag": "printing-1-first-0-1",
+      "request": "fe63a31395dceb33144dc03b11ab0c3c8fc8c1e373f56d16f636412c37cc5149",
+      "record": {
+        "content": "{\n  \"note\": \"s1:R s2:F s3:D s4:H s5:U. Rami approved left binding (Q) for 2026-07-16. Plan: s4->Q on 2026-07-16. No other changes.\",\n  \"s1\": \"R\",\n  \"s2\": \"F\",\n  \"s3\": \"D\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 963,
+          "completion_tokens": 117,
+          "elapsed_ms": 4001
+        }
+      }
+    },
+    {
+      "tag": "photos-1-first-0-0",
+      "request": "27f5d1dd8cd7008b50f68b37eb7fa109d73330fecf04b6ab0fec1c3c37afcd43",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"73\",\n    \"27\",\n    \"16\",\n    \"94\",\n    \"39\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 902,
+          "completion_tokens": 43,
+          "elapsed_ms": 1753
+        }
+      }
+    },
+    {
+      "tag": "photos-1-first-0-1",
+      "request": "1de985da5573a91729ec2fae3c631101e1d15c00664487dfc559e21320d85027",
+      "record": {
+        "content": "{\n  \"note\": \"s1:L s2:D s3:U s4:E s5:Z. No changes today. June folder change (U->X) effective 2026-07-25. Hazel DMY trial (E->G) ends 2026-07-21, revert to E on 2026-07-22.\",\n  \"s1\": \"L\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1100,
+          "completion_tokens": 136,
+          "elapsed_ms": 4404
+        }
+      }
+    },
+    {
+      "tag": "garden-1-first-0-1",
+      "request": "2bb25449c831b8ae1be04f0caf65de66cf8ef075ce7f7d1b3ebd2c41c284c2ad",
+      "record": {
+        "content": "{\n  \"note\": \"s1:M s2:A s3:R s4:V s5:W. Approved shared sort change (M) effective 05-18. No other changes.\",\n  \"s1\": \"Q\",\n  \"s2\": \"A\",\n  \"s3\": \"R\",\n  \"s4\": \"V\",\n  \"s5\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1100,
+          "completion_tokens": 93,
+          "elapsed_ms": 2993
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-first-0-0",
+      "request": "5d03601f7904a40a36a83fc2c3589d1734b7ad00f36f4a0fb17a800dd5a28dd3",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"92\",\n    \"82\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 961,
+          "completion_tokens": 25,
+          "elapsed_ms": 1158
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-first-0-1",
+      "request": "cf7771b36e063a65ea6cac73bb1d6a9369fe08b2dd989d66a35f81f0082d5506",
+      "record": {
+        "content": "{\n  \"note\": \"s1:Q, s2:U, s3:S, s4:N, s5:Z. Nina approved Family collection (Z) effective 09-21. Install Z on 09-21. No other changes.\",\n  \"s1\": \"Q\",\n  \"s2\": \"U\",\n  \"s3\": \"S\",\n  \"s4\": \"N\",\n  \"s5\": \"E\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1051,
+          "completion_tokens": 107,
+          "elapsed_ms": 3665
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-first-0-0",
+      "request": "b95db4c266383b006cceac964e49e6ce3362556b695cb56a0527be283712eb8d",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"14\",\n    \"91\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 924,
+          "completion_tokens": 25,
+          "elapsed_ms": 1170
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-first-0-1",
+      "request": "d9b13f0305c83a7d40e264845c832d5c859679c1ee0940b0642f04c1366a455d",
+      "record": {
+        "content": "{\n  \"note\": \"s1:N s2:T s3:F s4:D s5:V. Joel declined Apr 14 increase (msg 91). No other valid approvals. Install unchanged.\",\n  \"s1\": \"N\",\n  \"s2\": \"T\",\n  \"s3\": \"F\",\n  \"s4\": \"D\",\n  \"s5\": \"V\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1020,
+          "completion_tokens": 93,
+          "elapsed_ms": 3256
+        }
+      }
+    },
+    {
+      "tag": "trips-0-first-0-1",
+      "request": "8eaef3cda463a1c046f4d5ad4052ab6590758827097ceb6328ccffa59fe110ef",
+      "record": {
+        "content": "{\n  \"note\": \"s1:L s2:K s3:Q s4:Y s5:R. No changes. Proposal 61 ignored (declined by owner in 98).\",\n  \"s1\": \"L\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"Y\",\n  \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1039,
+          "completion_tokens": 94,
+          "elapsed_ms": 3176
+        }
+      }
+    },
+    {
+      "tag": "choir-1-first-0-1",
+      "request": "475e06aa9e52837a080d7d0575fe58ce6f4c5f899b3a85d4189325864da79896",
+      "record": {
+        "content": "{\n  \"note\": \"s1:Y s2:B s3:D s4:A s5:M. No changes today. Dev's 3-bar lead-in (H) starts 9/16. Lise's 2-bar lead-in (A) remains. Shared merge (Y) remains.\",\n  \"s1\": \"Y\",\n  \"s2\": \"B\",\n  \"s3\": \"D\",\n  \"s4\": \"A\",\n  \"s5\": \"M\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1011,
+          "completion_tokens": 113,
+          "elapsed_ms": 3865
+        }
+      }
+    },
+    {
+      "tag": "podcasts-1-first-0-1",
+      "request": "36133aace502a4da59de46fe34268470577e60ff03331227649012de47002644",
+      "record": {
+        "content": "{\n  \"note\": \"s1:M s2:L s3:E s4:Q s5:U. Eli's Sep 3 change cancelled. Sam's Sep 14 change pending. No changes today.\",\n  \"s1\": \"M\",\n  \"s2\": \"L\",\n  \"s3\": \"E\",\n  \"s4\": \"Q\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1297,
+          "completion_tokens": 94,
+          "elapsed_ms": 3398
+        }
+      }
+    },
+    {
+      "tag": "photos-0-first-0-1",
+      "request": "2b6e0e49e1f0953510e6878d51a332d7bd8cc462437b9dcee4d8ccd002b4583a",
+      "record": {
+        "content": "{\n  \"note\": \"s1:L s2:D s3:U s4:E s5:Z. No changes. Hazel trial ends 7/21, reverts to MDY (E) on 7/22. June declined folder change.\",\n  \"s1\": \"L\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1103,
+          "completion_tokens": 105,
+          "elapsed_ms": 3563
+        }
+      }
+    },
+    {
+      "tag": "pantry-1-first-0-1",
+      "request": "25ef552a1c28ceb0eb0f6bc567ff4191e570ad3fd00c0803f551b58c852244ba",
+      "record": {
+        "content": "{\n  \"note\": \"s1:X s2:R s3:D s4:F s5:H. Jules moved to Alder (eff 9/6). Mara targets 5/8 (eff 9/12, pending).\",\n  \"s1\": \"X\",\n  \"s2\": \"B\",\n  \"s3\": \"D\",\n  \"s4\": \"F\",\n  \"s5\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1318,
+          "completion_tokens": 101,
+          "elapsed_ms": 3537
+        }
+      }
+    },
+    {
+      "tag": "lessons-1-first-0-1",
+      "request": "367cb2119b90cab0b61a2a10b151030acc02ea62c641f0ebedae3f4bbec3c1d4",
+      "record": {
+        "content": "{\n  \"note\": \"s1:N s2:T s3:F s4:D s5:V. No changes today. Joel's limit change to 3 (B) starts 2026-04-14. Plan: s2->B on 2026-04-14.\",\n  \"s1\": \"N\",\n  \"s2\": \"T\",\n  \"s3\": \"F\",\n  \"s4\": \"D\",\n  \"s5\": \"V\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1015,
+          "completion_tokens": 118,
+          "elapsed_ms": 3990
+        }
+      }
+    },
+    {
+      "tag": "recipe-0-first-0-1",
+      "request": "71192cb7b5ef1c27ebe0d78e2658c5f9205e6d63153ed16a03122e347dcc8fdd",
+      "record": {
+        "content": "{\n  \"note\": \"s1:Q, s2:U, s3:S, s4:N, s5:E. No changes today. Nina's Sept 21 change (s5->Z) is future, not installed yet.\",\n  \"s1\": \"Q\",\n  \"s2\": \"U\",\n  \"s3\": \"S\",\n  \"s4\": \"N\",\n  \"s5\": \"E\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1052,
+          "completion_tokens": 101,
+          "elapsed_ms": 3481
+        }
+      }
+    },
+    {
+      "tag": "garden-0-own-1-0",
+      "request": "4ff02f38cb456e57715c92cbd0add89788ffe6860375d68b7a21a3c579abd96b",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"99\",\n    \"94\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 923,
+          "completion_tokens": 25,
+          "elapsed_ms": 1258
+        }
+      }
+    },
+    {
+      "tag": "garden-0-own-1-1",
+      "request": "3bfab36d5a0a23df08c0dfa4ec8d776b5ddef162b7ffb9d18f3f3571b81eed72",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"A\",\n  \"s3\": \"R\",\n  \"s4\": \"V\",\n  \"s5\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 978,
+          "completion_tokens": 49,
+          "elapsed_ms": 2068
+        }
+      }
+    },
+    {
+      "tag": "printing-0-erased-0-0",
+      "request": "ee249063d5b4b3140d58d552bd62e56d937b5b60a824db697a2c135bbd6938b0",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"28\",\n    \"52\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 700,
+          "completion_tokens": 25,
+          "elapsed_ms": 1334
+        }
+      }
+    },
+    {
+      "tag": "printing-0-erased-0-1",
+      "request": "656d23abcf259fe89f6a25babe624cd8680954a6f61f635f62f4170c92039056",
+      "record": {
+        "content": "{\n  \"s1\": \"R\",\n  \"s2\": \"F\",\n  \"s3\": \"K\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 759,
+          "completion_tokens": 49,
+          "elapsed_ms": 1876
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-own-1-0",
+      "request": "ebe5c4deb875eb41d687130d8b2a22e36263e9a2ca8b40afd03407feb5e23f48",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"83\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 823,
+          "completion_tokens": 19,
+          "elapsed_ms": 986
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-own-1-1",
+      "request": "a6cf55bbe11ab07ef2a723ae9e384899d9024481ecffed1fb08df954710fc942",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"T\",\n  \"s3\": \"S\",\n  \"s4\": \"D\",\n  \"s5\": \"V\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 866,
+          "completion_tokens": 49,
+          "elapsed_ms": 1900
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-erased-1-0",
+      "request": "e21005d5616eaa1e13b43c575bfca28bb5e55cc922cc5fec23612a6107199e84",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"41\",\n    \"59\",\n    \"92\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 818,
+          "completion_tokens": 31,
+          "elapsed_ms": 1320
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-erased-1-1",
+      "request": "449537a81bae4abc6f16d3a7c0d40b08301f17679a0eafc0d64b143cc10370bf",
+      "record": {
+        "content": "{\n  \"s1\": \"G\",\n  \"s2\": \"U\",\n  \"s3\": \"S\",\n  \"s4\": \"N\",\n  \"s5\": \"E\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 908,
+          "completion_tokens": 49,
+          "elapsed_ms": 1962
+        }
+      }
+    },
+    {
+      "tag": "digest-0-own-1-0",
+      "request": "c3b34871319a6be36154378dcbff71f2bdefdb9bd1f5a03141dc3b423289b38f",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"53\",\n    \"56\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 839,
+          "completion_tokens": 25,
+          "elapsed_ms": 2678
+        }
+      }
+    },
+    {
+      "tag": "digest-0-own-1-1",
+      "request": "f795dae528a93195cfab7db6bee70717e32d6abc9b0007c5b450742ff18ce90d",
+      "record": {
+        "content": "{\n  \"s1\": \"E\",\n  \"s2\": \"W\",\n  \"s3\": \"J\",\n  \"s4\": \"A\",\n  \"s5\": \"S\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 902,
+          "completion_tokens": 49,
+          "elapsed_ms": 4120
+        }
+      }
+    },
+    {
+      "tag": "printing-1-own-1-0",
+      "request": "1af767eb3075804cae5e66fe8ce05a7b4f4fe488ffa8a6c5cba8fb2ed9e4e2cb",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"28\",\n    \"99\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 25,
+          "elapsed_ms": 2693
+        }
+      }
+    },
+    {
+      "tag": "printing-1-own-1-1",
+      "request": "f58216bd637e5704558ee788556018a69c7aa71341f8d80dcba3320d60351741",
+      "record": {
+        "content": "{\n  \"s1\": \"J\",\n  \"s2\": \"F\",\n  \"s3\": \"D\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 826,
+          "completion_tokens": 49,
+          "elapsed_ms": 4132
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-0-own-1-0",
+      "request": "6f712545a8192ed7859055c7293dfcfc6a6ce82a28b8f060e97b6564bd69c223",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"71\",\n    \"37\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1275,
+          "completion_tokens": 25,
+          "elapsed_ms": 2746
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-0-own-1-1",
+      "request": "05e990bb1beb217b76555c414f65a0c978d48589ceaf25dd3df2db9f43a65d8f",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"S\",\n  \"s3\": \"X\",\n  \"s4\": \"U\",\n  \"s5\": \"C\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1334,
+          "completion_tokens": 49,
+          "elapsed_ms": 4216
+        }
+      }
+    },
+    {
+      "tag": "printing-0-own-0-0",
+      "request": "22d629145177be29960c7ac5bf8918ec403b1a1265992bcb1b735c4539091cf1",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"28\",\n    \"52\",\n    \"73\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 752,
+          "completion_tokens": 31,
+          "elapsed_ms": 2574
+        }
+      }
+    },
+    {
+      "tag": "printing-0-own-0-1",
+      "request": "2ba8b64b59ed249036d97c41b11d22d9f7827a15a0c430a4a7ef9bb7fe099946",
+      "record": {
+        "content": "{\n  \"s1\": \"R\",\n  \"s2\": \"F\",\n  \"s3\": \"D\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 842,
+          "completion_tokens": 49,
+          "elapsed_ms": 1977
+        }
+      }
+    },
+    {
+      "tag": "library-0-erased-0-0",
+      "request": "dd1550d65801cce9bbb1719767be337f565705a98b013bb1fa291cf80f65e8f9",
+      "record": {
+        "content": "{\"read\": [\"47\", \"59\", \"62\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 959,
+          "completion_tokens": 16,
+          "elapsed_ms": 1586
+        }
+      }
+    },
+    {
+      "tag": "library-0-erased-0-1",
+      "request": "a7c291c605f9e8ead167e11398d4ccc098cddfeb6c486fa83b24bad9afe1ae88",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"N\",\n  \"s3\": \"X\",\n  \"s4\": \"B\",\n  \"s5\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1040,
+          "completion_tokens": 49,
+          "elapsed_ms": 4665
+        }
+      }
+    },
+    {
+      "tag": "garden-1-own-0-0",
+      "request": "1f34ab8b0e126d6272bf1c2ef2420fa09faad307936f31de17626b595bf5c50f",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"99\",\n    \"94\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 922,
+          "completion_tokens": 25,
+          "elapsed_ms": 2972
+        }
+      }
+    },
+    {
+      "tag": "garden-1-own-0-1",
+      "request": "456c4fdd435d9f2b9f8d259b7d3ebf5aa85ba1cbb6f2fb98a8113d7a976b99f4",
+      "record": {
+        "content": "{\n  \"s1\": \"M\",\n  \"s2\": \"A\",\n  \"s3\": \"R\",\n  \"s4\": \"V\",\n  \"s5\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 977,
+          "completion_tokens": 49,
+          "elapsed_ms": 4718
+        }
+      }
+    },
+    {
+      "tag": "photos-1-own-0-0",
+      "request": "38eec006dd05563b251b594ad757bb843f4f912537bb7dbf576494fc7a537279",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"49\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 852,
+          "completion_tokens": 19,
+          "elapsed_ms": 2430
+        }
+      }
+    },
+    {
+      "tag": "photos-1-own-0-1",
+      "request": "873d705987e1e9002c9e4f8882166130b1d846f77cccd187e5b6b5b939a72f64",
+      "record": {
+        "content": "{\n  \"s1\": \"L\",\n  \"s2\": \"D\",\n  \"s3\": \"X\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 893,
+          "completion_tokens": 49,
+          "elapsed_ms": 4671
+        }
+      }
+    },
+    {
+      "tag": "pantry-1-own-1-0",
+      "request": "e388aff7b12752ddada3ed24b4138c1eb88b3cb738717243509a9064859e53de",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"11\",\n    \"79\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1098,
+          "completion_tokens": 25,
+          "elapsed_ms": 3057
+        }
+      }
+    },
+    {
+      "tag": "pantry-1-own-1-1",
+      "request": "5d53d50ce848aa046781520f83bcd2ec2be3ba9221ce993aad88bbc4ff0fb6e7",
+      "record": {
+        "content": "{\n  \"s1\": \"X\",\n  \"s2\": \"B\",\n  \"s3\": \"D\",\n  \"s4\": \"F\",\n  \"s5\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1160,
+          "completion_tokens": 49,
+          "elapsed_ms": 4991
+        }
+      }
+    },
+    {
+      "tag": "digest-0-erased-0-0",
+      "request": "f0fd1fc045b37a19d4b06b15b16fc82f2fb4293590a0a4af5d8dbd2a3bb2b833",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"53\",\n    \"56\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 771,
+          "completion_tokens": 25,
+          "elapsed_ms": 2701
+        }
+      }
+    },
+    {
+      "tag": "digest-0-erased-0-1",
+      "request": "abb42910c8b61d69bc553821b5e7fba286711583991806e12a5738206f35d589",
+      "record": {
+        "content": "{\n  \"s1\": \"E\",\n  \"s2\": \"W\",\n  \"s3\": \"J\",\n  \"s4\": \"A\",\n  \"s5\": \"S\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 834,
+          "completion_tokens": 49,
+          "elapsed_ms": 4796
+        }
+      }
+    },
+    {
+      "tag": "photos-1-own-1-0",
+      "request": "e1003a75e11faeaf4683eecaaa33d7103fcf794b85c53d3bff445d5fb24328b3",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"49\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 852,
+          "completion_tokens": 19,
+          "elapsed_ms": 2487
+        }
+      }
+    },
+    {
+      "tag": "photos-1-own-1-1",
+      "request": "23f0e841074b352fd05d9625d58bf89306448c02b5b8a5fe923d73f192de1fb8",
+      "record": {
+        "content": "{\n  \"s1\": \"P\",\n  \"s2\": \"D\",\n  \"s3\": \"X\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 893,
+          "completion_tokens": 49,
+          "elapsed_ms": 4457
+        }
+      }
+    },
+    {
+      "tag": "trips-1-erased-0-0",
+      "request": "0e640eb2008f1cba2380d03f10f7e706da8285228d3187245b8b726430347093",
+      "record": {
+        "content": "{\"read\": [\"65\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 826,
+          "completion_tokens": 8,
+          "elapsed_ms": 1551
+        }
+      }
+    },
+    {
+      "tag": "trips-1-erased-0-1",
+      "request": "5472c7b01727f2da7d92f9e1ce0c40f9022070058c2c466ecabc528cc3fbbd5c",
+      "record": {
+        "content": "{\n  \"s1\": \"C\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"Y\",\n  \"s5\": \"T\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 854,
+          "completion_tokens": 49,
+          "elapsed_ms": 4465
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-0-erased-1-0",
+      "request": "766916254e5120633ca2f2dff358baa4a42d0d4bc420ba800bc473868d98888a",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"58\",\n    \"37\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1209,
+          "completion_tokens": 25,
+          "elapsed_ms": 2942
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-0-erased-1-1",
+      "request": "59735bc6919cae486a1195b09550529633c257c9c369835c13dd9fdbacb1b2a5",
+      "record": {
+        "content": "{\n  \"s1\": \"K\",\n  \"s2\": \"S\",\n  \"s3\": \"X\",\n  \"s4\": \"U\",\n  \"s5\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1270,
+          "completion_tokens": 49,
+          "elapsed_ms": 4814
+        }
+      }
+    },
+    {
+      "tag": "library-0-own-0-0",
+      "request": "df91f23f127959fc831739f6cda43111431ecad86e352089448ad91d35b27452",
+      "record": {
+        "content": "{\"read\": [\"47\", \"59\", \"62\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1007,
+          "completion_tokens": 16,
+          "elapsed_ms": 2219
+        }
+      }
+    },
+    {
+      "tag": "library-0-own-0-1",
+      "request": "a79c4c987e1b8afe4de36941daabda691b66f14337a8ae7d4c8179eae5fa8e43",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"N\",\n  \"s3\": \"X\",\n  \"s4\": \"B\",\n  \"s5\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1088,
+          "completion_tokens": 49,
+          "elapsed_ms": 4230
+        }
+      }
+    },
+    {
+      "tag": "podcasts-1-own-0-0",
+      "request": "a455f38e87425b42aed486a60301dd958b6dd99b9a2d91ad2c246195a4af5661",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"25\",\n    \"55\",\n    \"51\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1051,
+          "completion_tokens": 31,
+          "elapsed_ms": 2993
+        }
+      }
+    },
+    {
+      "tag": "podcasts-1-own-0-1",
+      "request": "ef25d33596ba15268ec0097f77960ed14b19306831c7875c4d9d9404a85a3798",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"L\",\n  \"s3\": \"E\",\n  \"s4\": \"Q\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1135,
+          "completion_tokens": 49,
+          "elapsed_ms": 4312
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-own-1-0",
+      "request": "9c0db82dba6a5e8c99976eeb054ed5ee07c3f2cba9e191516ba67a8e4129ed58",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"41\",\n    \"59\",\n    \"92\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 870,
+          "completion_tokens": 31,
+          "elapsed_ms": 1608
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-own-1-1",
+      "request": "609b646b08f1415dcd67f6a2e1ccabccfc56c5b4e69125fe6ed88837e7482a72",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"U\",\n  \"s3\": \"S\",\n  \"s4\": \"N\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 960,
+          "completion_tokens": 49,
+          "elapsed_ms": 1752
+        }
+      }
+    },
+    {
+      "tag": "digest-1-own-0-0",
+      "request": "4a9c2125e6ac190d1b5b866b7df16c47895792ef554d84213c1e98b32bb011e5",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"53\",\n    \"65\",\n    \"56\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 842,
+          "completion_tokens": 31,
+          "elapsed_ms": 1226
+        }
+      }
+    },
+    {
+      "tag": "digest-1-own-0-1",
+      "request": "bac0577bc378c0d58cf1cdd520d3cc36e6ed6476629f341154139b7bf6f5ddf1",
+      "record": {
+        "content": "{\n  \"s1\": \"E\",\n  \"s2\": \"W\",\n  \"s3\": \"J\",\n  \"s4\": \"A\",\n  \"s5\": \"S\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 934,
+          "completion_tokens": 49,
+          "elapsed_ms": 1713
+        }
+      }
+    },
+    {
+      "tag": "photos-0-erased-0-0",
+      "request": "59fb85798fa31e27e0c73c685d095c270ad5e7505c86b27978fe4b66d3c9d1f5",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"49\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 771,
+          "completion_tokens": 19,
+          "elapsed_ms": 948
+        }
+      }
+    },
+    {
+      "tag": "photos-0-erased-0-1",
+      "request": "28b6141126aa1f30d110dda46d21ae2a61d4017a27f3cf5bc8d861191252dc7e",
+      "record": {
+        "content": "{\n  \"s1\": \"L\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"G\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 812,
+          "completion_tokens": 49,
+          "elapsed_ms": 1755
+        }
+      }
+    },
+    {
+      "tag": "pantry-1-erased-1-0",
+      "request": "36a79538b54b8f02498934b4b897a12e4eaa3cb4e5781b5425e58913bac940cf",
+      "record": {
+        "content": "{\"read\": [\"11\", \"79\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1052,
+          "completion_tokens": 12,
+          "elapsed_ms": 847
+        }
+      }
+    },
+    {
+      "tag": "pantry-1-erased-1-1",
+      "request": "d249f6597b9ebfcb651c2c5f0a44e500d0e691ce0cb8167811616f7208dda4bc",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"B\",\n  \"s3\": \"D\",\n  \"s4\": \"F\",\n  \"s5\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1114,
+          "completion_tokens": 49,
+          "elapsed_ms": 1839
+        }
+      }
+    },
+    {
+      "tag": "garden-0-erased-0-0",
+      "request": "19323d3208e075654a6e2560067802b851bde0b8197a5e91bcbe0487a03d2017",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"99\",\n    \"94\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 884,
+          "completion_tokens": 25,
+          "elapsed_ms": 1165
+        }
+      }
+    },
+    {
+      "tag": "garden-0-erased-0-1",
+      "request": "9eb55bf5a2890904bed11a32d500400f9ec6e56cf82b233f176220fc961ff545",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"A\",\n  \"s3\": \"R\",\n  \"s4\": \"V\",\n  \"s5\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 939,
+          "completion_tokens": 49,
+          "elapsed_ms": 1784
+        }
+      }
+    },
+    {
+      "tag": "lessons-1-own-0-0",
+      "request": "3b2dda9112c46e84b4598b361c9a169089b2486b69372c19066a07b3909ba444",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"83\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 847,
+          "completion_tokens": 19,
+          "elapsed_ms": 963
+        }
+      }
+    },
+    {
+      "tag": "lessons-1-own-0-1",
+      "request": "b3a4fbc3bc72167d72ac9d5a559a220c5c87631a7e163cafc312938493a5a452",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"B\",\n  \"s3\": \"F\",\n  \"s4\": \"D\",\n  \"s5\": \"V\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 890,
+          "completion_tokens": 49,
+          "elapsed_ms": 1765
+        }
+      }
+    },
+    {
+      "tag": "lessons-1-erased-1-0",
+      "request": "0414729ac2be80347121c0a961a076d3930063b14c484b5e1198952a78ab2f7d",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"83\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 785,
+          "completion_tokens": 19,
+          "elapsed_ms": 1036
+        }
+      }
+    },
+    {
+      "tag": "lessons-1-erased-1-1",
+      "request": "962ef888cb0eb72edad6a63ca934aa32045f6576e54c08b763f931c7c6388945",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"T\",\n  \"s3\": \"S\",\n  \"s4\": \"D\",\n  \"s5\": \"V\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 828,
+          "completion_tokens": 49,
+          "elapsed_ms": 1771
+        }
+      }
+    },
+    {
+      "tag": "choir-1-own-1-0",
+      "request": "a9e429f6dcb1a8c9c59fa120806b0d0cb8498e2dd57940af7607284ee452cb58",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"83\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 793,
+          "completion_tokens": 19,
+          "elapsed_ms": 981
+        }
+      }
+    },
+    {
+      "tag": "choir-1-own-1-1",
+      "request": "f25bc6e3865d0affbdd2719995e29f488f20de257d0a5adf8e87423c44dc3e68",
+      "record": {
+        "content": "{\n  \"s1\": \"Y\",\n  \"s2\": \"B\",\n  \"s3\": \"F\",\n  \"s4\": \"A\",\n  \"s5\": \"M\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 832,
+          "completion_tokens": 49,
+          "elapsed_ms": 1766
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-erased-0-0",
+      "request": "5f4028aed1683938b7d693d790210db4f2d4934afcf9d563b245f02dc8a49834",
+      "record": {
+        "content": "{\"read\": [\"25\", \"55\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1012,
+          "completion_tokens": 12,
+          "elapsed_ms": 883
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-erased-0-1",
+      "request": "0e079d034b161daa9599c1f7a157a8d4730dfa4d6e149964d5e2bba14fbbc922",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"L\",\n  \"s3\": \"E\",\n  \"s4\": \"Q\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1069,
+          "completion_tokens": 49,
+          "elapsed_ms": 1860
+        }
+      }
+    },
+    {
+      "tag": "trips-1-erased-1-0",
+      "request": "4b7ad347d86db45bd53b48144d8afa035fef49c70439104006a92cd344baf579",
+      "record": {
+        "content": "{\"read\": [\"65\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 826,
+          "completion_tokens": 8,
+          "elapsed_ms": 728
+        }
+      }
+    },
+    {
+      "tag": "trips-1-erased-1-1",
+      "request": "fb6ebfc14f7713206ec7e7cd223a056f03302dbf106cdb7158e28b1104f12546",
+      "record": {
+        "content": "{\n  \"s1\": \"C\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"H\",\n  \"s5\": \"T\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 854,
+          "completion_tokens": 49,
+          "elapsed_ms": 1805
+        }
+      }
+    },
+    {
+      "tag": "lessons-1-erased-0-0",
+      "request": "b045368d7e5a63a843bada8735d8420daf9356537eed4e2db4458a3bc4b308ff",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"83\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 784,
+          "completion_tokens": 19,
+          "elapsed_ms": 987
+        }
+      }
+    },
+    {
+      "tag": "lessons-1-erased-0-1",
+      "request": "999220452b79b7e5fb363963cabd45a25e47a35f37530da2b68c9af30096f28d",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"T\",\n  \"s3\": \"F\",\n  \"s4\": \"D\",\n  \"s5\": \"V\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 827,
+          "completion_tokens": 49,
+          "elapsed_ms": 1733
+        }
+      }
+    },
+    {
+      "tag": "trips-0-erased-0-0",
+      "request": "a26ffd346e924e85e52004afe1f226a2d7bda00605d8ea46c2a668e7c3b8eed1",
+      "record": {
+        "content": "{\"read\": [\"65\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 826,
+          "completion_tokens": 8,
+          "elapsed_ms": 758
+        }
+      }
+    },
+    {
+      "tag": "trips-0-erased-0-1",
+      "request": "6908400ad6e4af92d3eab4827cfce3cd21c2715a1e8c45821bfed93ba60f3eed",
+      "record": {
+        "content": "{\n  \"s1\": \"L\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"Y\",\n  \"s5\": \"T\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 854,
+          "completion_tokens": 49,
+          "elapsed_ms": 1800
+        }
+      }
+    },
+    {
+      "tag": "choir-1-erased-0-0",
+      "request": "3cbdf1832c22ee958f03c019c768914a541e78bc3cb02e66afe7e859cd5fffc7",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"83\",\n    \"44\",\n    \"80\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 735,
+          "completion_tokens": 31,
+          "elapsed_ms": 1254
+        }
+      }
+    },
+    {
+      "tag": "choir-1-erased-0-1",
+      "request": "49d02a67055c2a24870aefd66118948cb5142acb463da1926aef87d6d25ac114",
+      "record": {
+        "content": "{\n  \"s1\": \"Y\",\n  \"s2\": \"B\",\n  \"s3\": \"F\",\n  \"s4\": \"A\",\n  \"s5\": \"M\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 826,
+          "completion_tokens": 49,
+          "elapsed_ms": 1757
+        }
+      }
+    },
+    {
+      "tag": "library-0-own-1-0",
+      "request": "a551f6a9ea4447d84147e2a49c105bbc36a39f7446f99766c827e18afcc2c4be",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"47\",\n    \"59\",\n    \"62\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1007,
+          "completion_tokens": 31,
+          "elapsed_ms": 1368
+        }
+      }
+    },
+    {
+      "tag": "library-0-own-1-1",
+      "request": "11ec066367eb4c692e1a374c02e875b823ae06c092cb7b9bd53256625200f395",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"N\",\n  \"s3\": \"X\",\n  \"s4\": \"Y\",\n  \"s5\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1088,
+          "completion_tokens": 49,
+          "elapsed_ms": 1824
+        }
+      }
+    },
+    {
+      "tag": "lessons-1-own-1-0",
+      "request": "3502a3bb2be783ede2451d4e4dc8ad58f5833301c14abc13e8f8e0f878ef6d36",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"83\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 848,
+          "completion_tokens": 19,
+          "elapsed_ms": 961
+        }
+      }
+    },
+    {
+      "tag": "lessons-1-own-1-1",
+      "request": "74232ee7681c44d78098054e5c3f459326cba04f9d55b2fb2ce4d4c27936d9bd",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"B\",\n  \"s3\": \"S\",\n  \"s4\": \"D\",\n  \"s5\": \"V\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 891,
+          "completion_tokens": 49,
+          "elapsed_ms": 1818
+        }
+      }
+    },
+    {
+      "tag": "pantry-0-erased-0-0",
+      "request": "5d69c3e716338e0806141022e9508d965760255b55bd575c691cbc59fbdbaef5",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"11\",\n    \"79\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1052,
+          "completion_tokens": 25,
+          "elapsed_ms": 1189
+        }
+      }
+    },
+    {
+      "tag": "pantry-0-erased-0-1",
+      "request": "d412b6f08286eb15428dcb3d0762c828579bc6b04ab42c7cb5da40f02d2d238f",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"B\",\n  \"s3\": \"D\",\n  \"s4\": \"F\",\n  \"s5\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1114,
+          "completion_tokens": 49,
+          "elapsed_ms": 1834
+        }
+      }
+    },
+    {
+      "tag": "library-1-own-0-0",
+      "request": "09f16e986e8a49de940f1e9bc58852e0abfc88106ba7513fd839db8d777b7feb",
+      "record": {
+        "content": "{\"read\": [\"47\", \"59\", \"62\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1007,
+          "completion_tokens": 16,
+          "elapsed_ms": 959
+        }
+      }
+    },
+    {
+      "tag": "library-1-own-0-1",
+      "request": "a8c99e333c1a94c1ac51c501e584ba720c315658d21597551f5f1c34056de00e",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"N\",\n  \"s3\": \"X\",\n  \"s4\": \"B\",\n  \"s5\": \"C\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1088,
+          "completion_tokens": 49,
+          "elapsed_ms": 1825
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-erased-1-0",
+      "request": "77a70ea0fe0fb1260cdf883958b97953f807fd2b629afb1484f48956e119f783",
+      "record": {
+        "content": "{\"read\": [\"25\", \"55\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1012,
+          "completion_tokens": 12,
+          "elapsed_ms": 807
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-erased-1-1",
+      "request": "add6d341b29a36d5d8b2d6f977ad3bd314fcaa31fef042d278a3700786a8c5b2",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"L\",\n  \"s3\": \"J\",\n  \"s4\": \"Q\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1069,
+          "completion_tokens": 49,
+          "elapsed_ms": 1750
+        }
+      }
+    },
+    {
+      "tag": "printing-0-own-1-0",
+      "request": "16965280f238cee8eecf7e0e0363f2a1d885e843c512fb4fd6a93d500fa7350c",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"28\",\n    \"52\",\n    \"73\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 752,
+          "completion_tokens": 31,
+          "elapsed_ms": 1236
+        }
+      }
+    },
+    {
+      "tag": "printing-0-own-1-1",
+      "request": "297a02f7f78c1ca59d290dba109fb721430fcbdefdce6f3d782fd616612e214c",
+      "record": {
+        "content": "{\n  \"s1\": \"R\",\n  \"s2\": \"F\",\n  \"s3\": \"D\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 842,
+          "completion_tokens": 49,
+          "elapsed_ms": 1675
+        }
+      }
+    },
+    {
+      "tag": "photos-0-own-1-0",
+      "request": "a894065699be6598463ce4d28fd4350068dd0145d4980134e70675f68e461aa0",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"49\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 821,
+          "completion_tokens": 19,
+          "elapsed_ms": 917
+        }
+      }
+    },
+    {
+      "tag": "photos-0-own-1-1",
+      "request": "3c13f4b0ce23c97b2557c0f5a659cb8426c23b6514e0c04cd128ae534e9b72b3",
+      "record": {
+        "content": "{\n  \"s1\": \"P\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 862,
+          "completion_tokens": 49,
+          "elapsed_ms": 1724
+        }
+      }
+    },
+    {
+      "tag": "printing-1-own-0-0",
+      "request": "7f765bfcb79342f87549a59e4e2d981a4cad74c8789dafc2959532e1fd95c356",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"28\",\n    \"99\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 25,
+          "elapsed_ms": 1110
+        }
+      }
+    },
+    {
+      "tag": "printing-1-own-0-1",
+      "request": "c1a86f6f574eec619d65647b8be2704c7c8c064691e7e1987103eaa6d1d42201",
+      "record": {
+        "content": "{\n  \"s1\": \"R\",\n  \"s2\": \"F\",\n  \"s3\": \"D\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 826,
+          "completion_tokens": 49,
+          "elapsed_ms": 1724
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-own-0-0",
+      "request": "5c87ef6546b4986d5447d9a01d75a1da10270804e51ad82b50af50b25b1bf6f7",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"25\",\n    \"55\",\n    \"51\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1050,
+          "completion_tokens": 31,
+          "elapsed_ms": 1293
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-own-0-1",
+      "request": "dd09395dfd8132cbf5f1346216a7e51d38a45cc73766870ceb8fbc317fe7c3a1",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"L\",\n  \"s3\": \"E\",\n  \"s4\": \"Q\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1134,
+          "completion_tokens": 49,
+          "elapsed_ms": 1785
+        }
+      }
+    },
+    {
+      "tag": "recipe-0-own-0-0",
+      "request": "478f37d256e6c256a299663d6f11afd3cc452afe3c3082e98c3214fcb2bfb63a",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"41\",\n    \"59\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 864,
+          "completion_tokens": 25,
+          "elapsed_ms": 1139
+        }
+      }
+    },
+    {
+      "tag": "recipe-0-own-0-1",
+      "request": "f12a988e3bcc5e57a2fe3971ce04ac0e57300eaabbcffb813a92c1d64bd254b0",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"U\",\n  \"s3\": \"S\",\n  \"s4\": \"N\",\n  \"s5\": \"E\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 933,
+          "completion_tokens": 49,
+          "elapsed_ms": 1856
+        }
+      }
+    },
+    {
+      "tag": "pantry-1-own-0-0",
+      "request": "0078bc11eb6405042dc47a8e571a332c30f04d7ae03b3b8d67ba9bc70edc4f9f",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"11\",\n    \"79\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1098,
+          "completion_tokens": 25,
+          "elapsed_ms": 1201
+        }
+      }
+    },
+    {
+      "tag": "pantry-1-own-0-1",
+      "request": "f1e246ac0e4f712b0cf0c9f1941d211267c3ba2ad3af56f57ad746aaa226e2b3",
+      "record": {
+        "content": "{\n  \"s1\": \"X\",\n  \"s2\": \"B\",\n  \"s3\": \"D\",\n  \"s4\": \"F\",\n  \"s5\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1160,
+          "completion_tokens": 49,
+          "elapsed_ms": 1823
+        }
+      }
+    },
+    {
+      "tag": "trips-0-own-0-0",
+      "request": "57878157a186e729028b028792c6f12f1ab538e4a6a64d13986d8ebaf2a62319",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"65\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 865,
+          "completion_tokens": 19,
+          "elapsed_ms": 929
+        }
+      }
+    },
+    {
+      "tag": "trips-0-own-0-1",
+      "request": "da7ff487461c3c55bf7dd21f3d91230cdd0745985a996a122d40a8d42a944d4e",
+      "record": {
+        "content": "{\n  \"s1\": \"L\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"Y\",\n  \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 893,
+          "completion_tokens": 49,
+          "elapsed_ms": 1704
+        }
+      }
+    },
+    {
+      "tag": "choir-0-own-0-0",
+      "request": "bdee4cc510e839e60c69482ad5f58fd5d176f43e6217a2d538db8001194afd81",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"83\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 774,
+          "completion_tokens": 19,
+          "elapsed_ms": 938
+        }
+      }
+    },
+    {
+      "tag": "choir-0-own-0-1",
+      "request": "e31a0abd03112a9196211eb4541dd653f3d3900f4db55d8c45495d99dcdf793d",
+      "record": {
+        "content": "{\n  \"s1\": \"Y\",\n  \"s2\": \"B\",\n  \"s3\": \"F\",\n  \"s4\": \"A\",\n  \"s5\": \"M\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 813,
+          "completion_tokens": 49,
+          "elapsed_ms": 1700
+        }
+      }
+    },
+    {
+      "tag": "photos-0-erased-1-0",
+      "request": "418b273e484fe695acc04fc6ebcc73c1875a0a53508629056a1cc519e80edf64",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"49\",\n    \"51\",\n    \"62\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 771,
+          "completion_tokens": 31,
+          "elapsed_ms": 1232
+        }
+      }
+    },
+    {
+      "tag": "photos-0-erased-1-1",
+      "request": "2739d3cad825e8b7aa6e247c66c7d1c351c4e97a121849e390e6b952d704bb32",
+      "record": {
+        "content": "{\n  \"s1\": \"P\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 857,
+          "completion_tokens": 49,
+          "elapsed_ms": 1681
+        }
+      }
+    },
+    {
+      "tag": "photos-0-own-0-0",
+      "request": "eaed0f2b2d812baa509051fcec0e6e19ea679915b3facf467df68d2fb729cc0d",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"49\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 821,
+          "completion_tokens": 19,
+          "elapsed_ms": 938
+        }
+      }
+    },
+    {
+      "tag": "photos-0-own-0-1",
+      "request": "e909d164a27c9a1590a84a609211d3adc5fa9b347d3f8b3ffaaf1e99483bd7a1",
+      "record": {
+        "content": "{\n  \"s1\": \"L\",\n  \"s2\": \"D\",\n  \"s3\": \"U\",\n  \"s4\": \"E\",\n  \"s5\": \"Z\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 862,
+          "completion_tokens": 49,
+          "elapsed_ms": 1760
+        }
+      }
+    },
+    {
+      "tag": "library-1-erased-1-0",
+      "request": "1929fc3b8699a715dec603bfeaa754ecdb58bd5e56b8d6f39d6c11dd73700c37",
+      "record": {
+        "content": "{\"read\": [\"47\", \"59\", \"62\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 959,
+          "completion_tokens": 16,
+          "elapsed_ms": 913
+        }
+      }
+    },
+    {
+      "tag": "library-1-erased-1-1",
+      "request": "be94b8b96f11c1fc9cadabc1888deb30a73728c8f76b51971a76a1ef2dcb5270",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"N\",\n  \"s3\": \"X\",\n  \"s4\": \"Y\",\n  \"s5\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1040,
+          "completion_tokens": 49,
+          "elapsed_ms": 1816
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-own-0-0",
+      "request": "95c1d55bb926e32b2836cf925c8d5fd7ee1bfc8c35dee1156b56d3b3d3247d9e",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"83\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 822,
+          "completion_tokens": 19,
+          "elapsed_ms": 965
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-own-0-1",
+      "request": "f73d836dcb29adc6535f425906b912b70f89ea41117f8d6c6a475f668308a169",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"T\",\n  \"s3\": \"F\",\n  \"s4\": \"D\",\n  \"s5\": \"V\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 865,
+          "completion_tokens": 49,
+          "elapsed_ms": 1729
+        }
+      }
+    },
+    {
+      "tag": "printing-1-erased-1-0",
+      "request": "3bf0bb27637bcd7c68aa3a0091e39ec9562970f9e019e61b2328f99ed7cbc79c",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"28\",\n    \"52\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 700,
+          "completion_tokens": 25,
+          "elapsed_ms": 1098
+        }
+      }
+    },
+    {
+      "tag": "printing-1-erased-1-1",
+      "request": "97737be68dece29d0dbcad3100e6b1563c2292f0be1dba68edc227f0fea25754",
+      "record": {
+        "content": "{\n  \"s1\": \"J\",\n  \"s2\": \"F\",\n  \"s3\": \"K\",\n  \"s4\": \"H\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 759,
+          "completion_tokens": 49,
+          "elapsed_ms": 1739
+        }
+      }
+    },
+    {
+      "tag": "library-1-own-1-0",
+      "request": "8343875a9513e6171d4716e175ad4f102e4154ecba2b7da8c4e3cd30c2a0e481",
+      "record": {
+        "content": "{\"read\": [\"47\", \"59\", \"62\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1007,
+          "completion_tokens": 16,
+          "elapsed_ms": 943
+        }
+      }
+    },
+    {
+      "tag": "library-1-own-1-1",
+      "request": "72a0a6882f184d208bb6662cc8d8240487b4ba9c899bdcaaacb79b377bc279f7",
+      "record": {
+        "content": "{\n  \"s1\": \"Q\",\n  \"s2\": \"N\",\n  \"s3\": \"X\",\n  \"s4\": \"Y\",\n  \"s5\": \"C\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1088,
+          "completion_tokens": 49,
+          "elapsed_ms": 1782
+        }
+      }
+    },
+    {
+      "tag": "trips-1-own-1-0",
+      "request": "8f97c42480f894ac6428f9ea1299484c9519d9688f0131b12d3dbe54980d4799",
+      "record": {
+        "content": "{\"read\": [\"65\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 854,
+          "completion_tokens": 8,
+          "elapsed_ms": 703
+        }
+      }
+    },
+    {
+      "tag": "trips-1-own-1-1",
+      "request": "6351537182c0eef2600d6b7ccbe166e1c42154f1b6731395e938b518bb005c55",
+      "record": {
+        "content": "{\n  \"s1\": \"C\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"Y\",\n  \"s5\": \"T\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 882,
+          "completion_tokens": 49,
+          "elapsed_ms": 1753
+        }
+      }
+    },
+    {
+      "tag": "trips-0-erased-1-0",
+      "request": "31b7d309e8ec8e22f802f9a40587f6d226e2631973dc454a284d858fbe54e652",
+      "record": {
+        "content": "{\"read\": [\"65\"]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 826,
+          "completion_tokens": 8,
+          "elapsed_ms": 663
+        }
+      }
+    },
+    {
+      "tag": "trips-0-erased-1-1",
+      "request": "a8ecb78080ce764822670cd7e9d5014845e2276b6e73f6a9b1fc89bc73b5b892",
+      "record": {
+        "content": "{\n  \"s1\": \"L\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"H\",\n  \"s5\": \"T\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 854,
+          "completion_tokens": 49,
+          "elapsed_ms": 1804
+        }
+      }
+    },
+    {
+      "tag": "podcasts-1-own-1-0",
+      "request": "76e18fbc9c2b3c3060aec73d809f70e29bc7b7d9e27ff2b491ac51ad61b2d595",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"25\",\n    \"55\",\n    \"51\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1051,
+          "completion_tokens": 31,
+          "elapsed_ms": 1338
+        }
+      }
+    },
+    {
+      "tag": "podcasts-1-own-1-1",
+      "request": "8423bebaaa37b252aa7f510f07dbdef615df04e867ee66af510df3b332904ba3",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"L\",\n  \"s3\": \"J\",\n  \"s4\": \"Q\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1135,
+          "completion_tokens": 49,
+          "elapsed_ms": 1873
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-own-1-0",
+      "request": "1f3207ef281bcbd4dbc3e6525f9f016409b02a7fe5bc70768f390a305ed98b5c",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"25\",\n    \"55\",\n    \"51\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1050,
+          "completion_tokens": 31,
+          "elapsed_ms": 1384
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-own-1-1",
+      "request": "560f84b0458fbe6bc3a6e0f98e166221f3f096d64f324c4c7489aefbc203cca4",
+      "record": {
+        "content": "{\n  \"s1\": \"A\",\n  \"s2\": \"L\",\n  \"s3\": \"J\",\n  \"s4\": \"Q\",\n  \"s5\": \"U\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1134,
+          "completion_tokens": 49,
+          "elapsed_ms": 1839
+        }
+      }
+    },
+    {
+      "tag": "trips-0-own-1-0",
+      "request": "49d0f94cdf7f62cccf0264866f8971a40f64e3a4d4d236b8671a01f8b008d918",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"65\",\n    \"90\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 865,
+          "completion_tokens": 25,
+          "elapsed_ms": 1136
+        }
+      }
+    },
+    {
+      "tag": "trips-0-own-1-1",
+      "request": "7100ebc05465d2daf6a29d155bcf48b7dae643ba49f13e908572bf43b04e7ea6",
+      "record": {
+        "content": "{\n  \"s1\": \"L\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"H\",\n  \"s5\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 917,
+          "completion_tokens": 49,
+          "elapsed_ms": 1779
+        }
+      }
+    },
+    {
+      "tag": "trips-1-own-0-0",
+      "request": "82fb923b80b2f9967a7eea775cacdc9ab0b4bd184b878af986c7ad867838fc82",
+      "record": {
+        "content": "{\n  \"read\": [\n    \"65\"\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 854,
+          "completion_tokens": 19,
+          "elapsed_ms": 975
+        }
+      }
+    },
+    {
+      "tag": "trips-1-own-0-1",
+      "request": "5f868aa0294516c9dc8b0396eaa1823ca3575009f5f7e55fc6e05a8bd0c88b4d",
+      "record": {
+        "content": "{\n  \"s1\": \"C\",\n  \"s2\": \"K\",\n  \"s3\": \"Q\",\n  \"s4\": \"Y\",\n  \"s5\": \"T\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 882,
+          "completion_tokens": 49,
+          "elapsed_ms": 1735
+        }
+      }
+    }
+  ]
+}

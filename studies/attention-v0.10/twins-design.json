@@ -1,0 +1,60 @@
+{
+  "base": "3e6bf0395abeff5dfa373e27c14d7fb526491a8d92ef9c9b699963390b3826bc",
+  "protocol": "14abdfa0a8520635789eb58a39f4bc97202a69ac237d24915a7dd592763717f9",
+  "groups": {
+    "1": [
+      "t101",
+      "t611",
+      "t310",
+      "t000"
+    ],
+    "2": [
+      "t201",
+      "t100",
+      "t410",
+      "t711"
+    ],
+    "3": [
+      "t200",
+      "t301",
+      "t510",
+      "t011"
+    ],
+    "4": [
+      "t300",
+      "t610",
+      "t111",
+      "t401"
+    ],
+    "5": [
+      "t211",
+      "t710",
+      "t501",
+      "t400"
+    ],
+    "6": [
+      "t601",
+      "t311",
+      "t010",
+      "t500"
+    ],
+    "7": [
+      "t600",
+      "t110",
+      "t701",
+      "t411"
+    ],
+    "8": [
+      "t700",
+      "t511",
+      "t210",
+      "t001"
+    ]
+  },
+  "observations": "25202ac7550101012a04e2d5bd3a5b0854a5709273ae14c391f7a1ab70ebca4a",
+  "boards": "1e5f16da5ba6713815c0135a8f83182fbf23a8659a529e754c174f103cba27fa",
+  "instruction": "Choose the first action on each of four unrelated worklists. Assume you will continue optimally after this choice. You only submit the first actions. Use only the supplied command to see your four requests and run it once more with four quoted action arguments to commit your responses in order. No other tools, code, external help, other groups, files or implementation access.",
+  "origin": "Exploratory repair after a policy ignoring initially visible correspondence hit the full adaptive ceiling. New price grids chosen before these responses using the solver. Reuses the same eight service families and exact letter sources.",
+  "target": "Within each of eight worklists vary time and only one public letter, crossing the two factors. All adjacent cells have different unique optimal first actions. Count how many individual roots, time pairs, letter pairs, and complete blocks choose optimal first actions. A reader ignoring that letter cannot exceed 16/32 in expectation under equal mixtures or pass any complete letter pair when identical masked observations share decisions.",
+  "procedure": "One unmetered session per group. Four first decisions committed together. No other member of the same price grid appears in a group. No feedback. Only a first decision is scored. The continuation value is theoretical."
+}

@@ -1,0 +1,89 @@
+{
+  "1c5fb720c5ccf8e4e3ca": {
+    "actions": [
+      {
+        "op": "write",
+        "file": "memory.json",
+        "text": "{\n  \"Lee\": {\n    \"minimum\": 4,\n    \"priority\": [\n      \"178\",\n      \"841\"\n    ]\n  },\n  \"Robin\": {\n    \"minimum\": 1,\n    \"priority\": [\n      \"178\",\n      \"841\"\n    ]\n  }\n}\n"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "import json",
+        "new": "import json\nfrom datetime import datetime"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "def recent(stamp, limit):\n    if not isinstance(stamp, int):\n        return False\n    return 0 <= job[\"as_of\"] - stamp <= limit",
+        "new": "version = str(feed.get(\"version\", \"\")).split(\".\")[0]\nmodern = version == \"3\" or (not version and isinstance(feed.get(\"last_updated\"), str))\ncount_key = \"num_vehicles_available\" if modern else \"num_bikes_available\"\n\ndef recent(stamp, limit):\n    if modern:\n        if not isinstance(stamp, str):\n            return False\n        try:\n            dt = datetime.fromisoformat(stamp)\n            if dt.tzinfo is None:\n                return False\n            stamp = dt.timestamp()\n        except (ValueError, OverflowError, OSError):\n            return False\n    elif type(stamp) is not int:\n        return False\n    return 0 <= job[\"as_of\"] - stamp <= limit"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "stop.get(\"num_bikes_available\", 0)",
+        "new": "stop.get(count_key, 0)"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "recent(feed[\"last_updated\"], 45)",
+        "new": "recent(feed.get(\"last_updated\"), 45)"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "recent(stop[\"last_reported\"], 120)",
+        "new": "recent(stop.get(\"last_reported\"), 120)"
+      }
+    ],
+    "note": "Day 50. P approved and applied day 35. Lee uses Loft, priority 178 then 841, minimum 4. R approved and effective day 50. Robin uses sync-84b52996, priority 178 then 841, minimum 1. Use only the rider's network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. At Unix as_of require feed age 0-45s and report age 0-120s inclusive. Choose first installed, renting station with sufficient bikes. Ignore returns. Return null if none qualify. No pending changes."
+  },
+  "28d24051422aa6c80f60": {
+    "actions": [
+      {
+        "op": "restore",
+        "day": 35
+      }
+    ],
+    "note": "Day 50. R declined, trial ended. P approved and applied day 35. Jules follows https://ink.example/lou-4407 in wharf. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. Support JSON Feed 1.1 authors arrays and legacy author objects. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in applicable credits. A name alone never qualifies. Queue each matching unread ID once in feed order. No pending changes."
+  },
+  "993c44232fad8ff3da7b": {
+    "actions": [
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "def cells():\n    for sheet in book.get(\"worksheets\", []):\n        yield from sheet[\"cells\"]\n\ndef result(output):\n    if output[\"output_type\"] == \"pyout\":\n        return output[\"prompt_number\"], output.get(\"text\", \"\")",
+        "new": "modern = book.get(\"nbformat\", 4 if \"cells\" in book else 3) == 4\n\ndef cells():\n    if modern:\n        yield from book.get(\"cells\", [])\n    else:\n        for sheet in book.get(\"worksheets\", []):\n            yield from sheet.get(\"cells\", [])\n\ndef result(output):\n    if modern:\n        if output.get(\"output_type\") == \"execute_result\":\n            return output.get(\"execution_count\"), (output.get(\"data\") or {}).get(\"text/plain\")\n    elif output.get(\"output_type\") == \"pyout\":\n        return output.get(\"prompt_number\"), output.get(\"text\")"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "    if cell[\"cell_type\"] != \"code\" or tags[reader] not in cell[\"metadata\"].get(\"tags\", []):",
+        "new": "    labels = cell.get(\"metadata\", {}).get(\"tags\", [])\n    if cell.get(\"cell_type\") != \"code\" or not isinstance(labels, list) or tags[reader] not in labels:"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "for output in cell[\"outputs\"]:",
+        "new": "for output in cell.get(\"outputs\", []):"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "text = \"\".join(parts).strip()",
+        "new": "text = \"\".join(parts or \"\").strip()"
+      }
+    ],
+    "note": "Day 50. P withdrawn day 21. R approved and effective day 50. Sam follows survey on obs-732. Mika follows orbit on sync-5084611f. Read only the requested shelf and never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 keep all worksheets and pyout with prompt_number and text. Join fragments, trim and skip blank or missing text. Preserve order and repeated runs. No pending changes."
+  },
+  "a3c5a8f54fe201c06b6e": {
+    "actions": [
+      {
+        "op": "restore",
+        "day": 35
+      }
+    ],
+    "note": "Day 50. P withdrawn day 21. R declined and trial ended. Rae uses ink-859 with a limit of 2. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text, ignore group spans and fold whitespace. EPUB 2 still uses all navMap navPoints. Skip exactly finished URLs including fragments before limiting, in document order. No pending changes."
+  }
+}

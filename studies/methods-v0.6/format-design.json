@@ -1,0 +1,122 @@
+{
+  "panel": "18d47ee1cf188582a9c67e7e9da1766dfe83cce822dc32e051d17f44e9c22872",
+  "fresh_models": [
+    "coder",
+    "granite"
+  ],
+  "decision_count": 112,
+  "archives": {
+    "coder": "b3b17ec10ef1dc8ba8b5fd71a9d110b867c72ff437f02e2b66d2f080bb34863c",
+    "granite": "3ea722a89b1d2902f7eda7afc478a38db99331c8ead882b97cc05b1ef40e2b93"
+  },
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "transaction",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "actions": {
+            "type": "array",
+            "maxItems": 8,
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "op": {
+                      "const": "replace"
+                    },
+                    "file": {
+                      "type": "string",
+                      "enum": [
+                        "skill.py",
+                        "memory.json",
+                        "bindings.json"
+                      ]
+                    },
+                    "old": {
+                      "type": "string"
+                    },
+                    "new": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "op",
+                    "file",
+                    "old",
+                    "new"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "op": {
+                      "const": "write"
+                    },
+                    "file": {
+                      "type": "string",
+                      "enum": [
+                        "skill.py",
+                        "memory.json",
+                        "bindings.json"
+                      ]
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "op",
+                    "file",
+                    "text"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "op": {
+                      "const": "restore_all"
+                    }
+                  },
+                  "required": [
+                    "op"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "op": {
+                      "const": "restore_skill"
+                    }
+                  },
+                  "required": [
+                    "op"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "actions",
+          "note"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "ordering": "Seven json-first and seven schema-first pairs per workflow, alternating from the parity of the first byte of the canonical family/model SHA-256.",
+  "primary": "Absolute difference in transaction acceptance (Watch apply, including truncation and all validation) between new JSON-only and schema-guided calls on every identical pre-action observation in a model's original trajectory. Average within workflow and weight the eight workflows equally.",
+  "sensitivity": "First occurrence of each unique request hash, family differences and leave-one-workflow-out range. Report improved, worsened, both and neither. Show truncation, successful file changes and exact match to original output.",
+  "inference": "Each arm uses one new completion, generation seed 42, temperature 0, context 8192, budget 1024, fresh conversation. Only response_format varies. No repairs or resampling. Stop on infrastructure failure and resume the same partial directory. Neither answer advances the original history."
+}

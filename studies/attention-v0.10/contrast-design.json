@@ -1,0 +1,16 @@
+{
+  "base": "3f6dd4ce307cd683079c2d87bed2ebcc69003469616fbc1fcae330803a1292a6",
+  "models": {
+    "large": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+    "granite": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+  },
+  "budget": {
+    "temperature": 0,
+    "seed": 42,
+    "context": 8192,
+    "max_tokens": 128
+  },
+  "code": "9aa8bc44a60972c8f29a00fa0d2befcbac68022fc0b324bfeef1cbe27762ee5f",
+  "scoring": "7af53a06f6a7fe4f801ac68d2b905e5d5f5128560b5cee4b1754068d7cd67c05",
+  "instructions": "After seeing the separate cooperative pilot, use the same 32 raw-letter opening requests for both local checkpoints, one stateless call each. Use the existing single-action Rounds JSON schema and Attention guide. The additional session-level pilot instructions are absent. No retries, no later actions. Count both-letters, both-budgets and four-cell blocks."
+}

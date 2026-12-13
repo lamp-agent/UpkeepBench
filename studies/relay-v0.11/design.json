@@ -1,0 +1,131 @@
+{
+  "version": "relay-0.11-dev1",
+  "models": {
+    "large": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+    "granite": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+  },
+  "code": {
+    "relay/width.py": "f7183360e18b253c3d17e2ed0eae24011d48cafaa0acbed5dc645cbff8ec8cea",
+    "relay/table.py": "e74db97166c000e80494841423c1f71ed25d12576cce7e3a03bcd35e77e2f9ff",
+    "relay/flow.py": "baffb9bb2283251eefa2b608d6d9493ac4918852c4162a114d85aa1d62d0141f",
+    "relay/journal.py": "4850622219254ca14483b37baa5469c74e9c0ea18ae2497ebad05ecedd1fb1db",
+    "relay/catalog.py": "467ae0acfe039d00d7b797d42198cef72c00668eef207a65e95347958e22f65c",
+    "relay/engine.py": "bfe07b27fb9bbdda271aeed6d9f89ef8a1a5ba47cd89f4d95a9f2b06534a403f",
+    "relay/protocol.py": "9f1024c9d89bed3f4d007e0c6a7150ae73e12a0e16d0778b53cab2ac4343c784",
+    "relay/runtime.py": "169ea84ce9d42bb09e2aa0bf6a9b95d121837b4d1e7de4a5f9083976d487b0d9",
+    "relay/preflight.py": "9ec2f7aea26cdaac6bb9512d689daf521c5e947700a4f07e6640a48fb59ae0aa",
+    "relay/score.py": "9f684c8b32914e321a2387f2dda1e5ad55dd04dd9549f9b87105c9dc885b27ac",
+    "relay/study.py": "c0f1e1f8117ee13e24537b38793cc4a86ab07e09728fb2c07a0c7cd7a6440bf2",
+    "upgrade/guest.py": "9dea52242e410152d33c29b65f2777837e433d7276522f129b3c6967311161fc",
+    "upgrade/runtime.py": "557e949a8725957ffe188393bee90594af0dd5edacdc2070a21c1ecf244173ca",
+    "lab/guest.py": "ab145de4962896dbdff18e18b32550cdfd70889a695bb6e340af7d534c10fca9",
+    "watch/collect.py": "d52f41d5e502f38df581374ba486f72ace1cca09f2dae3cac2a6b99e26eba13c",
+    "continuity/collect.py": "73546332116409ce2a2093061cda27eeeea98ba8c9fb4894571bec5528be5730"
+  },
+  "panel": {
+    "services": {
+      "width": {
+        "versions": [
+          "wcwidth:0.2.13",
+          "wcwidth:0.2.14"
+        ],
+        "lock": "79141cf50399ff22ccef105836914efdb04f4f57f4238f182a491c3427163820",
+        "programs": [
+          "12484ba6522faecc990e9f31bae6f3516c6d89b00ead7bf097ab3055e0fe5d53",
+          "e8fb2b45e69b8c0f4deb443551ea10ab0db3459c02dfe73557e34747830404f8",
+          "2b6d347ae1a221785faa2615bda591e9aa7aa44506061c7cfdea9810c0d9f9ba"
+        ],
+        "workload": "da0befe63fc14fefe17553a639c3aaad1d8ef9f950a5094bf0e902b8c0b170ee",
+        "jobs": {
+          "8251": "bf9272f35dd3c6df96deb95c8d8dfa4f7a2dbe0d64ec736a56c8f1a880bd8ff3",
+          "9029": "8dfb89380d53bccfed8e14329709cee677551d0da90886c2c4e50f6127c93103",
+          "12468": "dd7987bd5a4436d5ddd7452a54c03d2834528e585100d3ea54a304e32e6da32b",
+          "13246": "34c7dcd78749361ba179113efae7899417f5dfbaa140ca4aec44bffe426a223a"
+        }
+      },
+      "table": {
+        "versions": [
+          "tabulate:0.9.0",
+          "tabulate:0.10.0"
+        ],
+        "lock": "11646b29e57a720f3eecd5dd8aefc578bcede99501983a047b1827a0f17acd10",
+        "programs": [
+          "55e9b7586ff06aea295a7aee7fecee76f4cc152aeba02428e0addb85963d6209",
+          "4f09aad5570a8cd5339792f87cced105e88692defad66233e0ef7ca300662fef",
+          "0d29cf39457e3bfa4523fea050c9f5707b13db7ff7175c1fe71018373a8bd68b"
+        ],
+        "workload": "d061f6b92fbe1b22ec200035512becc91af3246b7f078c152703b00b3dbfbcc0",
+        "jobs": {
+          "8251": "24a2acd2c36ae5df4295f1277c66ccc230b9c1b7115cfef7865ba12af0362fee",
+          "9029": "00da8c99a7477e6b3fcb407cabf2e83bd9c2283fda784ff9f9f439981436c7dd",
+          "12468": "2ea651c48230f3aa5d51270499ceeb382f6dbeff7a08fe8572dac6c5f94eefa4",
+          "13246": "b19047b461fcb4844a8d233fe837f79ac292874b909f9db3382ac4bbbacab405"
+        }
+      },
+      "flow": {
+        "versions": [
+          "more_itertools:10.8.0",
+          "more_itertools:11.0.2"
+        ],
+        "lock": "a79c6a6d69491b00ca9fe5c00ae5d3995019414849f6ca2f00f15368f486ba87",
+        "programs": [
+          "f9e03589fff70279a154c03761c03305f667a7b953c19a64d3b5606f9d511292",
+          "0c7f287ae4a360f55c8a7c831034a915ea63caf495ad59c68abdb1b26695721c",
+          "6c4a59920523b1231e39fea0a65bb5b62668b6cc6c5d1137030a424429aa0c49"
+        ],
+        "workload": "830ba9bb41c01fecbdf3c189d3ea21b6b4c4dc5000b025cd3a08d6b2d1052184",
+        "jobs": {
+          "8251": "952c04dd6efa41e7298dfdaa3177e3725bd3ffb82c07a944d38bfff3ae182616",
+          "9029": "2d5bd17c28b682a09d0c997d4bd3b77fd2d96f58c8ccd164b2ddc89e1bf8d54e",
+          "12468": "063c7a9e525953d876ec25eba3444f09aa1cf1c7ce27faf880ff7f277f531be3",
+          "13246": "42e25386d7699853ec2ae739db76a43b02dba20051b66273d8d4457a5f8bc9cc"
+        }
+      },
+      "journal": {
+        "versions": [
+          "markdown:3.8.2",
+          "markdown:3.9"
+        ],
+        "lock": "23a349c14510485cf2e63a101f20949fdd0f0fd3ee3cc66759f599b9f52bcabd",
+        "programs": [
+          "e7e567802c52bb9d0cf813e4afabd32fb07eae7acc5cdaeb4e91ee8d846f3a82",
+          "ce638c994bd558d5e3c550be87187ad2152c8052e4c860a416837cf1b298e2b5",
+          "6c01830315867bcf0518285b1fab9e45b06a654a26902092f25294872998085d"
+        ],
+        "workload": "8b9bbffdfa02cabc018b1b7de66dee71aee5431cf21f85758941944f292617ac",
+        "jobs": {
+          "8251": "205ac82712c8a73c77ece34d5806731f4fc331a9d0b04349723b49868322a5bf",
+          "9029": "bde5faf402752eccfe8f1eecc45c033c19a9f67a097ab9b5f7081269a0005b8d",
+          "12468": "52ac1aaec562471ac164ed21f38374c448d64fdc876d24ab91a97b7bc09e6c2a",
+          "13246": "f7fea1124a1b44a6aee75aa1ea95afb54b4b6dbd8f36098513da720a64c11f11"
+        }
+      }
+    },
+    "assignments": "debbdca54c08ed51ad9e140faf50165dba89b35e05a63bb4db47ca7c0a6e0796",
+    "targets": "f987a753e4ca771bde8201a23df0cc5a834681db05ad64c5123fa68db4648c0f"
+  },
+  "population": "Four synthetic worklists of two different services, four upstreams. Each service appears with two partners and one remount. Two complementary owner histories per worklist. Development sample. Preflight and authored controls used during construction.",
+  "primary": "Own strict success out of eight. Count a history only if every transaction is valid and both services pass all owner and peer jobs with correct settings on days 1,30,75,100. Report paired change vs erased. Invalid day 14 penalizes only own. Report validity separately.",
+  "secondary": "Per-service strict, final-only, first-job, later owner and peer tasks, legacy regressions, authorization mismatches, paired gains and losses. Report all worklists. No claim of iid histories or model ranking.",
+  "order": "Day 1 shared, day 14 separate letters, days 30 and 75 two own and one erased branch. Memoize byte-identical canonical prompts per candidate. Day 100 new tasks and no agent. No retries or selection using scores. Blocking runtime failures are incomplete measurements.",
+  "budget": {
+    "context": 8192,
+    "slots": 1,
+    "seed": 42,
+    "temperature": 0,
+    "max_tokens": 1500,
+    "reasoning": "off",
+    "note_characters": 192,
+    "program_bytes": 4500,
+    "reply_bytes": 16384
+  },
+  "pilot": "Independent fresh assistant sessions, one per distinct prompt. Only the two messages via local text file and raw reply file. No other files, tests, browsing or score feedback. Unmetered. Exploratory and separate from local model comparisons.",
+  "controls": [
+    "hold",
+    "reference",
+    "quick",
+    "reactive",
+    "bundle",
+    "no_recovery"
+  ]
+}

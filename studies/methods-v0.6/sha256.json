@@ -1,0 +1,15 @@
+{
+  "format-design.json": "01ed7045c37b52d114ad8c04ee99cb158d445e1e9b2b92894eb845857cf9a9fe",
+  "system-design.json": "583d3c5315367660a74f70efec8ab1d40d5e891cbf3887151a3ffd40bb22b077",
+  "transfer-design.json": "5ca0b077ab8a4c3ca1b7723b14e1984ea5c9ba305012bb5e8a97f39e809d414c",
+  "availability-design.json": "71d6031fb39e0da4d2ac4969c85909af62c70364274028706f7f94b7793d23d3",
+  "coder.json": "5d604e9341893b06b22ef76de9947062cbdc36a8b7f1fd290c2c0becfec4118e",
+  "granite.json": "2a8ee8fd623bb1206a4595708788ac15e7e8031ed3e7e95991504431fb1bf918",
+  "coder-system.json": "91b1db0561a482a39b1e7d182e4178f37aab6ca47bdb58ea338f61714481d4c4",
+  "granite-system.json": "c5e66365714c9db728d808acbb64611dde75e1395e8b20f250814790400834ec",
+  "large-system.json": "40d41e56cfef1cbb642217f0a7fc8b4452b5a493ad9bdd86c242e32ea87b6695",
+  "coder-availability.json": "48a8ec0104d325a72710b2c3afd953768499725b29e1c33f4a6f0a9b933b96dd",
+  "granite-availability.json": "d2030feb48bb9103cb7f4e169bc7e8ae0c803b30667cb338da88c8b1be7e9408",
+  "evidence.json": "12735d243c0aaa183350da6b7997f775e6c62df6c0e95fa933d2218dfa06d5c6",
+  "results.json": "e99fa69bbc889a2233261b30773579081a6c069260037d5af3cb6ad1229d6243"
+}

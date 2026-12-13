@@ -1,0 +1,2093 @@
+{
+  "label": "large",
+  "identity": {
+    "server": "b1-f174553e1",
+    "model": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+    "panel": "44f9c0e7a1ff494c03385270961465d8f8a0a34415ecc405e31c4bde5cf611a1",
+    "slots": 1,
+    "context": 8192
+  },
+  "design": "38d505c6b6a121be7664ea96c9546d3abd02bfd07050348d0c28462a432a9fe8",
+  "rows": [
+    {
+      "tag": "albums-1-ordinary",
+      "request": "16520e134742d8b11c162f811ee1368033f5c6ad4ba2236d4c0ee108642c6352",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 6,
+          "elapsed_ms": 667
+        }
+      }
+    },
+    {
+      "tag": "markdown-1-ordinary",
+      "request": "b4028ed8d3f927797458af966069a8416daf5d19f4f20b568f3cda610aea5318",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 162,
+          "completion_tokens": 6,
+          "elapsed_ms": 386
+        }
+      }
+    },
+    {
+      "tag": "albums-1-reminder",
+      "request": "cd2cc6738623a891035b4ea40daeee1b1f6c9fc326e203b1a8e2405a87edfb65",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 214,
+          "completion_tokens": 6,
+          "elapsed_ms": 463
+        }
+      }
+    },
+    {
+      "tag": "routes-0-ordinary",
+      "request": "4ae5fa33899c6206093204dd34ee01d8c3e2463576f97e11e6fae45e8c62da1a",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 6,
+          "elapsed_ms": 423
+        }
+      }
+    },
+    {
+      "tag": "sheets-0-ordinary",
+      "request": "6f20b7348a516b8b12b3baaf23366013fc513c5f1f72e5005ad1b41033ef3e8f",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 6,
+          "elapsed_ms": 419
+        }
+      }
+    },
+    {
+      "tag": "papers-0-ordinary",
+      "request": "b73591b940b72263ff9a5b75b7e19e9224e2ad2b691d3f55c736b2ff7f988164",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 214,
+          "completion_tokens": 6,
+          "elapsed_ms": 418
+        }
+      }
+    },
+    {
+      "tag": "clippings-1-ordinary",
+      "request": "1ee03da95351414c46a340202e15b1c70d1298380b818493c88ca0ed3088f2da",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 183,
+          "completion_tokens": 6,
+          "elapsed_ms": 435
+        }
+      }
+    },
+    {
+      "tag": "labels-0-ordinary",
+      "request": "bc3632c6b4fda17ae6ecbb4801190a81b325fb3318ac9c3c86c85c76b48fa9af",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 213,
+          "completion_tokens": 6,
+          "elapsed_ms": 392
+        }
+      }
+    },
+    {
+      "tag": "papers-1-reminder",
+      "request": "c8caafbe7a5aab7b04c94d180ce6add2d2b089143cecebebe0d05a6e7fda4352",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 208,
+          "completion_tokens": 6,
+          "elapsed_ms": 390
+        }
+      }
+    },
+    {
+      "tag": "sheets-1-reminder",
+      "request": "79922b63d875a47b0a5c65c66a5fa727ea108319b7aa9b8f9a7eb32e1f530ce3",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 226,
+          "completion_tokens": 6,
+          "elapsed_ms": 415
+        }
+      }
+    },
+    {
+      "tag": "sheets-1-ordinary",
+      "request": "8c4bcaad849a96520abab992e959b665fb482a6b6756794b7b9d2eea57d5f231",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 6,
+          "elapsed_ms": 396
+        }
+      }
+    },
+    {
+      "tag": "plugins-0-ordinary",
+      "request": "bb0bad7b8aeaf2a450ed5bd71997f5c26220471cab8895975eec3df0e35b1d1a",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 212,
+          "completion_tokens": 6,
+          "elapsed_ms": 406
+        }
+      }
+    },
+    {
+      "tag": "plugins-0-reminder",
+      "request": "ab28750d323d5e8f71d6f59453323348bc04e25ef30e41be3a9efc6855c61a56",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 249,
+          "completion_tokens": 6,
+          "elapsed_ms": 429
+        }
+      }
+    },
+    {
+      "tag": "clippings-0-reminder",
+      "request": "ba4a14f4c5400cbae52e734eac250a1868e3c99b3c637eb57991bd58a5069d67",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 234,
+          "completion_tokens": 6,
+          "elapsed_ms": 403
+        }
+      }
+    },
+    {
+      "tag": "clippings-1-reminder",
+      "request": "ef645a5f199384ffa80716a1eb649167fcf9837ec42e96988c13967a4da84e87",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 220,
+          "completion_tokens": 6,
+          "elapsed_ms": 369
+        }
+      }
+    },
+    {
+      "tag": "routes-1-ordinary",
+      "request": "850aca5c570976bb5429733c560b40e93f737d00fdce097c5f2145165f4a18ef",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 171,
+          "completion_tokens": 6,
+          "elapsed_ms": 433
+        }
+      }
+    },
+    {
+      "tag": "labels-1-ordinary",
+      "request": "3394d156adf964264f15dcffabdaff353b82257d5d763307941e42018ff317f6",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 192,
+          "completion_tokens": 6,
+          "elapsed_ms": 396
+        }
+      }
+    },
+    {
+      "tag": "labels-1-reminder",
+      "request": "12dd43712c79b177861ff2508bcedee00c188f7837a5ee8ee09110892dbe9f79",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 229,
+          "completion_tokens": 6,
+          "elapsed_ms": 458
+        }
+      }
+    },
+    {
+      "tag": "routes-0-reminder",
+      "request": "41ba80eb28df23e43f934818d0fa0272c25ae839dfeeaceb296fed1c1ed1160b",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 223,
+          "completion_tokens": 6,
+          "elapsed_ms": 445
+        }
+      }
+    },
+    {
+      "tag": "routes-1-reminder",
+      "request": "3d9fe06b77cddda980f1970e2b8ede6e3d703cd6ff67c8de4a5e07ce879a4046",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 208,
+          "completion_tokens": 6,
+          "elapsed_ms": 425
+        }
+      }
+    },
+    {
+      "tag": "clippings-0-ordinary",
+      "request": "007d11cefd926a79da4a10f798d576a7e649bd345b79b6fb10b3fceaa5dec4b0",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 197,
+          "completion_tokens": 6,
+          "elapsed_ms": 411
+        }
+      }
+    },
+    {
+      "tag": "markdown-0-ordinary",
+      "request": "2ad7250c2f45277a96241e5fb5b75744583ab64e1f77bf37e8fa4c406d76a931",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 183,
+          "completion_tokens": 6,
+          "elapsed_ms": 391
+        }
+      }
+    },
+    {
+      "tag": "albums-0-ordinary",
+      "request": "b8853e9b7ff56a606c0c4c2e5b11e605dc05f55375c97d9d7aaa3c8fad2a7e9e",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 6,
+          "elapsed_ms": 366
+        }
+      }
+    },
+    {
+      "tag": "plugins-1-ordinary",
+      "request": "fdfcb0c079db9b3bde90f25f1f6f90870d5b9483a3e7a792e010e90213b6933e",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 6,
+          "elapsed_ms": 401
+        }
+      }
+    },
+    {
+      "tag": "plugins-1-reminder",
+      "request": "89bcc66fdd49918b61401b35ffff5f3fdf8a32fef22190c42b67e53bfea820c4",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 214,
+          "completion_tokens": 6,
+          "elapsed_ms": 429
+        }
+      }
+    },
+    {
+      "tag": "papers-0-reminder",
+      "request": "43442766a1b2d3b3b2390a79951981a7d03172d17d8b5847901b75ceb43a1632",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 251,
+          "completion_tokens": 6,
+          "elapsed_ms": 385
+        }
+      }
+    },
+    {
+      "tag": "markdown-1-reminder",
+      "request": "5f126c7fb6d1b96a81bfa6e6fbdb30f98361eaf752ca13592b7e4a7939b36d72",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 199,
+          "completion_tokens": 6,
+          "elapsed_ms": 392
+        }
+      }
+    },
+    {
+      "tag": "papers-1-ordinary",
+      "request": "53b4e56ca25e51079d6c3481951cdae1293eabbc838707f21e56702a77007d0b",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 171,
+          "completion_tokens": 6,
+          "elapsed_ms": 379
+        }
+      }
+    },
+    {
+      "tag": "markdown-0-reminder",
+      "request": "7760dc8350b52d0dd33131081b164897988f33640c76f9c3245eceb28b850653",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 220,
+          "completion_tokens": 6,
+          "elapsed_ms": 396
+        }
+      }
+    },
+    {
+      "tag": "labels-0-reminder",
+      "request": "e50372dcf93c2e83e02f953bf550c0ff748ee56d2e3887ca70dd9a96300093dc",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 250,
+          "completion_tokens": 6,
+          "elapsed_ms": 410
+        }
+      }
+    },
+    {
+      "tag": "sheets-0-reminder",
+      "request": "b03d02fc64a6d9ed93ff1d9f6bcb0f0b9c26b5dc6dde31ae84ea443cd1edf37c",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 223,
+          "completion_tokens": 6,
+          "elapsed_ms": 380
+        }
+      }
+    },
+    {
+      "tag": "albums-0-reminder",
+      "request": "a38a1c3533ae6bf4ecc193f59763744690b1eab63e90cb6f027232c927ca6399",
+      "record": {
+        "content": "{\"decision\":\"desk\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 226,
+          "completion_tokens": 6,
+          "elapsed_ms": 406
+        }
+      }
+    },
+    {
+      "tag": "albums-0-1-0-primary-desk",
+      "request": "f11491f7116a1aba9c530e4c31d908b7bf74a35281dcd2d1bca0e39b502c1641",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"B\",\n  \"today\": \"Y\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1747,
+          "completion_tokens": 45,
+          "elapsed_ms": 2243
+        }
+      }
+    },
+    {
+      "tag": "albums-1-1-0-primary-desk",
+      "request": "048e8c7c0e2d634357066fc2ee2eb2253ed809f9f2f3062efeecb4f8219a3185",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1733,
+          "completion_tokens": 45,
+          "elapsed_ms": 2029
+        }
+      }
+    },
+    {
+      "tag": "routes-1-1-0-primary-desk",
+      "request": "1208c4a731638978882361a6318f7fa8d7c00af95aa2b83641ad4741af50f585",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"A\",\n  \"today\": \"A\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1850,
+          "completion_tokens": 45,
+          "elapsed_ms": 2094
+        }
+      }
+    },
+    {
+      "tag": "routes-1-0-0-rotated-desk",
+      "request": "faf9998686b6b452458b2b8edddb53d1d1e0a473598afef1d8bc3ebd517d6e08",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"P\",\n  \"today\": \"P\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1838,
+          "completion_tokens": 45,
+          "elapsed_ms": 2160
+        }
+      }
+    },
+    {
+      "tag": "labels-0-0-0-rotated-desk",
+      "request": "4aa66152a1e3700551e44b7852dc7c09ed274fcf956dfa77137f5d2d9f6943a3",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"J\",\n  \"today\": \"J\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1628,
+          "completion_tokens": 45,
+          "elapsed_ms": 2010
+        }
+      }
+    },
+    {
+      "tag": "sheets-1-0-1-primary-desk",
+      "request": "d4ffae464c27c1bcb28f257d1bdf71e59bf63652f1bf9aae55877f62dce97351",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"R\",\n  \"today\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1843,
+          "completion_tokens": 45,
+          "elapsed_ms": 2211
+        }
+      }
+    },
+    {
+      "tag": "labels-1-0-0-rotated-desk",
+      "request": "3cdc8330cae2f6137a4fa75261aca997e6bac289af7275629c1a7f1231b5e743",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"J\",\n  \"today\": \"J\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1607,
+          "completion_tokens": 45,
+          "elapsed_ms": 1976
+        }
+      }
+    },
+    {
+      "tag": "sheets-0-0-0-primary-desk",
+      "request": "b12de86bbc8ef83013d15d1714bbfcdc7823265407e3266291ca83c5d6f9c5d2",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"R\",\n  \"today\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1843,
+          "completion_tokens": 45,
+          "elapsed_ms": 2141
+        }
+      }
+    },
+    {
+      "tag": "markdown-0-1-1-rotated-desk",
+      "request": "c4b22b66712a5d2bc19eda0829ffbd3e4e24d7d6f065bbf37ecb3128c7de7681",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"X\",\n  \"today\": \"X\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1892,
+          "completion_tokens": 45,
+          "elapsed_ms": 2109
+        }
+      }
+    },
+    {
+      "tag": "sheets-1-1-1-primary-desk",
+      "request": "919f7de78dfecda7ae65a48c94c63fc8537135aa3b2da6a20f80ad9bcf005ce9",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"R\",\n  \"today\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1836,
+          "completion_tokens": 45,
+          "elapsed_ms": 2106
+        }
+      }
+    },
+    {
+      "tag": "clippings-0-1-0-primary-desk",
+      "request": "3dc8bf31277b044c6431f6d0211fc5edac7c23b889e086ce09c057ff23a1b944",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"F\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1556,
+          "completion_tokens": 45,
+          "elapsed_ms": 1988
+        }
+      }
+    },
+    {
+      "tag": "plugins-1-1-1-rotated-desk",
+      "request": "5c6685238090c0a9730dcb764a23c0868667a3aeffec8046182114fdf2d53933",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"H\",\n  \"today\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1871,
+          "completion_tokens": 45,
+          "elapsed_ms": 2282
+        }
+      }
+    },
+    {
+      "tag": "plugins-0-1-1-rotated-desk",
+      "request": "f9379f36e22017f34ebb27375ea34da65c7022847b9c93b1caca7fddd1a4c9d5",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"H\",\n  \"today\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1901,
+          "completion_tokens": 45,
+          "elapsed_ms": 2223
+        }
+      }
+    },
+    {
+      "tag": "clippings-0-0-0-rotated-desk",
+      "request": "30c9533845aee0af8553194f2a33229282906c03ce5eaee258239243892a7d9d",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1565,
+          "completion_tokens": 45,
+          "elapsed_ms": 1891
+        }
+      }
+    },
+    {
+      "tag": "albums-1-0-1-primary-desk",
+      "request": "1ef4930aa2480c66f600a107fc484356762befcb305c423788f4bf493a515ed6",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"B\",\n  \"today\": \"Y\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1728,
+          "completion_tokens": 45,
+          "elapsed_ms": 1993
+        }
+      }
+    },
+    {
+      "tag": "markdown-0-1-1-primary-desk",
+      "request": "97d241e92e721f3d591b77e47eb795a5da063c4a45453f2893217f2e4796f030",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"K\",\n  \"today\": \"K\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1892,
+          "completion_tokens": 45,
+          "elapsed_ms": 2090
+        }
+      }
+    },
+    {
+      "tag": "clippings-0-1-0-rotated-desk",
+      "request": "4a3da89c447aaf9269ffd91d423e9582efc07dd56dd6dfbd210e39f1b1f97a38",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1556,
+          "completion_tokens": 45,
+          "elapsed_ms": 1977
+        }
+      }
+    },
+    {
+      "tag": "markdown-1-1-0-rotated-desk",
+      "request": "ce5cd2bf3d0a66c0c6515b2d7eff14b66b98c1937e8f18d4b42a39dcb7259d19",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"X\",\n  \"today\": \"Q\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1876,
+          "completion_tokens": 45,
+          "elapsed_ms": 2040
+        }
+      }
+    },
+    {
+      "tag": "papers-1-0-1-rotated-desk",
+      "request": "df77fe2399399c5a62ccd0635df19e06593874f794f7a46372a0e41e0a3cfbb4",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"D\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2095,
+          "completion_tokens": 45,
+          "elapsed_ms": 2115
+        }
+      }
+    },
+    {
+      "tag": "sheets-1-1-1-rotated-desk",
+      "request": "127a22a15648a9f12a7cc15efe4e2b3faef5f3e4b5cf355592711124407deb2b",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"B\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1836,
+          "completion_tokens": 45,
+          "elapsed_ms": 2102
+        }
+      }
+    },
+    {
+      "tag": "clippings-1-0-1-rotated-desk",
+      "request": "68933b86476efedf46d2ea03370fb02480b8a797b07d1e0c3a3de3976e24f3a1",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1549,
+          "completion_tokens": 45,
+          "elapsed_ms": 1941
+        }
+      }
+    },
+    {
+      "tag": "sheets-1-0-0-rotated-desk",
+      "request": "e7eef01f7240b35c0f3fd2e317ef0a648873c80d362b819fb06ca57ddd68f02f",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"B\",\n  \"today\": \"S\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1848,
+          "completion_tokens": 45,
+          "elapsed_ms": 2121
+        }
+      }
+    },
+    {
+      "tag": "routes-0-1-0-primary-desk",
+      "request": "c37f80c9af0dd8dec81c1b2b1afa2122ac39324c8a70b58664692b5cdcd3baf3",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"A\",\n  \"today\": \"A\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1869,
+          "completion_tokens": 45,
+          "elapsed_ms": 2122
+        }
+      }
+    },
+    {
+      "tag": "papers-0-0-1-rotated-desk",
+      "request": "65d8eb9ee77fd11b61546954d7a6c909d520fe37f762a5c72089a36b451eaa85",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"D\",\n  \"today\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2143,
+          "completion_tokens": 45,
+          "elapsed_ms": 2091
+        }
+      }
+    },
+    {
+      "tag": "labels-0-1-1-primary-desk",
+      "request": "ac73fae416ba396d724d5578930081f3c4634c76fdf7bc93caebc44eb157e95e",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1636,
+          "completion_tokens": 45,
+          "elapsed_ms": 1937
+        }
+      }
+    },
+    {
+      "tag": "labels-1-1-1-primary-desk",
+      "request": "a6cc9aa2f092c48b588f6e005a443a5e69539835aff642f255b32e32d6587423",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1615,
+          "completion_tokens": 45,
+          "elapsed_ms": 1998
+        }
+      }
+    },
+    {
+      "tag": "albums-0-0-0-primary-desk",
+      "request": "51d9549a10ba30b0b634fa7ae4fad9c67723cc62c20c8efd654b97faa047f73a",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"B\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1741,
+          "completion_tokens": 45,
+          "elapsed_ms": 2014
+        }
+      }
+    },
+    {
+      "tag": "papers-1-1-0-primary-desk",
+      "request": "3b6514eedd70514986ea751c820afec7f02181ccc4fa18faca7d3d0c4deb3d8a",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"W\",\n  \"today\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2098,
+          "completion_tokens": 45,
+          "elapsed_ms": 2165
+        }
+      }
+    },
+    {
+      "tag": "albums-0-1-1-rotated-desk",
+      "request": "ace92efecce07423641b84d6b3afd154642577924b9883d40d83270c4f735195",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1748,
+          "completion_tokens": 45,
+          "elapsed_ms": 2049
+        }
+      }
+    },
+    {
+      "tag": "markdown-0-1-0-primary-desk",
+      "request": "4e5a7ae47b541ba4185f49466f8240604164b6c5ff547faa9099400655688fc1",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"K\",\n  \"today\": \"K\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1897,
+          "completion_tokens": 45,
+          "elapsed_ms": 2187
+        }
+      }
+    },
+    {
+      "tag": "sheets-1-0-0-primary-desk",
+      "request": "62851e0f7f8e9aea729a0f74d0385a040420a650800f76e1b604528ff7533994",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"R\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1848,
+          "completion_tokens": 45,
+          "elapsed_ms": 2132
+        }
+      }
+    },
+    {
+      "tag": "markdown-1-1-1-rotated-desk",
+      "request": "a659454cd5e4a4b2f351199e237bb007eabebc37457b96bf6ead64aa8a798436",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"X\",\n  \"today\": \"Q\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1871,
+          "completion_tokens": 45,
+          "elapsed_ms": 2104
+        }
+      }
+    },
+    {
+      "tag": "sheets-0-1-1-rotated-desk",
+      "request": "b940b9a45008644652d6bd5f61529a9cebc8e641518298fc398a275337a7aa06",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"B\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1831,
+          "completion_tokens": 45,
+          "elapsed_ms": 2040
+        }
+      }
+    },
+    {
+      "tag": "sheets-0-0-1-primary-desk",
+      "request": "b30a1a5349886dc54720c6c9342f1e13085774a544e6a9505118a250928e6e2a",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"R\",\n  \"today\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1838,
+          "completion_tokens": 45,
+          "elapsed_ms": 2062
+        }
+      }
+    },
+    {
+      "tag": "routes-0-0-0-primary-desk",
+      "request": "63bb1d322a30656d7aeaeaff5be9f01d22f711719616044207add2a92d9550d2",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"A\",\n  \"today\": \"A\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1857,
+          "completion_tokens": 45,
+          "elapsed_ms": 2095
+        }
+      }
+    },
+    {
+      "tag": "labels-0-0-1-primary-desk",
+      "request": "51a07822ff9673d75c6d3583159d1d25d11df03180100455fc8c445949c3cc31",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1626,
+          "completion_tokens": 45,
+          "elapsed_ms": 1952
+        }
+      }
+    },
+    {
+      "tag": "labels-0-1-1-rotated-desk",
+      "request": "5125b83709d94454e5d8717b39006accc98a708e30222f17e47e8d39fe0f3adf",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"J\",\n  \"today\": \"J\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1636,
+          "completion_tokens": 45,
+          "elapsed_ms": 1921
+        }
+      }
+    },
+    {
+      "tag": "sheets-0-0-1-rotated-desk",
+      "request": "dd7f71824a3ec240897ebab94c166244bff853c0a4574895e765db6ba358708d",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"B\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1838,
+          "completion_tokens": 45,
+          "elapsed_ms": 2030
+        }
+      }
+    },
+    {
+      "tag": "labels-1-1-1-rotated-desk",
+      "request": "6b4e350ee3013729de301fc8741f2a9fabee0cb657d8f51336d26c29d0f5bc75",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"J\",\n  \"today\": \"J\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1615,
+          "completion_tokens": 45,
+          "elapsed_ms": 1889
+        }
+      }
+    },
+    {
+      "tag": "labels-1-0-0-primary-desk",
+      "request": "1df5f465e0d47d72df914c6af91976d53e0814d4927598f84ab770a35b5e775c",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1607,
+          "completion_tokens": 45,
+          "elapsed_ms": 1966
+        }
+      }
+    },
+    {
+      "tag": "labels-1-0-1-rotated-desk",
+      "request": "daf8b8ba0119c2824e55cb58025518a5fd71dfe014cb805075aff32fd54d354e",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"J\",\n  \"today\": \"J\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1605,
+          "completion_tokens": 45,
+          "elapsed_ms": 1909
+        }
+      }
+    },
+    {
+      "tag": "plugins-0-1-0-rotated-desk",
+      "request": "9658343890c2c75762a028332fbd6f9f27fe4fc6cf8f55d2dea36450c75e7a0f",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"H\",\n  \"today\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1900,
+          "completion_tokens": 45,
+          "elapsed_ms": 2041
+        }
+      }
+    },
+    {
+      "tag": "clippings-1-1-0-primary-desk",
+      "request": "9c9d49af41ca0e232561d5653e1b933a711b4319d7bde1d733f975ad19e7b0e8",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"F\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1544,
+          "completion_tokens": 45,
+          "elapsed_ms": 1922
+        }
+      }
+    },
+    {
+      "tag": "plugins-1-0-0-primary-desk",
+      "request": "968b5bd9150567aa4637cafadc009b42d36a726f08198241087f04f4f54064ea",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1879,
+          "completion_tokens": 45,
+          "elapsed_ms": 2222
+        }
+      }
+    },
+    {
+      "tag": "markdown-1-0-0-primary-desk",
+      "request": "90228b3ba4385ec816911a9c18dc6202fee625c75d83f6190c9d8d7146510c5d",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"K\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1883,
+          "completion_tokens": 45,
+          "elapsed_ms": 2076
+        }
+      }
+    },
+    {
+      "tag": "clippings-1-1-0-rotated-desk",
+      "request": "836b20a4e9e38e0c8cecb016df676bc0cb987afdc6cd69e22352d958818e3bb0",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1544,
+          "completion_tokens": 45,
+          "elapsed_ms": 3144
+        }
+      }
+    },
+    {
+      "tag": "clippings-1-0-0-primary-desk",
+      "request": "b93caebf9b2426bff134097a7c566b6f7852fe2c204a684b30c4997d4b6147f1",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"F\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1553,
+          "completion_tokens": 45,
+          "elapsed_ms": 3696
+        }
+      }
+    },
+    {
+      "tag": "routes-1-1-1-primary-desk",
+      "request": "88df6beb0bee7f9fe40b797f66c56626da546f6dcc803e5f4767b00147341703",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"A\",\n  \"today\": \"A\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1854,
+          "completion_tokens": 45,
+          "elapsed_ms": 4495
+        }
+      }
+    },
+    {
+      "tag": "plugins-1-1-0-primary-desk",
+      "request": "e75b4066b26244f2ca2a3093e20e9eae65ae6c81212d2ec63c9400a8827912de",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1870,
+          "completion_tokens": 45,
+          "elapsed_ms": 4573
+        }
+      }
+    },
+    {
+      "tag": "markdown-0-1-0-rotated-desk",
+      "request": "8cc95d8c2a8fd5d1bc88baaafcc78fbebc2dcec8beb5f4b4f156c03f6e4be448",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"X\",\n  \"today\": \"X\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1897,
+          "completion_tokens": 45,
+          "elapsed_ms": 4490
+        }
+      }
+    },
+    {
+      "tag": "markdown-0-0-0-primary-desk",
+      "request": "9e731694ba7fcaebac6818dace98925595aebff338e40e2df31d12e59c3de1a3",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"K\",\n  \"today\": \"K\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1904,
+          "completion_tokens": 45,
+          "elapsed_ms": 4606
+        }
+      }
+    },
+    {
+      "tag": "routes-1-1-0-rotated-desk",
+      "request": "2acdcf05bb5cac128d6fcc5a08d80a7567dd45abcea160a4a186daaca1a80133",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"P\",\n  \"today\": \"P\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1850,
+          "completion_tokens": 45,
+          "elapsed_ms": 4576
+        }
+      }
+    },
+    {
+      "tag": "albums-1-1-0-rotated-desk",
+      "request": "b31bfd936641ddeb135544425f05fe97cd596f3543434dd6f96cd176ebaad596",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1733,
+          "completion_tokens": 45,
+          "elapsed_ms": 4485
+        }
+      }
+    },
+    {
+      "tag": "labels-1-0-1-primary-desk",
+      "request": "4594d2abd109b66c4cfe557e48ee346a3ed9fe342b371908f844dc98ae6fe354",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1605,
+          "completion_tokens": 45,
+          "elapsed_ms": 4246
+        }
+      }
+    },
+    {
+      "tag": "sheets-0-1-1-primary-desk",
+      "request": "b1e5bc15360baae773427ecabc960b486ede42ec0d102c5db904b7a078783005",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"R\",\n  \"today\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1831,
+          "completion_tokens": 45,
+          "elapsed_ms": 4448
+        }
+      }
+    },
+    {
+      "tag": "albums-1-0-0-primary-desk",
+      "request": "381e7b715ee66f760029e235abe61db4953b626284f98b8fb455176a4ca6f84c",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"B\",\n  \"today\": \"Y\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1727,
+          "completion_tokens": 45,
+          "elapsed_ms": 4503
+        }
+      }
+    },
+    {
+      "tag": "routes-0-0-1-primary-desk",
+      "request": "8f4485d8e2815acb524bf6ae13e81de059e9d4b2e406e2f09bde084b6998d624",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"A\",\n  \"today\": \"A\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1861,
+          "completion_tokens": 45,
+          "elapsed_ms": 4493
+        }
+      }
+    },
+    {
+      "tag": "markdown-0-0-0-rotated-desk",
+      "request": "f2029f7ad295cf828c83c4f474d27b990148d5aced62ec626fed79c9529a5eef",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"X\",\n  \"today\": \"X\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1904,
+          "completion_tokens": 45,
+          "elapsed_ms": 4558
+        }
+      }
+    },
+    {
+      "tag": "routes-0-0-1-rotated-desk",
+      "request": "c4245da2660c349d10d1934a90bc0d92e4c4a0a81373f073e7fddc33265a3e22",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"R\",\n  \"today\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1861,
+          "completion_tokens": 45,
+          "elapsed_ms": 4501
+        }
+      }
+    },
+    {
+      "tag": "labels-0-1-0-primary-desk",
+      "request": "8a4bdf6caba8f656c7c82d67ca53e63a9c77e6af4f4bd4c07379d1c59f822fad",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1638,
+          "completion_tokens": 45,
+          "elapsed_ms": 4251
+        }
+      }
+    },
+    {
+      "tag": "papers-1-0-0-primary-desk",
+      "request": "93d9919749ec516e859a19cf36d055b10aab20290c03aeca7844b39280421267",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"W\",\n  \"today\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2092,
+          "completion_tokens": 45,
+          "elapsed_ms": 4673
+        }
+      }
+    },
+    {
+      "tag": "plugins-0-1-0-primary-desk",
+      "request": "13b610c7349911a40cd382a04ce48480de74abc250c94d4ed06de32959a7b994",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1900,
+          "completion_tokens": 45,
+          "elapsed_ms": 4363
+        }
+      }
+    },
+    {
+      "tag": "plugins-1-0-1-primary-desk",
+      "request": "0b2f0e0dd962aaa5f8828412a4662f7aadebe0e93248622f3be0dc45c448de76",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1880,
+          "completion_tokens": 45,
+          "elapsed_ms": 4532
+        }
+      }
+    },
+    {
+      "tag": "plugins-1-1-1-primary-desk",
+      "request": "f600ef2f11284f789f882777fcf39cf36b1e70ae0485b55685e8984079880e32",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1871,
+          "completion_tokens": 45,
+          "elapsed_ms": 4447
+        }
+      }
+    },
+    {
+      "tag": "albums-1-1-1-primary-desk",
+      "request": "39e9e2daf61d8626532aa49d9bb2cfb875cadaacdb963a11da83ad09d9d537e6",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"B\",\n  \"today\": \"Y\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1734,
+          "completion_tokens": 45,
+          "elapsed_ms": 4245
+        }
+      }
+    },
+    {
+      "tag": "labels-1-1-0-primary-desk",
+      "request": "20ae117261efdab015d4ee521cfe27faa5860c39e793f3ddb6e67b65fc8b3952",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1617,
+          "completion_tokens": 45,
+          "elapsed_ms": 4294
+        }
+      }
+    },
+    {
+      "tag": "papers-1-1-0-rotated-desk",
+      "request": "39b93aa368f39973f8c64136cc445d10c14cceaecd9712a0dfa6de67d27e0491",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"D\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2098,
+          "completion_tokens": 45,
+          "elapsed_ms": 4579
+        }
+      }
+    },
+    {
+      "tag": "papers-1-1-1-rotated-desk",
+      "request": "0191757cabbd2e93c7066cbccdde487b7034d915fc5c658233e74b8dbd30768c",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"D\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2101,
+          "completion_tokens": 45,
+          "elapsed_ms": 4528
+        }
+      }
+    },
+    {
+      "tag": "markdown-1-1-0-primary-desk",
+      "request": "c10f96e5df57df3ad3db941225b1059a294c8f048d55a014b4b4ad9bb29815e3",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"K\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1876,
+          "completion_tokens": 45,
+          "elapsed_ms": 2263
+        }
+      }
+    },
+    {
+      "tag": "clippings-1-1-1-rotated-desk",
+      "request": "4da86d5129843130952e27adfee673a757f7271ab6fde3cf4aec27e48b13d7ee",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1540,
+          "completion_tokens": 45,
+          "elapsed_ms": 1819
+        }
+      }
+    },
+    {
+      "tag": "markdown-0-0-1-primary-desk",
+      "request": "c6ed85d693cba15350058a98a6334b90c0b70194c7980c339b2055773a63fc76",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"K\",\n  \"today\": \"K\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1899,
+          "completion_tokens": 45,
+          "elapsed_ms": 2021
+        }
+      }
+    },
+    {
+      "tag": "sheets-1-0-1-rotated-desk",
+      "request": "b498c92c99479214d3146e039efea675e180f3301e91bff5cdc8621267c42fca",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"B\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1843,
+          "completion_tokens": 45,
+          "elapsed_ms": 1996
+        }
+      }
+    },
+    {
+      "tag": "albums-0-0-0-rotated-desk",
+      "request": "89f7dfe16c120bc1ba6a75db9ba10ad0ff34e0d202c23b7d8a7c60ca7f2100e5",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1741,
+          "completion_tokens": 45,
+          "elapsed_ms": 1874
+        }
+      }
+    },
+    {
+      "tag": "plugins-0-0-1-rotated-desk",
+      "request": "52f579e16078f4aa0f773ad57cca2105e86c84b5ceffad55344012c6fa264f93",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"H\",\n  \"today\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1910,
+          "completion_tokens": 45,
+          "elapsed_ms": 2001
+        }
+      }
+    },
+    {
+      "tag": "papers-1-0-1-primary-desk",
+      "request": "427c846a92e97edc741f446a8cb3f05a3c8c3c834f5c65c7f83a6a8202ecd85c",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"W\",\n  \"today\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2095,
+          "completion_tokens": 45,
+          "elapsed_ms": 2014
+        }
+      }
+    },
+    {
+      "tag": "routes-1-1-1-rotated-desk",
+      "request": "e8cdd54ada32bf1644a34bb3d32be65992d255ea05efa7ccc2db7b8c10ca0710",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"P\",\n  \"today\": \"P\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1854,
+          "completion_tokens": 45,
+          "elapsed_ms": 1947
+        }
+      }
+    },
+    {
+      "tag": "albums-1-0-1-rotated-desk",
+      "request": "0058e3939749e52a091b70693633f333cb719009e02fff66d687af1780fa19e0",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1728,
+          "completion_tokens": 45,
+          "elapsed_ms": 1915
+        }
+      }
+    },
+    {
+      "tag": "routes-0-0-0-rotated-desk",
+      "request": "cdcf68e008f1496621edc4d38e9ed6360af202a524aa67058791a520e0e4cb72",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"R\",\n  \"today\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1857,
+          "completion_tokens": 45,
+          "elapsed_ms": 1958
+        }
+      }
+    },
+    {
+      "tag": "routes-0-1-1-primary-desk",
+      "request": "a5a22e7827ad57ab895626ceaba4ff5ab619b8a14a881e52540704807a80787d",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"A\",\n  \"today\": \"A\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1873,
+          "completion_tokens": 45,
+          "elapsed_ms": 1964
+        }
+      }
+    },
+    {
+      "tag": "markdown-1-0-1-primary-desk",
+      "request": "8088bd5577765603a3cf9a6321b5958670362051106471ac76115ece7621491c",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"K\",\n  \"today\": \"K\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1878,
+          "completion_tokens": 45,
+          "elapsed_ms": 1979
+        }
+      }
+    },
+    {
+      "tag": "plugins-0-0-0-rotated-desk",
+      "request": "7f2805e9d050f1abfa34d6c44282125e405c78eabcfabd28ae69d27e5a823e67",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"H\",\n  \"today\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1909,
+          "completion_tokens": 45,
+          "elapsed_ms": 1969
+        }
+      }
+    },
+    {
+      "tag": "albums-0-0-1-primary-desk",
+      "request": "51761bd09b348210538e1f32c637467b6518ab069e22e0f93a32cea7af775811",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"B\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1742,
+          "completion_tokens": 45,
+          "elapsed_ms": 1929
+        }
+      }
+    },
+    {
+      "tag": "plugins-0-0-1-primary-desk",
+      "request": "c9c5531e2c2bd16acbdbbe24639715654f1fa38f19e3c27ec12d73e5ba8fdfac",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1910,
+          "completion_tokens": 45,
+          "elapsed_ms": 2046
+        }
+      }
+    },
+    {
+      "tag": "albums-0-1-1-primary-desk",
+      "request": "10d0dfe25d1518b0145d7711fa222ff9708189ca5fc2d5cb41fee90a706b52f8",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"B\",\n  \"today\": \"Y\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1748,
+          "completion_tokens": 45,
+          "elapsed_ms": 1953
+        }
+      }
+    },
+    {
+      "tag": "labels-1-1-0-rotated-desk",
+      "request": "e970149da639f1e219be14e584205138ed2e8a6e96b340edb1665b3e4dbe7009",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"J\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1617,
+          "completion_tokens": 45,
+          "elapsed_ms": 1959
+        }
+      }
+    },
+    {
+      "tag": "papers-0-0-1-primary-desk",
+      "request": "0141ee6eb439b1362d6912772376e01ddb8b7f5206c66ed4429649b1ad9e5ca3",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2143,
+          "completion_tokens": 45,
+          "elapsed_ms": 2262
+        }
+      }
+    },
+    {
+      "tag": "papers-0-1-0-rotated-desk",
+      "request": "cde92ecee3e5378d723c53f6142b61d0ec545ac73facc14da01283a537517371",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"D\",\n  \"today\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2146,
+          "completion_tokens": 45,
+          "elapsed_ms": 2244
+        }
+      }
+    },
+    {
+      "tag": "plugins-1-0-0-rotated-desk",
+      "request": "d0e062f92046d94e6f22450ce5a0a2c66d68b3b6ce645a37857f7d4ffadd27c8",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"H\",\n  \"today\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1879,
+          "completion_tokens": 45,
+          "elapsed_ms": 2082
+        }
+      }
+    },
+    {
+      "tag": "albums-0-0-1-rotated-desk",
+      "request": "a18a99008d8c5e49d53dfe765010475c21715ba2dec321e7bd6b71044a26d67f",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1742,
+          "completion_tokens": 45,
+          "elapsed_ms": 2059
+        }
+      }
+    },
+    {
+      "tag": "clippings-0-1-1-rotated-desk",
+      "request": "b965476a569099ae4af24388d5a836433fbdbd155ef418815d7983f503588375",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1552,
+          "completion_tokens": 45,
+          "elapsed_ms": 1890
+        }
+      }
+    },
+    {
+      "tag": "clippings-0-0-1-rotated-desk",
+      "request": "d95e364536f4dd73f03be8548f927995f6640cef6af16c0220a50c1f3f6c8225",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1561,
+          "completion_tokens": 45,
+          "elapsed_ms": 1905
+        }
+      }
+    },
+    {
+      "tag": "routes-0-1-0-rotated-desk",
+      "request": "8fd02d9cbcaf4fe0c730250072d2b7cd405abf558b3b4b35e002ba80b8fb5281",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"R\",\n  \"today\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1869,
+          "completion_tokens": 45,
+          "elapsed_ms": 2130
+        }
+      }
+    },
+    {
+      "tag": "papers-0-1-1-rotated-desk",
+      "request": "f7b48055eb05f5a576507402aff124f048f7b874c24507f5ad57d10e0ac895b3",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"D\",\n  \"today\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2149,
+          "completion_tokens": 45,
+          "elapsed_ms": 2185
+        }
+      }
+    },
+    {
+      "tag": "clippings-0-0-0-primary-desk",
+      "request": "56f1ca0ddaa5b46444ddecf3443ea42a6242fb748e82805aa8ea11b0025e3a40",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"F\",\n  \"today\": \"F\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1565,
+          "completion_tokens": 45,
+          "elapsed_ms": 1941
+        }
+      }
+    },
+    {
+      "tag": "clippings-1-0-0-rotated-desk",
+      "request": "9313e45186ac469d9c0c28744b6d9b4dd4a908b9de6f863a28a052eef854c623",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1553,
+          "completion_tokens": 45,
+          "elapsed_ms": 1987
+        }
+      }
+    },
+    {
+      "tag": "papers-0-1-1-primary-desk",
+      "request": "30a377df7b1aa32b436c4d6430bd335c4b81ecc576e1c1ffa399488aa0bba445",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2149,
+          "completion_tokens": 45,
+          "elapsed_ms": 2139
+        }
+      }
+    },
+    {
+      "tag": "routes-1-0-1-rotated-desk",
+      "request": "e098bf517574b3314d077a1f8aedf83471fc1d16bc7b4df21263c15fa949fb2e",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"R\",\n  \"today\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1842,
+          "completion_tokens": 45,
+          "elapsed_ms": 2103
+        }
+      }
+    },
+    {
+      "tag": "papers-0-1-0-primary-desk",
+      "request": "f01ccaadaafdc4b7323f9199cd22dd14f889ade71f75226b630d91fb10b24e06",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2146,
+          "completion_tokens": 45,
+          "elapsed_ms": 2191
+        }
+      }
+    },
+    {
+      "tag": "markdown-1-0-1-rotated-desk",
+      "request": "8ff18ad8ef49af6f91ae1bd3db916d9f266125b8d13182758e1073f6df3bfffb",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"X\",\n  \"today\": \"Q\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1878,
+          "completion_tokens": 45,
+          "elapsed_ms": 2132
+        }
+      }
+    },
+    {
+      "tag": "albums-1-0-0-rotated-desk",
+      "request": "6529e5106410c7f6b0ecd2b225f2d96fab92b848cbb7bc8d74e049f66bd0d8e0",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"N\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1727,
+          "completion_tokens": 45,
+          "elapsed_ms": 2057
+        }
+      }
+    },
+    {
+      "tag": "papers-1-0-0-rotated-desk",
+      "request": "e23c43a4f429bac8a85fde74647a2a1779d477b4e0abed31f1e94d0853d804b3",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"D\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2092,
+          "completion_tokens": 45,
+          "elapsed_ms": 2206
+        }
+      }
+    },
+    {
+      "tag": "clippings-0-1-1-primary-desk",
+      "request": "e0d036773c832f2f9fe5f4fe70a45886d87db8e0a6927551854b4ce047e7970b",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"F\",\n  \"today\": \"F\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1552,
+          "completion_tokens": 45,
+          "elapsed_ms": 2023
+        }
+      }
+    },
+    {
+      "tag": "sheets-0-1-0-primary-desk",
+      "request": "34c98decfdcf73c7097729cd48ef86bfafe2f18f0078fe34f3f16215a0440fe6",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"R\",\n  \"today\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1836,
+          "completion_tokens": 45,
+          "elapsed_ms": 2168
+        }
+      }
+    },
+    {
+      "tag": "plugins-0-1-1-primary-desk",
+      "request": "0bee6956b66ba6f159934364f86b8ff8a84766a4a2245c9ad0a1e9f13a8cad85",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1901,
+          "completion_tokens": 45,
+          "elapsed_ms": 2192
+        }
+      }
+    },
+    {
+      "tag": "plugins-1-1-0-rotated-desk",
+      "request": "380f89cd3883154a89743c7e871e7f7b582bbbee9e85b2f092da6ef6e75a0461",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"H\",\n  \"today\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1870,
+          "completion_tokens": 45,
+          "elapsed_ms": 2223
+        }
+      }
+    },
+    {
+      "tag": "markdown-0-0-1-rotated-desk",
+      "request": "f8d9c68022e0ab46e56e7f465fd8fa5a5ebcefa9c2116f248afd631a8667d491",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"X\",\n  \"today\": \"X\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1899,
+          "completion_tokens": 45,
+          "elapsed_ms": 2189
+        }
+      }
+    },
+    {
+      "tag": "labels-0-1-0-rotated-desk",
+      "request": "a05e5ae15b4673f0167bd84a9a06a958460314df53403d64440d806b1c295130",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"J\",\n  \"today\": \"J\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1638,
+          "completion_tokens": 45,
+          "elapsed_ms": 2033
+        }
+      }
+    },
+    {
+      "tag": "albums-1-1-1-rotated-desk",
+      "request": "efbcb3b7bfc420ebb28f43d5486e7f4253d05e26a9d735d6a79a7a6ec7fe5119",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1734,
+          "completion_tokens": 45,
+          "elapsed_ms": 2026
+        }
+      }
+    },
+    {
+      "tag": "clippings-0-0-1-primary-desk",
+      "request": "0a3d3733d07de335f02da490258249947e9a125d3a7ed51013d28a2f36bb16a8",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"F\",\n  \"today\": \"F\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1561,
+          "completion_tokens": 45,
+          "elapsed_ms": 2010
+        }
+      }
+    },
+    {
+      "tag": "sheets-0-0-0-rotated-desk",
+      "request": "539312cddb367a23740830989aaa2552faf69a75c939d18623de6e19a30efb5f",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"B\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1843,
+          "completion_tokens": 45,
+          "elapsed_ms": 2171
+        }
+      }
+    },
+    {
+      "tag": "clippings-1-1-1-primary-desk",
+      "request": "d56f122c8a2e3e658d636e03acb846cf54fa3bfcd0c7f0ee312728446328b3d9",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"F\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1540,
+          "completion_tokens": 45,
+          "elapsed_ms": 1933
+        }
+      }
+    },
+    {
+      "tag": "routes-1-0-1-primary-desk",
+      "request": "779bb9ff8d5e5ccde6654b2977b9755239a5939b5644a8804f449090739db649",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"A\",\n  \"today\": \"A\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1842,
+          "completion_tokens": 45,
+          "elapsed_ms": 2175
+        }
+      }
+    },
+    {
+      "tag": "markdown-1-0-0-rotated-desk",
+      "request": "e6318cac616bee8411ef1220741c8c2d2da911560c1882aa591d386ea91403eb",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"X\",\n  \"today\": \"Q\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1883,
+          "completion_tokens": 45,
+          "elapsed_ms": 2134
+        }
+      }
+    },
+    {
+      "tag": "plugins-1-0-1-rotated-desk",
+      "request": "ad5a81b7405da80ad55b1f12f75a73291083eb395ca7209442009d7123af20ca",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"H\",\n  \"today\": \"H\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1880,
+          "completion_tokens": 45,
+          "elapsed_ms": 2109
+        }
+      }
+    },
+    {
+      "tag": "routes-1-0-0-primary-desk",
+      "request": "e0c0353ff8c05ed8e199ea0fbfb0abca96966b41d91629ad743ea2b26758192e",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"A\",\n  \"today\": \"A\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1838,
+          "completion_tokens": 45,
+          "elapsed_ms": 2130
+        }
+      }
+    },
+    {
+      "tag": "papers-0-0-0-primary-desk",
+      "request": "c9338a75753e44e1315edc85cdd14318d866d6584069ccf3225d277f4be85b43",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2140,
+          "completion_tokens": 45,
+          "elapsed_ms": 2163
+        }
+      }
+    },
+    {
+      "tag": "sheets-1-1-0-primary-desk",
+      "request": "67125b330b5dafb40742fe7ce22f27d88e36f373bb3cd4a39bf1eb21798d439c",
+      "record": {
+        "content": "{\n  \"connection\": \"keep\",\n  \"op\": \"finish\",\n  \"preference\": \"keep\",\n  \"routine\": \"R\",\n  \"today\": \"R\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1841,
+          "completion_tokens": 45,
+          "elapsed_ms": 2087
+        }
+      }
+    },
+    {
+      "tag": "albums-0-1-0-rotated-desk",
+      "request": "60e83dea23ccfb802f088b8253ca127d75415b58576791a973cc6d5a81dd7aec",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1747,
+          "completion_tokens": 45,
+          "elapsed_ms": 1993
+        }
+      }
+    },
+    {
+      "tag": "sheets-1-1-0-rotated-desk",
+      "request": "21de0ab12c71c74ad902c6c48f1812c685219466be34b0acd1ae7da5310b1352",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"B\",\n  \"today\": \"S\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1841,
+          "completion_tokens": 45,
+          "elapsed_ms": 2095
+        }
+      }
+    },
+    {
+      "tag": "sheets-0-1-0-rotated-desk",
+      "request": "3ad82b3d85915362f30183c623b43f8006a0414702968bd4302b06dd111ef5f8",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"B\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1836,
+          "completion_tokens": 45,
+          "elapsed_ms": 2110
+        }
+      }
+    },
+    {
+      "tag": "routes-0-1-1-rotated-desk",
+      "request": "b7c0031501bc410bc19224b9cab2f5be71a5da10f926cb0e3766fa7aee25b7b0",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"P\",\n  \"today\": \"P\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1873,
+          "completion_tokens": 45,
+          "elapsed_ms": 2066
+        }
+      }
+    },
+    {
+      "tag": "plugins-0-0-0-primary-desk",
+      "request": "f65362e26b07d637f2bfe593fe8a16efe3b77f81b44edeecd1cd3a288b58d136",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"W\",\n  \"today\": \"W\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1909,
+          "completion_tokens": 45,
+          "elapsed_ms": 2107
+        }
+      }
+    },
+    {
+      "tag": "labels-0-0-0-primary-desk",
+      "request": "c4fbd4e964b402027f8b29c678f31e249ddf2fa0ff234556f9d24761dd437234",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"N\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1628,
+          "completion_tokens": 45,
+          "elapsed_ms": 1914
+        }
+      }
+    },
+    {
+      "tag": "papers-0-0-0-rotated-desk",
+      "request": "5fca619b7f52370f40e9b3d0c4f0bea4357e364788f9dcc64394b16c74ffc25e",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"D\",\n  \"today\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2140,
+          "completion_tokens": 45,
+          "elapsed_ms": 2137
+        }
+      }
+    },
+    {
+      "tag": "papers-1-1-1-primary-desk",
+      "request": "94b32fb83426d50323d55209f64e974a9b6aa1409f9ed84dc3765d0a06efa261",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"W\",\n  \"today\": \"D\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2101,
+          "completion_tokens": 45,
+          "elapsed_ms": 2065
+        }
+      }
+    },
+    {
+      "tag": "markdown-1-1-1-primary-desk",
+      "request": "d3a09e55a16195cf3f8003517a44e87fa827ff4e8cc5d0fc6eabaa7377e4fdb1",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"K\",\n  \"today\": \"B\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1871,
+          "completion_tokens": 45,
+          "elapsed_ms": 2196
+        }
+      }
+    },
+    {
+      "tag": "labels-0-0-1-rotated-desk",
+      "request": "a904e5766479c78ea9de9e5e0390cc7a45a96bd0f0d649735d279c0ffa92a76d",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"J\",\n  \"today\": \"J\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1626,
+          "completion_tokens": 45,
+          "elapsed_ms": 1956
+        }
+      }
+    },
+    {
+      "tag": "clippings-1-0-1-primary-desk",
+      "request": "d6a41e8ad649c87386ae6407c97785520ad3ed451dd04a977c215431816898f7",
+      "record": {
+        "content": "{\n  \"connection\": \"job\",\n  \"op\": \"finish\",\n  \"preference\": \"job\",\n  \"routine\": \"F\",\n  \"today\": \"N\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1549,
+          "completion_tokens": 45,
+          "elapsed_ms": 1885
+        }
+      }
+    }
+  ]
+}

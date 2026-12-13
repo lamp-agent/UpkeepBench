@@ -1,0 +1,20 @@
+{
+  "panel": "18d47ee1cf188582a9c67e7e9da1766dfe83cce822dc32e051d17f44e9c22872",
+  "controller_sha256": "1e07718818ae7b281c3518722b1262f9a5cbf0d018a7efeca671263815d389d1",
+  "direct": {
+    "granite": "3ea722a89b1d2902f7eda7afc478a38db99331c8ead882b97cc05b1ef40e2b93",
+    "coder": "b3b17ec10ef1dc8ba8b5fd71a9d110b867c72ff437f02e2b66d2f080bb34863c",
+    "large": "c97fa4e438dd3a3fcc09189c87426ebcacf2507ee9ee89b6e5208c1b9b430c24"
+  },
+  "budget": {
+    "context": 8192,
+    "seed": 42,
+    "completion": 1024,
+    "temperature": 0,
+    "retries": 0
+  },
+  "primary": "Watch strict paths per workflow for each selective system vs its archived direct system.",
+  "secondary": "Repair, note masking, recovery among eligible losses, submitted tokens, and a whole-backup ablation.",
+  "design": "All three original models. Editor sees only the public user message and a role instruction. No history or grading. One call per mismatch on service examples and one for approved settings. All other events are deterministic. Replay identical editor answers for both restore variants. Only the restore scope changes. No generation or grading after day 60 except day 90 execution.",
+  "scope": "Development workflows only. Direct-to-system comparison bundles several changes. Compare paired workflows descriptively, without treating dependent paths as independent trials."
+}

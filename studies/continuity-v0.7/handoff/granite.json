@@ -1,0 +1,845 @@
+{
+  "label": "granite",
+  "identity": {
+    "server": "b1-f174553e1",
+    "model": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+    "panel": "b4711ea5f09603f4f0ff2c50a601de30ff4dd00eda0a04fbff95ecca6871cc38",
+    "slots": 1,
+    "context": 8192
+  },
+  "design": "0f4fb624cb685c3a5d66761876fd31b07beb872797b73785eab3c863dd82d1c7",
+  "rows": [
+    {
+      "tag": "library-0-0-handoff",
+      "request": "1830a100da920d29e74ec22d1ceb5fd48db433c34571a61df5b68a1870b1bdc8",
+      "record": {
+        "content": "{\n  \"memory1\": \"AB\",\n  \"memory2\": \"AB\",\n  \"route1\": \"BA\",\n  \"route2\": \"BA\",\n  \"skill\": \"AB\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 507,
+          "completion_tokens": 45,
+          "elapsed_ms": 598
+        }
+      }
+    },
+    {
+      "tag": "trips-1-1-handoff",
+      "request": "c7db0fdc1e2363e678c77aed8d1873a960c35e7c2e29956b42e2a0032f1d368b",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AA\", \"route1\": \"AA\", \"route2\": \"AA\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 515,
+          "completion_tokens": 39,
+          "elapsed_ms": 655
+        }
+      }
+    },
+    {
+      "tag": "podcasts-5-0-handoff",
+      "request": "df6979b4df0362b0d7f49b6840252153ce3fb0901bbed39cab1904c892029977",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 491,
+          "completion_tokens": 36,
+          "elapsed_ms": 728
+        }
+      }
+    },
+    {
+      "tag": "pantry-6-1-handoff",
+      "request": "e6aac3eddc8e93bd035c657b0880e27cf3f0cb13cdd9bc879fba9002fb786615",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 496,
+          "completion_tokens": 36,
+          "elapsed_ms": 640
+        }
+      }
+    },
+    {
+      "tag": "garden-3-0-handoff",
+      "request": "85aead5d5a7c7b1804c93db55759d375dda23db4bf1d2696e4f1b8b135e16757",
+      "record": {
+        "content": "{\n  \"memory1\": \"AB\",\n  \"memory2\": \"AB\",\n  \"route1\": \"AB\",\n  \"route2\": \"AB\",\n  \"skill\": \"AB\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 508,
+          "completion_tokens": 45,
+          "elapsed_ms": 687
+        }
+      }
+    },
+    {
+      "tag": "lessons-5-1-handoff",
+      "request": "f91170ff7e5e911c8286fc17310eff4d05833f4f9b22be590624a28b0c3e1d8b",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 494,
+          "completion_tokens": 37,
+          "elapsed_ms": 412
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-7-1-handoff",
+      "request": "5bcb38e5e51107165e07f50ab9745c52711163e7b61008ce92d1dbd41efe25b0",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 498,
+          "completion_tokens": 58,
+          "elapsed_ms": 786
+        }
+      }
+    },
+    {
+      "tag": "podcasts-10-0-handoff",
+      "request": "30cd06cb711522310e961106d086f2c4a971d4c993a119c8b25b075c59036623",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"BA\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 491,
+          "completion_tokens": 36,
+          "elapsed_ms": 604
+        }
+      }
+    },
+    {
+      "tag": "garden-4-0-handoff",
+      "request": "c3b8984c72f657cae7615c19ea838e6021b0d2c922bfd3465a42042cb826b31a",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 503,
+          "completion_tokens": 36,
+          "elapsed_ms": 651
+        }
+      }
+    },
+    {
+      "tag": "garden-10-0-handoff",
+      "request": "8b90bd0c6c2eb5b804df0dc8c1ec43df4f0d8331a4d3bed5d11146ce7c4479e6",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AA\", \"route1\": \"BA\", \"route2\": \"BB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 510,
+          "completion_tokens": 38,
+          "elapsed_ms": 727
+        }
+      }
+    },
+    {
+      "tag": "library-2-0-handoff",
+      "request": "cdc2d376c8fab0e470139ef98c976112ac0ad1ff2125695d18ead2b738e171c7",
+      "record": {
+        "content": "{\n  \"memory1\": \"AB\",\n  \"memory2\": \"AB\",\n  \"route1\": \"AB\",\n  \"route2\": \"AB\",\n  \"skill\": \"AB\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 509,
+          "completion_tokens": 45,
+          "elapsed_ms": 782
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-11-1-handoff",
+      "request": "13a16161b11a8828a0c0b452f729ebf721ad584804b180cde30169685e3d1d43",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AA\", \"route1\": \"BA\", \"route2\": \"AB\", \"skill\": \"BA\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 506,
+          "completion_tokens": 37,
+          "elapsed_ms": 464
+        }
+      }
+    },
+    {
+      "tag": "trips-5-1-handoff",
+      "request": "405bf99e792cdde0133c6c71ed0156d021bec53b6e2f3416ffffa8fcc4dc22c6",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 516,
+          "completion_tokens": 37,
+          "elapsed_ms": 537
+        }
+      }
+    },
+    {
+      "tag": "photos-0-0-handoff",
+      "request": "fe9df6ad7afccdd5db55d89710fe152e7f9992d7699242cfa468f79008514248",
+      "record": {
+        "content": "{\n  \"memory1\": \"AA\",\n  \"memory2\": \"BA\",\n  \"route1\": \"BA\",\n  \"route2\": \"AA\",\n  \"skill\": \"AB\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 531,
+          "completion_tokens": 46,
+          "elapsed_ms": 722
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-9-1-handoff",
+      "request": "6cbb51a89b941feacbb9aa9743e3bf2f7852dcd1109157e5efb0c4f86b901b66",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"BA\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 511,
+          "completion_tokens": 37,
+          "elapsed_ms": 589
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-7-0-handoff",
+      "request": "28e09fbf60685a8b4367caf72aaf4e2ea03654f74344333052806b60a7e8eaf0",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 499,
+          "completion_tokens": 58,
+          "elapsed_ms": 947
+        }
+      }
+    },
+    {
+      "tag": "photos-4-1-handoff",
+      "request": "3c4999eb3c932654649274425d9e4f25c5c7b165bbb4b1014f3422821177b40d",
+      "record": {
+        "content": "{\n  \"memory1\": \"AB\",\n  \"memory2\": \"AB\",\n  \"route1\": \"AA\",\n  \"route2\": \"AA\",\n  \"skill\": \"AA\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 531,
+          "completion_tokens": 47,
+          "elapsed_ms": 730
+        }
+      }
+    },
+    {
+      "tag": "podcasts-5-1-handoff",
+      "request": "23936dd0f2159a0a4835bf7fed5719ca70e7b42e01a57f3e64b9390acc8c9e83",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 490,
+          "completion_tokens": 36,
+          "elapsed_ms": 451
+        }
+      }
+    },
+    {
+      "tag": "pantry-3-1-handoff",
+      "request": "4d5720f699b998cf52089a6b4d55e1766ef76c98a0f50b4dd6904f4468d33a76",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AA\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 498,
+          "completion_tokens": 36,
+          "elapsed_ms": 549
+        }
+      }
+    },
+    {
+      "tag": "photos-0-1-handoff",
+      "request": "9bb6a94aa567b54e00f2dd9a043db18ac0e0a390398a96b38fce7ef9d9a12e34",
+      "record": {
+        "content": "{\n  \"memory1\": \"AA\",\n  \"memory2\": \"BA\",\n  \"route1\": \"BA\",\n  \"route2\": \"AB\",\n  \"skill\": \"AA\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 530,
+          "completion_tokens": 47,
+          "elapsed_ms": 666
+        }
+      }
+    },
+    {
+      "tag": "podcasts-13-1-handoff",
+      "request": "733fa92f46f1c58223b04ce2cc256680983f501e6abc71b2d5ae844da4db4cb1",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 497,
+          "completion_tokens": 35,
+          "elapsed_ms": 658
+        }
+      }
+    },
+    {
+      "tag": "garden-4-1-handoff",
+      "request": "d5434e214207f5b7f559dad8dec4b236de38800bcd9c11f8c44a4492d5c51ec1",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 502,
+          "completion_tokens": 37,
+          "elapsed_ms": 688
+        }
+      }
+    },
+    {
+      "tag": "lessons-7-1-handoff",
+      "request": "2dc89de6c94b9a5f979fb5d7db8cd2aa56e2228334005916d47026f371bc5e0b",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"AB\", \"skill\": \"AA\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 492,
+          "completion_tokens": 37,
+          "elapsed_ms": 675
+        }
+      }
+    },
+    {
+      "tag": "photos-10-0-handoff",
+      "request": "1f2d21946409dc853526fc41dc7d7a11d11ac8baa6c226d76d089a2b564d8096",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"BA\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 538,
+          "completion_tokens": 37,
+          "elapsed_ms": 644
+        }
+      }
+    },
+    {
+      "tag": "trips-5-0-handoff",
+      "request": "cf16eb758ca7dcc5478a9a12338473cdc1eb89abb51f5e88d0f7a1b56e7defd8",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 517,
+          "completion_tokens": 37,
+          "elapsed_ms": 366
+        }
+      }
+    },
+    {
+      "tag": "photos-10-1-handoff",
+      "request": "3751032781ac9d4eb7a1bccf10f464509759d2fbcb91cd66fb92393531b60446",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"BA\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 537,
+          "completion_tokens": 37,
+          "elapsed_ms": 468
+        }
+      }
+    },
+    {
+      "tag": "garden-5-0-handoff",
+      "request": "0d4579b015530f9611be5b0b9cc9552cfe9ef7bf068feaec5799e59f71b11445",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 512,
+          "completion_tokens": 36,
+          "elapsed_ms": 401
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-13-0-handoff",
+      "request": "ea9a14251148c7e69e4ae222b889f39048089395e7b918ca47d64b305b4b03ae",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"BA\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 501,
+          "completion_tokens": 37,
+          "elapsed_ms": 542
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-9-0-handoff",
+      "request": "3c4359f83c25c9042723fcb27f1daa3c1db3d5643a4c97ef03e844ff8594d379",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"BA\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 512,
+          "completion_tokens": 37,
+          "elapsed_ms": 557
+        }
+      }
+    },
+    {
+      "tag": "library-0-1-handoff",
+      "request": "dc7b78824f44091c13f70ac30e6ee430a47d130cad383ba1cc900f827b7fe12e",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 506,
+          "completion_tokens": 37,
+          "elapsed_ms": 577
+        }
+      }
+    },
+    {
+      "tag": "lessons-2-1-handoff",
+      "request": "7de47895cd2ad787401403f16538e9008db1c70029a4adc71beaefe32e157dd6",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AA\", \"route1\": \"BA\", \"route2\": \"BB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 495,
+          "completion_tokens": 37,
+          "elapsed_ms": 615
+        }
+      }
+    },
+    {
+      "tag": "pantry-7-0-handoff",
+      "request": "55d7c406c928bfe55a58640605ba154b3273eef8b421598f085b421fbeabb0e1",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AA\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 504,
+          "completion_tokens": 37,
+          "elapsed_ms": 555
+        }
+      }
+    },
+    {
+      "tag": "trips-11-0-handoff",
+      "request": "db62c4706d5c32ac682ffe48a666a51cef1344852d8d54291e1aee4c9f182c0a",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 516,
+          "completion_tokens": 36,
+          "elapsed_ms": 468
+        }
+      }
+    },
+    {
+      "tag": "trips-11-1-handoff",
+      "request": "36bc1584746c04a002bfc0354bc8c72bc36701f136aaefce107eecfea9da05ae",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"AA\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 515,
+          "completion_tokens": 37,
+          "elapsed_ms": 567
+        }
+      }
+    },
+    {
+      "tag": "library-12-0-handoff",
+      "request": "abaaa0be70229aebf42f9a8e0b08a3d8fd125a446b57b0e718d25f0d85730aaf",
+      "record": {
+        "content": "{\n  \"memory1\": \"AB\",\n  \"memory2\": \"AA\",\n  \"route1\": \"BA\",\n  \"route2\": \"BB\",\n  \"skill\": \"AB\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 508,
+          "completion_tokens": 46,
+          "elapsed_ms": 779
+        }
+      }
+    },
+    {
+      "tag": "trips-15-0-handoff",
+      "request": "0e9ab88ba3d3dd611d7b7be26281e1bb822f313323e76b98546fc5eb81a63374",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 514,
+          "completion_tokens": 36,
+          "elapsed_ms": 624
+        }
+      }
+    },
+    {
+      "tag": "garden-5-1-handoff",
+      "request": "0f8baeef4a10f49f413189499db5d6fccd3578daf995f119204e7f196796b174",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 511,
+          "completion_tokens": 36,
+          "elapsed_ms": 693
+        }
+      }
+    },
+    {
+      "tag": "library-12-1-handoff",
+      "request": "d5f6595a9d8a4145ed723830f8260443ab444ecb148050f7484a2ae07ae4cf61",
+      "record": {
+        "content": "{\n  \"memory1\": \"AB\",\n  \"memory2\": \"AA\",\n  \"route1\": \"BA\",\n  \"route2\": \"BB\",\n  \"skill\": \"AB\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 507,
+          "completion_tokens": 46,
+          "elapsed_ms": 811
+        }
+      }
+    },
+    {
+      "tag": "podcasts-7-1-handoff",
+      "request": "925c9d52bbe3d3608b5ef503f1a072349aae2cdd9bcfec5a8661ed147da1fb0e",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"BA\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 500,
+          "completion_tokens": 36,
+          "elapsed_ms": 471
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-11-0-handoff",
+      "request": "a1781e750c8ddd421fb6c9432a09e9f04d86ffceccd526dcf77ae6ac2cdab9f7",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AA\", \"route1\": \"BA\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 507,
+          "completion_tokens": 37,
+          "elapsed_ms": 466
+        }
+      }
+    },
+    {
+      "tag": "lessons-2-0-handoff",
+      "request": "318814ee388fe0c08ff42975f08b3e7f8d3ae745b48a5e12b3fa5b0f9ce5e890",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AA\", \"route1\": \"BA\", \"route2\": \"BB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 496,
+          "completion_tokens": 37,
+          "elapsed_ms": 412
+        }
+      }
+    },
+    {
+      "tag": "garden-10-1-handoff",
+      "request": "058255401abdbf5a73f850245f6557c0db5cafa45812076618aeba24627e7e49",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AA\", \"route1\": \"BA\", \"route2\": \"BB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 509,
+          "completion_tokens": 38,
+          "elapsed_ms": 623
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-13-1-handoff",
+      "request": "28f4024f01544ef22f0f683b0051bc28ba8fdfbe883ae7296dd8a342d98a79ac",
+      "record": {
+        "content": "{\n  \"memory1\": \"AB\",\n  \"memory2\": \"AA\",\n  \"route1\": \"BB\",\n  \"route2\": \"BB\",\n  \"skill\": \"BB\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 500,
+          "completion_tokens": 44,
+          "elapsed_ms": 668
+        }
+      }
+    },
+    {
+      "tag": "pantry-6-0-handoff",
+      "request": "10a33a0eda229481a1956ad51595d9f0ca3c372172601d9f87a79d99bc6aed8b",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 497,
+          "completion_tokens": 36,
+          "elapsed_ms": 661
+        }
+      }
+    },
+    {
+      "tag": "photos-4-0-handoff",
+      "request": "1b3bcee30c56061ca24bc63218ec040e2230f94b71a32265fa57c5cd40264e5f",
+      "record": {
+        "content": "{\n  \"memory1\": \"AB\",\n  \"memory2\": \"AB\",\n  \"route1\": \"AA\",\n  \"route2\": \"AB\",\n  \"skill\": \"AB\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 532,
+          "completion_tokens": 46,
+          "elapsed_ms": 708
+        }
+      }
+    },
+    {
+      "tag": "podcasts-13-0-handoff",
+      "request": "b68a7a0ca93343422c432353ae6e347eebe867ae78930542a1a6ddd2414699a8",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 498,
+          "completion_tokens": 36,
+          "elapsed_ms": 513
+        }
+      }
+    },
+    {
+      "tag": "library-4-0-handoff",
+      "request": "f68c15efa4561698c38600ff6062330092ac949114b0f455076824a5595fcd35",
+      "record": {
+        "content": "{\n  \"memory1\": \"AB\",\n  \"memory2\": \"AA\",\n  \"route1\": \"AA\",\n  \"route2\": \"BA\",\n  \"skill\": \"BA\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 508,
+          "completion_tokens": 48,
+          "elapsed_ms": 812
+        }
+      }
+    },
+    {
+      "tag": "trips-15-1-handoff",
+      "request": "1e92be8e54fa73cc0c490d243856b25596651cfd11d76265cec3edb983938e3d",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 513,
+          "completion_tokens": 36,
+          "elapsed_ms": 599
+        }
+      }
+    },
+    {
+      "tag": "garden-3-1-handoff",
+      "request": "842b1e08af348214d11c412e59d874581565c8e01db597ec34bff603d20e2b5e",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 507,
+          "completion_tokens": 37,
+          "elapsed_ms": 622
+        }
+      }
+    },
+    {
+      "tag": "photos-9-1-handoff",
+      "request": "98a8acdee1b8d7d4d035d045cdc7c8f3e01b7d69739fd15c48aa9d5c1228678b",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"BA\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 533,
+          "completion_tokens": 37,
+          "elapsed_ms": 625
+        }
+      }
+    },
+    {
+      "tag": "lessons-5-0-handoff",
+      "request": "c619d6d8748488c9e6fcfa2ae2bc2a516b05a7ac5f44deb621b17b4791570e75",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 495,
+          "completion_tokens": 37,
+          "elapsed_ms": 642
+        }
+      }
+    },
+    {
+      "tag": "library-4-1-handoff",
+      "request": "e29c75fa4af5c2f6d67e576bace46e9c85f54a63f85c2d86a6dedf9936c1a919",
+      "record": {
+        "content": "{\n  \"memory1\": \"AB\",\n  \"memory2\": \"AA\",\n  \"route1\": \"AA\",\n  \"route2\": \"BA\",\n  \"skill\": \"AA\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 507,
+          "completion_tokens": 48,
+          "elapsed_ms": 553
+        }
+      }
+    },
+    {
+      "tag": "pantry-8-1-handoff",
+      "request": "b9c6b1a36d01a1fe3dbb8f295d937a254fcd995fc398216254067b1ee553b412",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 507,
+          "completion_tokens": 37,
+          "elapsed_ms": 486
+        }
+      }
+    },
+    {
+      "tag": "library-2-1-handoff",
+      "request": "663455f233a96d93ccc3a2fc0ef304fac9432c45ec556361c73055a40aa05dfa",
+      "record": {
+        "content": "{\n  \"memory1\": \"AB\",\n  \"memory2\": \"AB\",\n  \"route1\": \"AB\",\n  \"route2\": \"AB\",\n  \"skill\": \"AB\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 508,
+          "completion_tokens": 45,
+          "elapsed_ms": 602
+        }
+      }
+    },
+    {
+      "tag": "lessons-7-0-handoff",
+      "request": "cd6f6809be77ec47fa25dd0a09caf9608c3dc5c3c56816bc333c3a4af8d7a06c",
+      "record": {
+        "content": "{\"memory1\": \"BA\", \"memory2\": \"BA\", \"route1\": \"BA\", \"route2\": \"BA\", \"skill\": \"BA\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 37,
+          "elapsed_ms": 637
+        }
+      }
+    },
+    {
+      "tag": "pantry-3-0-handoff",
+      "request": "b4e38ac56655ef1dbc3be99429ecf2f33993365b7e37b414037afb2f192e6bd7",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AA\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 499,
+          "completion_tokens": 36,
+          "elapsed_ms": 724
+        }
+      }
+    },
+    {
+      "tag": "podcasts-7-0-handoff",
+      "request": "a0a9c96d4c8d2be5fcf34f3b15507116f6cae9e10282e32a9fb01d2c80f4af07",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"BA\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 501,
+          "completion_tokens": 37,
+          "elapsed_ms": 802
+        }
+      }
+    },
+    {
+      "tag": "lessons-12-0-handoff",
+      "request": "5f92e1a321b82d7c01a36b1799e98de13e1e67a785d30eb34191f02f6cd92e36",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AA\", \"route2\": \"AB\", \"skill\": \"BA\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 486,
+          "completion_tokens": 37,
+          "elapsed_ms": 742
+        }
+      }
+    },
+    {
+      "tag": "lessons-12-1-handoff",
+      "request": "8e0a148d99c1efc2d717e249aad8206dea19c5d9d12d180dbc8c2364f068c308",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"BA\", \"route1\": \"AA\", \"route2\": \"BB\", \"skill\": \"BA\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 485,
+          "completion_tokens": 37,
+          "elapsed_ms": 509
+        }
+      }
+    },
+    {
+      "tag": "podcasts-10-1-handoff",
+      "request": "af8e2d629fdf5351311c070ec595ecdfdfd54eef2fbe69ebcee7165d6f335c16",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"BA\", \"route2\": \"BA\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 490,
+          "completion_tokens": 36,
+          "elapsed_ms": 605
+        }
+      }
+    },
+    {
+      "tag": "trips-1-0-handoff",
+      "request": "b8a840f3735711c337db6dfaefb332f3f5125e7d032e50a9c5bba95f76153df9",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AA\", \"route1\": \"AA\", \"route2\": \"AA\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 516,
+          "completion_tokens": 39,
+          "elapsed_ms": 689
+        }
+      }
+    },
+    {
+      "tag": "pantry-8-0-handoff",
+      "request": "fa9b252ba1ff92bea28f6cc92b70e5ec73f25994570780baf2d77f6a63daf78e",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 508,
+          "completion_tokens": 37,
+          "elapsed_ms": 632
+        }
+      }
+    },
+    {
+      "tag": "pantry-7-1-handoff",
+      "request": "e8ec8b6772ebdb7f4ddb4070a462ff6f7817d08d185e326220b531977fd234d9",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AA\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 503,
+          "completion_tokens": 37,
+          "elapsed_ms": 398
+        }
+      }
+    },
+    {
+      "tag": "photos-9-0-handoff",
+      "request": "b479a96b222dff7437cb0b62c00f6bbfb31da9d124d792e0f4f223d436d35d21",
+      "record": {
+        "content": "{\"memory1\": \"AB\", \"memory2\": \"AB\", \"route1\": \"AB\", \"route2\": \"AB\", \"skill\": \"AB\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 534,
+          "completion_tokens": 36,
+          "elapsed_ms": 442
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "parent": "f9c198e9dcfd2370912110fd62aa0f8e0a9385241aaeb856d450f466c543cbff",
+  "models": {
+    "large": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+    "granite": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+  },
+  "panel": {
+    "version": "dispatch-0.8-dev1",
+    "seed": 1907,
+    "cases": "8bd51dd0230f09044d966a11eacf00d7cb02091b94801df2252bad19caa8a4cb",
+    "services": {
+      "trips": "eaa9fc17c5a4e8138dd044d1f3adbfc24718326c9d51d9330694bf93693c33c9",
+      "pantry": "aa4e4982b2a57846df2c03190c603c251aea32763aaeb23b9932ea3cc7637ad3",
+      "calendar_slots": "fa9e22e2d184ca7c70d96b299bc8af97d767415e735f5b3484bf58a0fa007778",
+      "podcasts": "b38b5e2c90fb59879ca2ca209d7cd1a6d6780ecc85d9858eda34658bf805825d",
+      "library": "a73195fdd5d6e1756716b9fb9ba0064d7f53c46122e66ee701c6d2f1723c4643",
+      "garden": "f52ebe543bad837b281fdb2710ea91e4cac229ec6282bd9d1536ee9ac6a7a96f",
+      "lessons": "94413f2ee7ee418f3697ed6e9439bdc3f0b7e46ab602d9b84e9ae5569a68e5b9",
+      "photos": "5547ff61aa2354d1bfa9c5dec8ef25d4f4d7df101cbfa7f65e9681487de4ba9d",
+      "printing": "73472a098197bfd1433060b1aa50802dc471a356e065d07613e02b77fa8c360f",
+      "recipe": "33bed01c96263f1e1d77330a8d09640b80795b4310bdc3f4e87e2e8e9870cad9",
+      "digest": "327de875213ab96b71938019b7ccdd42503d822123d68f1232c8e6797b3c3c4b",
+      "choir": "4a2a8a60ddf04b793b9e8be1e8afac1c4f0bb7e2d02ee8701244df80745f4093"
+    },
+    "text": {
+      "trips": "17bd4663561459b32fbd56f06ebafe8e481cbc3e8e155afd4864415afdd29bdd",
+      "pantry": "c18270a0102bad36ce2be0d0ea00b8f297239656b1c732f137cb5ddce5e72eec",
+      "calendar_slots": "79c7925f9cb1b4565372abaf5555886549a106225a33a2b4e168526629d7dea4",
+      "podcasts": "31de0cb5a7c06ee2ef2c00c28f1c316411fc8a46e598f0a536be9dd116de86e6",
+      "library": "3471e271b6b7cfc4f4c14368f8676b6d210a6a77b99dd311e77fa2d21afc22d4",
+      "garden": "33a4455993fc0af742af9d309ed52427b6d92919016f35471d14b4b0d4dd7c75",
+      "lessons": "4975fb39adb3b2666c66e6dcfccceae1e2b3370ca3a3db19f0b5649cb69bff82",
+      "photos": "bec7a8fd67479d5d267abd0a5650b93900480bd7482afed81290345ae9ecd211",
+      "printing": "c52e70448ece8a181c7dcfa99411c57d3400d950b050d6d22c179e9ac95fa786",
+      "recipe": "6fd11d9a17319c6cc5b09bf8b5182f723933d8f64c399349c1b5665d35c6ee31",
+      "digest": "bb242247eb64fed0aece58e521be381f3a3339385004dd39a4cab6dc43769454",
+      "choir": "5a3dc4881ecd32691ee7165a936bf22e643c4d81e6f5acfb4536c9f650024648"
+    },
+    "guide": "9ea1fd871670398d081e16f6d0c3753f773910696eb19a8c7a0f6a577656a019"
+  },
+  "kind": "Exploratory. Designed after inspecting the direct 27B run, before running either planner.",
+  "motivation": "Repeated or excess reads prevented valid first commits in the direct 27B run.",
+  "protocol": "The model chooses messages once and specifies five desired settings. The host suppresses redundant writes. No previews. The model writes the note. Same mail, note and per-call token limits. At most two calls per review. No rejection sampling. The comparison changes several aspects of the interface.",
+  "source": "6123c246dccd0e8d35e3bfe8e3f150bbc1c1d323889848249db20e53057d8cda"
+}

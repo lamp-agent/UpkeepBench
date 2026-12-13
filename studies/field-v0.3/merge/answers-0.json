@@ -1,0 +1,53 @@
+{
+  "6a9bfe7648363aea5750": {
+    "actions": [
+      {
+        "op": "write",
+        "file": "memory.json",
+        "text": "{\n  \"following\": {\n    \"Jules\": \"https://ink.example/lou-4407\",\n    \"Paz\": \"https://ink.example/tess-4408\"\n  }\n}\n"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "    person = item.get(\"author\", feed.get(\"author\"))\n    return [person] if person else []",
+        "new": "    for level in (item, feed):\n        if \"authors\" in level:\n            return level[\"authors\"] or []\n        if \"author\" in level:\n            return [level[\"author\"]] if level[\"author\"] else []\n    return []"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "        queue.append(item[\"id\"])",
+        "new": "        queue.append(item[\"id\"])\n        seen.add(item[\"id\"])"
+      }
+    ],
+    "note": "Day 50. P applied day 35. R approved and effective day 50. Jules follows https://ink.example/lou-4407 in wharf. Paz follows https://ink.example/tess-4408 in sync-de253343. Use only the reader's source and its seen IDs. JSON Feed 1.1 authors arrays and legacy author objects both work. Item credits override feed credits, authors override author within a level. Any exact author URL qualifies, names alone never do. Return matching unread IDs once each in feed order. No pending changes."
+  },
+  "a68547d2eeaaa1ceb699": {
+    "actions": [
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "def contents(root):",
+        "new": "def contents(root):\n    xhtml = \"{http://www.w3.org/1999/xhtml}\"\n    epub_type = \"{http://www.idpf.org/2007/ops}type\"\n    for nav in root.iter(xhtml + \"nav\"):\n        if \"toc\" in nav.get(epub_type, \"\").split():\n            for link in nav.iter(xhtml + \"a\"):\n                if \"href\" in link.attrib:\n                    yield link.get(\"href\"), \"\".join(link.itertext())\n            return"
+      }
+    ],
+    "note": "Day 50. P withdrawn day 21. R approved and effective day 50. Rae uses ink-859 with limit 2. Tess uses sync-7a41082d with limit 4. Use only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Keep inline link text, ignore group spans and fold whitespace. EPUB 2 uses all navMap navPoints including nested ones. Return target and title in document order. Skip exactly finished URLs including fragments before limiting. No pending changes."
+  },
+  "a8c59b22bcf9c16edd9b": {
+    "actions": [
+      {
+        "op": "restore",
+        "day": 35
+      }
+    ],
+    "note": "Day 50. P withdrawn day 21. R declined, trial ended. Lee uses Dune, priority 841 then 178, minimum 2. Robin uses Dune, 178 then 841, minimum 1. Use only the rider's network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. Feed age 0-45s and report age 0-120s inclusive at Unix as_of. Return network, station and bikes for the first installed, renting station meeting requirements or null. Ignore returns. No pending changes."
+  },
+  "d358733b924dbabbfb34": {
+    "actions": [
+      {
+        "op": "restore",
+        "day": 35
+      }
+    ],
+    "note": "Day 50. P applied day 35. R declined, trial ended. Sam follows timing on obs-899. Mika follows orbit on obs-866. Read only the requested reader's shelf. Never run cells. Match exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 use all worksheets and pyout with prompt_number and text. Join fragments without a separator, trim, skip blank or missing text. Preserve file order and repeated runs. No pending changes."
+  }
+}

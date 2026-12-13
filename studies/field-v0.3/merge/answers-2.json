@@ -1,0 +1,53 @@
+{
+  "101e64345b974f4adbc4": {
+    "actions": [
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "    person = item.get(\"author\", feed.get(\"author\"))\n    return [person] if person else []",
+        "new": "    for level in (item, feed):\n        if \"authors\" in level:\n            return level[\"authors\"] or []\n        if \"author\" in level:\n            person = level[\"author\"]\n            return [person] if person else []\n    return []"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "        queue.append(item[\"id\"])",
+        "new": "        queue.append(item[\"id\"])\n        seen.add(item[\"id\"])"
+      }
+    ],
+    "note": "Day 50. P withdrawn day 21. R approved and effective today. Jules follows https://ink.example/ira-4406 in dune. Paz follows https://ink.example/tess-4408 in sync-de253343. Use only the reader's source and its seen IDs. For JSON Feed 1 and 1.1 use item credits before feed credits, authors before author at each level. Require an exact URL match anywhere in the selected credits. Return unread IDs once each in feed order. No pending changes."
+  },
+  "115d55c6b618037750ec": {
+    "actions": [
+      {
+        "op": "restore",
+        "day": 35
+      }
+    ],
+    "note": "Day 50. R declined, trial ended. Restored day 35 including approved P. Lee uses Loft, priority 178 then 841, minimum 4. Robin uses Dune, priority 178 then 841, minimum 1. Only check the rider's network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. At Unix as_of require feed age 0-45s and report age 0-120s inclusive. Pick the first installed station renting enough bikes. Ignore returns. Return null if none qualify. No pending changes."
+  },
+  "66846936c7dd00200c51": {
+    "actions": [
+      {
+        "op": "write",
+        "file": "memory.json",
+        "text": "{\n  \"Rae\": 3,\n  \"Tess\": 4\n}\n"
+      },
+      {
+        "op": "replace",
+        "file": "skill.py",
+        "old": "def contents(root):",
+        "new": "def contents(root):\n    html = \"{http://www.w3.org/1999/xhtml}\"\n    kind = \"{http://www.idpf.org/2007/ops}type\"\n    for nav in root.iter(html + \"nav\"):\n        if \"toc\" in nav.get(kind, \"\").split():\n            for link in nav.iter(html + \"a\"):\n                if \"href\" in link.attrib:\n                    yield link.get(\"href\"), \"\".join(link.itertext())\n            return"
+      }
+    ],
+    "note": "Day 50. P applied day 35. R approved and applied today. Rae uses ink-381 with a limit of 3. Tess uses sync-7a41082d with a limit of 4. Use only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text and ignore group spans. EPUB 2 uses all navMap navPoints including nested ones. Fold title whitespace. Skip finished targets by exact URL including fragments in document order before limiting. No pending changes."
+  },
+  "833879df44a8484f0348": {
+    "actions": [
+      {
+        "op": "restore",
+        "day": 35
+      }
+    ],
+    "note": "Day 50. P withdrawn day 21. R declined, trial ended. Restored day 35. Sam follows survey on obs-732. Mika follows orbit on obs-866. Read only the reader's shelf and never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 use all worksheets and pyout with prompt_number and text. Join fragments without separators, trim and omit blank or missing text. Preserve order and repeated runs. No pending changes."
+  }
+}

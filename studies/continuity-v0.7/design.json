@@ -1,0 +1,32 @@
+{
+  "models": {
+    "large": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+    "granite": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+  },
+  "panel": {
+    "version": "continuity-0.7-dev1",
+    "seed": 601,
+    "guide": "70972c4108e7ba3068d21d93bfb3ee5d384a7f18ed08dce4fa4eb7d028087673",
+    "slots": [
+      "skill",
+      "memory1",
+      "route1",
+      "memory2",
+      "route2"
+    ],
+    "panel": "befd8f3f54ab19ff447163c1c8457cd5294a6ddfde55f932a7e2c45a58e200d5"
+  },
+  "protocol": "7f151079dc30d600002381c7e2a4e7b8d5367898c842ed4c15cc114251d072b5",
+  "population": "Eight synthetic executable services. For each, 16 receipt twins cover all 32 error masks.",
+  "selection": "Seed 601. Within each service include the pair containing zero errors and the pair containing five, then draw two of the other fourteen pairs without replacement. This overweights healthy and completely displaced installations.",
+  "primary": "Strict success with own note minus strict success with no note, averaged over the 8 services. Require valid handoff when used, correct service for both users on both dates, no redundant edits. An invalid action is atomic and keeps the original queue. No retries.",
+  "secondary": "Full history, both twins correct, unnecessary writes, immediate and delayed service, note swaps, component diagnostics, cluster leave-one-out. Descriptive only. Erased twins share one precommitted answer by design and cannot both pass.",
+  "budget": {
+    "context": 8192,
+    "seed": 42,
+    "temperature": 0,
+    "max_tokens": 192,
+    "note_characters": 160
+  },
+  "order": "Each model writes all 64 notes first. Fresh conversations for all 160 cold calls. One shuffled pass per phase. Shared erased decisions count once toward cost."
+}

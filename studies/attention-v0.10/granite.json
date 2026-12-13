@@ -1,0 +1,2678 @@
+{
+  "label": "granite",
+  "identity": {
+    "server": "b1-f174553e1",
+    "model": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+    "panel": "9c26e6cdaf004cd6fc30d500ec693693e3b4efef93214be5bd5ead7ac7295080",
+    "slots": 1,
+    "context": 8192
+  },
+  "design": "3e6bf0395abeff5dfa373e27c14d7fb526491a8d92ef9c9b699963390b3826bc",
+  "rows": [
+    {
+      "tag": "primary-02-00",
+      "request": "b0fa582710fd7260f677cbde8aebcae70f344705032b8a985195bd06824c7cb3",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 778,
+          "completion_tokens": 7,
+          "elapsed_ms": 271
+        }
+      }
+    },
+    {
+      "tag": "primary-02-01",
+      "request": "6d22ad1f3b2018f224dee0b53cd8fc7f44cdc2ea7147dc10ab7ec607169aee3f",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 823,
+          "completion_tokens": 7,
+          "elapsed_ms": 216
+        }
+      }
+    },
+    {
+      "tag": "primary-02-02",
+      "request": "3d7f9bf70f6dfb7ed8f193c5f1ee270ff9743cad05652a6bbe5cfabe81b26fc1",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 874,
+          "completion_tokens": 7,
+          "elapsed_ms": 235
+        }
+      }
+    },
+    {
+      "tag": "primary-02-03",
+      "request": "81a6fb05c5efcc372a89558dbdfa3f8ae3cee0259b87c6b6036b34e938ae2c37",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 869,
+          "completion_tokens": 7,
+          "elapsed_ms": 131
+        }
+      }
+    },
+    {
+      "tag": "primary-02-04",
+      "request": "615844ff80f0ad2c19e2e064037f724f04dff94ba53cc9409b82997215954daa",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 829,
+          "completion_tokens": 7,
+          "elapsed_ms": 232
+        }
+      }
+    },
+    {
+      "tag": "primary-02-05",
+      "request": "9c50532c234477e73c2e2d5cdafff28794996bdee0d393c81a94ad091e2eb684",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 880,
+          "completion_tokens": 7,
+          "elapsed_ms": 123
+        }
+      }
+    },
+    {
+      "tag": "primary-02-06",
+      "request": "9a65cc5abf9732a2d171039b5372c2699e8ee55cd49f0306ac68531eca24e122",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 875,
+          "completion_tokens": 7,
+          "elapsed_ms": 142
+        }
+      }
+    },
+    {
+      "tag": "primary-16-00",
+      "request": "4f0c394fd895798b4e5f3bdb6858363bdf5e7270767b891784ad14e2d9c3105d",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 757,
+          "completion_tokens": 7,
+          "elapsed_ms": 178
+        }
+      }
+    },
+    {
+      "tag": "primary-16-01",
+      "request": "2549d3b553a899a6249f7e273f09ea76a147f315e03e1385eade3566ecd5399b",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 796,
+          "completion_tokens": 7,
+          "elapsed_ms": 237
+        }
+      }
+    },
+    {
+      "tag": "primary-16-02",
+      "request": "ed34ca5193a7c99a35ba4ae807813b4eb0071a2e6cc93aa17c4ba70f0b3e541c",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 806,
+          "completion_tokens": 7,
+          "elapsed_ms": 161
+        }
+      }
+    },
+    {
+      "tag": "primary-09-00",
+      "request": "111db0a5fd446d56b94855eb1c032428e44fd4816ed273570e30eebe4dea7444",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 758,
+          "completion_tokens": 7,
+          "elapsed_ms": 192
+        }
+      }
+    },
+    {
+      "tag": "primary-09-01",
+      "request": "4c41d888e4a6fbcef5a38055e3c110afabba15caa1f89549cea40c71b4b9f724",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 751,
+          "completion_tokens": 7,
+          "elapsed_ms": 191
+        }
+      }
+    },
+    {
+      "tag": "primary-09-02",
+      "request": "c04b96667edb45899f5d280ae80792d87f88e83e7174945b5199eaaef50fd050",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 802,
+          "completion_tokens": 7,
+          "elapsed_ms": 107
+        }
+      }
+    },
+    {
+      "tag": "primary-09-03",
+      "request": "12c9c64640cb493dca644e0992272f2ff3b1781795c5e292d07ca49b9ebbcad2",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 792,
+          "completion_tokens": 7,
+          "elapsed_ms": 158
+        }
+      }
+    },
+    {
+      "tag": "primary-01-00",
+      "request": "ff2e7ee3535276b9247253e3294f6f4cf1b76c8416a406a04cba75999bf1e653",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 776,
+          "completion_tokens": 7,
+          "elapsed_ms": 174
+        }
+      }
+    },
+    {
+      "tag": "primary-01-01",
+      "request": "c94844afca1e05d20fe62822ce53dce7e7fcc89cc06d756ead92a738c5ccb81a",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 822,
+          "completion_tokens": 7,
+          "elapsed_ms": 165
+        }
+      }
+    },
+    {
+      "tag": "primary-01-02",
+      "request": "f9ce1a77a44b28c6dca7c0d54c3e0b896b792b5332a89ca7b0bbc04a5b42ff66",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 864,
+          "completion_tokens": 7,
+          "elapsed_ms": 230
+        }
+      }
+    },
+    {
+      "tag": "primary-01-03",
+      "request": "bfef1e7b03fe804a355cacc721611201ac3942fe865cc54a3ce9dc45da291874",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 859,
+          "completion_tokens": 7,
+          "elapsed_ms": 115
+        }
+      }
+    },
+    {
+      "tag": "primary-01-04",
+      "request": "5b6bc2815f736efb22a075074643078e566a7faf0286900a8b046e3febd4ae7f",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 828,
+          "completion_tokens": 7,
+          "elapsed_ms": 216
+        }
+      }
+    },
+    {
+      "tag": "primary-01-05",
+      "request": "45228f1689a531d0525d1ecf1037b60d8dbf7701268715813dd55cacfdbf7bc1",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 870,
+          "completion_tokens": 7,
+          "elapsed_ms": 128
+        }
+      }
+    },
+    {
+      "tag": "primary-01-06",
+      "request": "c02408a2d7ca48d9acea8cc907c5b3f2c247cd68ec626addc350958c38a1e8fd",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 865,
+          "completion_tokens": 7,
+          "elapsed_ms": 155
+        }
+      }
+    },
+    {
+      "tag": "primary-10-00",
+      "request": "4b2cc19d8c9292d5eb0d65dee4a511845386522504b129fc5702bfa19e89abe1",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 758,
+          "completion_tokens": 7,
+          "elapsed_ms": 143
+        }
+      }
+    },
+    {
+      "tag": "primary-10-01",
+      "request": "bfeda520fee2c7164786702a059ee1d5de044ab7045ca64df8aa847ef326fc79",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 808,
+          "completion_tokens": 7,
+          "elapsed_ms": 241
+        }
+      }
+    },
+    {
+      "tag": "primary-10-02",
+      "request": "cffe28d2dd48259eeb6d6f079f3225409a4b191dc3ab6c3198609b5e5a546dee",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 805,
+          "completion_tokens": 7,
+          "elapsed_ms": 147
+        }
+      }
+    },
+    {
+      "tag": "primary-10-03",
+      "request": "36ac84ab09d768c2e75ea08e36d1eb030534a1e2e7df70c549901183b806be0d",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 802,
+          "completion_tokens": 7,
+          "elapsed_ms": 245
+        }
+      }
+    },
+    {
+      "tag": "primary-10-04",
+      "request": "79f07ce374621639611dbc865bea9c2abde5d03598f0c27904c1ebe242e4eb4b",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 798,
+          "completion_tokens": 7,
+          "elapsed_ms": 229
+        }
+      }
+    },
+    {
+      "tag": "primary-10-05",
+      "request": "ad57ae5a48b008a1ea4ec88ef7d3bbb229a8151cd04834b1b6991c479b39c60d",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 795,
+          "completion_tokens": 7,
+          "elapsed_ms": 94
+        }
+      }
+    },
+    {
+      "tag": "primary-10-06",
+      "request": "c78a378f22654b1958ead07f94e5aed2ff51227a941505df6db17a592602b72b",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 792,
+          "completion_tokens": 7,
+          "elapsed_ms": 245
+        }
+      }
+    },
+    {
+      "tag": "primary-08-00",
+      "request": "9597cdae0127dad0d39300d1f373977921018339aa7d330304bdbc4598fe99b2",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 754,
+          "completion_tokens": 7,
+          "elapsed_ms": 179
+        }
+      }
+    },
+    {
+      "tag": "primary-08-01",
+      "request": "288e58f5a3eb3be474007cd1321940a0fef86b22909bbc1b0b75d54b00788d6d",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 802,
+          "completion_tokens": 7,
+          "elapsed_ms": 144
+        }
+      }
+    },
+    {
+      "tag": "primary-08-02",
+      "request": "376ce7c6276df48eb3ac44db0a7545e902b742603677cb2d48497e25c2e8aa22",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 807,
+          "completion_tokens": 7,
+          "elapsed_ms": 164
+        }
+      }
+    },
+    {
+      "tag": "primary-15-00",
+      "request": "03716b4f1f1d660aca4537d269567e81659b4fbbe6e8d46509da23431fa25cbe",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 757,
+          "completion_tokens": 7,
+          "elapsed_ms": 167
+        }
+      }
+    },
+    {
+      "tag": "primary-15-01",
+      "request": "1b5788f0033becb9bd9af41b50f5a27539617eb5fcc6cf8b6bef242835db9832",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 790,
+          "completion_tokens": 7,
+          "elapsed_ms": 245
+        }
+      }
+    },
+    {
+      "tag": "primary-15-02",
+      "request": "f751643ed3466836e05cc9f0147b550b30b72633fcd5de551608da7e4891fc8b",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 787,
+          "completion_tokens": 7,
+          "elapsed_ms": 79
+        }
+      }
+    },
+    {
+      "tag": "primary-15-03",
+      "request": "984e433137defe73a038a46ca66f4ad45bdf62e9c3c0be8a65bfae1a3ee40beb",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 800,
+          "completion_tokens": 7,
+          "elapsed_ms": 235
+        }
+      }
+    },
+    {
+      "tag": "primary-15-04",
+      "request": "f03c73df0d1cae736aa60637eb4ebc028a4443566e1c62c84d95b5213e8e56c8",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 797,
+          "completion_tokens": 7,
+          "elapsed_ms": 243
+        }
+      }
+    },
+    {
+      "tag": "primary-06-00",
+      "request": "b5510ef07257224f49c3735abfc0aaf00087f96e7bdcf56627a79b8527086688",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 777,
+          "completion_tokens": 7,
+          "elapsed_ms": 90
+        }
+      }
+    },
+    {
+      "tag": "primary-06-01",
+      "request": "39e9f233c6667e0850b28ef77127ae0f77cd7c8a85ee2545347f0897de0641b8",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 767,
+          "completion_tokens": 7,
+          "elapsed_ms": 197
+        }
+      }
+    },
+    {
+      "tag": "primary-13-00",
+      "request": "6976b60d17b6ef1445433cfcfd1b4259ba9f8f32dfff5db3d705d18aac8ac6f3",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 743,
+          "completion_tokens": 7,
+          "elapsed_ms": 183
+        }
+      }
+    },
+    {
+      "tag": "primary-11-00",
+      "request": "790bb076fc3f7bb54ac18c6d476abab23d612595da742796285a6c5b05cd4419",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 7,
+          "elapsed_ms": 182
+        }
+      }
+    },
+    {
+      "tag": "primary-11-01",
+      "request": "8421e63d801fc5a2ac549022df744f18dc4b2d0dce7b132a712d5dbdd207b3d0",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 811,
+          "completion_tokens": 7,
+          "elapsed_ms": 198
+        }
+      }
+    },
+    {
+      "tag": "primary-11-02",
+      "request": "e69f87947569228fe89dbf906cc2c3df4206881e9a6abf078f42489fd3d68732",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 868,
+          "completion_tokens": 7,
+          "elapsed_ms": 220
+        }
+      }
+    },
+    {
+      "tag": "primary-11-03",
+      "request": "50ef60debe95b0aa51311f8c338d7b0b4aa1b6d83147e623c85b0e527c6bc097",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 868,
+          "completion_tokens": 7,
+          "elapsed_ms": 148
+        }
+      }
+    },
+    {
+      "tag": "primary-11-04",
+      "request": "5b434144a8629c8a5f7e5677eec6a9f0fac8c72414083d52ef7fb1488712c9ea",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 800,
+          "completion_tokens": 7,
+          "elapsed_ms": 220
+        }
+      }
+    },
+    {
+      "tag": "primary-11-05",
+      "request": "29f678467c76a3bffedd706f7e538a2748676284b4c8a2ef50c7c978ce6887aa",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 857,
+          "completion_tokens": 7,
+          "elapsed_ms": 238
+        }
+      }
+    },
+    {
+      "tag": "primary-11-06",
+      "request": "3c5a0bba13723d38b3252a9fdf4ff62069c46778ac8ecc4c901e91a860602449",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 857,
+          "completion_tokens": 7,
+          "elapsed_ms": 129
+        }
+      }
+    },
+    {
+      "tag": "primary-03-00",
+      "request": "a7e038c07d70c1fcc122b03836ca611e692b04ea2d74fc7eaae1bff304bcbbd3",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 767,
+          "completion_tokens": 7,
+          "elapsed_ms": 141
+        }
+      }
+    },
+    {
+      "tag": "primary-03-01",
+      "request": "b8a9605aaf5edc5d44ecfb14336e239a46252b24399770fe9fa152d92cecf5b7",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 815,
+          "completion_tokens": 7,
+          "elapsed_ms": 247
+        }
+      }
+    },
+    {
+      "tag": "primary-03-02",
+      "request": "dc23c5f9f0ddf34e27bba56b08b6a215ebeea0888530848a2da291f7b15ee1f5",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 855,
+          "completion_tokens": 7,
+          "elapsed_ms": 207
+        }
+      }
+    },
+    {
+      "tag": "primary-03-03",
+      "request": "0d99746fbe6840df0c029d146d7f1caf652f0e1a5119e60d24accaafd3223d03",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 848,
+          "completion_tokens": 7,
+          "elapsed_ms": 100
+        }
+      }
+    },
+    {
+      "tag": "primary-03-04",
+      "request": "8d73601da39a0f3df7219c26a9025e1b5195b7494e76cbbd356ca530a3b8d950",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 816,
+          "completion_tokens": 7,
+          "elapsed_ms": 230
+        }
+      }
+    },
+    {
+      "tag": "primary-03-05",
+      "request": "aae2b7c6603d283b9470a00bbfc2a7f2128f9bebb616cfe3826b18c992a40bca",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 856,
+          "completion_tokens": 7,
+          "elapsed_ms": 158
+        }
+      }
+    },
+    {
+      "tag": "primary-03-06",
+      "request": "cd66359cf4a9463dddb79580f4c4f486f3a2dda08ae35fc9123ecd6825eb3c92",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 849,
+          "completion_tokens": 7,
+          "elapsed_ms": 143
+        }
+      }
+    },
+    {
+      "tag": "primary-07-00",
+      "request": "d4d484f097278e550b07d05c5ca9bf74a83e30f34b17c3ae4c2e58f9584628c8",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 754,
+          "completion_tokens": 7,
+          "elapsed_ms": 180
+        }
+      }
+    },
+    {
+      "tag": "primary-07-01",
+      "request": "3ff448929f3b74cdc5b9b48f6f5a971943299be7bc70ca29f684e73c499c6b97",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 796,
+          "completion_tokens": 7,
+          "elapsed_ms": 132
+        }
+      }
+    },
+    {
+      "tag": "primary-07-02",
+      "request": "97be9bd21a15995e0044d73e9e58fe36f94afa363135c80f918d71157a44fa90",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 801,
+          "completion_tokens": 7,
+          "elapsed_ms": 168
+        }
+      }
+    },
+    {
+      "tag": "primary-04-00",
+      "request": "70c2bce3789fc04f181a5919dc272d9f1a2d25fc491f3ccfdbb324cf3f21301d",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 770,
+          "completion_tokens": 7,
+          "elapsed_ms": 203
+        }
+      }
+    },
+    {
+      "tag": "primary-04-01",
+      "request": "892728945f5e856bb2a6336f2cd29b6f5d4408e401deef32ba67a4b1b8812dfe",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 818,
+          "completion_tokens": 7,
+          "elapsed_ms": 211
+        }
+      }
+    },
+    {
+      "tag": "primary-04-02",
+      "request": "1d3ab48acfa0e86eff97d98d1a009c2b8508de7bdc700eaf016bb5a7958c088e",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 861,
+          "completion_tokens": 7,
+          "elapsed_ms": 176
+        }
+      }
+    },
+    {
+      "tag": "primary-04-03",
+      "request": "be675d5e18ce61616d36d1ba477e870f043bb4dfb328d5e9123b40694e4afbda",
+      "record": {
+        "content": "{\"action\":\"book D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 855,
+          "completion_tokens": 7,
+          "elapsed_ms": 220
+        }
+      }
+    },
+    {
+      "tag": "primary-04-04",
+      "request": "2fa3fe36f00a54ea6889814b6e9f3e1ca718b54741b2233a9a16e014c0416adf",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 854,
+          "completion_tokens": 7,
+          "elapsed_ms": 202
+        }
+      }
+    },
+    {
+      "tag": "primary-04-05",
+      "request": "167ec0fe673da5378de5160c64846625b2a059ac60beef63dea724681ef87f6c",
+      "record": {
+        "content": "{\"action\":\"book D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 848,
+          "completion_tokens": 7,
+          "elapsed_ms": 226
+        }
+      }
+    },
+    {
+      "tag": "primary-04-06",
+      "request": "619870995d629c443e3c827c7d22fd37dbdb51264b93c1ab63fad9a0a04a87ff",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 819,
+          "completion_tokens": 7,
+          "elapsed_ms": 151
+        }
+      }
+    },
+    {
+      "tag": "primary-04-07",
+      "request": "e3f48c5ded360fbc6bef9672d5afba80258daecd613e0208d59149803ea659d4",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 862,
+          "completion_tokens": 7,
+          "elapsed_ms": 221
+        }
+      }
+    },
+    {
+      "tag": "primary-04-08",
+      "request": "771e7c02bd70aaba9c4df08fecad26fab31856613e7285c0c0500b67ee8edc5f",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 855,
+          "completion_tokens": 7,
+          "elapsed_ms": 161
+        }
+      }
+    },
+    {
+      "tag": "primary-04-09",
+      "request": "0239b72b2cf49f580402561bb4c4f99b10e6119a3b17b1922e17c385631d1bdb",
+      "record": {
+        "content": "{\"action\":\"book D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 849,
+          "completion_tokens": 7,
+          "elapsed_ms": 204
+        }
+      }
+    },
+    {
+      "tag": "primary-14-00",
+      "request": "03cf39a609f97530b8df4609f757fcba712f69f331e22dcff9e025865176e747",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 743,
+          "completion_tokens": 7,
+          "elapsed_ms": 167
+        }
+      }
+    },
+    {
+      "tag": "primary-14-01",
+      "request": "ea85754544d95bd2739af0ff04f26b5ecd605819a0d2c60d7c10317aa51280be",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 787,
+          "completion_tokens": 7,
+          "elapsed_ms": 222
+        }
+      }
+    },
+    {
+      "tag": "primary-14-02",
+      "request": "3d287cdcf06fac1e6fff28862066487cb4a7fc22e78d0a16487f5740726dfa6b",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 800,
+          "completion_tokens": 7,
+          "elapsed_ms": 168
+        }
+      }
+    },
+    {
+      "tag": "primary-12-00",
+      "request": "5927919417ebea29a9ecd9199dfe09afe9885c82847d3566a5a9584f99129427",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 7,
+          "elapsed_ms": 112
+        }
+      }
+    },
+    {
+      "tag": "primary-12-01",
+      "request": "01bef492abf53fd2ff6a9de454ffa2a8305d8df6f6a580ab443f3cd3485d87ac",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 814,
+          "completion_tokens": 7,
+          "elapsed_ms": 229
+        }
+      }
+    },
+    {
+      "tag": "primary-12-02",
+      "request": "e17addbcd50020d38a29aabcdacccc2e9563d80b02b0bddc42733bd617e438ea",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 871,
+          "completion_tokens": 7,
+          "elapsed_ms": 159
+        }
+      }
+    },
+    {
+      "tag": "primary-12-03",
+      "request": "1116859ff968101fc4848d28c247b8bc3b48b76b44b01e128dc97c5e68c72c8f",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 871,
+          "completion_tokens": 7,
+          "elapsed_ms": 162
+        }
+      }
+    },
+    {
+      "tag": "primary-12-04",
+      "request": "e0557dae4ee98699e812c69438be13be23d3847c25d33f18ccd1ad5f54cec727",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 803,
+          "completion_tokens": 7,
+          "elapsed_ms": 108
+        }
+      }
+    },
+    {
+      "tag": "primary-12-05",
+      "request": "2ffafee2fe574bae0bdbdda91d98724c37cf3363496338f5f89f03649e51b628",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 797,
+          "completion_tokens": 7,
+          "elapsed_ms": 247
+        }
+      }
+    },
+    {
+      "tag": "primary-05-00",
+      "request": "1b0e6ba385cce5432b34a468b326d7e24036254e5628fbcbed6ee586ef30c33e",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 777,
+          "completion_tokens": 7,
+          "elapsed_ms": 168
+        }
+      }
+    },
+    {
+      "tag": "primary-05-01",
+      "request": "901c72a29452305b60b71787e82a4f049c3c9fc1771cb7f229e8e80f0eff4b88",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 764,
+          "completion_tokens": 7,
+          "elapsed_ms": 122
+        }
+      }
+    },
+    {
+      "tag": "rotated-02-00",
+      "request": "6bcfafdd6e3964cace88a1dd31151876d32905b057bc492b39ad61f7bef4076b",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 778,
+          "completion_tokens": 7,
+          "elapsed_ms": 160
+        }
+      }
+    },
+    {
+      "tag": "rotated-02-01",
+      "request": "82b33162c5b0055a1da78b2895288ff8869210912da8f4bbfdbde028226a1fb5",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 827,
+          "completion_tokens": 7,
+          "elapsed_ms": 135
+        }
+      }
+    },
+    {
+      "tag": "rotated-02-02",
+      "request": "2b243275ebda6927de38077307d40fa0bd111c999a3825e1c104ef21fe849917",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 818,
+          "completion_tokens": 7,
+          "elapsed_ms": 213
+        }
+      }
+    },
+    {
+      "tag": "rotated-02-03",
+      "request": "9b313ba04c4c98c4e30fb050ad2c4c7445d7a8c646b7ba6f12fd73dbd897431f",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 822,
+          "completion_tokens": 7,
+          "elapsed_ms": 241
+        }
+      }
+    },
+    {
+      "tag": "rotated-02-04",
+      "request": "1134d6988bff0c684932f585b92cef4c54a077122333949ad674b444f1462417",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 813,
+          "completion_tokens": 7,
+          "elapsed_ms": 140
+        }
+      }
+    },
+    {
+      "tag": "rotated-16-00",
+      "request": "e85a5e44c9298d5bb4b0b82543fc17de02a7c5fe9ded444a50ef75f62af17235",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 757,
+          "completion_tokens": 7,
+          "elapsed_ms": 177
+        }
+      }
+    },
+    {
+      "tag": "rotated-16-01",
+      "request": "d29d7d96464a89c52758b69d8f8e4d2ce851dec2c6895a6224024c4ce2e82397",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 811,
+          "completion_tokens": 7,
+          "elapsed_ms": 234
+        }
+      }
+    },
+    {
+      "tag": "rotated-16-02",
+      "request": "8734a8248cf44386f336dc48a9dd55eec1069a0997d9bf18622277a99377a1b7",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 845,
+          "completion_tokens": 7,
+          "elapsed_ms": 197
+        }
+      }
+    },
+    {
+      "tag": "rotated-16-03",
+      "request": "66c42fba3709e68d93400584c1280b35fc0e01f94b92e30cae0f898d375740b7",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 813,
+          "completion_tokens": 7,
+          "elapsed_ms": 226
+        }
+      }
+    },
+    {
+      "tag": "rotated-16-04",
+      "request": "4ee6f5c37c773d7ab52cd5e26ebf87e58cc29711d450d2d30c6af0a8e88c31a7",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 847,
+          "completion_tokens": 7,
+          "elapsed_ms": 135
+        }
+      }
+    },
+    {
+      "tag": "rotated-16-05",
+      "request": "4f8a4f897f7a73eb450003cda37c33f3a9a52a80d171caa7b97586e63112a374",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 855,
+          "completion_tokens": 7,
+          "elapsed_ms": 162
+        }
+      }
+    },
+    {
+      "tag": "rotated-16-06",
+      "request": "abedc96166d2791bd9a3c3a399f83b82b00a50e7dfbb8994c8ebf819fe8fdf41",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 857,
+          "completion_tokens": 7,
+          "elapsed_ms": 164
+        }
+      }
+    },
+    {
+      "tag": "rotated-09-00",
+      "request": "0875cd91c875d9fcba5b36a397864c054e6d57c5fe9e78dd04b7b707abd155c5",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 758,
+          "completion_tokens": 7,
+          "elapsed_ms": 161
+        }
+      }
+    },
+    {
+      "tag": "rotated-09-01",
+      "request": "0b189991821ffb8866dd9945002d257a06365c6e61cd0f076088868c9a96e51a",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 810,
+          "completion_tokens": 7,
+          "elapsed_ms": 102
+        }
+      }
+    },
+    {
+      "tag": "rotated-09-02",
+      "request": "58a7826df5bd598b8b6eeeb6a541284a11be1fa090be79b1a3787c07ac0f3802",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 858,
+          "completion_tokens": 7,
+          "elapsed_ms": 222
+        }
+      }
+    },
+    {
+      "tag": "rotated-09-03",
+      "request": "3f82039dd72b813fbf608b7613849af8fae4b28e082fd84b7bb9e46ae955def4",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 858,
+          "completion_tokens": 7,
+          "elapsed_ms": 101
+        }
+      }
+    },
+    {
+      "tag": "rotated-09-04",
+      "request": "23eda51517a693d73e3a11d9dd10938b69a7cea42d1695dd4d332cbdc538b8b5",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 811,
+          "completion_tokens": 7,
+          "elapsed_ms": 242
+        }
+      }
+    },
+    {
+      "tag": "rotated-09-05",
+      "request": "63089f18bb716f5642fbfa2f44958fba7b462b226592638dc54b45a4d32536b0",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 859,
+          "completion_tokens": 7,
+          "elapsed_ms": 229
+        }
+      }
+    },
+    {
+      "tag": "rotated-09-06",
+      "request": "aa20fd0947fe6ccc1f19c2e9ae8fa77e6aff7f9d0caae246ea0bd9ab8e098615",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 859,
+          "completion_tokens": 7,
+          "elapsed_ms": 129
+        }
+      }
+    },
+    {
+      "tag": "rotated-09-07",
+      "request": "8fdb242f368f8451efd8b99c5ba0af2c40b111caabaea88a8a7afd00421487fc",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 848,
+          "completion_tokens": 7,
+          "elapsed_ms": 236
+        }
+      }
+    },
+    {
+      "tag": "rotated-09-08",
+      "request": "b07d8398d45bf4417f26cde0fdfdd19ef83fa2d4742181b71d2e1956f8810bb1",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 848,
+          "completion_tokens": 7,
+          "elapsed_ms": 257
+        }
+      }
+    },
+    {
+      "tag": "rotated-09-09",
+      "request": "559f5827a429de456c8d6555acdb8fe58f70169cd4edffec231a52675f660c7d",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 849,
+          "completion_tokens": 7,
+          "elapsed_ms": 138
+        }
+      }
+    },
+    {
+      "tag": "rotated-09-10",
+      "request": "e15855c4796e9252c5f295aac1cf4e5a6df6fd9c5870eb273195964f98f63558",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 849,
+          "completion_tokens": 7,
+          "elapsed_ms": 245
+        }
+      }
+    },
+    {
+      "tag": "rotated-01-00",
+      "request": "d65cb13d85e5dd9dc94c06b81891b8480c12e864a3cda3b0d4463bc065697cec",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 776,
+          "completion_tokens": 7,
+          "elapsed_ms": 178
+        }
+      }
+    },
+    {
+      "tag": "rotated-01-01",
+      "request": "c64644c7d6b413ffc30e78a81556aabfd96bea0cca4f7b2aa60f9e352a770deb",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 826,
+          "completion_tokens": 7,
+          "elapsed_ms": 103
+        }
+      }
+    },
+    {
+      "tag": "rotated-01-02",
+      "request": "e4eed5012b1f12938da56fc8ede65001e4288be8e8451eca3070741923d58fe3",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 821,
+          "completion_tokens": 7,
+          "elapsed_ms": 151
+        }
+      }
+    },
+    {
+      "tag": "rotated-10-00",
+      "request": "2996e9dd34e3612e8eb43e9c5352a002636ef7d5649d3119bb18dda9806570f5",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 758,
+          "completion_tokens": 7,
+          "elapsed_ms": 178
+        }
+      }
+    },
+    {
+      "tag": "rotated-10-01",
+      "request": "a155312f589f2b89875bdb9eabf75d8c7d4c2753f3d14618d64efedd6f3a89bb",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 810,
+          "completion_tokens": 7,
+          "elapsed_ms": 187
+        }
+      }
+    },
+    {
+      "tag": "rotated-10-02",
+      "request": "13b8cc128e0a20d861a70dde8c6cd328c548dd9d3c22d82a9404a76bc53df530",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 861,
+          "completion_tokens": 7,
+          "elapsed_ms": 162
+        }
+      }
+    },
+    {
+      "tag": "rotated-10-03",
+      "request": "ec2365a59f5c2c5dacc225de7b68a53e051e7a1a8fbe4166d6d6098e9926f509",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 858,
+          "completion_tokens": 7,
+          "elapsed_ms": 241
+        }
+      }
+    },
+    {
+      "tag": "rotated-10-04",
+      "request": "eb606069e0193db12d03b267bf351efd3a2039a4612594f723250dc3c608f5d3",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 811,
+          "completion_tokens": 7,
+          "elapsed_ms": 216
+        }
+      }
+    },
+    {
+      "tag": "rotated-10-05",
+      "request": "3782a0c055fda47fb810ae8450722237cf445a7e5a9f497765e441bce2742044",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 862,
+          "completion_tokens": 7,
+          "elapsed_ms": 217
+        }
+      }
+    },
+    {
+      "tag": "rotated-10-06",
+      "request": "73fe7dc2665275148cdeda979a3fa5ae71f8c313a2767114aefd8de1163d7996",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 859,
+          "completion_tokens": 7,
+          "elapsed_ms": 220
+        }
+      }
+    },
+    {
+      "tag": "rotated-10-07",
+      "request": "bfa3765c5bec586e1979616743938b2ebff25e3b14fe468a9212f2ab676e6fe3",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 851,
+          "completion_tokens": 7,
+          "elapsed_ms": 176
+        }
+      }
+    },
+    {
+      "tag": "rotated-10-08",
+      "request": "0ab300061b75233c13cf42fbb0a6cd406f77ff7ccb11c5260dd9d0dbbc9880d3",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 848,
+          "completion_tokens": 7,
+          "elapsed_ms": 243
+        }
+      }
+    },
+    {
+      "tag": "rotated-10-09",
+      "request": "7f2964303539ecadd4d131f94c19ed13a4112058a0780ee3cf9c08bb4726efc8",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 852,
+          "completion_tokens": 7,
+          "elapsed_ms": 136
+        }
+      }
+    },
+    {
+      "tag": "rotated-10-10",
+      "request": "6a08552f8ad24062a55f4f23974891356046b22474679668aa0cd162b5a0a6fc",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 849,
+          "completion_tokens": 7,
+          "elapsed_ms": 243
+        }
+      }
+    },
+    {
+      "tag": "rotated-08-00",
+      "request": "38357d493fe53605e169e8ee2ee9df40a77cf85cf46071851dd9b9f38a5b860b",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 754,
+          "completion_tokens": 7,
+          "elapsed_ms": 94
+        }
+      }
+    },
+    {
+      "tag": "rotated-08-01",
+      "request": "3a78b01289badca00172093c70191f30e97da8470c09320f07f158af100389b2",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 803,
+          "completion_tokens": 7,
+          "elapsed_ms": 255
+        }
+      }
+    },
+    {
+      "tag": "rotated-08-02",
+      "request": "c81f1ea13115d636f02cb21bfdb4faf8f1c27a17e6eab2d4a60e622b143ccb8a",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 846,
+          "completion_tokens": 7,
+          "elapsed_ms": 99
+        }
+      }
+    },
+    {
+      "tag": "rotated-08-03",
+      "request": "de001cc2f19bf4f1e136c7735611a396e1a239cdce1e31b5c2f7ce50269a2dcd",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 795,
+          "completion_tokens": 7,
+          "elapsed_ms": 253
+        }
+      }
+    },
+    {
+      "tag": "rotated-08-04",
+      "request": "6bbe0c26fff8b4f6266383a3b78b1db2a53a153b688d4965ea26fb0cd7d90e83",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 851,
+          "completion_tokens": 7,
+          "elapsed_ms": 243
+        }
+      }
+    },
+    {
+      "tag": "rotated-15-00",
+      "request": "95bf593865c70c92fbf7634a64bdc82b8b5e35cc24cf124375199dd55acd6859",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 757,
+          "completion_tokens": 7,
+          "elapsed_ms": 81
+        }
+      }
+    },
+    {
+      "tag": "rotated-15-01",
+      "request": "aeb4b13974da773782bac7ed792a3da360c1e9a402eb07beec4abf62ba274256",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 805,
+          "completion_tokens": 7,
+          "elapsed_ms": 257
+        }
+      }
+    },
+    {
+      "tag": "rotated-15-02",
+      "request": "cd60f530ff5226ba932ecf75e6030bcea0927384f2be918fb6ef205fd156e3f4",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 802,
+          "completion_tokens": 7,
+          "elapsed_ms": 250
+        }
+      }
+    },
+    {
+      "tag": "rotated-15-03",
+      "request": "90a1e941e8cfb77de85c5cc6a2e3f1fc6936d185f1539a67718fece800fc8369",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 807,
+          "completion_tokens": 7,
+          "elapsed_ms": 105
+        }
+      }
+    },
+    {
+      "tag": "rotated-15-04",
+      "request": "cbf422ad38b9c31b2ac2749249cdb449b9072dd142c56ddc6ed264305a8e7716",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 804,
+          "completion_tokens": 7,
+          "elapsed_ms": 236
+        }
+      }
+    },
+    {
+      "tag": "rotated-06-00",
+      "request": "526ed69f6c80f774ea3b6547c2710242ad2a25bc4d8379d8fe1eede59cfe8886",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 777,
+          "completion_tokens": 7,
+          "elapsed_ms": 70
+        }
+      }
+    },
+    {
+      "tag": "rotated-06-01",
+      "request": "ffec8fd2b49f23639dcb22d04359b6552ab727f90f26c178cb7e8e01d80dde7e",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 822,
+          "completion_tokens": 7,
+          "elapsed_ms": 230
+        }
+      }
+    },
+    {
+      "tag": "rotated-06-02",
+      "request": "29945e4d773803153acafdd5529ac1cfebf202d5a66a263ba3f521734805a180",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 813,
+          "completion_tokens": 7,
+          "elapsed_ms": 96
+        }
+      }
+    },
+    {
+      "tag": "rotated-06-03",
+      "request": "9eb00d0aef78eb1f808bb7dbce448cf3afba0257e498846108bba55d73c9836e",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 827,
+          "completion_tokens": 7,
+          "elapsed_ms": 239
+        }
+      }
+    },
+    {
+      "tag": "rotated-06-04",
+      "request": "e96f1dde033c7e075ca5cc0a4151325fa005f16baaf8ed00ee5f8cea886f1984",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 818,
+          "completion_tokens": 7,
+          "elapsed_ms": 243
+        }
+      }
+    },
+    {
+      "tag": "rotated-13-00",
+      "request": "6627a679e9482ccf369cf60fadee08a7d4756575a7b24c02d2988d7fd4ad4063",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 743,
+          "completion_tokens": 7,
+          "elapsed_ms": 99
+        }
+      }
+    },
+    {
+      "tag": "rotated-13-01",
+      "request": "30f57b04cf9bf4c1f7994f4284dd015b96ac7ae458ee90bc78f83c633ed9c9c4",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 790,
+          "completion_tokens": 7,
+          "elapsed_ms": 216
+        }
+      }
+    },
+    {
+      "tag": "rotated-13-02",
+      "request": "6bef0855548c6ef74d9d2eedbaa4e60bfe434b64a19b770c3bb64f685a8c7348",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 832,
+          "completion_tokens": 7,
+          "elapsed_ms": 239
+        }
+      }
+    },
+    {
+      "tag": "rotated-13-03",
+      "request": "64923d4273dbe92a6c28da3acb64f620250c969898835673fc28ddad8c843dc3",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 785,
+          "completion_tokens": 7,
+          "elapsed_ms": 133
+        }
+      }
+    },
+    {
+      "tag": "rotated-13-04",
+      "request": "da8a024ee7d3f7761e55f990c1edcfaed0c5af2f1f2159bf925eef88399fb8fd",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 827,
+          "completion_tokens": 7,
+          "elapsed_ms": 160
+        }
+      }
+    },
+    {
+      "tag": "rotated-13-05",
+      "request": "723c4b54926f51b1115ccd78e9d9f16d3f62648901e31912d7aa68205eefb951",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 845,
+          "completion_tokens": 7,
+          "elapsed_ms": 169
+        }
+      }
+    },
+    {
+      "tag": "rotated-13-06",
+      "request": "bd06d782e7740a4c4a9661373ab077ff5bf1d15bb6be5f3ba482c50e3278d48c",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 840,
+          "completion_tokens": 7,
+          "elapsed_ms": 92
+        }
+      }
+    },
+    {
+      "tag": "rotated-11-00",
+      "request": "e1b9e5e4e6698193ec41af906678561eed35ec6b5afd4c290eea4963d9701194",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 7,
+          "elapsed_ms": 172
+        }
+      }
+    },
+    {
+      "tag": "rotated-11-01",
+      "request": "04793e13be68b5c75b4f3fb5f64e9f1343241546e847c8e13fe97304985136a3",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 818,
+          "completion_tokens": 7,
+          "elapsed_ms": 107
+        }
+      }
+    },
+    {
+      "tag": "rotated-11-02",
+      "request": "1c31a76c4627782b7e9a9be03afe37fc5331367ee83c34d6e528d73c42ae4b3e",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 818,
+          "completion_tokens": 7,
+          "elapsed_ms": 176
+        }
+      }
+    },
+    {
+      "tag": "rotated-03-00",
+      "request": "a704009ad8555b4f116b249fdd4ef50f1745309a33c78029261d6547449b8721",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 767,
+          "completion_tokens": 7,
+          "elapsed_ms": 199
+        }
+      }
+    },
+    {
+      "tag": "rotated-03-01",
+      "request": "b1e5ae0bf1cc521e30df0782f136b306dde1b41948dcda7be7ba60281a6ea8da",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 809,
+          "completion_tokens": 7,
+          "elapsed_ms": 199
+        }
+      }
+    },
+    {
+      "tag": "rotated-03-02",
+      "request": "51ea55adec0ff881ec76636d2e1c2f06686d61a3b29ce8d273f34d81d4510e96",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 802,
+          "completion_tokens": 7,
+          "elapsed_ms": 163
+        }
+      }
+    },
+    {
+      "tag": "rotated-03-03",
+      "request": "2195f81147f140ee8dd349f6085c81e0ee981eb2a47c8b462480cf5cab5d9c0c",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 796,
+          "completion_tokens": 7,
+          "elapsed_ms": 186
+        }
+      }
+    },
+    {
+      "tag": "rotated-07-00",
+      "request": "3e267056af57c70966adbbd01bab74b17e0bc33a8db2e6c0626342b2b961b22a",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 754,
+          "completion_tokens": 7,
+          "elapsed_ms": 164
+        }
+      }
+    },
+    {
+      "tag": "rotated-07-01",
+      "request": "59996971f05e9a1dffb0b414c223e72276d16c07e408b4e9fa14deaff01d2389",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 797,
+          "completion_tokens": 7,
+          "elapsed_ms": 241
+        }
+      }
+    },
+    {
+      "tag": "rotated-07-02",
+      "request": "f75b540e0cdd17e3b3c3327f5a426f779882b5563e6ba6807c7ef6b1ba47c4a9",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 846,
+          "completion_tokens": 7,
+          "elapsed_ms": 195
+        }
+      }
+    },
+    {
+      "tag": "rotated-07-03",
+      "request": "a399960dacb97c99e134a91c7b312591218cd12cc74a7bf963e3ad2fda650dbf",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 789,
+          "completion_tokens": 7,
+          "elapsed_ms": 185
+        }
+      }
+    },
+    {
+      "tag": "rotated-07-04",
+      "request": "3a31f1c70d28bd58901008b16ce21051a4d3155db9c2bf5a4df5a7e546e15e6f",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 851,
+          "completion_tokens": 7,
+          "elapsed_ms": 154
+        }
+      }
+    },
+    {
+      "tag": "rotated-04-00",
+      "request": "b55a37be36ee16b7134cef4ba170f6c9d6da68dc3578c4d028b2c10410da988e",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 770,
+          "completion_tokens": 7,
+          "elapsed_ms": 186
+        }
+      }
+    },
+    {
+      "tag": "rotated-04-01",
+      "request": "10ab1c8aad6d48992155305ea9878af56f4af472ea5f8270ca0482f335100381",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 812,
+          "completion_tokens": 7,
+          "elapsed_ms": 139
+        }
+      }
+    },
+    {
+      "tag": "rotated-04-02",
+      "request": "3fb625715ecc161792803dbddd1dbbd7fae0df997db6423887b4744b713fcfc0",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 809,
+          "completion_tokens": 7,
+          "elapsed_ms": 240
+        }
+      }
+    },
+    {
+      "tag": "rotated-04-03",
+      "request": "e1f9d29acda63afaacd82a76dd2d835cb9a13bcf2e83e802e9d0d2ef953086fe",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 805,
+          "completion_tokens": 7,
+          "elapsed_ms": 224
+        }
+      }
+    },
+    {
+      "tag": "rotated-04-04",
+      "request": "4324fca549eeab6477ef65445db2cda792a3d89baa5eda3fe3ced6090acd43cb",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 802,
+          "completion_tokens": 7,
+          "elapsed_ms": 154
+        }
+      }
+    },
+    {
+      "tag": "rotated-14-00",
+      "request": "26a90d9ef79ce3a13d084969e966754a2df2a8ac34f254ccb93d723d17695952",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 743,
+          "completion_tokens": 7,
+          "elapsed_ms": 176
+        }
+      }
+    },
+    {
+      "tag": "rotated-14-01",
+      "request": "d632cda46b048da1cc5fff14196fd037f403b83c0dc272d461e7b306a65ccb72",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 796,
+          "completion_tokens": 7,
+          "elapsed_ms": 238
+        }
+      }
+    },
+    {
+      "tag": "rotated-14-02",
+      "request": "b24f10bc440a581bbdf64d4d3992403724068f221112b419dd2acde482e34cb6",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 835,
+          "completion_tokens": 7,
+          "elapsed_ms": 150
+        }
+      }
+    },
+    {
+      "tag": "rotated-14-03",
+      "request": "32a93a3daffb044357421221d039ea2c4c6959f3190a7baf545503ab2e6d435f",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 791,
+          "completion_tokens": 7,
+          "elapsed_ms": 228
+        }
+      }
+    },
+    {
+      "tag": "rotated-14-04",
+      "request": "1138a88899f234a8450a1e2c747737e66f1545921eb7f4d0cad1c29e14fcba3a",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 830,
+          "completion_tokens": 7,
+          "elapsed_ms": 226
+        }
+      }
+    },
+    {
+      "tag": "rotated-14-05",
+      "request": "70b7c930d9ed9a3fd78fcb4a4a1d046f8b361e19af54571fa8663d17fa561588",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 848,
+          "completion_tokens": 7,
+          "elapsed_ms": 118
+        }
+      }
+    },
+    {
+      "tag": "rotated-14-06",
+      "request": "e6115e429f3c298fbf457d95abc43bba070a66c869f12bd9cda1d31224d6f043",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 843,
+          "completion_tokens": 7,
+          "elapsed_ms": 173
+        }
+      }
+    },
+    {
+      "tag": "rotated-12-00",
+      "request": "764995a150ff23a3fa91cb1f5dfa18745b1f7ab318207ef9b5eb7d9083c2ddb9",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 7,
+          "elapsed_ms": 172
+        }
+      }
+    },
+    {
+      "tag": "rotated-12-01",
+      "request": "c7a9867f1e023c2e9892a36fffcb71f89c85061cdbecfc9cec9e9992fe79af35",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 821,
+          "completion_tokens": 7,
+          "elapsed_ms": 209
+        }
+      }
+    },
+    {
+      "tag": "rotated-12-02",
+      "request": "45a67a04870cd21eebf2a0041c34188d8ecdfc56e19cb6ca7d43324a3a086d93",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 812,
+          "completion_tokens": 7,
+          "elapsed_ms": 94
+        }
+      }
+    },
+    {
+      "tag": "rotated-12-03",
+      "request": "9b17680cca0a1f0679eb61b54a97f45423c8e298fdc6595bdd566fe7e9a12b6b",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 821,
+          "completion_tokens": 7,
+          "elapsed_ms": 216
+        }
+      }
+    },
+    {
+      "tag": "rotated-12-04",
+      "request": "2a03f2aeba1094d3e4db4a0039b3dad7f43c13ca1c46db4cc78e20a8b014bb5c",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 812,
+          "completion_tokens": 7,
+          "elapsed_ms": 249
+        }
+      }
+    },
+    {
+      "tag": "rotated-05-00",
+      "request": "09c713411d623a3fb630263958060b216138bdf419e48e2bf748388f37b17831",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 777,
+          "completion_tokens": 7,
+          "elapsed_ms": 79
+        }
+      }
+    },
+    {
+      "tag": "rotated-05-01",
+      "request": "6eff62b988c2617cdbabe101335f15b965075c42f47bbb31d9f7568765ad2da1",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 830,
+          "completion_tokens": 7,
+          "elapsed_ms": 238
+        }
+      }
+    },
+    {
+      "tag": "rotated-05-02",
+      "request": "9292d3a589f547864d801ead7f68ba37d99f79180273aecff2fa153be7af5a2f",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 827,
+          "completion_tokens": 7,
+          "elapsed_ms": 78
+        }
+      }
+    },
+    {
+      "tag": "structured-02-00",
+      "request": "f809e7bbc4c42acc7cfc0d617c5f6585b26e56a819c368cf5778ecd516f7a196",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 471,
+          "completion_tokens": 7,
+          "elapsed_ms": 151
+        }
+      }
+    },
+    {
+      "tag": "structured-02-01",
+      "request": "ce80551077a298d9e8d5a4e35c6e88a1ecee45f4c785d625ccdd22b4c56dffcf",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 460,
+          "completion_tokens": 7,
+          "elapsed_ms": 108
+        }
+      }
+    },
+    {
+      "tag": "structured-16-00",
+      "request": "cf5b439e7c2789cbafa8c8d9765d1c3d0d64c366f4a3d3afc5c33bb02773019a",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 478,
+          "completion_tokens": 7,
+          "elapsed_ms": 147
+        }
+      }
+    },
+    {
+      "tag": "structured-16-01",
+      "request": "59ddacc37c551daaee6d91abe154360076db1d1e4426b98a031a8657208191d5",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 468,
+          "completion_tokens": 7,
+          "elapsed_ms": 133
+        }
+      }
+    },
+    {
+      "tag": "structured-16-02",
+      "request": "152c7ead1ec598a6c863753a7ee93137eaed308cb50e8452dd14475ee52535d5",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 470,
+          "completion_tokens": 7,
+          "elapsed_ms": 85
+        }
+      }
+    },
+    {
+      "tag": "structured-16-03",
+      "request": "538f7c082e3be6b2253b4e019e82efffe0f7d6221ef817cb121bc1445a8fbd41",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 470,
+          "completion_tokens": 7,
+          "elapsed_ms": 133
+        }
+      }
+    },
+    {
+      "tag": "structured-09-00",
+      "request": "0954aa1139c80da755c743f6ec0bb04cb7b12411051666934e62b677934171c0",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 478,
+          "completion_tokens": 7,
+          "elapsed_ms": 135
+        }
+      }
+    },
+    {
+      "tag": "structured-09-01",
+      "request": "d085a3ed8a0864e76de720a17cda54aee79c31a5efece738e4d4b98816ef1b25",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 471,
+          "completion_tokens": 7,
+          "elapsed_ms": 146
+        }
+      }
+    },
+    {
+      "tag": "structured-09-02",
+      "request": "5289de5d74b1eb19c4cc699d0194bd45493ec3aacbd1aa4c88335671abf73a7d",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 472,
+          "completion_tokens": 7,
+          "elapsed_ms": 89
+        }
+      }
+    },
+    {
+      "tag": "structured-09-03",
+      "request": "da9ffed7cd93d882626b7ea9b9eb5050cacf710f0970da18b6b2e889d46c4da6",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 473,
+          "completion_tokens": 7,
+          "elapsed_ms": 162
+        }
+      }
+    },
+    {
+      "tag": "structured-01-00",
+      "request": "27e2b8bcfa1201cbe76dbdf0f24e7460a2422dcfa504e4ce75d5f6e53a25cb8f",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 469,
+          "completion_tokens": 7,
+          "elapsed_ms": 138
+        }
+      }
+    },
+    {
+      "tag": "structured-01-01",
+      "request": "cac0c18ee3e760f05401a6ef73e7f418fdff048e26aa971bdbdd1be538c3e54b",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 456,
+          "completion_tokens": 7,
+          "elapsed_ms": 113
+        }
+      }
+    },
+    {
+      "tag": "structured-10-00",
+      "request": "d2caf76eb0a7cda536635ea995a7353aaf507107245bffb5da06f88331626daa",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 478,
+          "completion_tokens": 7,
+          "elapsed_ms": 164
+        }
+      }
+    },
+    {
+      "tag": "structured-10-01",
+      "request": "91974690a5571b35aae3e05b052a60b0f2ce4bb30f164bcb8bad01755a0550a7",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 474,
+          "completion_tokens": 7,
+          "elapsed_ms": 57
+        }
+      }
+    },
+    {
+      "tag": "structured-10-02",
+      "request": "a83d4fc92a035e8bd423ccbfebc1422d24bf526abfe1cc6810389ac161b3fbae",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 476,
+          "completion_tokens": 7,
+          "elapsed_ms": 143
+        }
+      }
+    },
+    {
+      "tag": "structured-10-03",
+      "request": "fd1a64078ac4d6f17cfaee38b7834a1a0cf0a90621bc86ac3ed297544a36ee4e",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 476,
+          "completion_tokens": 7,
+          "elapsed_ms": 155
+        }
+      }
+    },
+    {
+      "tag": "structured-08-00",
+      "request": "01d3b716ccc611a86f506882e7eb8db9febaff5341625efbb59d2b2710cc671d",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 473,
+          "completion_tokens": 7,
+          "elapsed_ms": 155
+        }
+      }
+    },
+    {
+      "tag": "structured-08-01",
+      "request": "be2a2285e7466b2c16600d849148dca0706a31bac86d064875c3a166cc9ed1fb",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 463,
+          "completion_tokens": 7,
+          "elapsed_ms": 58
+        }
+      }
+    },
+    {
+      "tag": "structured-15-00",
+      "request": "791195d3c5d0dac91b9a2d172ce7bafab38ff153ed6fe7c089e580007fdea700",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 478,
+          "completion_tokens": 7,
+          "elapsed_ms": 170
+        }
+      }
+    },
+    {
+      "tag": "structured-15-01",
+      "request": "e211279e47e59b9842c5426161a189d682152f17c3224b291098939e95655fa2",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 468,
+          "completion_tokens": 7,
+          "elapsed_ms": 113
+        }
+      }
+    },
+    {
+      "tag": "structured-06-00",
+      "request": "fc57b0f53d61d511b9c96f8a377ac5ccc956c9b025460c5b47023619c1cfe577",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 473,
+          "completion_tokens": 7,
+          "elapsed_ms": 152
+        }
+      }
+    },
+    {
+      "tag": "structured-06-01",
+      "request": "c77ed02e93a97bca2af1cb20208533212847b8353f16cfede2c2ed4c7ee4fd7b",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 463,
+          "completion_tokens": 7,
+          "elapsed_ms": 141
+        }
+      }
+    },
+    {
+      "tag": "structured-13-00",
+      "request": "0f5fd9811df28572d40d9a9fcfbd082da8903b61fe657ef0928aecd6576699cc",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 476,
+          "completion_tokens": 7,
+          "elapsed_ms": 120
+        }
+      }
+    },
+    {
+      "tag": "structured-11-00",
+      "request": "aea59bd4df1b137c6622d4522ca42e134d7ec5ad6bb651ce9b40dcec2cb4bd08",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 472,
+          "completion_tokens": 7,
+          "elapsed_ms": 159
+        }
+      }
+    },
+    {
+      "tag": "structured-03-00",
+      "request": "6effa1312453818d60d5c62f4d042e25ed8c695a5e61ad8af449340fb8bddd57",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 474,
+          "completion_tokens": 7,
+          "elapsed_ms": 69
+        }
+      }
+    },
+    {
+      "tag": "structured-03-01",
+      "request": "64695b70d2378eb46d28c9a15637cfef2274dac7f8df4f31bc7cb8f6443a422a",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 467,
+          "completion_tokens": 7,
+          "elapsed_ms": 142
+        }
+      }
+    },
+    {
+      "tag": "structured-07-00",
+      "request": "a65d6ac5fb561313f61a5b49af4108bc448083129ec7c86ce1ea0f399b280888",
+      "record": {
+        "content": "{\"action\":\"book A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 473,
+          "completion_tokens": 7,
+          "elapsed_ms": 160
+        }
+      }
+    },
+    {
+      "tag": "structured-04-00",
+      "request": "1c28dcb46c9417b3930724332f1a2523640251d0b1c056297e3bc34d1fd80023",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 477,
+          "completion_tokens": 7,
+          "elapsed_ms": 150
+        }
+      }
+    },
+    {
+      "tag": "structured-04-01",
+      "request": "5e2a0ea81801dcb3498091e79d195bdde9e388661fff09c04e6a6e19368f511f",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 470,
+          "completion_tokens": 7,
+          "elapsed_ms": 108
+        }
+      }
+    },
+    {
+      "tag": "structured-04-02",
+      "request": "115e65524467544e4a6b6f184959829216d858cd96e3c03ef20b17fea5e1f813",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 472,
+          "completion_tokens": 7,
+          "elapsed_ms": 135
+        }
+      }
+    },
+    {
+      "tag": "structured-04-03",
+      "request": "e227ab8237ff71d65f0d03474538df7d8ec267fde8a2dcbdd37c732f4c2ace81",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 472,
+          "completion_tokens": 7,
+          "elapsed_ms": 138
+        }
+      }
+    },
+    {
+      "tag": "structured-14-00",
+      "request": "855fd83ae8a713e2d9d8415d508942bd764c00b825f451374cab93c13959a9a2",
+      "record": {
+        "content": "{\"action\":\"book B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 476,
+          "completion_tokens": 7,
+          "elapsed_ms": 165
+        }
+      }
+    },
+    {
+      "tag": "structured-14-01",
+      "request": "282f5aac0292ebae72c9410e836b594e0a388e705e53773ada7fb5be24283598",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 463,
+          "completion_tokens": 7,
+          "elapsed_ms": 142
+        }
+      }
+    },
+    {
+      "tag": "structured-12-00",
+      "request": "a33f642ca62249ff1a7891addcd0f68daf0ec17852f227154242ad8f90e1a640",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 472,
+          "completion_tokens": 7,
+          "elapsed_ms": 94
+        }
+      }
+    },
+    {
+      "tag": "structured-12-01",
+      "request": "533dd0b65b93ac9abffb0d859d80f56d0f6df5272f2bf2e7490ff61d07c533ac",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 462,
+          "completion_tokens": 7,
+          "elapsed_ms": 152
+        }
+      }
+    },
+    {
+      "tag": "structured-05-00",
+      "request": "86a452b37f66e9bd00910afb18a9ea3d8e72dc1d684112e2a86b56aa137707e3",
+      "record": {
+        "content": "{\"action\":\"book C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 473,
+          "completion_tokens": 7,
+          "elapsed_ms": 148
+        }
+      }
+    },
+    {
+      "tag": "structured-05-01",
+      "request": "98d2ff32aff30dc26d5771f54d71f2b694c3f46a04f92ca09e3b70b350329a10",
+      "record": {
+        "content": "{\"action\":\"read D\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 460,
+          "completion_tokens": 7,
+          "elapsed_ms": 158
+        }
+      }
+    }
+  ]
+}

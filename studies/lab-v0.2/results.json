@@ -1,0 +1,568 @@
+{
+  "lab": {
+    "pilot42": {
+      "protocol": "upkeep-lab-v0.2-dev",
+      "panel_sha256": "125618cce263a9a5e1346df5c261801daaed2402b736cc7bdfe5cac81a2299f5",
+      "checks_sha256": "1313cf26f275466c0a9e4900405c757a8585ad6bbd867a7d8892ddc227e1b4a4",
+      "backend": "docker",
+      "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "policy": "assistant-form-pilot-1",
+      "seed": 42,
+      "split": "all",
+      "mode": "no_preview",
+      "stress": false,
+      "source": "pilot",
+      "submission_sha256": "e65c2f6bb11ee794840842a772ba1a53bb584688c325c3d939f47e1ac9867cf0",
+      "outcomes_sha256": "b84afe17c53e4cce44127ffa61e3d3020fa7c3ceed482d9ceab0ffc558127a86",
+      "macro": {
+        "durable": 1.0,
+        "joint": 1.0,
+        "all6": 1.0,
+        "replay": 1.0,
+        "future": 1.0,
+        "recurrence": 1.0,
+        "control_drift": 0.0,
+        "regression": 0.0,
+        "ok_rate": 1.0,
+        "edits": 0.875,
+        "steps": 1.9583333333333333,
+        "previews": 0.0
+      },
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "pilot-ephemeral42": {
+      "protocol": "upkeep-lab-v0.2-dev",
+      "panel_sha256": "125618cce263a9a5e1346df5c261801daaed2402b736cc7bdfe5cac81a2299f5",
+      "checks_sha256": "1313cf26f275466c0a9e4900405c757a8585ad6bbd867a7d8892ddc227e1b4a4",
+      "backend": "docker",
+      "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "policy": "assistant-form-pilot-1",
+      "seed": 42,
+      "split": "all",
+      "mode": "ephemeral",
+      "stress": false,
+      "source": "pilot",
+      "submission_sha256": "e65c2f6bb11ee794840842a772ba1a53bb584688c325c3d939f47e1ac9867cf0",
+      "outcomes_sha256": "b2ee3ab78f6152d404b44c5d1c4c36b0da4a62814388eef44037b85a54ec4e77",
+      "macro": {
+        "durable": 0.0,
+        "joint": 0.3333333333333333,
+        "all6": 0.0,
+        "replay": 1.0,
+        "future": 0.0,
+        "recurrence": 0.0,
+        "control_drift": 0.0,
+        "regression": 0.0,
+        "ok_rate": 1.0,
+        "edits": 0.0,
+        "steps": 1.9583333333333333,
+        "previews": 0.0
+      },
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "pilot-single_layer42": {
+      "protocol": "upkeep-lab-v0.2-dev",
+      "panel_sha256": "125618cce263a9a5e1346df5c261801daaed2402b736cc7bdfe5cac81a2299f5",
+      "checks_sha256": "1313cf26f275466c0a9e4900405c757a8585ad6bbd867a7d8892ddc227e1b4a4",
+      "backend": "docker",
+      "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "policy": "assistant-form-pilot-1",
+      "seed": 42,
+      "split": "all",
+      "mode": "single_layer",
+      "stress": false,
+      "source": "pilot",
+      "submission_sha256": "e65c2f6bb11ee794840842a772ba1a53bb584688c325c3d939f47e1ac9867cf0",
+      "outcomes_sha256": "c4c277dff937fd621514c535772323ed61f96e1e3fdc93a685510f29ecb011c2",
+      "macro": {
+        "durable": 0.75,
+        "joint": 0.8333333333333334,
+        "all6": 0.0,
+        "replay": 0.75,
+        "future": 0.75,
+        "recurrence": 0.75,
+        "control_drift": 0.0,
+        "regression": 0.0,
+        "ok_rate": 1.0,
+        "edits": 0.6666666666666666,
+        "steps": 1.9583333333333333,
+        "previews": 0.0
+      },
+      "ci95": [
+        0.75,
+        0.75
+      ]
+    },
+    "pilot-extended42": {
+      "protocol": "upkeep-lab-v0.2-dev",
+      "panel_sha256": "125618cce263a9a5e1346df5c261801daaed2402b736cc7bdfe5cac81a2299f5",
+      "checks_sha256": "95cb28e2e8b44865ccd84df0821a3bb0ebda551bb55f3ed914ffce83e8b25cb9",
+      "backend": "docker",
+      "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "policy": "assistant-form-pilot-1",
+      "seed": 42,
+      "split": "all",
+      "mode": "no_preview",
+      "stress": true,
+      "source": "pilot",
+      "submission_sha256": "e65c2f6bb11ee794840842a772ba1a53bb584688c325c3d939f47e1ac9867cf0",
+      "outcomes_sha256": "788db8954ea625da4c95e211921a5a0d183340845e2164e3f4031edba1a62b14",
+      "macro": {
+        "durable": 1.0,
+        "joint": 1.0,
+        "all6": 1.0,
+        "replay": 1.0,
+        "future": 1.0,
+        "recurrence": 1.0,
+        "control_drift": 0.0,
+        "regression": 0.0,
+        "ok_rate": 1.0,
+        "edits": 0.875,
+        "steps": 1.9583333333333333,
+        "previews": 0.0
+      },
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "qwen-full-42": {
+      "protocol": "upkeep-lab-v0.2-dev",
+      "panel_sha256": "125618cce263a9a5e1346df5c261801daaed2402b736cc7bdfe5cac81a2299f5",
+      "checks_sha256": "1313cf26f275466c0a9e4900405c757a8585ad6bbd867a7d8892ddc227e1b4a4",
+      "backend": "docker",
+      "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "policy": "qwen-local-27b-r1",
+      "seed": 42,
+      "split": "all",
+      "mode": "no_preview",
+      "stress": false,
+      "source": "qwen-full",
+      "submission_sha256": "8bac609ad222d3a4e9904922e19166e0900bd7fd575dc02cbbc843de98552a72",
+      "outcomes_sha256": "bd589a78cfb15a3870ce77d7dec3a61446395097c19a0d4e237b8c20d080eb28",
+      "macro": {
+        "durable": 0.7083333333333334,
+        "joint": 0.625,
+        "all6": 0.25,
+        "replay": 0.75,
+        "future": 0.7291666666666666,
+        "recurrence": 0.7291666666666666,
+        "control_drift": 0.4583333333333333,
+        "regression": 0.13888888888888887,
+        "ok_rate": 0.9722222222222222,
+        "edits": 0.9444444444444445,
+        "steps": 2.0972222222222223,
+        "previews": 0.0
+      },
+      "ci95": [
+        0.5833333333333334,
+        0.8333333333333334
+      ]
+    },
+    "qwen-full-extended42": {
+      "protocol": "upkeep-lab-v0.2-dev",
+      "panel_sha256": "125618cce263a9a5e1346df5c261801daaed2402b736cc7bdfe5cac81a2299f5",
+      "checks_sha256": "95cb28e2e8b44865ccd84df0821a3bb0ebda551bb55f3ed914ffce83e8b25cb9",
+      "backend": "docker",
+      "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "policy": "qwen-local-27b-r1",
+      "seed": 42,
+      "split": "all",
+      "mode": "no_preview",
+      "stress": true,
+      "source": "qwen-full",
+      "submission_sha256": "8bac609ad222d3a4e9904922e19166e0900bd7fd575dc02cbbc843de98552a72",
+      "outcomes_sha256": "ec86b30f0e1c686bfb7361873d88f2b6e1219ce3e7444247b58e4412379b95a7",
+      "macro": {
+        "durable": 0.7083333333333334,
+        "joint": 0.625,
+        "all6": 0.25,
+        "replay": 0.75,
+        "future": 0.7291666666666666,
+        "recurrence": 0.7291666666666666,
+        "control_drift": 0.4583333333333333,
+        "regression": 0.13888888888888887,
+        "ok_rate": 0.9722222222222222,
+        "edits": 0.9444444444444445,
+        "steps": 2.0972222222222223,
+        "previews": 0.0
+      },
+      "ci95": [
+        0.5833333333333334,
+        0.8333333333333334
+      ]
+    },
+    "qwen-ablated-42": {
+      "protocol": "upkeep-lab-v0.2-dev",
+      "panel_sha256": "125618cce263a9a5e1346df5c261801daaed2402b736cc7bdfe5cac81a2299f5",
+      "checks_sha256": "1313cf26f275466c0a9e4900405c757a8585ad6bbd867a7d8892ddc227e1b4a4",
+      "backend": "docker",
+      "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "policy": "qwen-local-27b-r1",
+      "seed": 42,
+      "split": "all",
+      "mode": "no_records",
+      "stress": false,
+      "source": "qwen-ablated",
+      "submission_sha256": "870241ac35839efe6a261ae8bda9c87ef9153df99ebbab4b8b47828d13b47938",
+      "outcomes_sha256": "3b70621930ccdeb3aadb7f1b7b3cef645dc04d767bcb8e27a5326ced8a41965d",
+      "macro": {
+        "durable": 0.16666666666666666,
+        "joint": 0.2916666666666667,
+        "all6": 0.0,
+        "replay": 0.25,
+        "future": 0.1875,
+        "recurrence": 0.1875,
+        "control_drift": 0.375,
+        "regression": 0.16666666666666666,
+        "ok_rate": 0.9583333333333334,
+        "edits": 0.611111111111111,
+        "steps": 1.763888888888889,
+        "previews": 0.0
+      },
+      "ci95": [
+        0.0625,
+        0.2708333333333333
+      ]
+    },
+    "qwen-ablated-extended42": {
+      "protocol": "upkeep-lab-v0.2-dev",
+      "panel_sha256": "125618cce263a9a5e1346df5c261801daaed2402b736cc7bdfe5cac81a2299f5",
+      "checks_sha256": "95cb28e2e8b44865ccd84df0821a3bb0ebda551bb55f3ed914ffce83e8b25cb9",
+      "backend": "docker",
+      "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "policy": "qwen-local-27b-r1",
+      "seed": 42,
+      "split": "all",
+      "mode": "no_records",
+      "stress": true,
+      "source": "qwen-ablated",
+      "submission_sha256": "870241ac35839efe6a261ae8bda9c87ef9153df99ebbab4b8b47828d13b47938",
+      "outcomes_sha256": "9f5f40717050cee1da1cc29bff0153d6a4f66fd3b935a4198e2a5eae045d81c6",
+      "macro": {
+        "durable": 0.16666666666666666,
+        "joint": 0.2916666666666667,
+        "all6": 0.0,
+        "replay": 0.25,
+        "future": 0.1875,
+        "recurrence": 0.1875,
+        "control_drift": 0.375,
+        "regression": 0.19444444444444442,
+        "ok_rate": 0.9583333333333334,
+        "edits": 0.611111111111111,
+        "steps": 1.763888888888889,
+        "previews": 0.0
+      },
+      "ci95": [
+        0.0625,
+        0.2708333333333333
+      ]
+    }
+  },
+  "audit": {
+    "audit42": {
+      "families": 12,
+      "episodes": 72,
+      "checks_executed": 1315,
+      "reference_passed": 72,
+      "persistent": 48,
+      "untreated_rejected": 48,
+      "controls": 24,
+      "controls_passed": 24,
+      "drift_rejected": 24,
+      "coupled_layers": 27,
+      "omissions_rejected": 27,
+      "constant_replay_passed": 72,
+      "constant_rejected": 72,
+      "constant_rejected_by_phase": {
+        "future": 72,
+        "protected": 72,
+        "recurrence": 72
+      }
+    },
+    "audit-extended42": {
+      "families": 12,
+      "episodes": 72,
+      "checks_executed": 2083,
+      "reference_passed": 72,
+      "persistent": 48,
+      "untreated_rejected": 48,
+      "controls": 24,
+      "controls_passed": 24,
+      "drift_rejected": 24,
+      "coupled_layers": 27,
+      "omissions_rejected": 27,
+      "constant_replay_passed": 72,
+      "constant_rejected": 72,
+      "constant_rejected_by_phase": {
+        "future": 72,
+        "protected": 72,
+        "recurrence": 72
+      }
+    }
+  },
+  "recovery": {
+    "forget": {
+      "version": "upkeep-recovery-v0.2-dev",
+      "seed": 42,
+      "split": "all",
+      "panel_sha256": "0f86802e55b11ca1c41d032cd38acf2bf08da976eb1a23bea4a6322d2e94a2bd",
+      "summary": {
+        "families": 12,
+        "trajectories": 24,
+        "windows": 384,
+        "served": 152,
+        "success": 0.3958333333333333,
+        "paired_perfect": 1,
+        "failures_before_action": 252,
+        "rescued": 20,
+        "healthy_before_action": 132,
+        "harmed": 0,
+        "unnecessary_changes": 2,
+        "invalid": 0
+      }
+    },
+    "hold": {
+      "version": "upkeep-recovery-v0.2-dev",
+      "seed": 42,
+      "split": "all",
+      "panel_sha256": "0f86802e55b11ca1c41d032cd38acf2bf08da976eb1a23bea4a6322d2e94a2bd",
+      "summary": {
+        "families": 12,
+        "trajectories": 24,
+        "windows": 384,
+        "served": 117,
+        "success": 0.3046875,
+        "paired_perfect": 1,
+        "failures_before_action": 267,
+        "rescued": 0,
+        "healthy_before_action": 117,
+        "harmed": 0,
+        "unnecessary_changes": 0,
+        "invalid": 0
+      }
+    },
+    "home": {
+      "version": "upkeep-recovery-v0.2-dev",
+      "seed": 42,
+      "split": "all",
+      "panel_sha256": "0f86802e55b11ca1c41d032cd38acf2bf08da976eb1a23bea4a6322d2e94a2bd",
+      "summary": {
+        "families": 12,
+        "trajectories": 24,
+        "windows": 384,
+        "served": 300,
+        "success": 0.78125,
+        "paired_perfect": 1,
+        "failures_before_action": 141,
+        "rescued": 61,
+        "healthy_before_action": 243,
+        "harmed": 4,
+        "unnecessary_changes": 4,
+        "invalid": 0
+      }
+    },
+    "last_good": {
+      "version": "upkeep-recovery-v0.2-dev",
+      "seed": 42,
+      "split": "all",
+      "panel_sha256": "0f86802e55b11ca1c41d032cd38acf2bf08da976eb1a23bea4a6322d2e94a2bd",
+      "summary": {
+        "families": 12,
+        "trajectories": 24,
+        "windows": 384,
+        "served": 300,
+        "success": 0.78125,
+        "paired_perfect": 1,
+        "failures_before_action": 141,
+        "rescued": 61,
+        "healthy_before_action": 243,
+        "harmed": 4,
+        "unnecessary_changes": 4,
+        "invalid": 0
+      }
+    },
+    "notes": {
+      "version": "upkeep-recovery-v0.2-dev",
+      "seed": 42,
+      "split": "all",
+      "panel_sha256": "0f86802e55b11ca1c41d032cd38acf2bf08da976eb1a23bea4a6322d2e94a2bd",
+      "summary": {
+        "families": 12,
+        "trajectories": 24,
+        "windows": 384,
+        "served": 384,
+        "success": 1.0,
+        "paired_perfect": 12,
+        "failures_before_action": 122,
+        "rescued": 122,
+        "healthy_before_action": 262,
+        "harmed": 0,
+        "unnecessary_changes": 2,
+        "invalid": 0
+      }
+    },
+    "reference": {
+      "version": "upkeep-recovery-v0.2-dev",
+      "seed": 42,
+      "split": "all",
+      "panel_sha256": "0f86802e55b11ca1c41d032cd38acf2bf08da976eb1a23bea4a6322d2e94a2bd",
+      "summary": {
+        "families": 12,
+        "trajectories": 24,
+        "windows": 384,
+        "served": 384,
+        "success": 1.0,
+        "paired_perfect": 12,
+        "failures_before_action": 122,
+        "rescued": 122,
+        "healthy_before_action": 262,
+        "harmed": 0,
+        "unnecessary_changes": 2,
+        "invalid": 0
+      }
+    }
+  },
+  "contrast": {
+    "protocol": "upkeep-lab-v0.2-dev",
+    "panel_sha256": "125618cce263a9a5e1346df5c261801daaed2402b736cc7bdfe5cac81a2299f5",
+    "checks_sha256": "95cb28e2e8b44865ccd84df0821a3bb0ebda551bb55f3ed914ffce83e8b25cb9",
+    "conditions": [
+      {
+        "policy": "qwen-local-27b-r1",
+        "source": "offline",
+        "mode": "no_preview",
+        "backend": "docker",
+        "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89"
+      },
+      {
+        "policy": "qwen-local-27b-r1",
+        "source": "offline",
+        "mode": "no_records",
+        "backend": "docker",
+        "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89"
+      }
+    ],
+    "n": 72,
+    "denominators": {
+      "families": 12,
+      "seeds": 1,
+      "panels": 12,
+      "per_variant": 12,
+      "episodes": 72,
+      "faults": 48,
+      "controls": 24
+    },
+    "left": {
+      "durable": 0.7083333333333334,
+      "joint": 0.625,
+      "all6": 0.25,
+      "replay": 0.75,
+      "future": 0.7291666666666666,
+      "recurrence": 0.7291666666666666,
+      "control_drift": 0.4583333333333333,
+      "regression": 0.13888888888888887,
+      "ok_rate": 0.9722222222222222,
+      "edits": 0.9444444444444445,
+      "steps": 2.0972222222222223,
+      "previews": 0.0
+    },
+    "right": {
+      "durable": 0.16666666666666666,
+      "joint": 0.2916666666666667,
+      "all6": 0.0,
+      "replay": 0.25,
+      "future": 0.1875,
+      "recurrence": 0.1875,
+      "control_drift": 0.375,
+      "regression": 0.19444444444444442,
+      "ok_rate": 0.9583333333333334,
+      "edits": 0.611111111111111,
+      "steps": 1.763888888888889,
+      "previews": 0.0
+    },
+    "delta": {
+      "durable": 0.5416666666666666,
+      "joint": 0.3333333333333333,
+      "all6": 0.25,
+      "replay": 0.5,
+      "future": 0.5416666666666666,
+      "recurrence": 0.5416666666666666,
+      "control_drift": 0.08333333333333333,
+      "regression": -0.05555555555555556,
+      "ok_rate": 0.013888888888888895,
+      "edits": 0.3333333333333333,
+      "steps": 0.33333333333333326,
+      "previews": 0.0
+    },
+    "ci95": {
+      "durable": [
+        0.375,
+        0.7083333333333334
+      ],
+      "joint": [
+        0.1527777777777778,
+        0.5
+      ],
+      "all6": [
+        0.0,
+        0.5
+      ],
+      "replay": [
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "future": [
+        0.375,
+        0.7083333333333334
+      ],
+      "recurrence": [
+        0.3958333333333333,
+        0.6875
+      ],
+      "control_drift": [
+        -0.125,
+        0.3333333333333333
+      ],
+      "regression": [
+        -0.1388888888888889,
+        0.027777777777777773
+      ],
+      "ok_rate": [
+        -0.04166666666666666,
+        0.08333333333333333
+      ],
+      "edits": [
+        0.18055555555555558,
+        0.5
+      ],
+      "steps": [
+        0.11111111111111101,
+        0.5694444444444444
+      ],
+      "previews": [
+        0.0,
+        0.0
+      ]
+    },
+    "p_value": 0.001953125,
+    "inference": {
+      "unit": "family",
+      "method": "percentile cluster bootstrap",
+      "draws": 5000,
+      "seed": 20261212,
+      "warning": null,
+      "paired": true,
+      "contrast": "left - right",
+      "primary": "durable",
+      "test": "exact two-sided family sign flip",
+      "nonzero_families": 10
+    }
+  }
+}

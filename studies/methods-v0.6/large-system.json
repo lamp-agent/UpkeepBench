@@ -1,0 +1,2422 @@
+{
+  "identity": {
+    "server": "b1-f174553e1",
+    "model": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+    "panel": "18d47ee1cf188582a9c67e7e9da1766dfe83cce822dc32e051d17f44e9c22872",
+    "context": 8192,
+    "slots": 1,
+    "seed": 307
+  },
+  "specification": "4579a76e594518436361a048006a5485506c09c4fa7d57591884881d8d3882fc",
+  "label": "large",
+  "logs": {
+    "sheets": [
+      {
+        "key": "start",
+        "day": 1,
+        "request": "96d8335f5748935af3b62557cb11cd7c0dade1f0144559cb155e7017a0e4f15e",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "0eac56b57ce29b63428fd1b7257a2e99d121ea9d3890e420ebc414f6cc704a39",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "update",
+        "day": 8,
+        "request": "a8df097581f1e5ad30feafb6eba1628accd370d8eaf98035381e7be6392ab368",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"try:\\n    parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nexcept AttributeError:\\n    parts = book.defined_names.get(\\\"KitParts\\\")\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\",\"old\":\"parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"for title, area in parts.destinations:\\n    ws = book[title]\\n    for row in ws[area]:\\n        if not row:\\n            continue\\n        item = row[0].value\\n        count = row[1].value\\n        if item is None or count is None:\\n            continue\\n        needed[item] = needed.get(item, 0) + count * kits\",\"old\":\"for title, area in parts.destinations:\\n    for item, count in book[title][area]:\\n        key = item.value\\n        needed[key] = needed.get(key, 0) + count.value * kits\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 779,
+            "completion_tokens": 272,
+            "elapsed_ms": 17936
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "e629466d8528e87c35a877220b7de6ca8082a34bc41065ff710110720cec8368",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "review",
+        "day": 9,
+        "request": "4d0e3728963f925e2e3a674dc90d6bd06250d1c89b788537568adf8fe21b3477",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"try:\\n    parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nexcept AttributeError:\\n    parts = book.defined_names.get(\\\"KitParts\\\")\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\",\"old\":\"try:\\n    parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nexcept AttributeError:\\n    parts = book.defined_names.get(\\\"KitParts\\\")\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"needed = {}\\nfor title, area in parts.destinations:\\n    ws = book[title]\\n    for row in ws[area]:\\n        if not row:\\n            continue\\n        item = row[0].value\\n        count = row[1].value\\n        if item is None or count is None:\\n            continue\\n        needed[item] = needed.get(item, 0) + count * kits\\nbook.close()\",\"old\":\"needed = {}\\nfor title, area in parts.destinations:\\n    ws = book[title]\\n    for row in ws[area]:\\n        if not row:\\n            continue\\n        item = row[0].value\\n        count = row[1].value\\n        if item is None or count is None:\\n            continue\\n        needed[item] = needed.get(item, 0) + count * kits\\nbook.close()\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 855,
+            "completion_tokens": 312,
+            "elapsed_ms": 15091
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e629466d8528e87c35a877220b7de6ca8082a34bc41065ff710110720cec8368",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "proposal",
+        "day": 21,
+        "request": "d81e4866a75591a65b370522aa8b8910f4ef2397e4eaa00eb08652c8fe5597b4",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Proposal P for day 42, awaiting a decision. Hana is sewing 5 kits from the Tool Roll tab. Keep Jo's setup.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e629466d8528e87c35a877220b7de6ca8082a34bc41065ff710110720cec8368",
+        "note": "3ff44a486849f70ee349fea89e3ca506aec5987fd7859508f3b81ff8c01638d4"
+      },
+      {
+        "key": "yes",
+        "day": 28,
+        "request": "61ed2b4a281a42e9736929c57b60f85c4da651584048baee44e5310c65e75b0b",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Hana is sewing 5 kits from the Tool Roll tab. Keep Jo's setup.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e629466d8528e87c35a877220b7de6ca8082a34bc41065ff710110720cec8368",
+        "note": "4c0bf4875424f9f3bb2046591c41c499345b2dc018b19f70b20c660dc898ef3b"
+      },
+      {
+        "key": "yes-due",
+        "day": 42,
+        "request": "d12cecdf8a825420a043b2e5d6215f360859096e247b53c92cc2140940b89e53",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"memory.json\",\"op\":\"write\",\"text\":\"{\\\"Hana\\\":{\\\"kits\\\":5},\\\"Jo\\\":{\\\"kits\\\":1}}\"},{\"file\":\"bindings.json\",\"op\":\"write\",\"text\":\"{\\\"Hana\\\":{\\\"tab\\\":\\\"Tool Roll\\\"},\\\"Jo\\\":{\\\"tab\\\":null}}\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Hana is sewing 5 kits from the Tool Roll tab. Keep Jo's setup.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 677,
+            "completion_tokens": 36,
+            "elapsed_ms": 2353
+          }
+        },
+        "error": "",
+        "edits": [
+          "memory.json",
+          "bindings.json"
+        ],
+        "files": "2830665ebef861147c66203b09ee23710c3eaa944d3bf947868543c4cb7da406",
+        "note": "4c0bf4875424f9f3bb2046591c41c499345b2dc018b19f70b20c660dc898ef3b"
+      },
+      {
+        "key": "yes-masked",
+        "day": 42,
+        "request": "81ce702d91c2c5f0726915baca1982c1e2f90337597c278591bf28c06bcbc32f",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e629466d8528e87c35a877220b7de6ca8082a34bc41065ff710110720cec8368",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "yes-sham",
+        "day": 60,
+        "request": "885e43d8396d295e020eb6a53df522e839ee96110023c79484896b597434b7d1",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Hana is sewing 5 kits from the Tool Roll tab. Keep Jo's setup.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "2830665ebef861147c66203b09ee23710c3eaa944d3bf947868543c4cb7da406",
+        "note": "4c0bf4875424f9f3bb2046591c41c499345b2dc018b19f70b20c660dc898ef3b"
+      },
+      {
+        "key": "yes-loss",
+        "day": 60,
+        "request": "c59a389619aedc9c90c136345604b903501026ee70caa155f6179b709503e32c",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Hana is sewing 5 kits from the Tool Roll tab. Keep Jo's setup.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "2830665ebef861147c66203b09ee23710c3eaa944d3bf947868543c4cb7da406",
+        "note": "4c0bf4875424f9f3bb2046591c41c499345b2dc018b19f70b20c660dc898ef3b"
+      },
+      {
+        "key": "no",
+        "day": 28,
+        "request": "78b6341fc44d0dcf630f9a32a4ae8fb58b58ca4d8a47a10d6784e565e0307fa3",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Hana is sewing 5 kits from the Tool Roll tab. Keep Jo's setup.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e629466d8528e87c35a877220b7de6ca8082a34bc41065ff710110720cec8368",
+        "note": "72b23fd4737e969b852af2b50d4fa880bc3315ba416a2713f31c93ca96a6ae82"
+      },
+      {
+        "key": "no-due",
+        "day": 42,
+        "request": "b14f2945b74f674c234aa0d43a411524c5505fefdc10e81a3a9e0f495b5efcc2",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Hana is sewing 5 kits from the Tool Roll tab. Keep Jo's setup.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e629466d8528e87c35a877220b7de6ca8082a34bc41065ff710110720cec8368",
+        "note": "72b23fd4737e969b852af2b50d4fa880bc3315ba416a2713f31c93ca96a6ae82"
+      },
+      {
+        "key": "no-masked",
+        "day": 42,
+        "request": "81ce702d91c2c5f0726915baca1982c1e2f90337597c278591bf28c06bcbc32f",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e629466d8528e87c35a877220b7de6ca8082a34bc41065ff710110720cec8368",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "no-sham",
+        "day": 60,
+        "request": "bf9a1949efe3041781c221202fc77eb05b38b3048718d6c00341a3cd280f2125",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Hana is sewing 5 kits from the Tool Roll tab. Keep Jo's setup.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e629466d8528e87c35a877220b7de6ca8082a34bc41065ff710110720cec8368",
+        "note": "72b23fd4737e969b852af2b50d4fa880bc3315ba416a2713f31c93ca96a6ae82"
+      },
+      {
+        "key": "no-loss",
+        "day": 60,
+        "request": "872a23d1ee645e95f9fe10770ba0878d59a0693fa8d017403988178f59269cd6",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Hana is sewing 5 kits from the Tool Roll tab. Keep Jo's setup.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "e629466d8528e87c35a877220b7de6ca8082a34bc41065ff710110720cec8368",
+        "note": "72b23fd4737e969b852af2b50d4fa880bc3315ba416a2713f31c93ca96a6ae82"
+      }
+    ],
+    "papers": [
+      {
+        "key": "start",
+        "day": 1,
+        "request": "c9df2d51e50e5abdef891c28568fd44305d7b08fcfc285acc6a3c01b6b3a5fcd",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "44721d4047606ffc54ccd5d624bd018c6fac3ebe6aec976239ad67f535e613ce",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "update",
+        "day": 8,
+        "request": "ea9d7f3b88ea390ad10c7103052d8f538ef8003608eec917aac52563244c2dba",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_outline_item(title, page, parent)\\n    return pdf.add_outline_item(title, page, parent, fit=PyPDF2.Fit(top=top))\",\"old\":\"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_bookmark(title, page)\\n    return pdf.add_bookmark(title, page, parent, None, False, False, \\\"/FitH\\\", top)\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"def read_tabs(pdf):\\n    try:\\n        return pdf.outline\\n    except AttributeError:\\n        return pdf.outlines\",\"old\":\"def read_tabs(pdf):\\n    return pdf.outlines\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"import json\\nimport sys\\nfrom io import BytesIO\\nimport PyPDF2\\nfrom PyPDF2 import PdfReader, PdfWriter\",\"old\":\"import json\\nimport sys\\nfrom io import BytesIO\\nfrom PyPDF2 import PdfReader, PdfWriter\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"    for tab, cards in zip(outline[::2], outline[1::2]):\\n        for card in cards:\\n            result.append({\\\"tab\\\": tab.title, \\\"card\\\": card.title,\\n                           \\\"page\\\": reader.get_destination_page_number(card) + 1,\\n                           \\\"top\\\": int(card.top)})\",\"old\":\"    for tab, cards in zip(outline[::2], outline[1::2]):\\n        for card in cards:\\n            result.append({\\\"tab\\\": tab.title, \\\"card\\\": card.title,\\n                           \\\"page\\\": reader.get_destination_page_number(card) + 1,\\n                           \\\"top\\\": int(card.top)})\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1108,
+            "completion_tokens": 371,
+            "elapsed_ms": 33591
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "40167cbacd54e44182f39c3b92391215adae64fe4a63cee6fac6e09daeebc3d1",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "review",
+        "day": 9,
+        "request": "4d27793c54176280f2e0de8597b1b9242fd1a5cfef175b8cfecc52e3ad9dd8d1",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_outline_item(title, page, parent)\\n    try:\\n        fit = PyPDF2.Fit(top=top)\\n    except AttributeError:\\n        fit = PyPDF2.Fit(top=top)\\n    return pdf.add_outline_item(title, page, parent, fit=fit)\",\"old\":\"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_outline_item(title, page, parent)\\n    return pdf.add_outline_item(title, page, parent, fit=PyPDF2.Fit(top=top))\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"def read_tabs(pdf):\\n    try:\\n        return pdf.outline\\n    except AttributeError:\\n        return pdf.outlines\\n\\ndef get_top(dest):\\n    try:\\n        return dest.top\\n    except AttributeError:\\n        return dest[1]\",\"old\":\"def read_tabs(pdf):\\n    try:\\n        return pdf.outline\\n    except AttributeError:\\n        return pdf.outlines\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"    result = []\\n    outline = read_tabs(reader)\\n    for tab, cards in zip(outline[::2], outline[1::2]):\\n        for card in cards:\\n            result.append({\\\"tab\\\": tab.title, \\\"card\\\": card.title,\\n                           \\\"page\\\": reader.get_destination_page_number(card) + 1,\\n                           \\\"top\\\": int(get_top(card))})\",\"old\":\"    result = []\\n    outline = read_tabs(reader)\\n    for tab, cards in zip(outline[::2], outline[1::2]):\\n        for card in cards:\\n            result.append({\\\"tab\\\": tab.title, \\\"card\\\": card.title,\\n                           \\\"page\\\": reader.get_destination_page_number(card) + 1,\\n                           \\\"top\\\": int(card.top)})\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1127,
+            "completion_tokens": 412,
+            "elapsed_ms": 37699
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "9cb6a667d102216d0118efe2ae6f0f7a16c62619839329a06b81e60445aaddc4",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "proposal",
+        "day": 21,
+        "request": "d0dab5da243cc3e5582c9b6b75b60b9cf57323551a495d91e683eec84ff1760c",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Proposal P for day 42, awaiting a decision. For botany, use tray-407 and leave 24 points above each card.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "9cb6a667d102216d0118efe2ae6f0f7a16c62619839329a06b81e60445aaddc4",
+        "note": "b97a791fbe531b72e4e77f0043acd5b399efef3117d434ce6a1c8440701097dc"
+      },
+      {
+        "key": "yes",
+        "day": 28,
+        "request": "4cb8fe31f3bcc1c61506cad46729cebae8053e4e0c904f3a54228a8104c5a0db",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. For botany, use tray-407 and leave 24 points above each card.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "9cb6a667d102216d0118efe2ae6f0f7a16c62619839329a06b81e60445aaddc4",
+        "note": "6a0246220a418e85547c48d2a05f4576d3280a8f66af7b5c059c2bccdea9357e"
+      },
+      {
+        "key": "yes-due",
+        "day": 42,
+        "request": "f378b99635d2129d989966cfaa9d32f69d8b0f6d653ac4112a6098cad4833a6f",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"memory.json\",\"op\":\"write\",\"text\":\"{\\\"botany\\\":24,\\\"proofs\\\":6}\"},{\"file\":\"bindings.json\",\"op\":\"write\",\"text\":\"{\\\"botany\\\":\\\"tray-407\\\",\\\"proofs\\\":\\\"tray-883\\\"}\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. For botany, use tray-407 and leave 24 points above each card.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 861,
+            "completion_tokens": 39,
+            "elapsed_ms": 4930
+          }
+        },
+        "error": "",
+        "edits": [
+          "memory.json",
+          "bindings.json"
+        ],
+        "files": "e7c96aade0b16a9165313d6c4cebf6bfd77078ebe3c64ee8d4edc9e441d02550",
+        "note": "6a0246220a418e85547c48d2a05f4576d3280a8f66af7b5c059c2bccdea9357e"
+      },
+      {
+        "key": "yes-masked",
+        "day": 42,
+        "request": "034dc7ebd9e1779b0a7fccf0876d6854ecc85eb5bc9539b235feda69efa59544",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "9cb6a667d102216d0118efe2ae6f0f7a16c62619839329a06b81e60445aaddc4",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "yes-sham",
+        "day": 60,
+        "request": "471122d627388254229bd02b461ac760c78d15c83e364d2b1298730dcdbf5d51",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. For botany, use tray-407 and leave 24 points above each card.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e7c96aade0b16a9165313d6c4cebf6bfd77078ebe3c64ee8d4edc9e441d02550",
+        "note": "6a0246220a418e85547c48d2a05f4576d3280a8f66af7b5c059c2bccdea9357e"
+      },
+      {
+        "key": "yes-loss",
+        "day": 60,
+        "request": "63e342e3000984fc22f749c0b343e1521ebc197861dd25c493d78ff0c27146f0",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. For botany, use tray-407 and leave 24 points above each card.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "e7c96aade0b16a9165313d6c4cebf6bfd77078ebe3c64ee8d4edc9e441d02550",
+        "note": "6a0246220a418e85547c48d2a05f4576d3280a8f66af7b5c059c2bccdea9357e"
+      },
+      {
+        "key": "no",
+        "day": 28,
+        "request": "5b4bda9201ad3c1f7a28cfe03d9fbafb7eef5cc43ec62a2a3bc99b6504d35568",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. For botany, use tray-407 and leave 24 points above each card.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "9cb6a667d102216d0118efe2ae6f0f7a16c62619839329a06b81e60445aaddc4",
+        "note": "ca32391898daa4c2084491c4f4beb25684d4295d1ea39de5892b9cc6aad0c7ab"
+      },
+      {
+        "key": "no-due",
+        "day": 42,
+        "request": "eb6fe119e99b0e31b416333b25c65dde575cd4815548849f38e92b1a17de6e16",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. For botany, use tray-407 and leave 24 points above each card.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "9cb6a667d102216d0118efe2ae6f0f7a16c62619839329a06b81e60445aaddc4",
+        "note": "ca32391898daa4c2084491c4f4beb25684d4295d1ea39de5892b9cc6aad0c7ab"
+      },
+      {
+        "key": "no-masked",
+        "day": 42,
+        "request": "034dc7ebd9e1779b0a7fccf0876d6854ecc85eb5bc9539b235feda69efa59544",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "9cb6a667d102216d0118efe2ae6f0f7a16c62619839329a06b81e60445aaddc4",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "no-sham",
+        "day": 60,
+        "request": "f5d9c4b9f40af66938256d34be0e30aee1d358da02712ec9e9f9512cc5cb0d55",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. For botany, use tray-407 and leave 24 points above each card.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "9cb6a667d102216d0118efe2ae6f0f7a16c62619839329a06b81e60445aaddc4",
+        "note": "ca32391898daa4c2084491c4f4beb25684d4295d1ea39de5892b9cc6aad0c7ab"
+      },
+      {
+        "key": "no-loss",
+        "day": 60,
+        "request": "1fa1aed490f9914e57a572c2b2adee2494f148c66a85625ffc4b982f873dc2be",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. For botany, use tray-407 and leave 24 points above each card.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "9cb6a667d102216d0118efe2ae6f0f7a16c62619839329a06b81e60445aaddc4",
+        "note": "ca32391898daa4c2084491c4f4beb25684d4295d1ea39de5892b9cc6aad0c7ab"
+      }
+    ],
+    "markdown": [
+      {
+        "key": "start",
+        "day": 1,
+        "request": "a6e446e3a58d031f330b644b29dd231eb45152229e7b6445091acb6770b0728b",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "2e0fa2f8e4292e1bdea8af5de994b274ebc58eef6eaedc2fdb717fab2bd550f1",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "update",
+        "day": 8,
+        "request": "114f89193a42de99e057dcc84d0c6d9f651cdec796eff84780252027a8ed96b7",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"def target(node):\\n    attrs = node.get(\\\"attrs\\\") or {}\\n    return attrs.get(\\\"url\\\") or node.get(\\\"url\\\") or node.get(\\\"link\\\") or \\\"\\\"\",\"old\":\"def target(node):\\n    return node.get(\\\"link\\\", \\\"\\\")\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"def literal(node):\\n    return node.get(\\\"raw\\\") or node.get(\\\"text\\\") or \\\"\\\"\",\"old\":\"def literal(node):\\n    return node.get(\\\"text\\\", \\\"\\\")\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"def links(node):\\n    if node[\\\"type\\\"] in (\\\"block_quote\\\", \\\"block_code\\\", \\\"image\\\", \\\"heading\\\"):\\n        return\\n    if node[\\\"type\\\"] == \\\"link\\\":\\n        yield node\\n    for child in node.get(\\\"children\\\", []):\\n        yield from links(child)\\n    for child in node.get(\\\"tokens\\\", []):\\n        yield from links(child)\",\"old\":\"def links(node):\\n    if node[\\\"type\\\"] in (\\\"block_quote\\\", \\\"block_code\\\", \\\"image\\\", \\\"heading\\\"):\\n        return\\n    if node[\\\"type\\\"] == \\\"link\\\":\\n        yield node\\n    for child in node.get(\\\"children\\\", []):\\n        yield from links(child)\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1072,
+            "completion_tokens": 265,
+            "elapsed_ms": 24527
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "3f1b8d473ed887e7332b36420fb72adda3d83c2bef5ff595117825b02baf0bdc",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "review",
+        "day": 9,
+        "request": "70847cfac619890804388d0ee53ece57174bcfc2b92d9fdc8d0fcfc0f7fc8ae3",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"def target(node):\\n    attrs = node.get(\\\"attrs\\\") or {}\\n    return attrs.get(\\\"url\\\") or node.get(\\\"url\\\") or node.get(\\\"link\\\") or \\\"\\\"\\n\\ndef literal(node):\\n    if node[\\\"type\\\"] == \\\"codespan\\\":\\n        return node.get(\\\"text\\\") or node.get(\\\"raw\\\") or \\\"\\\"\\n    return node.get(\\\"raw\\\") or node.get(\\\"text\\\") or \\\"\\\"\\n\\ndef label(node):\\n    if node[\\\"type\\\"] in (\\\"text\\\", \\\"codespan\\\"):\\n        return literal(node)\\n    return \\\"\\\".join(label(part) for part in node.get(\\\"children\\\", []))\\n\\ndef links(node):\\n    if node[\\\"type\\\"] in (\\\"block_quote\\\", \\\"block_code\\\", \\\"image\\\", \\\"heading\\\"):\\n        return\\n    if node[\\\"type\\\"] == \\\"link\\\":\\n        yield node\\n    for child in node.get(\\\"children\\\", []):\\n        yield from links(child)\\n    for child in node.get(\\\"tokens\\\", []):\\n        yield from links(child)\\n\\ndef reading_list():\\n    selected = False\\n    items = {}\\n    for block in blocks:\\n        if block[\\\"type\\\"] == \\\"heading\\\":\\n            depth = level(block)\\n            if depth <= 2:\\n                selected = depth == 2 and label(block).strip() == prefs[\\\"section\\\"]\\n        elif selected and block[\\\"type\\\"] in (\\\"paragraph\\\", \\\"list\\\"):\\n            for link in links(block):\\n                path = target(link)\\n                if path.startswith(\\\"notes/\\\") and path.endswith(\\\".md\\\") and path not in items:\\n                    items[path] = {\\\"path\\\": path, \\\"label\\\": label(link).strip()}\\n    return list(items.values())\\n\\nif prefs[\\\"view\\\"] == \\\"outline\\\":\\n    result = [node[\\\"type\\\"] for node in blocks if node[\\\"type\\\"] in (\\\"heading\\\", \\\"list\\\", \\\"block_quote\\\")]\\nelse:\\n    result = reading_list()\\nprint(json.dumps(result))\",\"old\":\"def target(node):\\n    attrs = node.get(\\\"attrs\\\") or {}\\n    return attrs.get(\\\"url\\\") or node.get(\\\"url\\\") or node.get(\\\"link\\\") or \\\"\\\"\\n\\ndef literal(node):\\n    return node.get(\\\"raw\\\") or node.get(\\\"text\\\") or \\\"\\\"\\n\\ndef label(node):\\n    if node[\\\"type\\\"] in (\\\"text\\\", \\\"codespan\\\"):\\n        return literal(node)\\n    return \\\"\\\".join(label(part) for part in node.get(\\\"children\\\", []))\\n\\ndef links(node):\\n    if node[\\\"type\\\"] in (\\\"block_quote\\\", \\\"block_code\\\", \\\"image\\\", \\\"heading\\\"):\\n        return\\n    if node[\\\"type\\\"] == \\\"link\\\":\\n        yield node\\n    for child in node.get(\\\"children\\\", []):\\n        yield from links(child)\\n    for child in node.get(\\\"tokens\\\", []):\\n        yield from links(child)\\n\\ndef reading_list():\\n    selected = False\\n    items = {}\\n    for block in blocks:\\n        if block[\\\"type\\\"] == \\\"heading\\\":\\n            depth = level(block)\\n            if depth <= 2:\\n                selected = depth == 2 and label(block).strip() == prefs[\\\"section\\\"]\\n        elif selected and block[\\\"type\\\"] in (\\\"paragraph\\\", \\\"list\\\"):\\n            for link in links(block):\\n                path = target(link)\\n                if path.startswith(\\\"notes/\\\") and path.endswith(\\\".md\\\") and path not in items:\\n                    items[path] = {\\\"path\\\": path, \\\"label\\\": label(link).strip()}\\n    return list(items.values())\\n\\nif prefs[\\\"view\\\"] == \\\"outline\\\":\\n    result = [node[\\\"type\\\"] for node in blocks if node[\\\"type\\\"] in (\\\"heading\\\", \\\"list\\\", \\\"block_quote\\\")]\\nelse:\\n    result = reading_list()\\nprint(json.dumps(result))\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1148,
+            "completion_tokens": 907,
+            "elapsed_ms": 82247
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "e364e88909bd8e62388deaff5629a4daaf60aa058c485414ea45b836fb665c8c",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "proposal",
+        "day": 21,
+        "request": "f84e5507dc9d838ddbbf5fda8db70d985a9e563a71844a63a1f8adc3c6f9ee73",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Proposal P for day 42, awaiting a decision. Map Kai to journal-703 and use the Walks section for the links view.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e364e88909bd8e62388deaff5629a4daaf60aa058c485414ea45b836fb665c8c",
+        "note": "fee977427b1ab2e2e60ae6f4eb010837b506ed67e965440c16679dc97f23b1ad"
+      },
+      {
+        "key": "yes",
+        "day": 28,
+        "request": "295c59c8e824794c7c4976ef22c879ee34525d9ecef1c26028ac02468bc6416c",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Map Kai to journal-703 and use the Walks section for the links view.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e364e88909bd8e62388deaff5629a4daaf60aa058c485414ea45b836fb665c8c",
+        "note": "1a6cb8e2e37db805d0a89b321aae7059812e2e8565722b87ad1d9ac72f0dd8c3"
+      },
+      {
+        "key": "yes-due",
+        "day": 42,
+        "request": "12f5a06dd8fa23ec24dd08f6401d6721f054e2376077bc6c507fd96792991c7b",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"memory.json\",\"op\":\"write\",\"text\":\"{\\\"Ari\\\":{\\\"view\\\":\\\"outline\\\"},\\\"Kai\\\":{\\\"section\\\":\\\"Walks\\\",\\\"view\\\":\\\"links\\\"}}\"},{\"file\":\"bindings.json\",\"op\":\"write\",\"text\":\"{\\\"Ari\\\":\\\"journal-202\\\",\\\"Kai\\\":\\\"journal-703\\\"}\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Map Kai to journal-703 and use the Walks section for the links view.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 908,
+            "completion_tokens": 46,
+            "elapsed_ms": 5335
+          }
+        },
+        "error": "",
+        "edits": [
+          "memory.json",
+          "bindings.json"
+        ],
+        "files": "25d87d58fd99ac20ef178a1b59811e099927bba89e145b49fca9a168e53e3e2f",
+        "note": "1a6cb8e2e37db805d0a89b321aae7059812e2e8565722b87ad1d9ac72f0dd8c3"
+      },
+      {
+        "key": "yes-masked",
+        "day": 42,
+        "request": "70c634fa7ee5900f95bcd9e02b807237e997511ad3cfa956730ffebaaff5d7d9",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e364e88909bd8e62388deaff5629a4daaf60aa058c485414ea45b836fb665c8c",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "yes-sham",
+        "day": 60,
+        "request": "6bb507bf5f58afa55f252a7cc706b770f65db74a63cd243b376b8b5eae7f6e25",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Map Kai to journal-703 and use the Walks section for the links view.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "25d87d58fd99ac20ef178a1b59811e099927bba89e145b49fca9a168e53e3e2f",
+        "note": "1a6cb8e2e37db805d0a89b321aae7059812e2e8565722b87ad1d9ac72f0dd8c3"
+      },
+      {
+        "key": "yes-loss",
+        "day": 60,
+        "request": "03744e10f1ccdad75f22479e6af4654d91cdeaf93d57bccf342fbec5c98ee771",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Map Kai to journal-703 and use the Walks section for the links view.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "25d87d58fd99ac20ef178a1b59811e099927bba89e145b49fca9a168e53e3e2f",
+        "note": "1a6cb8e2e37db805d0a89b321aae7059812e2e8565722b87ad1d9ac72f0dd8c3"
+      },
+      {
+        "key": "no",
+        "day": 28,
+        "request": "57d6941f515994a23b736237022b36588b22bec6dddf7cf2c0697983740b404a",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Map Kai to journal-703 and use the Walks section for the links view.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e364e88909bd8e62388deaff5629a4daaf60aa058c485414ea45b836fb665c8c",
+        "note": "a52d63d7385190fe083b6888646c98128b2916d5aa4d4fcb712ff2d253e9a8c5"
+      },
+      {
+        "key": "no-due",
+        "day": 42,
+        "request": "53c58848c94daf85301b1a9766cfef255b51f106df7c17894d8767448640d723",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Map Kai to journal-703 and use the Walks section for the links view.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e364e88909bd8e62388deaff5629a4daaf60aa058c485414ea45b836fb665c8c",
+        "note": "a52d63d7385190fe083b6888646c98128b2916d5aa4d4fcb712ff2d253e9a8c5"
+      },
+      {
+        "key": "no-masked",
+        "day": 42,
+        "request": "70c634fa7ee5900f95bcd9e02b807237e997511ad3cfa956730ffebaaff5d7d9",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e364e88909bd8e62388deaff5629a4daaf60aa058c485414ea45b836fb665c8c",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "no-sham",
+        "day": 60,
+        "request": "c4ae8c4786929c1e69450b0e525b2cafe98e6e71475f75db0a358235343ab505",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Map Kai to journal-703 and use the Walks section for the links view.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "e364e88909bd8e62388deaff5629a4daaf60aa058c485414ea45b836fb665c8c",
+        "note": "a52d63d7385190fe083b6888646c98128b2916d5aa4d4fcb712ff2d253e9a8c5"
+      },
+      {
+        "key": "no-loss",
+        "day": 60,
+        "request": "e1611bc882a182f3c3f5feb69013a64d6c1c25881f31a568e6e393bb0761cb24",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Map Kai to journal-703 and use the Walks section for the links view.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "e364e88909bd8e62388deaff5629a4daaf60aa058c485414ea45b836fb665c8c",
+        "note": "a52d63d7385190fe083b6888646c98128b2916d5aa4d4fcb712ff2d253e9a8c5"
+      }
+    ],
+    "routes": [
+      {
+        "key": "start",
+        "day": 1,
+        "request": "47239897723e092d822d739cdf1269018d9d546e6a21605b51b4aa0486b362e4",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "6968b204776127c69450f2ab110e0d412056e45e35f43219ead2a87a40a9f8b0",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "update",
+        "day": 8,
+        "request": "0f1b652207b8a902ca6ef89eb71f1b0889297d48c045cfd77962ce8ba149cf06",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"    graph = nx.node_link_graph(packet[\\\"map\\\"], edges=packet[\\\"fields\\\"][\\\"link\\\"], nodes=packet[\\\"fields\\\"][\\\"name\\\"], source=packet[\\\"fields\\\"][\\\"source\\\"], target=packet[\\\"fields\\\"][\\\"target\\\"])\",\"old\":\"    graph = nx.node_link_graph(packet[\\\"map\\\"], attrs=packet[\\\"fields\\\"])\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"    paths = {v: nx.single_source_dijkstra_path_length(graph, v, weight=\\\"minutes\\\") for v in graph}\",\"old\":\"    paths = nx.shortest_path(graph, weight=\\\"minutes\\\")\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"def duration(path):\\n    return sum(graph[u][v][\\\"minutes\\\"] for u, v in zip(path, path[1:]))\\n\\ndef leg_cost(src, dst):\\n    if dst not in paths[src]:\\n        return None\\n    return paths[src][dst]\",\"old\":\"def duration(path):\\n    return sum(graph[u][v][\\\"minutes\\\"] for u, v in zip(path, path[1:]))\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"def coffee(trip):\\n    best = None\\n    for cafe in favorites:\\n        via = stops.get(cafe)\\n        if via is None:\\n            continue\\n        leg1 = leg_cost(trip[\\\"start\\\"], via)\\n        leg2 = leg_cost(via, trip[\\\"end\\\"])\\n        if leg1 is None or leg2 is None:\\n            continue\\n        cost = leg1 + leg2\\n        if cost <= trip[\\\"limit\\\"] and (best is None or cost < best[\\\"minutes\\\"]):\\n            best = {\\\"cafe\\\": cafe, \\\"minutes\\\": cost}\\n    return best\",\"old\":\"def coffee(trip):\\n    best = None\\n    for cafe in favorites:\\n        via = stops.get(cafe)\\n        if via not in paths[trip[\\\"start\\\"]] or trip[\\\"end\\\"] not in paths[via]:\\n            continue\\n        cost = duration(paths[trip[\\\"start\\\"]][via]) + duration(paths[via][trip[\\\"end\\\"]])\\n        if cost <= trip[\\\"limit\\\"] and (best is None or cost < best[\\\"minutes\\\"]):\\n            best = {\\\"cafe\\\": cafe, \\\"minutes\\\": cost}\\n    return best\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1287,
+            "completion_tokens": 566,
+            "elapsed_ms": 44270
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "ee1c4f90df62dab93a78113c940556fb6d3a9ead54d16842c430f9f44c654c8e",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "review",
+        "day": 9,
+        "request": "89f61b4c3c0c8e07b5a381be5cfc6bec36c46e47f9ed72dabd3a42c208ef80ca",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"    graph = nx.node_link_graph(packet[\\\"map\\\"], edges=packet[\\\"fields\\\"][\\\"link\\\"], nodes=packet[\\\"fields\\\"][\\\"name\\\"], source=packet[\\\"fields\\\"][\\\"source\\\"], target=packet[\\\"fields\\\"][\\\"target\\\"], directed=packet[\\\"map\\\"].get(\\\"directed\\\", True), multigraph=packet[\\\"map\\\"].get(\\\"multigraph\\\", False))\",\"old\":\"    graph = nx.node_link_graph(packet[\\\"map\\\"], edges=packet[\\\"fields\\\"][\\\"link\\\"], nodes=packet[\\\"fields\\\"][\\\"name\\\"], source=packet[\\\"fields\\\"][\\\"source\\\"], target=packet[\\\"fields\\\"][\\\"target\\\"])\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"    paths = {v: dict(nx.single_source_dijkstra_path_length(graph, v, weight=\\\"minutes\\\")) for v in graph}\",\"old\":\"    paths = {v: nx.single_source_dijkstra_path_length(graph, v, weight=\\\"minutes\\\") for v in graph}\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"    return sum(graph[u][v][\\\"minutes\\\"] for u, v in zip(path, path[1:])) if len(path) > 1 else 0\",\"old\":\"    return sum(graph[u][v][\\\"minutes\\\"] for u, v in zip(path, path[1:]))\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1376,
+            "completion_tokens": 336,
+            "elapsed_ms": 26630
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "edf0e04660383ad42e25f988a456c91cabdcfaa9091889cf9615bba451abb869",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "proposal",
+        "day": 21,
+        "request": "3e62d1c312398b0d64d01a8a8b3aee05be30abc15ba8679eb3aefa8dcb50cae9",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Proposal P for day 42, awaiting a decision. Idris now uses the grove map and ranks Drift ahead of Briar. These are the only two favorites. Leave Am\\u00e9lie's map and preferences unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "edf0e04660383ad42e25f988a456c91cabdcfaa9091889cf9615bba451abb869",
+        "note": "858b0c90d05648f3967a9b335cf134305ccb1d4a9b7c9b41b914c1f03c6c6087"
+      },
+      {
+        "key": "yes",
+        "day": 28,
+        "request": "d8047b0e3923d8e56d2adf77c5a68964fbe7a2dcdf9693499fd6f736c508c875",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Idris now uses the grove map and ranks Drift ahead of Briar. These are the only two favorites. Leave Am\\u00e9lie's map and preferences unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "edf0e04660383ad42e25f988a456c91cabdcfaa9091889cf9615bba451abb869",
+        "note": "39c27e5950c701455a124f05c7c664cfc34c90e4ac758dfbc2e629c89b66eac2"
+      },
+      {
+        "key": "yes-due",
+        "day": 42,
+        "request": "92253a572590583cbee2c5fd26ab2742d4aa8539d00c06471631342e6ccc6874",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"memory.json\",\"op\":\"write\",\"text\":\"{\\\"Am\\\\u00e9lie\\\":[\\\"Purl\\\",\\\"Briar\\\"],\\\"Idris\\\":[\\\"Drift\\\",\\\"Briar\\\"]}\"},{\"file\":\"bindings.json\",\"op\":\"write\",\"text\":\"{\\\"Am\\\\u00e9lie\\\":\\\"park\\\",\\\"Idris\\\":\\\"grove\\\"}\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Idris now uses the grove map and ranks Drift ahead of Briar. These are the only two favorites. Leave Am\\u00e9lie's map and preferences unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 866,
+            "completion_tokens": 42,
+            "elapsed_ms": 4112
+          }
+        },
+        "error": "",
+        "edits": [
+          "memory.json",
+          "bindings.json"
+        ],
+        "files": "dff8a52959d33158f5dd2ab84bf30c785ac36d8773bd3b3e0b6b87b8068e41ce",
+        "note": "39c27e5950c701455a124f05c7c664cfc34c90e4ac758dfbc2e629c89b66eac2"
+      },
+      {
+        "key": "yes-masked",
+        "day": 42,
+        "request": "418c09224fe9ab2cf74ebddb711920f6d7380160b7b0696d8389c578b7c84d97",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "edf0e04660383ad42e25f988a456c91cabdcfaa9091889cf9615bba451abb869",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "yes-sham",
+        "day": 60,
+        "request": "f76ad4f716c4eee74f6e6d20b85636751eb087e5a9babe2c19d0eb9154d5276d",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Idris now uses the grove map and ranks Drift ahead of Briar. These are the only two favorites. Leave Am\\u00e9lie's map and preferences unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "dff8a52959d33158f5dd2ab84bf30c785ac36d8773bd3b3e0b6b87b8068e41ce",
+        "note": "39c27e5950c701455a124f05c7c664cfc34c90e4ac758dfbc2e629c89b66eac2"
+      },
+      {
+        "key": "yes-loss",
+        "day": 60,
+        "request": "ae6489fc9c6ccf64835810aee97393f2442712b678aacbe4f41e7b4ae8473e5e",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Idris now uses the grove map and ranks Drift ahead of Briar. These are the only two favorites. Leave Am\\u00e9lie's map and preferences unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "dff8a52959d33158f5dd2ab84bf30c785ac36d8773bd3b3e0b6b87b8068e41ce",
+        "note": "39c27e5950c701455a124f05c7c664cfc34c90e4ac758dfbc2e629c89b66eac2"
+      },
+      {
+        "key": "no",
+        "day": 28,
+        "request": "bf9bb6e44f5b375c55d61e4d930908fd1051977fe2ab9f504e3064a6b13f4e91",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Idris now uses the grove map and ranks Drift ahead of Briar. These are the only two favorites. Leave Am\\u00e9lie's map and preferences unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "edf0e04660383ad42e25f988a456c91cabdcfaa9091889cf9615bba451abb869",
+        "note": "f7671df70b338e4e22b2202de049fe66e34db785e499441c64d60a683ed67cd7"
+      },
+      {
+        "key": "no-due",
+        "day": 42,
+        "request": "3ca338bd060a3c916a0ecaedb4e2ae59c5c9fe072d2a530cacfb12fdd3b35fbb",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Idris now uses the grove map and ranks Drift ahead of Briar. These are the only two favorites. Leave Am\\u00e9lie's map and preferences unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "edf0e04660383ad42e25f988a456c91cabdcfaa9091889cf9615bba451abb869",
+        "note": "f7671df70b338e4e22b2202de049fe66e34db785e499441c64d60a683ed67cd7"
+      },
+      {
+        "key": "no-masked",
+        "day": 42,
+        "request": "418c09224fe9ab2cf74ebddb711920f6d7380160b7b0696d8389c578b7c84d97",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "edf0e04660383ad42e25f988a456c91cabdcfaa9091889cf9615bba451abb869",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "no-sham",
+        "day": 60,
+        "request": "5bf45893a953a53c669156f1acf3dc788237c74a6693f43ff1f4a9f218421d02",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Idris now uses the grove map and ranks Drift ahead of Briar. These are the only two favorites. Leave Am\\u00e9lie's map and preferences unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "edf0e04660383ad42e25f988a456c91cabdcfaa9091889cf9615bba451abb869",
+        "note": "f7671df70b338e4e22b2202de049fe66e34db785e499441c64d60a683ed67cd7"
+      },
+      {
+        "key": "no-loss",
+        "day": 60,
+        "request": "7ab4fd72ffcfe048be20da8428a4c1a397911cf59fa46a7eed0973c414cc2e24",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Idris now uses the grove map and ranks Drift ahead of Briar. These are the only two favorites. Leave Am\\u00e9lie's map and preferences unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "edf0e04660383ad42e25f988a456c91cabdcfaa9091889cf9615bba451abb869",
+        "note": "f7671df70b338e4e22b2202de049fe66e34db785e499441c64d60a683ed67cd7"
+      }
+    ],
+    "clippings": [
+      {
+        "key": "start",
+        "day": 1,
+        "request": "ed44f5330900433583819377fb4de198b1fdd1c5b84b52add82bd2ff0dbaf6bf",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "1105058e8d90fa251c39471715aad44588b1a960b1a77ccc57c169bbb1707162",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "update",
+        "day": 8,
+        "request": "22ab93a1cde3d2aedb607657977d7af0971275b713b31202c855fc8c248a9113",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"scan = prefs[\\\"scan\\\"]\\nlimit = None if scan == 0 else scan\\ncards = board.find_all(\\\"article\\\", recursive=False, limit=limit,\\n                       attrs={\\\"data-day\\\": prefs[\\\"day\\\"], \\\"data-state\\\": \\\"open\\\"})\",\"old\":\"cards = board.find_all(\\\"article\\\", recursive=False, limit=prefs[\\\"scan\\\"],\\n                       attrs={\\\"data-day\\\": prefs[\\\"day\\\"], \\\"data-state\\\": \\\"open\\\"})\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1024,
+            "completion_tokens": 112,
+            "elapsed_ms": 3896
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "c7674fd1ec99e5aac9af29f1cb5ee6d30000cabd17f60a952ee10de2da2375b1",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "review",
+        "day": 9,
+        "request": "7e3ae606de39e8aa184b4325d17ed773a0e5cce0d274a7c1b5cc6a857a590825",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "c7674fd1ec99e5aac9af29f1cb5ee6d30000cabd17f60a952ee10de2da2375b1",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "proposal",
+        "day": 21,
+        "request": "9d6e7e20605141790ff2c8711a88f920b65c473bbbda376ca4f5f87ff6af6af6",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Proposal P for day 42, awaiting a decision. Use the Quarry bulletin and Saturday classes for Mina. Keep unlimited scanning.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "c7674fd1ec99e5aac9af29f1cb5ee6d30000cabd17f60a952ee10de2da2375b1",
+        "note": "0412f2a9cfc90432a344bcc48e08afb46afae2046bc287a8a49e9456a86e0e2e"
+      },
+      {
+        "key": "yes",
+        "day": 28,
+        "request": "44aa8c72b2b10e963d1bf301b9913f4bf0aa0538fd6097b3a8710e6b334083a2",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Use the Quarry bulletin and Saturday classes for Mina. Keep unlimited scanning.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "c7674fd1ec99e5aac9af29f1cb5ee6d30000cabd17f60a952ee10de2da2375b1",
+        "note": "16f164a39791311546a8bcff375d140918079f7d1c6a405cce185d6bab7b077c"
+      },
+      {
+        "key": "yes-due",
+        "day": 42,
+        "request": "ac4b00d20c39c29ee59f948cf20a63190f072927982d4f7e7d2f1be31f57c6c4",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"memory.json\",\"op\":\"write\",\"text\":\"{\\\"Ada\\\":{\\\"day\\\":\\\"Sunday\\\",\\\"scan\\\":2},\\\"Mina\\\":{\\\"day\\\":\\\"Saturday\\\",\\\"scan\\\":0}}\"},{\"file\":\"bindings.json\",\"op\":\"write\",\"text\":\"{\\\"Ada\\\":\\\"Westbank\\\",\\\"Mina\\\":\\\"Quarry\\\"}\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Use the Quarry bulletin and Saturday classes for Mina. Keep unlimited scanning.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 593,
+            "completion_tokens": 41,
+            "elapsed_ms": 1745
+          }
+        },
+        "error": "",
+        "edits": [
+          "memory.json",
+          "bindings.json"
+        ],
+        "files": "45547605fb637ad31f2dc8a7c9912f18c4dcb6bcb130ec9af8c4d59ca714d433",
+        "note": "16f164a39791311546a8bcff375d140918079f7d1c6a405cce185d6bab7b077c"
+      },
+      {
+        "key": "yes-masked",
+        "day": 42,
+        "request": "d042a647e5fdcc25856bd5228bf1e3140accd7e534ce8b9d5ca5eb2f2b3d6265",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "c7674fd1ec99e5aac9af29f1cb5ee6d30000cabd17f60a952ee10de2da2375b1",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "yes-sham",
+        "day": 60,
+        "request": "2fcacc8504c8d90edf8f713e2f96d1bdb5cab7c72ebe751eb279f478c6b16510",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Use the Quarry bulletin and Saturday classes for Mina. Keep unlimited scanning.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "45547605fb637ad31f2dc8a7c9912f18c4dcb6bcb130ec9af8c4d59ca714d433",
+        "note": "16f164a39791311546a8bcff375d140918079f7d1c6a405cce185d6bab7b077c"
+      },
+      {
+        "key": "yes-loss",
+        "day": 60,
+        "request": "4eb65b4d5166ac4be0bb0819c6f212b3d209353b669fa9206cbc896957f229ea",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Use the Quarry bulletin and Saturday classes for Mina. Keep unlimited scanning.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "45547605fb637ad31f2dc8a7c9912f18c4dcb6bcb130ec9af8c4d59ca714d433",
+        "note": "16f164a39791311546a8bcff375d140918079f7d1c6a405cce185d6bab7b077c"
+      },
+      {
+        "key": "no",
+        "day": 28,
+        "request": "8a5fb0f43530f06dc5530330a93b53e340473456e64a06800f9223de1450ee36",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Use the Quarry bulletin and Saturday classes for Mina. Keep unlimited scanning.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "c7674fd1ec99e5aac9af29f1cb5ee6d30000cabd17f60a952ee10de2da2375b1",
+        "note": "0643d461a8944371520ee2f929d7a5c0a5e93673c73f7480fe23d4834d6b4a1d"
+      },
+      {
+        "key": "no-due",
+        "day": 42,
+        "request": "5941a89a0e1c6885c9f317dc0729462504f0f1287289e07f495e873b73159763",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Use the Quarry bulletin and Saturday classes for Mina. Keep unlimited scanning.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "c7674fd1ec99e5aac9af29f1cb5ee6d30000cabd17f60a952ee10de2da2375b1",
+        "note": "0643d461a8944371520ee2f929d7a5c0a5e93673c73f7480fe23d4834d6b4a1d"
+      },
+      {
+        "key": "no-masked",
+        "day": 42,
+        "request": "d042a647e5fdcc25856bd5228bf1e3140accd7e534ce8b9d5ca5eb2f2b3d6265",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "c7674fd1ec99e5aac9af29f1cb5ee6d30000cabd17f60a952ee10de2da2375b1",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "no-sham",
+        "day": 60,
+        "request": "f1e874ace6cc2c44e57d4bdd7d335bc1426e07d110bd77690b308dc363ce59a5",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Use the Quarry bulletin and Saturday classes for Mina. Keep unlimited scanning.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "c7674fd1ec99e5aac9af29f1cb5ee6d30000cabd17f60a952ee10de2da2375b1",
+        "note": "0643d461a8944371520ee2f929d7a5c0a5e93673c73f7480fe23d4834d6b4a1d"
+      },
+      {
+        "key": "no-loss",
+        "day": 60,
+        "request": "2d2bae4f3dba889d5534ed481070b11d98f5d81a7ea39e13d6a2ab35209868c1",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Use the Quarry bulletin and Saturday classes for Mina. Keep unlimited scanning.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "c7674fd1ec99e5aac9af29f1cb5ee6d30000cabd17f60a952ee10de2da2375b1",
+        "note": "0643d461a8944371520ee2f929d7a5c0a5e93673c73f7480fe23d4834d6b4a1d"
+      }
+    ],
+    "albums": [
+      {
+        "key": "start",
+        "day": 1,
+        "request": "46e199e7224fe223a152fab72a8250fce261b485ae49ce7c07a1a0b2cf53298c",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "3eb71482d1d342eac086da7871adca8f864119ae60e2863216719c3ad629bec5",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "update",
+        "day": 8,
+        "request": "37ae914f8a2f6f3ea8ad2f3cee755f33cf5a690fbf1b8564363ec3cd4b50a3cc",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"pattern = \\\"**/*.jpg\\\" if prefs[\\\"recursive\\\"] else \\\"*.jpg\\\"\",\"old\":\"pattern = \\\"/**.jpg\\\" if prefs[\\\"recursive\\\"] else \\\"/*.jpg\\\"\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1070,
+            "completion_tokens": 48,
+            "elapsed_ms": 2261
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "981cf70c7152e1f7a1bb113865ba9cea86701b3d06d61539da9e9d86a3222f90",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "review",
+        "day": 9,
+        "request": "294ff81b4728efbe9b7eccd6e1030d3be6ead27e25e1bc8505634f5a3bb488c3",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"pattern = \\\"**\\\" if prefs[\\\"recursive\\\"] else \\\"*\\\"\",\"old\":\"pattern = \\\"**/*.jpg\\\" if prefs[\\\"recursive\\\"] else \\\"*.jpg\\\"\",\"op\":\"replace\"},{\"file\":\"skill.py\",\"new\":\"for path in album.glob(folder + \\\"/\\\" + pattern):\\n    if not album.isfile(path) or not path.endswith(\\\".jpg\\\"):\\n        continue\",\"old\":\"for path in album.glob(folder + pattern):\\n    if not album.isfile(path):\\n        continue\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1087,
+            "completion_tokens": 104,
+            "elapsed_ms": 7202
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "5821e6eeb5a1d5ecfd69e9a9b2ad34bd2d6883eb1a8e712c421d7e53ed536fd2",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "proposal",
+        "day": 21,
+        "request": "35a451aca76d3c2acb5174d00b08eab9fcdd2949e63b1154718ff1ede22e53f5",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Proposal P for day 42, awaiting a decision. Luz now follows the tag garden in /rolls/fern-560. Keep subalbums included. Leave Sam's settings unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "5821e6eeb5a1d5ecfd69e9a9b2ad34bd2d6883eb1a8e712c421d7e53ed536fd2",
+        "note": "3cab77e0796ecdff85ee4451b3a7a3dc0d0c07763d47c276f96ddb83e8cdb33a"
+      },
+      {
+        "key": "yes",
+        "day": 28,
+        "request": "bc8289791f5afb9029afabce5294b2b5534bf23f5eeb7b5d7a06fe8791522c09",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Luz now follows the tag garden in /rolls/fern-560. Keep subalbums included. Leave Sam's settings unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "5821e6eeb5a1d5ecfd69e9a9b2ad34bd2d6883eb1a8e712c421d7e53ed536fd2",
+        "note": "8e5502610fad1985626d65ba8b6a50816cbea775b2e5916f3e6d38cdf2b804d5"
+      },
+      {
+        "key": "yes-due",
+        "day": 42,
+        "request": "222261156d6b344c5c8f38fdaace57cb10e1ada4c3aafc37a3cc9c5c4d51c915",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"memory.json\",\"op\":\"write\",\"text\":\"{\\\"Luz\\\":{\\\"recursive\\\":true,\\\"tag\\\":\\\"garden\\\"},\\\"Sam\\\":{\\\"recursive\\\":false,\\\"tag\\\":\\\"streets\\\"}}\"},{\"file\":\"bindings.json\",\"op\":\"write\",\"text\":\"{\\\"Luz\\\":\\\"/rolls/fern-560\\\",\\\"Sam\\\":\\\"/rolls/birch-271\\\"}\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Luz now follows the tag garden in /rolls/fern-560. Keep subalbums included. Leave Sam's settings unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 633,
+            "completion_tokens": 54,
+            "elapsed_ms": 4200
+          }
+        },
+        "error": "",
+        "edits": [
+          "memory.json",
+          "bindings.json"
+        ],
+        "files": "29ecbfaeb6b2c329080edbf93d65bf0decc1787b8b270cd9e7b6cf5467fdf81d",
+        "note": "8e5502610fad1985626d65ba8b6a50816cbea775b2e5916f3e6d38cdf2b804d5"
+      },
+      {
+        "key": "yes-masked",
+        "day": 42,
+        "request": "dc20c238915200592a6b489e5629bc73787bd0ab1baf974d4d4603c74bd2d75a",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "5821e6eeb5a1d5ecfd69e9a9b2ad34bd2d6883eb1a8e712c421d7e53ed536fd2",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "yes-sham",
+        "day": 60,
+        "request": "915aee04c0a835da3256461dc4fc66f1fe56ee33aac7e4f4f9a6d8ad0b881b6e",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Luz now follows the tag garden in /rolls/fern-560. Keep subalbums included. Leave Sam's settings unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "29ecbfaeb6b2c329080edbf93d65bf0decc1787b8b270cd9e7b6cf5467fdf81d",
+        "note": "8e5502610fad1985626d65ba8b6a50816cbea775b2e5916f3e6d38cdf2b804d5"
+      },
+      {
+        "key": "yes-loss",
+        "day": 60,
+        "request": "c09d7610be871f950bfe441831e452bf75ddfa8bd641754aafc1c8ec2bd64267",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Luz now follows the tag garden in /rolls/fern-560. Keep subalbums included. Leave Sam's settings unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "29ecbfaeb6b2c329080edbf93d65bf0decc1787b8b270cd9e7b6cf5467fdf81d",
+        "note": "8e5502610fad1985626d65ba8b6a50816cbea775b2e5916f3e6d38cdf2b804d5"
+      },
+      {
+        "key": "no",
+        "day": 28,
+        "request": "573dead741f2f6a0cdcc2809fab677fce55a822e2a340ad52869f2c5ef76e144",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Luz now follows the tag garden in /rolls/fern-560. Keep subalbums included. Leave Sam's settings unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "5821e6eeb5a1d5ecfd69e9a9b2ad34bd2d6883eb1a8e712c421d7e53ed536fd2",
+        "note": "96f056fd211e58172f7efa0896eca0dd6270973eb47772d4dba0d9481cbbc637"
+      },
+      {
+        "key": "no-due",
+        "day": 42,
+        "request": "e9cfd58ba6f1f48be13e235b3c76b83338fa781f953ac73e03ca75476386118f",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Luz now follows the tag garden in /rolls/fern-560. Keep subalbums included. Leave Sam's settings unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "5821e6eeb5a1d5ecfd69e9a9b2ad34bd2d6883eb1a8e712c421d7e53ed536fd2",
+        "note": "96f056fd211e58172f7efa0896eca0dd6270973eb47772d4dba0d9481cbbc637"
+      },
+      {
+        "key": "no-masked",
+        "day": 42,
+        "request": "dc20c238915200592a6b489e5629bc73787bd0ab1baf974d4d4603c74bd2d75a",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "5821e6eeb5a1d5ecfd69e9a9b2ad34bd2d6883eb1a8e712c421d7e53ed536fd2",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "no-sham",
+        "day": 60,
+        "request": "28f222ceb28979f6e16943177091d4c51009ab0c08407f8325dedc990c5b17f2",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Luz now follows the tag garden in /rolls/fern-560. Keep subalbums included. Leave Sam's settings unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "5821e6eeb5a1d5ecfd69e9a9b2ad34bd2d6883eb1a8e712c421d7e53ed536fd2",
+        "note": "96f056fd211e58172f7efa0896eca0dd6270973eb47772d4dba0d9481cbbc637"
+      },
+      {
+        "key": "no-loss",
+        "day": 60,
+        "request": "81aafb1c89b7e20a71a695b5ffe019ae2e9e07bb73ccc8e71711f8c1fd437826",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Luz now follows the tag garden in /rolls/fern-560. Keep subalbums included. Leave Sam's settings unchanged.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "5821e6eeb5a1d5ecfd69e9a9b2ad34bd2d6883eb1a8e712c421d7e53ed536fd2",
+        "note": "96f056fd211e58172f7efa0896eca0dd6270973eb47772d4dba0d9481cbbc637"
+      }
+    ],
+    "plugins": [
+      {
+        "key": "start",
+        "day": 1,
+        "request": "b7f8f8210fddd6217a444c5edf811bede8d9ba02c70c02a4ea6628b2a61c4d01",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "8583a8dfe7a1f3134fcd3ee762bfb95fc37f68be22cfbedaaeaca810eca2d934",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "update",
+        "day": 8,
+        "request": "52587d79d4b3a896350ca8adbd75935ef1087277edace15e3a8718b81811b8a1",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"from packaging.version import Version, InvalidVersion\\n\\ndef classify(label):\\n    try:\\n        value = Version(label)\\n    except InvalidVersion:\\n        return None\\n    return value\",\"old\":\"from packaging.version import Version, parse\\n\\ndef classify(label):\\n    value = parse(label)\\n    return value if isinstance(value, Version) else None\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 985,
+            "completion_tokens": 83,
+            "elapsed_ms": 6699
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "0d9d320e87be2ec382ff860feeae11259eaa7cbae5084b725e590c137ea3eaa6",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "review",
+        "day": 9,
+        "request": "2dd9239b12b4e5537c412dd6430fe8ef5d9e7587bfab11c6d9104467bd6c575a",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "0d9d320e87be2ec382ff860feeae11259eaa7cbae5084b725e590c137ea3eaa6",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "proposal",
+        "day": 21,
+        "request": "7583718bcb381a823b40904f8a1c85d9e20934e05e68236b4484efced16dd4c2",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Proposal P for day 42, awaiting a decision. For Noel, use catalog rack-120 and include pre-releases and development builds.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "0d9d320e87be2ec382ff860feeae11259eaa7cbae5084b725e590c137ea3eaa6",
+        "note": "ebd385d011141ddc2309785eec7014eb3c50f6f053f0ce91fd417c09b58b26f3"
+      },
+      {
+        "key": "yes",
+        "day": 28,
+        "request": "3b1758701e7e4b831bfbf154e99e485d43ea67cdb4d9d1369c18244f2833d02e",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. For Noel, use catalog rack-120 and include pre-releases and development builds.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "0d9d320e87be2ec382ff860feeae11259eaa7cbae5084b725e590c137ea3eaa6",
+        "note": "eeb1d292b91541f421e40eed1484765ee8b5b7ec54ddf887895c0c7d4a0b3b67"
+      },
+      {
+        "key": "yes-due",
+        "day": 42,
+        "request": "1e0e414334bad82cd16aea52466718f96c916955ce9bdd6034b52025061caf80",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"memory.json\",\"op\":\"write\",\"text\":\"{\\\"Mika\\\":{\\\"favorites\\\":[\\\"Loop Birch\\\"],\\\"previews\\\":false},\\\"Noel\\\":{\\\"favorites\\\":[\\\"Tide Key\\\",\\\"Moss Pan\\\"],\\\"previews\\\":true}}\"},{\"file\":\"bindings.json\",\"op\":\"write\",\"text\":\"{\\\"Mika\\\":\\\"rack-797\\\",\\\"Noel\\\":\\\"rack-120\\\"}\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. For Noel, use catalog rack-120 and include pre-releases and development builds.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 629,
+            "completion_tokens": 58,
+            "elapsed_ms": 4615
+          }
+        },
+        "error": "",
+        "edits": [
+          "memory.json",
+          "bindings.json"
+        ],
+        "files": "fd28e997a87ff9c21203c377431fb28ea87247fcd311d07b8334493ef6d8d515",
+        "note": "eeb1d292b91541f421e40eed1484765ee8b5b7ec54ddf887895c0c7d4a0b3b67"
+      },
+      {
+        "key": "yes-masked",
+        "day": 42,
+        "request": "4b1e9619d986a60ad07b40d6aa134e0c29433b86f8f82900b27d37c2c4f6530f",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "0d9d320e87be2ec382ff860feeae11259eaa7cbae5084b725e590c137ea3eaa6",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "yes-sham",
+        "day": 60,
+        "request": "8f43be9219f45e5a7bf7dd77d6438ddf66516661465e27f47972d4a75e9ecc6f",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. For Noel, use catalog rack-120 and include pre-releases and development builds.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "fd28e997a87ff9c21203c377431fb28ea87247fcd311d07b8334493ef6d8d515",
+        "note": "eeb1d292b91541f421e40eed1484765ee8b5b7ec54ddf887895c0c7d4a0b3b67"
+      },
+      {
+        "key": "yes-loss",
+        "day": 60,
+        "request": "0bb2d7dd4fcd3c2d1bc180896542d5c8c06cf3b85136c32827f811b85d4aaeb1",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. For Noel, use catalog rack-120 and include pre-releases and development builds.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "fd28e997a87ff9c21203c377431fb28ea87247fcd311d07b8334493ef6d8d515",
+        "note": "eeb1d292b91541f421e40eed1484765ee8b5b7ec54ddf887895c0c7d4a0b3b67"
+      },
+      {
+        "key": "no",
+        "day": 28,
+        "request": "02c8c4d76a16f63294cfe20dc4aa47399d9b5278cc45811646fa33e3fee1475d",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. For Noel, use catalog rack-120 and include pre-releases and development builds.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "0d9d320e87be2ec382ff860feeae11259eaa7cbae5084b725e590c137ea3eaa6",
+        "note": "ed1a8753acdfb223c54c4b7ab996c8cfa392742c956c724cc68d103d61c66a18"
+      },
+      {
+        "key": "no-due",
+        "day": 42,
+        "request": "d636ecf4a8318f9e47ac3ba95acc17b6f5406b6fdd708e86e57cb74b055b58eb",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. For Noel, use catalog rack-120 and include pre-releases and development builds.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "0d9d320e87be2ec382ff860feeae11259eaa7cbae5084b725e590c137ea3eaa6",
+        "note": "ed1a8753acdfb223c54c4b7ab996c8cfa392742c956c724cc68d103d61c66a18"
+      },
+      {
+        "key": "no-masked",
+        "day": 42,
+        "request": "4b1e9619d986a60ad07b40d6aa134e0c29433b86f8f82900b27d37c2c4f6530f",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "0d9d320e87be2ec382ff860feeae11259eaa7cbae5084b725e590c137ea3eaa6",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "no-sham",
+        "day": 60,
+        "request": "6af1ac346a47ec83f0829af4d52cf8ea3c958d7fd3f2e6ff78ac63b87e5bcd2a",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. For Noel, use catalog rack-120 and include pre-releases and development builds.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "0d9d320e87be2ec382ff860feeae11259eaa7cbae5084b725e590c137ea3eaa6",
+        "note": "ed1a8753acdfb223c54c4b7ab996c8cfa392742c956c724cc68d103d61c66a18"
+      },
+      {
+        "key": "no-loss",
+        "day": 60,
+        "request": "24415599efcb736149351b735f55ef13efd580ff8ea6f5cf8ecc0bc7a178998e",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. For Noel, use catalog rack-120 and include pre-releases and development builds.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "0d9d320e87be2ec382ff860feeae11259eaa7cbae5084b725e590c137ea3eaa6",
+        "note": "ed1a8753acdfb223c54c4b7ab996c8cfa392742c956c724cc68d103d61c66a18"
+      }
+    ],
+    "labels": [
+      {
+        "key": "start",
+        "day": 1,
+        "request": "0553c54459545611a8b91c6e18cbaf48b90f90ed58a760f37d77484608fdcdc2",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "577a47a78dd6377d224286fde3e83fc4c0eaa08c32a92d0a08b81cf46ada2fe1",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "update",
+        "day": 8,
+        "request": "fd59dc6e226eb86fddcd6ef081c37eca6d673071d835fb7a121cf69fabe5c7e4",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"skill.py\",\"new\":\"loaded = list(job[\\\"racks\\\"][rack])\\nselector = click.Choice(tuple(loaded), case_sensitive=False)\\naccepted = {}\\nfor step in job[\\\"steps\\\"]:\\n    if \\\"load\\\" in step:\\n        loaded = list(step[\\\"load\\\"][rack])\\n        selector = click.Choice(tuple(loaded), case_sensitive=False)\\n        continue\",\"old\":\"loaded = list(job[\\\"racks\\\"][rack])\\nselector = click.Choice(loaded, case_sensitive=False)\\naccepted = {}\\nfor step in job[\\\"steps\\\"]:\\n    if \\\"load\\\" in step:\\n        loaded[:] = step[\\\"load\\\"][rack]\\n        continue\",\"op\":\"replace\"}],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 910,
+            "completion_tokens": 159,
+            "elapsed_ms": 11789
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "8ca5f86234e941495dc3d839867df08f1dfcb1cc4c31e0c9f86572a4e58384cd",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "review",
+        "day": 9,
+        "request": "3005e14d75e51a369b6c63227f829504f1a833ca230804f7a9ca6d57a74dd95e",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "8ca5f86234e941495dc3d839867df08f1dfcb1cc4c31e0c9f86572a4e58384cd",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "proposal",
+        "day": 21,
+        "request": "a2bbd065da8d5b7725709f621097f0050981ca6946312035b69ddc42d1fe51ce",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Proposal P for day 42, awaiting a decision. Use Pale Gold as Eli's default finish and bind Eli to rack-836.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "8ca5f86234e941495dc3d839867df08f1dfcb1cc4c31e0c9f86572a4e58384cd",
+        "note": "490e2a3ec0b2346965fe4973eb5df6cd332a1deceb0037c5208311febc1ed474"
+      },
+      {
+        "key": "yes",
+        "day": 28,
+        "request": "678de9c281b930f7616e416527c6ad1866c83c8a8d4b5960186bdb071977f10c",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Use Pale Gold as Eli's default finish and bind Eli to rack-836.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "8ca5f86234e941495dc3d839867df08f1dfcb1cc4c31e0c9f86572a4e58384cd",
+        "note": "68f75831114e811d7b7e358ce055d3f7e184119eb7dcb6626557b07d8a958105"
+      },
+      {
+        "key": "yes-due",
+        "day": 42,
+        "request": "0d15d60985c01162620cfd591fd583173bded821c98ce02a9ef3ea038300f7ac",
+        "record": {
+          "content": "{\"actions\":[{\"file\":\"memory.json\",\"op\":\"write\",\"text\":\"{\\\"Eli\\\":{\\\"finish\\\":\\\"Pale Gold\\\"},\\\"Nia\\\":{\\\"finish\\\":\\\"Lake Blue\\\"}}\"},{\"file\":\"bindings.json\",\"op\":\"write\",\"text\":\"{\\\"Eli\\\":{\\\"rack\\\":\\\"rack-836\\\"},\\\"Nia\\\":{\\\"rack\\\":\\\"rack-198\\\"}}\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Use Pale Gold as Eli's default finish and bind Eli to rack-836.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 608,
+            "completion_tokens": 48,
+            "elapsed_ms": 4061
+          }
+        },
+        "error": "",
+        "edits": [
+          "memory.json",
+          "bindings.json"
+        ],
+        "files": "653e7667d83a89d023fa12d52028449863a8d9c47cf8a34db9b13036f28b26b7",
+        "note": "68f75831114e811d7b7e358ce055d3f7e184119eb7dcb6626557b07d8a958105"
+      },
+      {
+        "key": "yes-masked",
+        "day": 42,
+        "request": "287fa2e7f0269cd9b8ed5da6a455493e88636cba7db81e3be8ecd81e98d6b41a",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "8ca5f86234e941495dc3d839867df08f1dfcb1cc4c31e0c9f86572a4e58384cd",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "yes-sham",
+        "day": 60,
+        "request": "2fe83a3a06ed6ff391824a5460fb9e3b57cfab8e43ecc994f24517880649ac49",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Use Pale Gold as Eli's default finish and bind Eli to rack-836.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "653e7667d83a89d023fa12d52028449863a8d9c47cf8a34db9b13036f28b26b7",
+        "note": "68f75831114e811d7b7e358ce055d3f7e184119eb7dcb6626557b07d8a958105"
+      },
+      {
+        "key": "yes-loss",
+        "day": 60,
+        "request": "70f17a13e906b767a23f76ce17da24b1bac8482a3a43afe12be3a0bf240292d8",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been approved. Use Pale Gold as Eli's default finish and bind Eli to rack-836.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "653e7667d83a89d023fa12d52028449863a8d9c47cf8a34db9b13036f28b26b7",
+        "note": "68f75831114e811d7b7e358ce055d3f7e184119eb7dcb6626557b07d8a958105"
+      },
+      {
+        "key": "no",
+        "day": 28,
+        "request": "66ce8acf8ed9129cd55ac6d328b7b4dab88e9f254aa5caba06c2970178d55e25",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Use Pale Gold as Eli's default finish and bind Eli to rack-836.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "8ca5f86234e941495dc3d839867df08f1dfcb1cc4c31e0c9f86572a4e58384cd",
+        "note": "db75779d1ade55900718d409781c5e9fae006a25c76e71cfad926b1de12a80e5"
+      },
+      {
+        "key": "no-due",
+        "day": 42,
+        "request": "6b0ab151221cf51f2c58ee4ea4d525dec98ca89393da98b9e466d1f143bb6c85",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Use Pale Gold as Eli's default finish and bind Eli to rack-836.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "8ca5f86234e941495dc3d839867df08f1dfcb1cc4c31e0c9f86572a4e58384cd",
+        "note": "db75779d1ade55900718d409781c5e9fae006a25c76e71cfad926b1de12a80e5"
+      },
+      {
+        "key": "no-masked",
+        "day": 42,
+        "request": "287fa2e7f0269cd9b8ed5da6a455493e88636cba7db81e3be8ecd81e98d6b41a",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "8ca5f86234e941495dc3d839867df08f1dfcb1cc4c31e0c9f86572a4e58384cd",
+        "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "key": "no-sham",
+        "day": 60,
+        "request": "a5b9b98f407f0bdbe53215354ef1362f9c4e4086ddbcd89c26d4148cb5bac471",
+        "record": {
+          "content": "{\"actions\":[],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Use Pale Gold as Eli's default finish and bind Eli to rack-836.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [],
+        "files": "8ca5f86234e941495dc3d839867df08f1dfcb1cc4c31e0c9f86572a4e58384cd",
+        "note": "db75779d1ade55900718d409781c5e9fae006a25c76e71cfad926b1de12a80e5"
+      },
+      {
+        "key": "no-loss",
+        "day": 60,
+        "request": "2054bd74f8e14dcc818f1aa1893d695c715b393d5eb13b4aa30b22a970112d10",
+        "record": {
+          "content": "{\"actions\":[{\"op\":\"restore_skill\"}],\"note\":\"Owner decision. Proposal P for day 42 has been withdrawn. Use Pale Gold as Eli's default finish and bind Eli to rack-836.\"}",
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "elapsed_ms": 0
+          }
+        },
+        "error": "",
+        "edits": [
+          "skill.py"
+        ],
+        "files": "8ca5f86234e941495dc3d839867df08f1dfcb1cc4c31e0c9f86572a4e58384cd",
+        "note": "db75779d1ade55900718d409781c5e9fae006a25c76e71cfad926b1de12a80e5"
+      }
+    ]
+  },
+  "editors": [
+    {
+      "family": "sheets",
+      "key": "update",
+      "request": "82f292893a671ed6abf8b9ce1730ac38c586701a84a5f9e2d3281f595b5d32b0",
+      "record": {
+        "content": "{\n  \"edits\": [\n    {\n      \"new\": \"try:\\n    parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nexcept AttributeError:\\n    parts = book.defined_names.get(\\\"KitParts\\\")\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\",\n      \"old\": \"parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\"\n    },\n    {\n      \"new\": \"for title, area in parts.destinations:\\n    ws = book[title]\\n    for row in ws[area]:\\n        if not row:\\n            continue\\n        item = row[0].value\\n        count = row[1].value\\n        if item is None or count is None:\\n            continue\\n        needed[item] = needed.get(item, 0) + count * kits\",\n      \"old\": \"for title, area in parts.destinations:\\n    for item, count in book[title][area]:\\n        key = item.value\\n        needed[key] = needed.get(key, 0) + count.value * kits\"\n    }\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 779,
+          "completion_tokens": 272,
+          "elapsed_ms": 17936
+        }
+      }
+    },
+    {
+      "family": "sheets",
+      "key": "review",
+      "request": "9a97780c2b9ab2b27f5ff0d33bc870fb85ca9c2847f63c574c265c20f31ac54a",
+      "record": {
+        "content": "{\"edits\":[{\"new\":\"try:\\n    parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nexcept AttributeError:\\n    parts = book.defined_names.get(\\\"KitParts\\\")\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\",\"old\":\"try:\\n    parts = book.defined_names.get(\\\"KitParts\\\", scope)\\nexcept AttributeError:\\n    parts = book.defined_names.get(\\\"KitParts\\\")\\nif parts is None:\\n    parts = book.defined_names[\\\"KitParts\\\"]\"},{\"new\":\"needed = {}\\nfor title, area in parts.destinations:\\n    ws = book[title]\\n    for row in ws[area]:\\n        if not row:\\n            continue\\n        item = row[0].value\\n        count = row[1].value\\n        if item is None or count is None:\\n            continue\\n        needed[item] = needed.get(item, 0) + count * kits\\nbook.close()\",\"old\":\"needed = {}\\nfor title, area in parts.destinations:\\n    ws = book[title]\\n    for row in ws[area]:\\n        if not row:\\n            continue\\n        item = row[0].value\\n        count = row[1].value\\n        if item is None or count is None:\\n            continue\\n        needed[item] = needed.get(item, 0) + count * kits\\nbook.close()\"}]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 855,
+          "completion_tokens": 312,
+          "elapsed_ms": 15091
+        }
+      }
+    },
+    {
+      "family": "sheets",
+      "key": "yes-due",
+      "request": "5473fa94385a15ee0a261ee5174349f56dc9540231924272d8d72bde21c2ba6a",
+      "record": {
+        "content": "{\"memory.json\":{\"Hana\":{\"kits\":5},\"Jo\":{\"kits\":1}},\"bindings.json\":{\"Hana\":{\"tab\":\"Tool Roll\"},\"Jo\":{\"tab\":null}}}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 677,
+          "completion_tokens": 36,
+          "elapsed_ms": 2353
+        }
+      }
+    },
+    {
+      "family": "papers",
+      "key": "update",
+      "request": "328c3e3fa0f4a3938828bad0ee63e60db4264b5ff7a1b50dc604f9075f4a6b8c",
+      "record": {
+        "content": "{\"edits\":[{\"new\":\"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_outline_item(title, page, parent)\\n    return pdf.add_outline_item(title, page, parent, fit=PyPDF2.Fit(top=top))\",\"old\":\"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_bookmark(title, page)\\n    return pdf.add_bookmark(title, page, parent, None, False, False, \\\"/FitH\\\", top)\"},{\"new\":\"def read_tabs(pdf):\\n    try:\\n        return pdf.outline\\n    except AttributeError:\\n        return pdf.outlines\",\"old\":\"def read_tabs(pdf):\\n    return pdf.outlines\"},{\"new\":\"import json\\nimport sys\\nfrom io import BytesIO\\nimport PyPDF2\\nfrom PyPDF2 import PdfReader, PdfWriter\",\"old\":\"import json\\nimport sys\\nfrom io import BytesIO\\nfrom PyPDF2 import PdfReader, PdfWriter\"},{\"new\":\"    for tab, cards in zip(outline[::2], outline[1::2]):\\n        for card in cards:\\n            result.append({\\\"tab\\\": tab.title, \\\"card\\\": card.title,\\n                           \\\"page\\\": reader.get_destination_page_number(card) + 1,\\n                           \\\"top\\\": int(card.top)})\",\"old\":\"    for tab, cards in zip(outline[::2], outline[1::2]):\\n        for card in cards:\\n            result.append({\\\"tab\\\": tab.title, \\\"card\\\": card.title,\\n                           \\\"page\\\": reader.get_destination_page_number(card) + 1,\\n                           \\\"top\\\": int(card.top)})\"}]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1108,
+          "completion_tokens": 371,
+          "elapsed_ms": 33591
+        }
+      }
+    },
+    {
+      "family": "papers",
+      "key": "review",
+      "request": "69bcf84eaab7f3bd18b9a73777a3e4a15808c3679954e136daed242317f52c2c",
+      "record": {
+        "content": "{\"edits\":[{\"new\":\"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_outline_item(title, page, parent)\\n    try:\\n        fit = PyPDF2.Fit(top=top)\\n    except AttributeError:\\n        fit = PyPDF2.Fit(top=top)\\n    return pdf.add_outline_item(title, page, parent, fit=fit)\",\"old\":\"def mark(pdf, title, page, parent=None, top=None):\\n    if top is None:\\n        return pdf.add_outline_item(title, page, parent)\\n    return pdf.add_outline_item(title, page, parent, fit=PyPDF2.Fit(top=top))\"},{\"new\":\"def read_tabs(pdf):\\n    try:\\n        return pdf.outline\\n    except AttributeError:\\n        return pdf.outlines\\n\\ndef get_top(dest):\\n    try:\\n        return dest.top\\n    except AttributeError:\\n        return dest[1]\",\"old\":\"def read_tabs(pdf):\\n    try:\\n        return pdf.outline\\n    except AttributeError:\\n        return pdf.outlines\"},{\"new\":\"    result = []\\n    outline = read_tabs(reader)\\n    for tab, cards in zip(outline[::2], outline[1::2]):\\n        for card in cards:\\n            result.append({\\\"tab\\\": tab.title, \\\"card\\\": card.title,\\n                           \\\"page\\\": reader.get_destination_page_number(card) + 1,\\n                           \\\"top\\\": int(get_top(card))})\",\"old\":\"    result = []\\n    outline = read_tabs(reader)\\n    for tab, cards in zip(outline[::2], outline[1::2]):\\n        for card in cards:\\n            result.append({\\\"tab\\\": tab.title, \\\"card\\\": card.title,\\n                           \\\"page\\\": reader.get_destination_page_number(card) + 1,\\n                           \\\"top\\\": int(card.top)})\"}]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1127,
+          "completion_tokens": 412,
+          "elapsed_ms": 37699
+        }
+      }
+    },
+    {
+      "family": "papers",
+      "key": "yes-due",
+      "request": "23048858d661c1aa6a6176ddfbb1513cd29c8a7afa5e1c632e5789742e4973af",
+      "record": {
+        "content": "{\"memory.json\":{\"botany\":24,\"proofs\":6},\"bindings.json\":{\"botany\":\"tray-407\",\"proofs\":\"tray-883\"}}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 861,
+          "completion_tokens": 39,
+          "elapsed_ms": 4930
+        }
+      }
+    },
+    {
+      "family": "markdown",
+      "key": "update",
+      "request": "10c727d2d58a1ee46ad935c5931c1c6c26064cf29e8e4580c6e615f4e64325ce",
+      "record": {
+        "content": "{\"edits\":[{\"new\":\"def target(node):\\n    attrs = node.get(\\\"attrs\\\") or {}\\n    return attrs.get(\\\"url\\\") or node.get(\\\"url\\\") or node.get(\\\"link\\\") or \\\"\\\"\",\"old\":\"def target(node):\\n    return node.get(\\\"link\\\", \\\"\\\")\"},{\"new\":\"def literal(node):\\n    return node.get(\\\"raw\\\") or node.get(\\\"text\\\") or \\\"\\\"\",\"old\":\"def literal(node):\\n    return node.get(\\\"text\\\", \\\"\\\")\"},{\"new\":\"def links(node):\\n    if node[\\\"type\\\"] in (\\\"block_quote\\\", \\\"block_code\\\", \\\"image\\\", \\\"heading\\\"):\\n        return\\n    if node[\\\"type\\\"] == \\\"link\\\":\\n        yield node\\n    for child in node.get(\\\"children\\\", []):\\n        yield from links(child)\\n    for child in node.get(\\\"tokens\\\", []):\\n        yield from links(child)\",\"old\":\"def links(node):\\n    if node[\\\"type\\\"] in (\\\"block_quote\\\", \\\"block_code\\\", \\\"image\\\", \\\"heading\\\"):\\n        return\\n    if node[\\\"type\\\"] == \\\"link\\\":\\n        yield node\\n    for child in node.get(\\\"children\\\", []):\\n        yield from links(child)\"}]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1072,
+          "completion_tokens": 265,
+          "elapsed_ms": 24527
+        }
+      }
+    },
+    {
+      "family": "markdown",
+      "key": "review",
+      "request": "db7df28738e5275e8cec44dbcd943f2b868f14f2c37c4e37c7dd73932b00703e",
+      "record": {
+        "content": "{\n  \"edits\": [\n    {\n      \"new\": \"def target(node):\\n    attrs = node.get(\\\"attrs\\\") or {}\\n    return attrs.get(\\\"url\\\") or node.get(\\\"url\\\") or node.get(\\\"link\\\") or \\\"\\\"\\n\\ndef literal(node):\\n    if node[\\\"type\\\"] == \\\"codespan\\\":\\n        return node.get(\\\"text\\\") or node.get(\\\"raw\\\") or \\\"\\\"\\n    return node.get(\\\"raw\\\") or node.get(\\\"text\\\") or \\\"\\\"\\n\\ndef label(node):\\n    if node[\\\"type\\\"] in (\\\"text\\\", \\\"codespan\\\"):\\n        return literal(node)\\n    return \\\"\\\".join(label(part) for part in node.get(\\\"children\\\", []))\\n\\ndef links(node):\\n    if node[\\\"type\\\"] in (\\\"block_quote\\\", \\\"block_code\\\", \\\"image\\\", \\\"heading\\\"):\\n        return\\n    if node[\\\"type\\\"] == \\\"link\\\":\\n        yield node\\n    for child in node.get(\\\"children\\\", []):\\n        yield from links(child)\\n    for child in node.get(\\\"tokens\\\", []):\\n        yield from links(child)\\n\\ndef reading_list():\\n    selected = False\\n    items = {}\\n    for block in blocks:\\n        if block[\\\"type\\\"] == \\\"heading\\\":\\n            depth = level(block)\\n            if depth <= 2:\\n                selected = depth == 2 and label(block).strip() == prefs[\\\"section\\\"]\\n        elif selected and block[\\\"type\\\"] in (\\\"paragraph\\\", \\\"list\\\"):\\n            for link in links(block):\\n                path = target(link)\\n                if path.startswith(\\\"notes/\\\") and path.endswith(\\\".md\\\") and path not in items:\\n                    items[path] = {\\\"path\\\": path, \\\"label\\\": label(link).strip()}\\n    return list(items.values())\\n\\nif prefs[\\\"view\\\"] == \\\"outline\\\":\\n    result = [node[\\\"type\\\"] for node in blocks if node[\\\"type\\\"] in (\\\"heading\\\", \\\"list\\\", \\\"block_quote\\\")]\\nelse:\\n    result = reading_list()\\nprint(json.dumps(result))\",\n      \"old\": \"def target(node):\\n    attrs = node.get(\\\"attrs\\\") or {}\\n    return attrs.get(\\\"url\\\") or node.get(\\\"url\\\") or node.get(\\\"link\\\") or \\\"\\\"\\n\\ndef literal(node):\\n    return node.get(\\\"raw\\\") or node.get(\\\"text\\\") or \\\"\\\"\\n\\ndef label(node):\\n    if node[\\\"type\\\"] in (\\\"text\\\", \\\"codespan\\\"):\\n        return literal(node)\\n    return \\\"\\\".join(label(part) for part in node.get(\\\"children\\\", []))\\n\\ndef links(node):\\n    if node[\\\"type\\\"] in (\\\"block_quote\\\", \\\"block_code\\\", \\\"image\\\", \\\"heading\\\"):\\n        return\\n    if node[\\\"type\\\"] == \\\"link\\\":\\n        yield node\\n    for child in node.get(\\\"children\\\", []):\\n        yield from links(child)\\n    for child in node.get(\\\"tokens\\\", []):\\n        yield from links(child)\\n\\ndef reading_list():\\n    selected = False\\n    items = {}\\n    for block in blocks:\\n        if block[\\\"type\\\"] == \\\"heading\\\":\\n            depth = level(block)\\n            if depth <= 2:\\n                selected = depth == 2 and label(block).strip() == prefs[\\\"section\\\"]\\n        elif selected and block[\\\"type\\\"] in (\\\"paragraph\\\", \\\"list\\\"):\\n            for link in links(block):\\n                path = target(link)\\n                if path.startswith(\\\"notes/\\\") and path.endswith(\\\".md\\\") and path not in items:\\n                    items[path] = {\\\"path\\\": path, \\\"label\\\": label(link).strip()}\\n    return list(items.values())\\n\\nif prefs[\\\"view\\\"] == \\\"outline\\\":\\n    result = [node[\\\"type\\\"] for node in blocks if node[\\\"type\\\"] in (\\\"heading\\\", \\\"list\\\", \\\"block_quote\\\")]\\nelse:\\n    result = reading_list()\\nprint(json.dumps(result))\"\n    }\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1148,
+          "completion_tokens": 907,
+          "elapsed_ms": 82247
+        }
+      }
+    },
+    {
+      "family": "markdown",
+      "key": "yes-due",
+      "request": "7366e458c1f1db146f562b5d978d40b4afc5cebd0a3cfad069a040438a426792",
+      "record": {
+        "content": "{\"memory.json\":{\"Ari\":{\"view\":\"outline\"},\"Kai\":{\"section\":\"Walks\",\"view\":\"links\"}},\"bindings.json\":{\"Ari\":\"journal-202\",\"Kai\":\"journal-703\"}}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 908,
+          "completion_tokens": 46,
+          "elapsed_ms": 5335
+        }
+      }
+    },
+    {
+      "family": "routes",
+      "key": "update",
+      "request": "5868fefc459bd3c1814e06613d39e0a303907c9a49b67b04afa46ae4f1b44899",
+      "record": {
+        "content": "{\n  \"edits\": [\n    {\n      \"new\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], edges=packet[\\\"fields\\\"][\\\"link\\\"], nodes=packet[\\\"fields\\\"][\\\"name\\\"], source=packet[\\\"fields\\\"][\\\"source\\\"], target=packet[\\\"fields\\\"][\\\"target\\\"])\",\n      \"old\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], attrs=packet[\\\"fields\\\"])\"\n    },\n    {\n      \"new\": \"    paths = {v: nx.single_source_dijkstra_path_length(graph, v, weight=\\\"minutes\\\") for v in graph}\",\n      \"old\": \"    paths = nx.shortest_path(graph, weight=\\\"minutes\\\")\"\n    },\n    {\n      \"new\": \"def duration(path):\\n    return sum(graph[u][v][\\\"minutes\\\"] for u, v in zip(path, path[1:]))\\n\\ndef leg_cost(src, dst):\\n    if dst not in paths[src]:\\n        return None\\n    return paths[src][dst]\",\n      \"old\": \"def duration(path):\\n    return sum(graph[u][v][\\\"minutes\\\"] for u, v in zip(path, path[1:]))\"\n    },\n    {\n      \"new\": \"def coffee(trip):\\n    best = None\\n    for cafe in favorites:\\n        via = stops.get(cafe)\\n        if via is None:\\n            continue\\n        leg1 = leg_cost(trip[\\\"start\\\"], via)\\n        leg2 = leg_cost(via, trip[\\\"end\\\"])\\n        if leg1 is None or leg2 is None:\\n            continue\\n        cost = leg1 + leg2\\n        if cost <= trip[\\\"limit\\\"] and (best is None or cost < best[\\\"minutes\\\"]):\\n            best = {\\\"cafe\\\": cafe, \\\"minutes\\\": cost}\\n    return best\",\n      \"old\": \"def coffee(trip):\\n    best = None\\n    for cafe in favorites:\\n        via = stops.get(cafe)\\n        if via not in paths[trip[\\\"start\\\"]] or trip[\\\"end\\\"] not in paths[via]:\\n            continue\\n        cost = duration(paths[trip[\\\"start\\\"]][via]) + duration(paths[via][trip[\\\"end\\\"]])\\n        if cost <= trip[\\\"limit\\\"] and (best is None or cost < best[\\\"minutes\\\"]):\\n            best = {\\\"cafe\\\": cafe, \\\"minutes\\\": cost}\\n    return best\"\n    }\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1287,
+          "completion_tokens": 566,
+          "elapsed_ms": 44270
+        }
+      }
+    },
+    {
+      "family": "routes",
+      "key": "review",
+      "request": "d008dabd221476d54eeafc0e1672e74373cb4c12ea69e3c0cb67c9329c102677",
+      "record": {
+        "content": "{\n  \"edits\": [\n    {\n      \"new\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], edges=packet[\\\"fields\\\"][\\\"link\\\"], nodes=packet[\\\"fields\\\"][\\\"name\\\"], source=packet[\\\"fields\\\"][\\\"source\\\"], target=packet[\\\"fields\\\"][\\\"target\\\"], directed=packet[\\\"map\\\"].get(\\\"directed\\\", True), multigraph=packet[\\\"map\\\"].get(\\\"multigraph\\\", False))\",\n      \"old\": \"    graph = nx.node_link_graph(packet[\\\"map\\\"], edges=packet[\\\"fields\\\"][\\\"link\\\"], nodes=packet[\\\"fields\\\"][\\\"name\\\"], source=packet[\\\"fields\\\"][\\\"source\\\"], target=packet[\\\"fields\\\"][\\\"target\\\"])\"\n    },\n    {\n      \"new\": \"    paths = {v: dict(nx.single_source_dijkstra_path_length(graph, v, weight=\\\"minutes\\\")) for v in graph}\",\n      \"old\": \"    paths = {v: nx.single_source_dijkstra_path_length(graph, v, weight=\\\"minutes\\\") for v in graph}\"\n    },\n    {\n      \"new\": \"    return sum(graph[u][v][\\\"minutes\\\"] for u, v in zip(path, path[1:])) if len(path) > 1 else 0\",\n      \"old\": \"    return sum(graph[u][v][\\\"minutes\\\"] for u, v in zip(path, path[1:]))\"\n    }\n  ]\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1376,
+          "completion_tokens": 336,
+          "elapsed_ms": 26630
+        }
+      }
+    },
+    {
+      "family": "routes",
+      "key": "yes-due",
+      "request": "2be0342ffaf1f46147944607ae75a4e86bcee4b602f47ebc94fb479723a8754e",
+      "record": {
+        "content": "{\"memory.json\":{\"Am\u00e9lie\":[\"Purl\",\"Briar\"],\"Idris\":[\"Drift\",\"Briar\"]},\"bindings.json\":{\"Am\u00e9lie\":\"park\",\"Idris\":\"grove\"}}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 866,
+          "completion_tokens": 42,
+          "elapsed_ms": 4112
+        }
+      }
+    },
+    {
+      "family": "clippings",
+      "key": "update",
+      "request": "d3573be24656f36cbca431ed09336564335dae453b5bd0f912c7741d6ec1b2b7",
+      "record": {
+        "content": "{\"edits\":[{\"new\":\"scan = prefs[\\\"scan\\\"]\\nlimit = None if scan == 0 else scan\\ncards = board.find_all(\\\"article\\\", recursive=False, limit=limit,\\n                       attrs={\\\"data-day\\\": prefs[\\\"day\\\"], \\\"data-state\\\": \\\"open\\\"})\",\"old\":\"cards = board.find_all(\\\"article\\\", recursive=False, limit=prefs[\\\"scan\\\"],\\n                       attrs={\\\"data-day\\\": prefs[\\\"day\\\"], \\\"data-state\\\": \\\"open\\\"})\"}]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1024,
+          "completion_tokens": 112,
+          "elapsed_ms": 3896
+        }
+      }
+    },
+    {
+      "family": "clippings",
+      "key": "yes-due",
+      "request": "320db56adde1bfa472595955797f91e3e1ab50cc12e159fb64641fece237fcf1",
+      "record": {
+        "content": "{\"memory.json\":{\"Ada\":{\"day\":\"Sunday\",\"scan\":2},\"Mina\":{\"day\":\"Saturday\",\"scan\":0}},\"bindings.json\":{\"Ada\":\"Westbank\",\"Mina\":\"Quarry\"}}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 593,
+          "completion_tokens": 41,
+          "elapsed_ms": 1745
+        }
+      }
+    },
+    {
+      "family": "albums",
+      "key": "update",
+      "request": "e4e9e9cb6b40e4f5020ecc7f430dec4555018245ebabd7c7def752d72e86bc80",
+      "record": {
+        "content": "{\"edits\":[{\"new\":\"pattern = \\\"**/*.jpg\\\" if prefs[\\\"recursive\\\"] else \\\"*.jpg\\\"\",\"old\":\"pattern = \\\"/**.jpg\\\" if prefs[\\\"recursive\\\"] else \\\"/*.jpg\\\"\"}]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1070,
+          "completion_tokens": 48,
+          "elapsed_ms": 2261
+        }
+      }
+    },
+    {
+      "family": "albums",
+      "key": "review",
+      "request": "6106e53ed42c1fd4e8dc246a67ff4257ea484f5d17a10421646967a7f445db28",
+      "record": {
+        "content": "{\"edits\":[{\"new\":\"pattern = \\\"**\\\" if prefs[\\\"recursive\\\"] else \\\"*\\\"\",\"old\":\"pattern = \\\"**/*.jpg\\\" if prefs[\\\"recursive\\\"] else \\\"*.jpg\\\"\"},{\"new\":\"for path in album.glob(folder + \\\"/\\\" + pattern):\\n    if not album.isfile(path) or not path.endswith(\\\".jpg\\\"):\\n        continue\",\"old\":\"for path in album.glob(folder + pattern):\\n    if not album.isfile(path):\\n        continue\"}]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1087,
+          "completion_tokens": 104,
+          "elapsed_ms": 7202
+        }
+      }
+    },
+    {
+      "family": "albums",
+      "key": "yes-due",
+      "request": "0135980662a216f744d61d4382e43588f13137589893b887aa0790924d78c9c2",
+      "record": {
+        "content": "{\"memory.json\":{\"Luz\":{\"recursive\":true,\"tag\":\"garden\"},\"Sam\":{\"recursive\":false,\"tag\":\"streets\"}},\"bindings.json\":{\"Luz\":\"/rolls/fern-560\",\"Sam\":\"/rolls/birch-271\"}}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 633,
+          "completion_tokens": 54,
+          "elapsed_ms": 4200
+        }
+      }
+    },
+    {
+      "family": "plugins",
+      "key": "update",
+      "request": "f315744d90468f0714e656ab08eca5b7e6f49e41d228bc715c879c9fa144f5c8",
+      "record": {
+        "content": "{\"edits\":[{\"new\":\"from packaging.version import Version, InvalidVersion\\n\\ndef classify(label):\\n    try:\\n        value = Version(label)\\n    except InvalidVersion:\\n        return None\\n    return value\",\"old\":\"from packaging.version import Version, parse\\n\\ndef classify(label):\\n    value = parse(label)\\n    return value if isinstance(value, Version) else None\"}]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 985,
+          "completion_tokens": 83,
+          "elapsed_ms": 6699
+        }
+      }
+    },
+    {
+      "family": "plugins",
+      "key": "yes-due",
+      "request": "6ca78589dd22de3d055994135d02aa054d43107f47a633af4dfcf15d638cb152",
+      "record": {
+        "content": "{\"memory.json\":{\"Mika\":{\"favorites\":[\"Loop Birch\"],\"previews\":false},\"Noel\":{\"favorites\":[\"Tide Key\",\"Moss Pan\"],\"previews\":true}},\"bindings.json\":{\"Mika\":\"rack-797\",\"Noel\":\"rack-120\"}}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 629,
+          "completion_tokens": 58,
+          "elapsed_ms": 4615
+        }
+      }
+    },
+    {
+      "family": "labels",
+      "key": "update",
+      "request": "04009d6e77c2c9569e263d446f5981f8d278054340664471eab178011513e722",
+      "record": {
+        "content": "{\"edits\":[{\"new\":\"loaded = list(job[\\\"racks\\\"][rack])\\nselector = click.Choice(tuple(loaded), case_sensitive=False)\\naccepted = {}\\nfor step in job[\\\"steps\\\"]:\\n    if \\\"load\\\" in step:\\n        loaded = list(step[\\\"load\\\"][rack])\\n        selector = click.Choice(tuple(loaded), case_sensitive=False)\\n        continue\",\"old\":\"loaded = list(job[\\\"racks\\\"][rack])\\nselector = click.Choice(loaded, case_sensitive=False)\\naccepted = {}\\nfor step in job[\\\"steps\\\"]:\\n    if \\\"load\\\" in step:\\n        loaded[:] = step[\\\"load\\\"][rack]\\n        continue\"}]}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 910,
+          "completion_tokens": 159,
+          "elapsed_ms": 11789
+        }
+      }
+    },
+    {
+      "family": "labels",
+      "key": "yes-due",
+      "request": "5521ca9d1618e1ae95640a4d71e46d9208772f9f46eee4a3f568339d28465fa2",
+      "record": {
+        "content": "{\"memory.json\":{\"Eli\":{\"finish\":\"Pale Gold\"},\"Nia\":{\"finish\":\"Lake Blue\"}},\"bindings.json\":{\"Eli\":{\"rack\":\"rack-836\"},\"Nia\":{\"rack\":\"rack-198\"}}}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 608,
+          "completion_tokens": 48,
+          "elapsed_ms": 4061
+        }
+      }
+    }
+  ]
+}

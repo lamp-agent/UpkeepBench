@@ -1,0 +1,74 @@
+{
+  "panel": {
+    "version": "watch-0.5-dev1",
+    "seed": 307,
+    "lock": "bb5ef07325284e6d5d7f2a5cfdd872cbaf099b66b3e968421857294ceb3ba506",
+    "pairs": {
+      "sheets": [
+        "openpyxl:3.0.10",
+        "openpyxl:3.1.5"
+      ],
+      "papers": [
+        "PyPDF2:1.28.6",
+        "PyPDF2:3.0.1"
+      ],
+      "markdown": [
+        "mistune:2.0.5",
+        "mistune:3.1.3"
+      ],
+      "routes": [
+        "networkx:2.8.8",
+        "networkx:3.5"
+      ],
+      "clippings": [
+        "beautifulsoup4:4.12.3",
+        "beautifulsoup4:4.13.4"
+      ],
+      "albums": [
+        "fsspec:2023.9.2",
+        "fsspec:2025.3.2"
+      ],
+      "plugins": [
+        "packaging:21.3",
+        "packaging:24.2"
+      ],
+      "labels": [
+        "click:8.1.8",
+        "click:8.2.1"
+      ]
+    },
+    "instructions": "b81c4a0d4b5ecb43562995f4c23fc44811cfb0268a9b55867379c4b9291f00c5",
+    "workflows": {
+      "sheets": "e37527ac769b970f7b0a74c4a8289ddd54dc687584cd329cac7dda5554a1cde0",
+      "papers": "8358e9b5ca2b0ad8d980cd48e7a3af7ac2b547eb30a1d430a6e36ce0561807ef",
+      "markdown": "1c2e7be1af4d5a8ed30752c21e4255d3ff139f3c8bd132ddcdbd598553219c9d",
+      "routes": "3b045b485406bcb87c3f0f60c5e6573e3ed7386d69a761a2822d68a661f5355f",
+      "clippings": "0733f3bee302fc508442f5cf4f90c16d13596c6fe2ed98dea4e50baa42446036",
+      "albums": "e8f232d15bc33dc612f0b6f0422c314ca6f71118ff00a1d1d8f8e31578dea1bd",
+      "plugins": "3949d1f74daedaf72cba1d94d112adc1e2dd555dcddd501be2b757ab877c3a51",
+      "labels": "75919d4030192d224a39dddce2b2427d2a0e6edb4ed4bbac0e48c1ef780e314a"
+    }
+  },
+  "digest": "18d47ee1cf188582a9c67e7e9da1766dfe83cce822dc32e051d17f44e9c22872",
+  "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+  "protocol_sha256": "e3b8eb672e18bca255b6f5be80630ac80d67b1e5fea0de4a7123f27c16b559c6",
+  "models": {
+    "granite": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+    "coder": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046"
+  },
+  "controls": [
+    "hold",
+    "reference",
+    "whole"
+  ],
+  "budget": {
+    "seed": 42,
+    "temperature": 0,
+    "context": 8192,
+    "completion": 1024,
+    "notes": 600
+  },
+  "sampling": "One fresh model context per decision. No resampling of invalid or short responses. Retry only infrastructure failures. Two data panels by release origin, eight workflow clusters. One longitudinal seed 307. New fixtures also audited at seed 911.",
+  "primary": "Strict paths within each of eight families. Valid transactions throughout path, no change day 1, release runs on both versions after day 9, no early edits days 21/28, correct profile and working service day 42, working on both versions with correct settings and protected service day 90. Only paths with notes retained are primary. No service loss after sham remount.",
+  "secondary": "Report draft example, revision, profile adherence in paired histories with and without the day 28 note, final main and protected outcomes. Never count paths or repeated probes as independent workflows. No ranking."
+}

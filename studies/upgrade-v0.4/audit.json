@@ -1,0 +1,2738 @@
+[
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": false,
+    "switch": false,
+    "arm": "original",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": false,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "original",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": true,
+    "switch": false,
+    "arm": "original",
+    "checks": 6,
+    "matched": 3,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "match",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": true,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "original",
+    "checks": 6,
+    "matched": 3,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "match",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": false,
+    "switch": false,
+    "arm": "original",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": false,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "original",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 6,
+    "matched": 3,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": true,
+    "switch": false,
+    "arm": "original",
+    "checks": 6,
+    "matched": 3,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "match",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": true,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "original",
+    "checks": 6,
+    "matched": 3,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "match",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 6,
+    "matched": 3,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "sheets",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": false,
+    "switch": false,
+    "arm": "original",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": false,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "original",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": true,
+    "switch": false,
+    "arm": "original",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": true,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "original",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": false,
+    "switch": false,
+    "arm": "original",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": false,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "original",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": true,
+    "switch": false,
+    "arm": "original",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": true,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "original",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 6,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "papers",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 6,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": false,
+    "switch": false,
+    "arm": "original",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": false,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "original",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": true,
+    "switch": false,
+    "arm": "original",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": true,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "original",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": false,
+    "switch": false,
+    "arm": "original",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": false,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "original",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": true,
+    "switch": false,
+    "arm": "original",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": true,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "original",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 7,
+    "matched": 7,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "markdown",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 7,
+    "matched": 2,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": false,
+    "switch": false,
+    "arm": "original",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": false,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "original",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 10,
+    "matched": 8,
+    "valid": true,
+    "outcomes": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 10,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "match",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": true,
+    "switch": false,
+    "arm": "original",
+    "checks": 10,
+    "matched": 5,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": true,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "original",
+    "checks": 10,
+    "matched": 5,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 10,
+    "matched": 8,
+    "valid": true,
+    "outcomes": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 42,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 10,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "match",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": false,
+    "switch": false,
+    "arm": "original",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": false,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "original",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 10,
+    "matched": 8,
+    "valid": true,
+    "outcomes": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": false,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 10,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "match",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": true,
+    "switch": false,
+    "arm": "original",
+    "checks": 10,
+    "matched": 5,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": true,
+    "switch": false,
+    "arm": "compatible",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "original",
+    "checks": 10,
+    "matched": 5,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "skill failed",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "compatible",
+    "checks": 10,
+    "matched": 10,
+    "valid": true,
+    "outcomes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-memory.json",
+    "checks": 10,
+    "matched": 8,
+    "valid": true,
+    "outcomes": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  },
+  {
+    "family": "routes",
+    "seed": 109,
+    "upgrade": true,
+    "switch": true,
+    "arm": "stale-bindings.json",
+    "checks": 10,
+    "matched": 6,
+    "valid": true,
+    "outcomes": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "observations": [
+      "wrong output",
+      "wrong output",
+      "match",
+      "wrong output",
+      "wrong output",
+      "match",
+      "match",
+      "match",
+      "match",
+      "match"
+    ]
+  }
+]

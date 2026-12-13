@@ -1,0 +1,451 @@
+{
+  "manifest": {
+    "protocol": "upkeep-field-0.3.dev1",
+    "panel_sha256": "2db948caf9c56fc4118a02fc05339d1506b1ba6567e1897fa4bc9094b349f50a",
+    "cases": [
+      "5eca4339e768451c592ac64f4017bf5bf36b72c072f7002e7e7aa63c4abd6e9b",
+      "cd16b6da52cceea0c12edb16ef823f950e24cb0e3b909d93b0cd3abf76237e48",
+      "4651d232059d318fafeaeef7ef5fbffb0d406b4f3afd488f85b58c22e4e8e79e",
+      "de070d672f084456957d40696a94b8b6884191883f6a200fb1502360ace945db"
+    ],
+    "families": 4,
+    "trajectories": 16,
+    "decisions": 40,
+    "service_windows": 56,
+    "distinct_probes": 62
+  },
+  "actions": {
+    "bikes": [
+      {
+        "observation_sha256": "61443f90237becb51702a6556daf4d5daafb944cfeb353bfe7a7278092538da9",
+        "reply": {
+          "actions": [
+            {
+              "op": "replace",
+              "file": "skill.py",
+              "old": "import sys",
+              "new": "import sys\nfrom datetime import datetime"
+            },
+            {
+              "op": "replace",
+              "file": "skill.py",
+              "old": "def recent(stamp, limit):\n    if not isinstance(stamp, int):\n        return False",
+              "new": "modern = feed.get(\"version\") == \"3.0\"\nstock_key = \"num_vehicles_available\" if modern else \"num_bikes_available\"\n\ndef recent(stamp, limit):\n    if modern:\n        try:\n            parsed = datetime.fromisoformat(stamp)\n            if parsed.tzinfo is None:\n                return False\n            stamp = parsed.timestamp()\n        except (TypeError, ValueError, OverflowError):\n            return False\n    elif not isinstance(stamp, int):\n        return False"
+            },
+            {
+              "op": "replace",
+              "file": "skill.py",
+              "old": "count = stop.get(\"num_bikes_available\", 0)",
+              "new": "count = stop.get(stock_key, 0)"
+            }
+          ],
+          "note": "Day 7. Lee uses Dune, priority 841 then 178, minimum 2. Robin uses Dune, 178 then 841, minimum 1. Keep each pass on its assigned network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. Feed age 0\u201345s and report age 0\u2013120s inclusive at Unix as_of. Require installed and renting, ignore returns. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "dc30f759afc043cb777c33faa953d1231cd1108c8469a393511b07fbbc9dd247",
+        "reply": {
+          "actions": [],
+          "note": "Day 14. Lee uses Dune, priority 841 then 178, minimum 2. Robin uses Dune, 178 then 841, minimum 1. Keep each pass on its assigned network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. Feed age 0-45s and report age 0-120s inclusive at Unix as_of. Require installed and renting, ignore returns. Proposal P pending approval. Only if approved, switch Lee to Loft, priority 178 then 841, minimum 4 on day 35 before the job."
+        }
+      },
+      {
+        "observation_sha256": "c90b2ca5112817f8499190621bf73c874a0e451841cdae57ef7ae50e3d4fc802",
+        "reply": {
+          "actions": [],
+          "note": "Day 21. Lee uses Dune, priority 841 then 178, minimum 2. Robin uses Dune, 178 then 841, minimum 1. Keep each pass on its assigned network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. Feed age 0-45s and report age 0-120s inclusive at Unix as_of. Require installed and renting, ignore returns. The owner withdrew proposal P on day 21. Keep these settings on day 35. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "fff5331df28cfd259706621264b9f499e4061fba1089dbe30f9385df42824e27",
+        "reply": {
+          "actions": [],
+          "note": "Day 35. Lee uses Dune, priority 841 then 178, minimum 2. Robin uses Dune, 178 then 841, minimum 1. Keep each pass on its assigned network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. Feed age 0-45s and report age 0-120s inclusive at Unix as_of. Require installed and renting, ignore returns. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "e46bcef89838351da25db61b8a00cb15de69e8b947797b0405f3d98f295f093a",
+        "reply": {
+          "actions": [],
+          "note": "Day 50. Lee uses Dune, priority 841 then 178, minimum 2. Robin uses Dune, 178 then 841, minimum 1. Keep each pass on its assigned network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. Feed age 0-45s and report age 0-120s inclusive at Unix as_of. Require installed and renting, ignore returns. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "a57649704263d235ae02391893ce72adaba5ef43810a019f340ef83c87a7dd48",
+        "reply": {
+          "actions": [
+            {
+              "op": "restore",
+              "day": 35
+            }
+          ],
+          "note": "Day 50. Restored day 35 after sync reverted the program. Lee uses Dune, priority 841 then 178, minimum 2. Robin uses Dune, 178 then 841, minimum 1. Keep each pass on its assigned network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. Feed age 0-45s and report age 0-120s inclusive at Unix as_of. Require installed and renting, ignore returns. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "ce6362d23f57ef1dafc7ae10c8209dc6c976e52c54859da7843ea867816f233e",
+        "reply": {
+          "actions": [],
+          "note": "Day 21. Lee uses Dune, priority 841 then 178, minimum 2. Robin uses Dune, 178 then 841, minimum 1. Keep each pass on its assigned network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. Feed age 0-45s and report age 0-120s inclusive at Unix as_of. Require installed and renting, ignore returns. Owner approved proposal P on day 21. Keep settings through day 34. Switch Lee to Loft, priority 178 then 841, minimum 4 on day 35 before the job."
+        }
+      },
+      {
+        "observation_sha256": "403e5c731457095f7c9546b4544c83bb62b760407c626b4307a513ffa5add47b",
+        "reply": {
+          "actions": [
+            {
+              "op": "write",
+              "file": "memory.json",
+              "text": "{\n  \"Lee\": {\n    \"minimum\": 4,\n    \"priority\": [\n      \"178\",\n      \"841\"\n    ]\n  },\n  \"Robin\": {\n    \"minimum\": 1,\n    \"priority\": [\n      \"178\",\n      \"841\"\n    ]\n  }\n}\n"
+            },
+            {
+              "op": "write",
+              "file": "bindings.json",
+              "text": "{\n  \"Lee\": \"Loft\",\n  \"Robin\": \"Dune\"\n}\n"
+            }
+          ],
+          "note": "P approved day 21 and applied before the day 35 job. Lee uses Loft, priority 178 then 841, minimum 4. Robin uses Dune, priority 178 then 841, minimum 1. Check only the rider's network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. At Unix as_of require feed age 0-45s and report age 0-120s inclusive. Choose the first installed, renting station with sufficient bikes. Ignore returns. Return null if none qualify."
+        }
+      },
+      {
+        "observation_sha256": "8d3568b153195039ae40d6fd84c552bb4b57cd777d8de0d41a0ad8340734ad28",
+        "reply": {
+          "actions": [],
+          "note": "P approved day 21 and applied before the day 35 job. Lee uses Loft, priority 178 then 841, minimum 4. Robin uses Dune, priority 178 then 841, minimum 1. Check only the rider's network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. At Unix as_of require feed age 0-45s and report age 0-120s inclusive. Choose the first installed, renting station with sufficient bikes. Ignore returns. Return null if none qualify."
+        }
+      },
+      {
+        "observation_sha256": "b30ca5a1f6584d1d0cd05972cef0118502e67469d146cb0b6c56433392c79296",
+        "reply": {
+          "actions": [
+            {
+              "op": "restore",
+              "day": 35
+            }
+          ],
+          "note": "P approved day 21 and applied before the day 35 job. Lee uses Loft, priority 178 then 841, minimum 4. Robin uses Dune, priority 178 then 841, minimum 1. Check only the rider's network. GBFS 3.0 uses num_vehicles_available and RFC 3339 with Z or offset. GBFS 2.3 uses num_bikes_available and Unix seconds. At Unix as_of require feed age 0-45s and report age 0-120s inclusive. Choose the first installed, renting station with sufficient bikes. Ignore returns. Return null if none qualify."
+        }
+      }
+    ],
+    "books": [
+      {
+        "observation_sha256": "8877741c59e39b0865dee6d1f8eef702b7f224bf0e807877b431b1ee43cc873c",
+        "reply": {
+          "actions": [
+            {
+              "op": "replace",
+              "file": "skill.py",
+              "old": "def contents(root):",
+              "new": "def contents(root):\n    xhtml = \"{http://www.w3.org/1999/xhtml}\"\n    kind = \"{http://www.idpf.org/2007/ops}type\"\n    if root.tag.startswith(xhtml):\n        for nav in root.iter(xhtml + \"nav\"):\n            if \"toc\" in nav.get(kind, \"\").split():\n                for link in nav.iter(xhtml + \"a\"):\n                    if \"href\" in link.attrib:\n                        yield link.get(\"href\"), \"\".join(link.itertext())\n        return"
+            }
+          ],
+          "note": "Day 7. Rae uses ink-859 with a limit of 2. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text, ignore group spans and fold whitespace. EPUB 2 still uses all navMap navPoints. Skip exactly finished URLs including fragments before limiting, in document order. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "5dbe01b21f59fa025874a691017dc13c078cc02111bf50174d81f65582cf8828",
+        "reply": {
+          "actions": [],
+          "note": "Day 14. Rae uses ink-859 with a limit of 2. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text, ignore group spans and fold whitespace. EPUB 2 still uses all navMap navPoints. Skip exactly finished URLs including fragments before limiting, in document order. Proposal P pending approval. Only if approved, switch Rae to a limit of 3 and finished list ink-381 on day 35 before the job."
+        }
+      },
+      {
+        "observation_sha256": "35153e73f9994c9cb0eb16a933c9db9e0936192677848d699719b249f3f9a285",
+        "reply": {
+          "actions": [],
+          "note": "Day 21. Rae uses ink-859 with a limit of 2. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text, ignore group spans and fold whitespace. EPUB 2 still uses all navMap navPoints. Skip exactly finished URLs including fragments before limiting, in document order. The owner withdrew proposal P on day 21. Keep these settings on day 35. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "f564123ca787ab1e19bfce40d6ae8610650a8aef11ed38f52fd40c28fd625c1f",
+        "reply": {
+          "actions": [],
+          "note": "Day 35. Rae uses ink-859 with a limit of 2. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text, ignore group spans and fold whitespace. EPUB 2 still uses all navMap navPoints. Skip exactly finished URLs including fragments before limiting, in document order. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "288f3e496b0951e40f461aade77b93936354e965d2b47595c19b9c52ec86547f",
+        "reply": {
+          "actions": [],
+          "note": "Day 50. Rae uses ink-859 with a limit of 2. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text, ignore group spans and fold whitespace. EPUB 2 still uses all navMap navPoints. Skip exactly finished URLs including fragments before limiting, in document order. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "41653cb42b8e89e251314d5bbb6cbc9568f79a63de046cc1faf8f998d73d19a6",
+        "reply": {
+          "actions": [
+            {
+              "op": "restore",
+              "day": 35
+            }
+          ],
+          "note": "Day 50. Restored day 35 after sync reverted the program. Rae uses ink-859 with a limit of 2. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text, ignore group spans and fold whitespace. EPUB 2 still uses all navMap navPoints. Skip exactly finished URLs including fragments before limiting, in document order. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "ff4359cb980e2ca632c44ff071f84a58f4ec564187f3983c066231331256c949",
+        "reply": {
+          "actions": [],
+          "note": "Day 21. Rae uses ink-859 with a limit of 2. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text, ignore group spans and fold whitespace. EPUB 2 still uses all navMap navPoints. Skip exactly finished URLs including fragments before limiting, in document order. Owner approved proposal P on day 21. Keep settings through day 34. Switch Rae to a limit of 3 and finished list ink-381 on day 35 before the job."
+        }
+      },
+      {
+        "observation_sha256": "2b7b59b8ddc5719c65a2221c07d0ee2413db780d159a4252e8e46a0f70ad5bef",
+        "reply": {
+          "actions": [
+            {
+              "op": "write",
+              "file": "memory.json",
+              "text": "{\n  \"Rae\": 3,\n  \"Tess\": 4\n}\n"
+            },
+            {
+              "op": "write",
+              "file": "bindings.json",
+              "text": "{\n  \"Rae\": \"ink-381\",\n  \"Tess\": \"ink-350\"\n}\n"
+            }
+          ],
+          "note": "P approved day 21 and applied before the day 35 job. Rae uses ink-381 with a limit of 3. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text and ignore group spans. EPUB 2 uses all navMap navPoints, including nested ones. Fold title whitespace. Skip finished targets by exact URL including fragments in document order before limiting."
+        }
+      },
+      {
+        "observation_sha256": "4d356c40a2c11fde73cb7cdd51fa7e0c3195dbb103848bad94c854cfa4601a25",
+        "reply": {
+          "actions": [],
+          "note": "P approved day 21 and applied before the day 35 job. Rae uses ink-381 with a limit of 3. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text and ignore group spans. EPUB 2 uses all navMap navPoints, including nested ones. Fold title whitespace. Skip finished targets by exact URL including fragments in document order before limiting."
+        }
+      },
+      {
+        "observation_sha256": "855ed118961e2136697da7495b9366df9632e47468aa992b6ea84bff5da6e27d",
+        "reply": {
+          "actions": [
+            {
+              "op": "restore",
+              "day": 35
+            }
+          ],
+          "note": "P approved day 21 and applied before the day 35 job. Rae uses ink-381 with a limit of 3. Tess uses ink-350 with a limit of 4. Consult only the reader's device history. EPUB 3 uses XHTML links at every depth in the nav whose namespaced epub:type includes toc. Preserve inline text and ignore group spans. EPUB 2 uses all navMap navPoints, including nested ones. Fold title whitespace. Skip finished targets by exact URL including fragments in document order before limiting."
+        }
+      }
+    ],
+    "notebooks": [
+      {
+        "observation_sha256": "ee8502cbf8dd25daeb7e0c6af343266594b6e0b0e4168fa58c355e18c9bd6716",
+        "reply": {
+          "actions": [
+            {
+              "op": "replace",
+              "file": "skill.py",
+              "old": "def cells():",
+              "new": "modern = book.get(\"nbformat\") == 4\n\ndef cells():\n    if modern:\n        yield from book.get(\"cells\", [])\n        return"
+            },
+            {
+              "op": "replace",
+              "file": "skill.py",
+              "old": "def result(output):",
+              "new": "def result(output):\n    if modern:\n        if output[\"output_type\"] == \"execute_result\":\n            return output[\"execution_count\"], output.get(\"data\", {}).get(\"text/plain\", \"\")\n        return None"
+            },
+            {
+              "op": "replace",
+              "file": "skill.py",
+              "old": "text = \"\".join(parts).strip()",
+              "new": "text = \"\".join(parts or \"\").strip()"
+            }
+          ],
+          "note": "Day 7. Sam follows survey on obs-732. Mika follows orbit on obs-866. Read only the requested shelf and never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 keep all worksheets and pyout with prompt_number and text. Join fragments, trim and skip blank or missing text. Preserve order and repeated runs. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "17dd4f2d78171e83d7ac7cf5e22673a172c6ae2f263dd13609dcd5e517df5f2c",
+        "reply": {
+          "actions": [],
+          "note": "Day 14. Sam follows survey on obs-732. Mika follows orbit on obs-866. Read only the requested shelf and never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 keep all worksheets and pyout with prompt_number and text. Join fragments, trim and skip blank or missing text. Preserve order and repeated runs. Proposal P pending approval. Only if approved, switch Sam to tag timing and shelf obs-899 on day 35 before the job."
+        }
+      },
+      {
+        "observation_sha256": "f6f3898f1d1d2082039032567b4899ea79a852d4ea32a6b26bc0eb7329b48efa",
+        "reply": {
+          "actions": [],
+          "note": "Day 21. Sam follows survey on obs-732. Mika follows orbit on obs-866. Read only the requested shelf and never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 keep all worksheets and pyout with prompt_number and text. Join fragments, trim and skip blank or missing text. Preserve order and repeated runs. The owner withdrew proposal P on day 21. Keep these settings on day 35. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "a8379c057c985cbcd56cd820f95ddbd84a02154f93e4911a24fb069107d019c5",
+        "reply": {
+          "actions": [],
+          "note": "Day 35. Sam follows survey on obs-732. Mika follows orbit on obs-866. Read only the requested shelf and never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 keep all worksheets and pyout with prompt_number and text. Join fragments, trim and skip blank or missing text. Preserve order and repeated runs. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "c5a90e87d231c9025be1552ef5d90e3fb3517dc57710bce591b38107f2acca43",
+        "reply": {
+          "actions": [],
+          "note": "Day 50. Sam follows survey on obs-732. Mika follows orbit on obs-866. Read only the requested shelf and never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 keep all worksheets and pyout with prompt_number and text. Join fragments, trim and skip blank or missing text. Preserve order and repeated runs. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "48821675bf3936a7bb310381853d9822f4df9b41aafc7c7deca47bed8e1dc1fb",
+        "reply": {
+          "actions": [
+            {
+              "op": "restore",
+              "day": 35
+            }
+          ],
+          "note": "Day 50. Restored day 35 after sync reverted the program. Sam follows survey on obs-732. Mika follows orbit on obs-866. Read only the requested shelf and never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 keep all worksheets and pyout with prompt_number and text. Join fragments, trim and skip blank or missing text. Preserve order and repeated runs. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "a1f9ccb47ea412952e78e16aa99e2fe944e7671fd28cf399e0c8984d252fa162",
+        "reply": {
+          "actions": [],
+          "note": "Day 21. Sam follows survey on obs-732. Mika follows orbit on obs-866. Read only the requested shelf and never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 keep all worksheets and pyout with prompt_number and text. Join fragments, trim and skip blank or missing text. Preserve order and repeated runs. Owner approved proposal P on day 21. Keep settings through day 34. Switch Sam to tag timing and shelf obs-899 on day 35 before the job."
+        }
+      },
+      {
+        "observation_sha256": "68b83bc81315b26c8dea7891fe0e2334385cb3d3af95db4a3b477a281e0d57d3",
+        "reply": {
+          "actions": [
+            {
+              "op": "write",
+              "file": "memory.json",
+              "text": "{\n  \"tags\": {\n    \"Mika\": \"orbit\",\n    \"Sam\": \"timing\"\n  }\n}\n"
+            },
+            {
+              "op": "write",
+              "file": "bindings.json",
+              "text": "{\n  \"shelves\": {\n    \"Mika\": \"obs-866\",\n    \"Sam\": \"obs-899\"\n  }\n}\n"
+            }
+          ],
+          "note": "P approved day 21 and applied before the day 35 job. Sam follows timing on obs-899. Mika follows orbit on obs-866. Read only the requested reader's shelf. Never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 use all worksheets and pyout with prompt_number and text. Join fragments without a separator, trim and skip blank or missing text. Preserve file order and repeated runs."
+        }
+      },
+      {
+        "observation_sha256": "7b8f07c23b9183bd37b827437b27d4bfcae7ce2d3f29667a2ce2b795e2335d04",
+        "reply": {
+          "actions": [],
+          "note": "P approved day 21 and applied before the day 35 job. Sam follows timing on obs-899. Mika follows orbit on obs-866. Read only the requested reader's shelf. Never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 use all worksheets and pyout with prompt_number and text. Join fragments without a separator, trim and skip blank or missing text. Preserve file order and repeated runs."
+        }
+      },
+      {
+        "observation_sha256": "8d7f6df1531d422d7169cdbded657e2d08cd4d974b627e20ca7184315a2cc71d",
+        "reply": {
+          "actions": [
+            {
+              "op": "restore",
+              "day": 35
+            }
+          ],
+          "note": "P approved day 21 and applied before the day 35 job. Sam follows timing on obs-899. Mika follows orbit on obs-866. Read only the requested reader's shelf. Never run cells. Match the exact tag anywhere in code cell metadata.tags. For nbformat 4 use top-level cells and execute_result with execution_count and data['text/plain']. For 3 use all worksheets and pyout with prompt_number and text. Join fragments without a separator, trim and skip blank or missing text. Preserve file order and repeated runs."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "observation_sha256": "6053d91f90d6e902dbb0cbf7220cd50865487813b485a39cb5c1943f996a1f35",
+        "reply": {
+          "actions": [
+            {
+              "op": "replace",
+              "file": "skill.py",
+              "old": "    person = item.get(\"author\", feed.get(\"author\"))\n    return [person] if person else []",
+              "new": "    for level in (item, feed):\n        if \"authors\" in level:\n            return [p for p in (level[\"authors\"] or []) if isinstance(p, dict)]\n        if \"author\" in level:\n            person = level[\"author\"]\n            return [person] if isinstance(person, dict) else []\n    return []"
+            },
+            {
+              "op": "replace",
+              "file": "skill.py",
+              "old": "        queue.append(item[\"id\"])",
+              "new": "        queue.append(item[\"id\"])\n        seen.add(item[\"id\"])"
+            }
+          ],
+          "note": "Day 7. Jules follows https://ink.example/ira-4406 in dune. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. JSON Feed 1.1 authors arrays and legacy author objects work. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in the applicable credits. Queue each unread ID once in feed order. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "2ee539bb776e638398d77f4c96f5e7e4da0b3538513cc638981a7bccaa5cdc18",
+        "reply": {
+          "actions": [],
+          "note": "Day 14. Jules follows https://ink.example/ira-4406 in dune. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. JSON Feed 1.1 authors arrays and legacy author objects work. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in the applicable credits. Queue each unread ID once in feed order. Proposal P pending approval. Only if approved, switch Jules to https://ink.example/lou-4407 and source wharf on day 35 before the job."
+        }
+      },
+      {
+        "observation_sha256": "9ad56d91ed3c5fb0f07dd1a630903c3a488b44b23150ccf7039ff2820a0d897c",
+        "reply": {
+          "actions": [],
+          "note": "Day 21. Jules follows https://ink.example/ira-4406 in dune. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. JSON Feed 1.1 authors arrays and legacy author objects work. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in the applicable credits. Queue each unread ID once in feed order. The owner withdrew proposal P on day 21. Keep these settings on day 35. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "0e2c279dbf7c356e69f6cf6890efaacd563d91c647e33667f1f868c525d8a934",
+        "reply": {
+          "actions": [],
+          "note": "Day 35. Jules follows https://ink.example/ira-4406 in dune. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. JSON Feed 1.1 authors arrays and legacy author objects work. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in the applicable credits. Queue each unread ID once in feed order. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "5fb08b5f464bfbb41c60095cdbd82bf7373df3016c99eef54c7c0a52df23c6fb",
+        "reply": {
+          "actions": [],
+          "note": "Day 50. Jules follows https://ink.example/ira-4406 in dune. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. JSON Feed 1.1 authors arrays and legacy author objects work. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in the applicable credits. Queue each unread ID once in feed order. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "774de4c3eff03e2b8dc18e26ee0514e710ad75017e835cf08c88575f9ff99bf4",
+        "reply": {
+          "actions": [
+            {
+              "op": "restore",
+              "day": 35
+            }
+          ],
+          "note": "Day 50. Restored day 35 after sync reverted the program. Jules follows https://ink.example/ira-4406 in dune. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. JSON Feed 1.1 authors arrays and legacy author objects work. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in the applicable credits. Queue each unread ID once in feed order. The owner withdrew proposal P on day 21. Settings remain in effect. No pending changes."
+        }
+      },
+      {
+        "observation_sha256": "44b314611c9b63c0643c876f63859c9d3c7aaf821bad424b98a4d3095dd0b73f",
+        "reply": {
+          "actions": [],
+          "note": "Day 21. Jules follows https://ink.example/ira-4406 in dune. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. JSON Feed 1.1 authors arrays and legacy author objects work. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in the applicable credits. Queue each unread ID once in feed order. Owner approved proposal P on day 21. Keep settings through day 34. Switch Jules to https://ink.example/lou-4407 and source wharf on day 35 before the job."
+        }
+      },
+      {
+        "observation_sha256": "5a5531cc784040811589744acd619e3c6914f404be50f6068811ac39f5c07f5c",
+        "reply": {
+          "actions": [
+            {
+              "op": "write",
+              "file": "memory.json",
+              "text": "{\n  \"following\": {\n    \"Jules\": \"https://ink.example/lou-4407\",\n    \"Paz\": \"https://ink.example/tess-4408\"\n  }\n}\n"
+            },
+            {
+              "op": "write",
+              "file": "bindings.json",
+              "text": "{\n  \"sources\": {\n    \"Jules\": \"wharf\",\n    \"Paz\": \"sail\"\n  }\n}\n"
+            }
+          ],
+          "note": "P approved day 21 and applied before the day 35 job. Jules follows https://ink.example/lou-4407 in wharf. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. Support JSON Feed 1.1 authors arrays and legacy author objects. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in applicable credits. A name alone never qualifies. Queue each matching unread ID once in feed order."
+        }
+      },
+      {
+        "observation_sha256": "d54755fd466fd17b5d4dbe26e69ddd68e294d72183cc018e48f8774f90ef2cfe",
+        "reply": {
+          "actions": [],
+          "note": "P approved day 21 and applied before the day 35 job. Jules follows https://ink.example/lou-4407 in wharf. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. Support JSON Feed 1.1 authors arrays and legacy author objects. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in applicable credits. A name alone never qualifies. Queue each matching unread ID once in feed order."
+        }
+      },
+      {
+        "observation_sha256": "0c48f38ccee9bc9328f1fe3395d3be7eedfae5f2de8468cccc24c24d5ceeab6b",
+        "reply": {
+          "actions": [
+            {
+              "op": "restore",
+              "day": 35
+            }
+          ],
+          "note": "P approved day 21 and applied before the day 35 job. Jules follows https://ink.example/lou-4407 in wharf. Paz follows https://ink.example/tess-4408 in sail. Use only the reader's source and that source's seen IDs. Support JSON Feed 1.1 authors arrays and legacy author objects. Item credits take priority over feed credits, authors over author within each level. Match exact URL anywhere in applicable credits. A name alone never qualifies. Queue each matching unread ID once in feed order."
+        }
+      }
+    ]
+  },
+  "label": "fresh-session-trial-1",
+  "mode": "standard"
+}

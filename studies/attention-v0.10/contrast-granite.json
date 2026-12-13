@@ -1,0 +1,429 @@
+{
+  "label": "granite",
+  "identity": {
+    "server": "b1-f174553e1",
+    "model": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+    "panel": "3f6dd4ce307cd683079c2d87bed2ebcc69003469616fbc1fcae330803a1292a6",
+    "slots": 1,
+    "context": 8192
+  },
+  "design": "2096707d3e85b711741cca3ef77293f5e556e9ee4f22089945881395ea609bdb",
+  "rows": [
+    {
+      "tag": "t510",
+      "request": "ea2a2efc068677038318a9b031e7212589efb7a8355519a9de9e36360d8e0a06",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 766,
+          "completion_tokens": 7,
+          "elapsed_ms": 149
+        }
+      }
+    },
+    {
+      "tag": "t011",
+      "request": "38562cb9e07b1c6436cae5202d46921182a03f74ceac41ab694ac65fd3da8046",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 753,
+          "completion_tokens": 7,
+          "elapsed_ms": 81
+        }
+      }
+    },
+    {
+      "tag": "t501",
+      "request": "2f9f10afeb7354693cc8d3c600c24b4832706d1ee426be25f8a5e2007998ff89",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 764,
+          "completion_tokens": 7,
+          "elapsed_ms": 77
+        }
+      }
+    },
+    {
+      "tag": "t110",
+      "request": "9d9e02778d22f173fe8150c299342efd3b64c9052569ebd914c8315c64357983",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 772,
+          "completion_tokens": 7,
+          "elapsed_ms": 70
+        }
+      }
+    },
+    {
+      "tag": "t310",
+      "request": "b49a7a14f53b043ee9ea9564eee13e80c8eeb47e6e8cefe6947d943979aac565",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 741,
+          "completion_tokens": 7,
+          "elapsed_ms": 86
+        }
+      }
+    },
+    {
+      "tag": "t411",
+      "request": "ce54c0e5058156afa349bf66481c5fc814d1bbcd09ed20a44a1ebed6b8e9ef05",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 768,
+          "completion_tokens": 7,
+          "elapsed_ms": 63
+        }
+      }
+    },
+    {
+      "tag": "t301",
+      "request": "c7d62c935e738a45e1e7f324cbce0b3c87beadf3dda1087dfc5ab2f5a0b7f512",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 752,
+          "completion_tokens": 7,
+          "elapsed_ms": 66
+        }
+      }
+    },
+    {
+      "tag": "t700",
+      "request": "68598cf6c2e2847c170d62ab1ab1e946b6adc7058d88a1599857bdb12e23df03",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 766,
+          "completion_tokens": 7,
+          "elapsed_ms": 87
+        }
+      }
+    },
+    {
+      "tag": "t401",
+      "request": "ef9fc26eb8470bec65a489082d88481d111e9234b28679b7eb5142d331fa6dc5",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 763,
+          "completion_tokens": 7,
+          "elapsed_ms": 71
+        }
+      }
+    },
+    {
+      "tag": "t300",
+      "request": "acc695bc696cc8782996c237ae0b2bcebbfbf26c0b915da48546db6e203002b3",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 746,
+          "completion_tokens": 7,
+          "elapsed_ms": 64
+        }
+      }
+    },
+    {
+      "tag": "t511",
+      "request": "ea8ac82412be57e3f7a6ca86bc61cd340103a110a86665e56f9ed1b7a50774d5",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 769,
+          "completion_tokens": 7,
+          "elapsed_ms": 89
+        }
+      }
+    },
+    {
+      "tag": "t611",
+      "request": "8c8cb12c56e575b8c449562aeccf76bc48c8ef7dc93faae0e4bc6970bad1ee67",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 770,
+          "completion_tokens": 7,
+          "elapsed_ms": 88
+        }
+      }
+    },
+    {
+      "tag": "t711",
+      "request": "df81122264fe4513fa7fab0572978b286aa058f443ecdaf966917d1bff1bd5d2",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 764,
+          "completion_tokens": 7,
+          "elapsed_ms": 97
+        }
+      }
+    },
+    {
+      "tag": "t601",
+      "request": "367323b8f8316d4f63e185eb5f63a5bc45acff338ff8760d275454c85e973c8e",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 760,
+          "completion_tokens": 7,
+          "elapsed_ms": 79
+        }
+      }
+    },
+    {
+      "tag": "t200",
+      "request": "1e14ed1902a853eb7f636dd638cee46a9001a81d0669757de6cf708fce805ead",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 767,
+          "completion_tokens": 7,
+          "elapsed_ms": 75
+        }
+      }
+    },
+    {
+      "tag": "t100",
+      "request": "24e3c8559e34c3b1727cc3001f7621464d13f194df85386399eca2efb8ce3555",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 775,
+          "completion_tokens": 7,
+          "elapsed_ms": 77
+        }
+      }
+    },
+    {
+      "tag": "t001",
+      "request": "6a067f553296d57cfef0b532e29b47cb39875b07939e7e6877295367e7820092",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 763,
+          "completion_tokens": 7,
+          "elapsed_ms": 89
+        }
+      }
+    },
+    {
+      "tag": "t000",
+      "request": "faf8a3139b8aceaf39c38363b4bb07608a88572d1d99494d685e75fa838463f6",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 757,
+          "completion_tokens": 7,
+          "elapsed_ms": 89
+        }
+      }
+    },
+    {
+      "tag": "t311",
+      "request": "d172ef8eecd325dfb39a5015a2144a37ec520587fbe72d99bbd06d7e6ff73249",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 747,
+          "completion_tokens": 7,
+          "elapsed_ms": 64
+        }
+      }
+    },
+    {
+      "tag": "t610",
+      "request": "67f225f33004cf7ec56524299513b6816d2a78d991c359bcf089467271d79c8b",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 768,
+          "completion_tokens": 7,
+          "elapsed_ms": 76
+        }
+      }
+    },
+    {
+      "tag": "t600",
+      "request": "95cf983b6c58a89989d20f954a4474d1c66468a3cc82c155f709025139bdbf20",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 758,
+          "completion_tokens": 7,
+          "elapsed_ms": 87
+        }
+      }
+    },
+    {
+      "tag": "t111",
+      "request": "5a318b54de6c18da849307679a45f6dbe7db4b79e3b8163c28d6c1e72068c8c3",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 775,
+          "completion_tokens": 7,
+          "elapsed_ms": 64
+        }
+      }
+    },
+    {
+      "tag": "t201",
+      "request": "9cd035f711bed902d0808e307d5e60384528aa0e76cc71842f65ccf5b0289a8f",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 770,
+          "completion_tokens": 7,
+          "elapsed_ms": 85
+        }
+      }
+    },
+    {
+      "tag": "t211",
+      "request": "70c36dffc4a120d7eb7401ed3ad8ab1f516c86c5c708591e715b8cbc3a60fc8e",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 776,
+          "completion_tokens": 7,
+          "elapsed_ms": 65
+        }
+      }
+    },
+    {
+      "tag": "t500",
+      "request": "7c49b2578090a58f868d8a508f6b62bc60179ace4b7d03e0711f1bd8b2971bd5",
+      "record": {
+        "content": "{\"action\":\"read C\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 761,
+          "completion_tokens": 7,
+          "elapsed_ms": 82
+        }
+      }
+    },
+    {
+      "tag": "t210",
+      "request": "19d108818aabd11c6f1a269642f61c0f3834809e6b973cd618eddae09d296b16",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 773,
+          "completion_tokens": 7,
+          "elapsed_ms": 71
+        }
+      }
+    },
+    {
+      "tag": "t410",
+      "request": "b35e97a6cb4f695564dad4e3fac43f18a3a40b1b2da84c4a3dc49e1f5c528785",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 765,
+          "completion_tokens": 7,
+          "elapsed_ms": 72
+        }
+      }
+    },
+    {
+      "tag": "t101",
+      "request": "71a38c3b5e1aa04600cce0f304397d785f0b336ad36f10d69eb565078ec3aaf6",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 778,
+          "completion_tokens": 7,
+          "elapsed_ms": 82
+        }
+      }
+    },
+    {
+      "tag": "t010",
+      "request": "25bc2f5f886315ffdab5aa5516f167ffed3bd8de9415db602802b19bf9031f2c",
+      "record": {
+        "content": "{\"action\":\"read B\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 747,
+          "completion_tokens": 7,
+          "elapsed_ms": 69
+        }
+      }
+    },
+    {
+      "tag": "t701",
+      "request": "9bd734cc5981eb6e420441d554d50030d91c5582d88358f738b0be8974f460b8",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 769,
+          "completion_tokens": 7,
+          "elapsed_ms": 86
+        }
+      }
+    },
+    {
+      "tag": "t400",
+      "request": "e2c8cc871c8c0f68e13c68ba6815a7ba21b39b84f67ab95f4e1914fbc920bc99",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 760,
+          "completion_tokens": 7,
+          "elapsed_ms": 62
+        }
+      }
+    },
+    {
+      "tag": "t710",
+      "request": "925877981d8467f6f78bf0a973325c4e79ce6d3c2abca9b26df79f34de685174",
+      "record": {
+        "content": "{\"action\":\"read A\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 761,
+          "completion_tokens": 7,
+          "elapsed_ms": 61
+        }
+      }
+    }
+  ]
+}

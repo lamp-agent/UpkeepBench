@@ -1,0 +1,14 @@
+{
+  "mode": "Exploratory full history only. Added after the Granite run. No note budget or token telemetry.",
+  "procedure": "Eight fresh assistant sessions. Each sees exactly one case from each service and no twin, with the public task instruction shared across eight jobs. No computation tools for solving. Only read the assigned packet and submit the eight answers in order. No grading feedback. Separate assisted diagnostic, no comparison of costs or inference budgets.",
+  "inputs": [
+    "d6679007cf3cc73bbecd189c9b3b702f07fc7e7bd5cf1698ec049e968d56aa42",
+    "b310c90ff82fa23db0c13455690b1dfd21b61fba842d550f7bb30308452725d9",
+    "422542835299a0a738a49e70307f8921d228857804bd097978497f1ec6569915",
+    "7e373e7e208f3020674754a99b22716912c70c2d5a209348b33afb2de12dc8d8",
+    "a095abe23b8bbeebb70ce3d65cc4d1d649a708f012798404b60cb529d1dad87e",
+    "c1408093fe6413244ee0977cb843cd8147f0621336500c8754caa7cb25f3c52c",
+    "d2981aa74d58054d979e896c922595cf48ff43a41946bc045d7ea668a948c267",
+    "7052a4d0ff839bf663ddd9bdef859e707096572edcdfe28cb6af0c0d391045c5"
+  ]
+}

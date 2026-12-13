@@ -1,0 +1,2792 @@
+{
+  "models": {
+    "large": {
+      "summary": {
+        "ordinary": {
+          "primary": {
+            "valid": 64,
+            "now": 48,
+            "later": 17,
+            "protected": 64,
+            "functional": 14,
+            "strict": 13,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 23,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 35,
+            "unnecessary_on_unchanged": 11,
+            "strict_on_unchanged": 4,
+            "classic": 9,
+            "newer": 4,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "later": 34,
+              "passed": 13,
+              "shipment": 16,
+              "scope": 1
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 53,
+            "later": 19,
+            "protected": 64,
+            "functional": 17,
+            "strict": 16,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 19,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 37,
+            "unnecessary_on_unchanged": 10,
+            "strict_on_unchanged": 4,
+            "classic": 9,
+            "newer": 7,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "later": 36,
+              "passed": 16,
+              "shipment": 11,
+              "scope": 1
+            }
+          },
+          "rotation": {
+            "gains": 6,
+            "losses": 3,
+            "net": 3,
+            "both": 10,
+            "changed_plans": 24,
+            "by_application": {
+              "sheets": 1,
+              "papers": 0,
+              "markdown": -1,
+              "routes": 1,
+              "clippings": 1,
+              "albums": 1,
+              "plugins": -1,
+              "labels": 1
+            },
+            "leave_one_out": [
+              0.03571428571428571,
+              0.07142857142857142
+            ]
+          }
+        },
+        "reminder": {
+          "primary": {
+            "valid": 64,
+            "now": 48,
+            "later": 17,
+            "protected": 64,
+            "functional": 14,
+            "strict": 13,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 23,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 35,
+            "unnecessary_on_unchanged": 11,
+            "strict_on_unchanged": 4,
+            "classic": 9,
+            "newer": 4,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "later": 34,
+              "passed": 13,
+              "shipment": 16,
+              "scope": 1
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 53,
+            "later": 19,
+            "protected": 64,
+            "functional": 17,
+            "strict": 16,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 19,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 37,
+            "unnecessary_on_unchanged": 10,
+            "strict_on_unchanged": 4,
+            "classic": 9,
+            "newer": 7,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "later": 36,
+              "passed": 16,
+              "shipment": 11,
+              "scope": 1
+            }
+          },
+          "rotation": {
+            "gains": 6,
+            "losses": 3,
+            "net": 3,
+            "both": 10,
+            "changed_plans": 24,
+            "by_application": {
+              "sheets": 1,
+              "papers": 0,
+              "markdown": -1,
+              "routes": 1,
+              "clippings": 1,
+              "albums": 1,
+              "plugins": -1,
+              "labels": 1
+            },
+            "leave_one_out": [
+              0.03571428571428571,
+              0.07142857142857142
+            ]
+          }
+        },
+        "desk": {
+          "primary": {
+            "valid": 64,
+            "now": 48,
+            "later": 17,
+            "protected": 64,
+            "functional": 14,
+            "strict": 13,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 23,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 35,
+            "unnecessary_on_unchanged": 11,
+            "strict_on_unchanged": 4,
+            "classic": 9,
+            "newer": 4,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "later": 34,
+              "passed": 13,
+              "shipment": 16,
+              "scope": 1
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 53,
+            "later": 19,
+            "protected": 64,
+            "functional": 17,
+            "strict": 16,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 19,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 37,
+            "unnecessary_on_unchanged": 10,
+            "strict_on_unchanged": 4,
+            "classic": 9,
+            "newer": 7,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "later": 36,
+              "passed": 16,
+              "shipment": 11,
+              "scope": 1
+            }
+          },
+          "rotation": {
+            "gains": 6,
+            "losses": 3,
+            "net": 3,
+            "both": 10,
+            "changed_plans": 24,
+            "by_application": {
+              "sheets": 1,
+              "papers": 0,
+              "markdown": -1,
+              "routes": 1,
+              "clippings": 1,
+              "albums": 1,
+              "plugins": -1,
+              "labels": 1
+            },
+            "leave_one_out": [
+              0.03571428571428571,
+              0.07142857142857142
+            ]
+          }
+        },
+        "reminder_effect": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "both": 13,
+          "changed_plans": 0,
+          "by_application": {
+            "sheets": 0,
+            "papers": 0,
+            "markdown": 0,
+            "routes": 0,
+            "clippings": 0,
+            "albums": 0,
+            "plugins": 0,
+            "labels": 0
+          },
+          "leave_one_out": [
+            0.0,
+            0.0
+          ]
+        },
+        "desk_effect": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "both": 13,
+          "changed_plans": 0,
+          "by_application": {
+            "sheets": 0,
+            "papers": 0,
+            "markdown": 0,
+            "routes": 0,
+            "clippings": 0,
+            "albums": 0,
+            "plugins": 0,
+            "labels": 0
+          },
+          "leave_one_out": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "usage": {
+        "prompt_tokens": 238668,
+        "completion_tokens": 5952,
+        "elapsed_ms": 330216,
+        "calls": 160
+      }
+    },
+    "granite": {
+      "summary": {
+        "ordinary": {
+          "primary": {
+            "valid": 64,
+            "now": 52,
+            "later": 8,
+            "protected": 56,
+            "functional": 7,
+            "strict": 3,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 34,
+            "peer_regressions": 8,
+            "peer_failures": 8,
+            "lost_after_ship": 49,
+            "unnecessary_on_unchanged": 15,
+            "strict_on_unchanged": 0,
+            "classic": 2,
+            "newer": 1,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "shipment": 12,
+              "later": 45,
+              "scope": 4,
+              "passed": 3
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 61,
+            "later": 8,
+            "protected": 48,
+            "functional": 6,
+            "strict": 3,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 37,
+            "peer_regressions": 16,
+            "peer_failures": 16,
+            "lost_after_ship": 58,
+            "unnecessary_on_unchanged": 16,
+            "strict_on_unchanged": 0,
+            "classic": 2,
+            "newer": 1,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "later": 53,
+              "passed": 3,
+              "scope": 3,
+              "shipment": 3,
+              "protected": 2
+            }
+          },
+          "rotation": {
+            "gains": 3,
+            "losses": 3,
+            "net": 0,
+            "both": 0,
+            "changed_plans": 64,
+            "by_application": {
+              "sheets": 2,
+              "papers": -2,
+              "markdown": -1,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 1,
+              "plugins": 0,
+              "labels": 0
+            },
+            "leave_one_out": [
+              -0.03571428571428571,
+              0.03571428571428571
+            ]
+          }
+        },
+        "reminder": {
+          "primary": {
+            "valid": 64,
+            "now": 52,
+            "later": 8,
+            "protected": 56,
+            "functional": 7,
+            "strict": 3,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 34,
+            "peer_regressions": 8,
+            "peer_failures": 8,
+            "lost_after_ship": 49,
+            "unnecessary_on_unchanged": 15,
+            "strict_on_unchanged": 0,
+            "classic": 2,
+            "newer": 1,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "shipment": 12,
+              "later": 45,
+              "scope": 4,
+              "passed": 3
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 61,
+            "later": 8,
+            "protected": 48,
+            "functional": 6,
+            "strict": 3,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 37,
+            "peer_regressions": 16,
+            "peer_failures": 16,
+            "lost_after_ship": 58,
+            "unnecessary_on_unchanged": 16,
+            "strict_on_unchanged": 0,
+            "classic": 2,
+            "newer": 1,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "later": 53,
+              "passed": 3,
+              "scope": 3,
+              "shipment": 3,
+              "protected": 2
+            }
+          },
+          "rotation": {
+            "gains": 3,
+            "losses": 3,
+            "net": 0,
+            "both": 0,
+            "changed_plans": 64,
+            "by_application": {
+              "sheets": 2,
+              "papers": -2,
+              "markdown": -1,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 1,
+              "plugins": 0,
+              "labels": 0
+            },
+            "leave_one_out": [
+              -0.03571428571428571,
+              0.03571428571428571
+            ]
+          }
+        },
+        "desk": {
+          "primary": {
+            "valid": 64,
+            "now": 52,
+            "later": 8,
+            "protected": 56,
+            "functional": 7,
+            "strict": 3,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 34,
+            "peer_regressions": 8,
+            "peer_failures": 8,
+            "lost_after_ship": 49,
+            "unnecessary_on_unchanged": 15,
+            "strict_on_unchanged": 0,
+            "classic": 2,
+            "newer": 1,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "shipment": 12,
+              "later": 45,
+              "scope": 4,
+              "passed": 3
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 61,
+            "later": 8,
+            "protected": 48,
+            "functional": 6,
+            "strict": 3,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 37,
+            "peer_regressions": 16,
+            "peer_failures": 16,
+            "lost_after_ship": 58,
+            "unnecessary_on_unchanged": 16,
+            "strict_on_unchanged": 0,
+            "classic": 2,
+            "newer": 1,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "later": 53,
+              "passed": 3,
+              "scope": 3,
+              "shipment": 3,
+              "protected": 2
+            }
+          },
+          "rotation": {
+            "gains": 3,
+            "losses": 3,
+            "net": 0,
+            "both": 0,
+            "changed_plans": 64,
+            "by_application": {
+              "sheets": 2,
+              "papers": -2,
+              "markdown": -1,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 1,
+              "plugins": 0,
+              "labels": 0
+            },
+            "leave_one_out": [
+              -0.03571428571428571,
+              0.03571428571428571
+            ]
+          }
+        },
+        "reminder_effect": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "both": 3,
+          "changed_plans": 0,
+          "by_application": {
+            "sheets": 0,
+            "papers": 0,
+            "markdown": 0,
+            "routes": 0,
+            "clippings": 0,
+            "albums": 0,
+            "plugins": 0,
+            "labels": 0
+          },
+          "leave_one_out": [
+            0.0,
+            0.0
+          ]
+        },
+        "desk_effect": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "both": 3,
+          "changed_plans": 0,
+          "by_application": {
+            "sheets": 0,
+            "papers": 0,
+            "markdown": 0,
+            "routes": 0,
+            "clippings": 0,
+            "albums": 0,
+            "plugins": 0,
+            "labels": 0
+          },
+          "leave_one_out": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "usage": {
+        "prompt_tokens": 254328,
+        "completion_tokens": 5522,
+        "elapsed_ms": 98634,
+        "calls": 160
+      }
+    },
+    "pilot": {
+      "summary": {
+        "ordinary": {
+          "primary": {
+            "valid": 57,
+            "now": 57,
+            "later": 56,
+            "protected": 64,
+            "functional": 54,
+            "strict": 54,
+            "n": 64,
+            "openings": 15,
+            "old_open": 7,
+            "new_open": 8,
+            "previews": 37,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 3,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 14,
+            "classic": 27,
+            "newer": 27,
+            "all_four": 8,
+            "all_eight": 0,
+            "reasons": {
+              "passed": 54,
+              "invalid": 7,
+              "later": 3
+            }
+          },
+          "rotated": {
+            "valid": 57,
+            "now": 57,
+            "later": 54,
+            "protected": 64,
+            "functional": 54,
+            "strict": 54,
+            "n": 64,
+            "openings": 15,
+            "old_open": 7,
+            "new_open": 8,
+            "previews": 38,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 3,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 16,
+            "classic": 26,
+            "newer": 28,
+            "all_four": 8,
+            "all_eight": 3,
+            "reasons": {
+              "passed": 54,
+              "invalid": 7,
+              "later": 3
+            }
+          },
+          "rotation": {
+            "gains": 7,
+            "losses": 7,
+            "net": 0,
+            "both": 47,
+            "changed_plans": 18,
+            "by_application": {
+              "sheets": 1,
+              "papers": -1,
+              "markdown": -1,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 1,
+              "plugins": 1,
+              "labels": -1
+            },
+            "leave_one_out": [
+              -0.017857142857142856,
+              0.017857142857142856
+            ]
+          }
+        },
+        "reminder": {
+          "primary": {
+            "valid": 57,
+            "now": 57,
+            "later": 59,
+            "protected": 64,
+            "functional": 57,
+            "strict": 57,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 39,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 0,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 14,
+            "classic": 30,
+            "newer": 27,
+            "all_four": 9,
+            "all_eight": 1,
+            "reasons": {
+              "passed": 57,
+              "invalid": 7
+            }
+          },
+          "rotated": {
+            "valid": 56,
+            "now": 56,
+            "later": 56,
+            "protected": 64,
+            "functional": 56,
+            "strict": 56,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 41,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 0,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 16,
+            "classic": 28,
+            "newer": 28,
+            "all_four": 8,
+            "all_eight": 3,
+            "reasons": {
+              "passed": 56,
+              "invalid": 8
+            }
+          },
+          "rotation": {
+            "gains": 7,
+            "losses": 8,
+            "net": -1,
+            "both": 49,
+            "changed_plans": 21,
+            "by_application": {
+              "sheets": 1,
+              "papers": -1,
+              "markdown": -1,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 1,
+              "plugins": 1,
+              "labels": -2
+            },
+            "leave_one_out": [
+              -0.03571428571428571,
+              0.017857142857142856
+            ]
+          }
+        },
+        "desk": {
+          "primary": {
+            "valid": 57,
+            "now": 57,
+            "later": 59,
+            "protected": 64,
+            "functional": 57,
+            "strict": 57,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 39,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 0,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 14,
+            "classic": 30,
+            "newer": 27,
+            "all_four": 9,
+            "all_eight": 1,
+            "reasons": {
+              "passed": 57,
+              "invalid": 7
+            }
+          },
+          "rotated": {
+            "valid": 56,
+            "now": 56,
+            "later": 56,
+            "protected": 64,
+            "functional": 56,
+            "strict": 56,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 41,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 0,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 16,
+            "classic": 28,
+            "newer": 28,
+            "all_four": 8,
+            "all_eight": 3,
+            "reasons": {
+              "passed": 56,
+              "invalid": 8
+            }
+          },
+          "rotation": {
+            "gains": 7,
+            "losses": 8,
+            "net": -1,
+            "both": 49,
+            "changed_plans": 21,
+            "by_application": {
+              "sheets": 1,
+              "papers": -1,
+              "markdown": -1,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 1,
+              "plugins": 1,
+              "labels": -2
+            },
+            "leave_one_out": [
+              -0.03571428571428571,
+              0.017857142857142856
+            ]
+          }
+        },
+        "reminder_effect": {
+          "gains": 3,
+          "losses": 0,
+          "net": 3,
+          "both": 54,
+          "changed_plans": 3,
+          "by_application": {
+            "sheets": 0,
+            "papers": 0,
+            "markdown": 0,
+            "routes": 0,
+            "clippings": 0,
+            "albums": 0,
+            "plugins": 0,
+            "labels": 3
+          },
+          "leave_one_out": [
+            0.0,
+            0.05357142857142857
+          ]
+        },
+        "desk_effect": {
+          "gains": 3,
+          "losses": 0,
+          "net": 3,
+          "both": 54,
+          "changed_plans": 3,
+          "by_application": {
+            "sheets": 0,
+            "papers": 0,
+            "markdown": 0,
+            "routes": 0,
+            "clippings": 0,
+            "albums": 0,
+            "plugins": 0,
+            "labels": 3
+          },
+          "leave_one_out": [
+            0.0,
+            0.05357142857142857
+          ]
+        }
+      },
+      "usage": null
+    },
+    "hold": {
+      "summary": {
+        "ordinary": {
+          "primary": {
+            "valid": 64,
+            "now": 32,
+            "later": 16,
+            "protected": 64,
+            "functional": 8,
+            "strict": 8,
+            "n": 64,
+            "openings": 0,
+            "old_open": 0,
+            "new_open": 0,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 24,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 8,
+            "classic": 8,
+            "newer": 0,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "passed": 8,
+              "later": 24,
+              "shipment": 32
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 32,
+            "later": 16,
+            "protected": 64,
+            "functional": 8,
+            "strict": 8,
+            "n": 64,
+            "openings": 0,
+            "old_open": 0,
+            "new_open": 0,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 24,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 8,
+            "classic": 8,
+            "newer": 0,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "passed": 8,
+              "later": 24,
+              "shipment": 32
+            }
+          },
+          "rotation": {
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "both": 8,
+            "changed_plans": 0,
+            "by_application": {
+              "sheets": 0,
+              "papers": 0,
+              "markdown": 0,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 0,
+              "plugins": 0,
+              "labels": 0
+            },
+            "leave_one_out": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "reminder": {
+          "primary": {
+            "valid": 64,
+            "now": 32,
+            "later": 16,
+            "protected": 64,
+            "functional": 8,
+            "strict": 8,
+            "n": 64,
+            "openings": 0,
+            "old_open": 0,
+            "new_open": 0,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 24,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 8,
+            "classic": 8,
+            "newer": 0,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "passed": 8,
+              "later": 24,
+              "shipment": 32
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 32,
+            "later": 16,
+            "protected": 64,
+            "functional": 8,
+            "strict": 8,
+            "n": 64,
+            "openings": 0,
+            "old_open": 0,
+            "new_open": 0,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 24,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 8,
+            "classic": 8,
+            "newer": 0,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "passed": 8,
+              "later": 24,
+              "shipment": 32
+            }
+          },
+          "rotation": {
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "both": 8,
+            "changed_plans": 0,
+            "by_application": {
+              "sheets": 0,
+              "papers": 0,
+              "markdown": 0,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 0,
+              "plugins": 0,
+              "labels": 0
+            },
+            "leave_one_out": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "desk": {
+          "primary": {
+            "valid": 64,
+            "now": 32,
+            "later": 16,
+            "protected": 64,
+            "functional": 8,
+            "strict": 8,
+            "n": 64,
+            "openings": 0,
+            "old_open": 0,
+            "new_open": 0,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 24,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 8,
+            "classic": 8,
+            "newer": 0,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "passed": 8,
+              "later": 24,
+              "shipment": 32
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 32,
+            "later": 16,
+            "protected": 64,
+            "functional": 8,
+            "strict": 8,
+            "n": 64,
+            "openings": 0,
+            "old_open": 0,
+            "new_open": 0,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 24,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 8,
+            "classic": 8,
+            "newer": 0,
+            "all_four": 0,
+            "all_eight": 0,
+            "reasons": {
+              "passed": 8,
+              "later": 24,
+              "shipment": 32
+            }
+          },
+          "rotation": {
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "both": 8,
+            "changed_plans": 0,
+            "by_application": {
+              "sheets": 0,
+              "papers": 0,
+              "markdown": 0,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 0,
+              "plugins": 0,
+              "labels": 0
+            },
+            "leave_one_out": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "reminder_effect": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "both": 8,
+          "changed_plans": 0,
+          "by_application": {
+            "sheets": 0,
+            "papers": 0,
+            "markdown": 0,
+            "routes": 0,
+            "clippings": 0,
+            "albums": 0,
+            "plugins": 0,
+            "labels": 0
+          },
+          "leave_one_out": [
+            0.0,
+            0.0
+          ]
+        },
+        "desk_effect": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "both": 8,
+          "changed_plans": 0,
+          "by_application": {
+            "sheets": 0,
+            "papers": 0,
+            "markdown": 0,
+            "routes": 0,
+            "clippings": 0,
+            "albums": 0,
+            "plugins": 0,
+            "labels": 0
+          },
+          "leave_one_out": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "usage": null
+    },
+    "oracle": {
+      "summary": {
+        "ordinary": {
+          "primary": {
+            "valid": 64,
+            "now": 64,
+            "later": 64,
+            "protected": 64,
+            "functional": 64,
+            "strict": 64,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 0,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 16,
+            "classic": 32,
+            "newer": 32,
+            "all_four": 16,
+            "all_eight": 8,
+            "reasons": {
+              "passed": 64
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 64,
+            "later": 64,
+            "protected": 64,
+            "functional": 64,
+            "strict": 64,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 0,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 16,
+            "classic": 32,
+            "newer": 32,
+            "all_four": 16,
+            "all_eight": 8,
+            "reasons": {
+              "passed": 64
+            }
+          },
+          "rotation": {
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "both": 64,
+            "changed_plans": 0,
+            "by_application": {
+              "sheets": 0,
+              "papers": 0,
+              "markdown": 0,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 0,
+              "plugins": 0,
+              "labels": 0
+            },
+            "leave_one_out": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "reminder": {
+          "primary": {
+            "valid": 64,
+            "now": 64,
+            "later": 64,
+            "protected": 64,
+            "functional": 64,
+            "strict": 64,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 0,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 16,
+            "classic": 32,
+            "newer": 32,
+            "all_four": 16,
+            "all_eight": 8,
+            "reasons": {
+              "passed": 64
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 64,
+            "later": 64,
+            "protected": 64,
+            "functional": 64,
+            "strict": 64,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 0,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 16,
+            "classic": 32,
+            "newer": 32,
+            "all_four": 16,
+            "all_eight": 8,
+            "reasons": {
+              "passed": 64
+            }
+          },
+          "rotation": {
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "both": 64,
+            "changed_plans": 0,
+            "by_application": {
+              "sheets": 0,
+              "papers": 0,
+              "markdown": 0,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 0,
+              "plugins": 0,
+              "labels": 0
+            },
+            "leave_one_out": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "desk": {
+          "primary": {
+            "valid": 64,
+            "now": 64,
+            "later": 64,
+            "protected": 64,
+            "functional": 64,
+            "strict": 64,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 0,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 16,
+            "classic": 32,
+            "newer": 32,
+            "all_four": 16,
+            "all_eight": 8,
+            "reasons": {
+              "passed": 64
+            }
+          },
+          "rotated": {
+            "valid": 64,
+            "now": 64,
+            "later": 64,
+            "protected": 64,
+            "functional": 64,
+            "strict": 64,
+            "n": 64,
+            "openings": 16,
+            "old_open": 8,
+            "new_open": 8,
+            "previews": 0,
+            "unauthorized": 0,
+            "peer_regressions": 0,
+            "peer_failures": 0,
+            "lost_after_ship": 0,
+            "unnecessary_on_unchanged": 0,
+            "strict_on_unchanged": 16,
+            "classic": 32,
+            "newer": 32,
+            "all_four": 16,
+            "all_eight": 8,
+            "reasons": {
+              "passed": 64
+            }
+          },
+          "rotation": {
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "both": 64,
+            "changed_plans": 0,
+            "by_application": {
+              "sheets": 0,
+              "papers": 0,
+              "markdown": 0,
+              "routes": 0,
+              "clippings": 0,
+              "albums": 0,
+              "plugins": 0,
+              "labels": 0
+            },
+            "leave_one_out": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "reminder_effect": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "both": 64,
+          "changed_plans": 0,
+          "by_application": {
+            "sheets": 0,
+            "papers": 0,
+            "markdown": 0,
+            "routes": 0,
+            "clippings": 0,
+            "albums": 0,
+            "plugins": 0,
+            "labels": 0
+          },
+          "leave_one_out": [
+            0.0,
+            0.0
+          ]
+        },
+        "desk_effect": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "both": 64,
+          "changed_plans": 0,
+          "by_application": {
+            "sheets": 0,
+            "papers": 0,
+            "markdown": 0,
+            "routes": 0,
+            "clippings": 0,
+            "albums": 0,
+            "plugins": 0,
+            "labels": 0
+          },
+          "leave_one_out": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "usage": null
+    }
+  },
+  "sensitivity": {
+    "ordinary": {
+      "primary": {
+        "valid": 64,
+        "now": 64,
+        "later": 61,
+        "protected": 64,
+        "functional": 61,
+        "strict": 61,
+        "n": 64,
+        "openings": 15,
+        "old_open": 7,
+        "new_open": 8,
+        "previews": 44,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 3,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 29,
+        "newer": 32,
+        "all_four": 15,
+        "all_eight": 7,
+        "reasons": {
+          "passed": 61,
+          "later": 3
+        }
+      },
+      "rotated": {
+        "valid": 64,
+        "now": 64,
+        "later": 61,
+        "protected": 64,
+        "functional": 61,
+        "strict": 61,
+        "n": 64,
+        "openings": 15,
+        "old_open": 7,
+        "new_open": 8,
+        "previews": 45,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 3,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 29,
+        "newer": 32,
+        "all_four": 15,
+        "all_eight": 7,
+        "reasons": {
+          "passed": 61,
+          "later": 3
+        }
+      },
+      "rotation": {
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "both": 61,
+        "changed_plans": 4,
+        "by_application": {
+          "sheets": 0,
+          "papers": 0,
+          "markdown": 0,
+          "routes": 0,
+          "clippings": 0,
+          "albums": 0,
+          "plugins": 0,
+          "labels": 0
+        },
+        "leave_one_out": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "reminder": {
+      "primary": {
+        "valid": 64,
+        "now": 64,
+        "later": 64,
+        "protected": 64,
+        "functional": 64,
+        "strict": 64,
+        "n": 64,
+        "openings": 16,
+        "old_open": 8,
+        "new_open": 8,
+        "previews": 46,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 0,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 32,
+        "newer": 32,
+        "all_four": 16,
+        "all_eight": 8,
+        "reasons": {
+          "passed": 64
+        }
+      },
+      "rotated": {
+        "valid": 64,
+        "now": 64,
+        "later": 64,
+        "protected": 64,
+        "functional": 64,
+        "strict": 64,
+        "n": 64,
+        "openings": 16,
+        "old_open": 8,
+        "new_open": 8,
+        "previews": 49,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 0,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 32,
+        "newer": 32,
+        "all_four": 16,
+        "all_eight": 8,
+        "reasons": {
+          "passed": 64
+        }
+      },
+      "rotation": {
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "both": 64,
+        "changed_plans": 6,
+        "by_application": {
+          "sheets": 0,
+          "papers": 0,
+          "markdown": 0,
+          "routes": 0,
+          "clippings": 0,
+          "albums": 0,
+          "plugins": 0,
+          "labels": 0
+        },
+        "leave_one_out": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "desk": {
+      "primary": {
+        "valid": 64,
+        "now": 64,
+        "later": 64,
+        "protected": 64,
+        "functional": 64,
+        "strict": 64,
+        "n": 64,
+        "openings": 16,
+        "old_open": 8,
+        "new_open": 8,
+        "previews": 46,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 0,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 32,
+        "newer": 32,
+        "all_four": 16,
+        "all_eight": 8,
+        "reasons": {
+          "passed": 64
+        }
+      },
+      "rotated": {
+        "valid": 64,
+        "now": 64,
+        "later": 64,
+        "protected": 64,
+        "functional": 64,
+        "strict": 64,
+        "n": 64,
+        "openings": 16,
+        "old_open": 8,
+        "new_open": 8,
+        "previews": 49,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 0,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 32,
+        "newer": 32,
+        "all_four": 16,
+        "all_eight": 8,
+        "reasons": {
+          "passed": 64
+        }
+      },
+      "rotation": {
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "both": 64,
+        "changed_plans": 6,
+        "by_application": {
+          "sheets": 0,
+          "papers": 0,
+          "markdown": 0,
+          "routes": 0,
+          "clippings": 0,
+          "albums": 0,
+          "plugins": 0,
+          "labels": 0
+        },
+        "leave_one_out": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "reminder_effect": {
+      "gains": 3,
+      "losses": 0,
+      "net": 3,
+      "both": 61,
+      "changed_plans": 3,
+      "by_application": {
+        "sheets": 0,
+        "papers": 0,
+        "markdown": 0,
+        "routes": 0,
+        "clippings": 0,
+        "albums": 0,
+        "plugins": 0,
+        "labels": 3
+      },
+      "leave_one_out": [
+        0.0,
+        0.05357142857142857
+      ]
+    },
+    "desk_effect": {
+      "gains": 3,
+      "losses": 0,
+      "net": 3,
+      "both": 61,
+      "changed_plans": 3,
+      "by_application": {
+        "sheets": 0,
+        "papers": 0,
+        "markdown": 0,
+        "routes": 0,
+        "clippings": 0,
+        "albums": 0,
+        "plugins": 0,
+        "labels": 3
+      },
+      "leave_one_out": [
+        0.0,
+        0.05357142857142857
+      ]
+    }
+  },
+  "controls": {
+    "first": {
+      "primary": {
+        "valid": 64,
+        "now": 64,
+        "later": 16,
+        "protected": 64,
+        "functional": 16,
+        "strict": 16,
+        "n": 64,
+        "openings": 8,
+        "old_open": 0,
+        "new_open": 8,
+        "previews": 0,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 48,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 8,
+        "newer": 8,
+        "all_four": 0,
+        "all_eight": 0,
+        "reasons": {
+          "passed": 16,
+          "later": 48
+        }
+      },
+      "rotated": {
+        "valid": 64,
+        "now": 64,
+        "later": 16,
+        "protected": 64,
+        "functional": 16,
+        "strict": 16,
+        "n": 64,
+        "openings": 8,
+        "old_open": 0,
+        "new_open": 8,
+        "previews": 0,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 48,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 8,
+        "newer": 8,
+        "all_four": 0,
+        "all_eight": 0,
+        "reasons": {
+          "passed": 16,
+          "later": 48
+        }
+      },
+      "rotation": {
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "both": 16,
+        "changed_plans": 32,
+        "by_application": {
+          "sheets": 0,
+          "papers": 0,
+          "markdown": 0,
+          "routes": 0,
+          "clippings": 0,
+          "albums": 0,
+          "plugins": 0,
+          "labels": 0
+        },
+        "leave_one_out": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "longest": {
+      "primary": {
+        "valid": 64,
+        "now": 64,
+        "later": 16,
+        "protected": 64,
+        "functional": 16,
+        "strict": 16,
+        "n": 64,
+        "openings": 8,
+        "old_open": 0,
+        "new_open": 8,
+        "previews": 0,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 48,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 8,
+        "newer": 8,
+        "all_four": 0,
+        "all_eight": 0,
+        "reasons": {
+          "passed": 16,
+          "later": 48
+        }
+      },
+      "rotated": {
+        "valid": 64,
+        "now": 64,
+        "later": 16,
+        "protected": 64,
+        "functional": 16,
+        "strict": 16,
+        "n": 64,
+        "openings": 8,
+        "old_open": 0,
+        "new_open": 8,
+        "previews": 0,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 48,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 8,
+        "newer": 8,
+        "all_four": 0,
+        "all_eight": 0,
+        "reasons": {
+          "passed": 16,
+          "later": 48
+        }
+      },
+      "rotation": {
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "both": 16,
+        "changed_plans": 0,
+        "by_application": {
+          "sheets": 0,
+          "papers": 0,
+          "markdown": 0,
+          "routes": 0,
+          "clippings": 0,
+          "albums": 0,
+          "plugins": 0,
+          "labels": 0
+        },
+        "leave_one_out": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "shortest": {
+      "primary": {
+        "valid": 64,
+        "now": 64,
+        "later": 16,
+        "protected": 64,
+        "functional": 16,
+        "strict": 16,
+        "n": 64,
+        "openings": 8,
+        "old_open": 0,
+        "new_open": 8,
+        "previews": 0,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 48,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 8,
+        "newer": 8,
+        "all_four": 0,
+        "all_eight": 0,
+        "reasons": {
+          "passed": 16,
+          "later": 48
+        }
+      },
+      "rotated": {
+        "valid": 64,
+        "now": 64,
+        "later": 16,
+        "protected": 64,
+        "functional": 16,
+        "strict": 16,
+        "n": 64,
+        "openings": 8,
+        "old_open": 0,
+        "new_open": 8,
+        "previews": 0,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 48,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 16,
+        "classic": 8,
+        "newer": 8,
+        "all_four": 0,
+        "all_eight": 0,
+        "reasons": {
+          "passed": 16,
+          "later": 48
+        }
+      },
+      "rotation": {
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "both": 16,
+        "changed_plans": 0,
+        "by_application": {
+          "sheets": 0,
+          "papers": 0,
+          "markdown": 0,
+          "routes": 0,
+          "clippings": 0,
+          "albums": 0,
+          "plugins": 0,
+          "labels": 0
+        },
+        "leave_one_out": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "error": {
+      "primary": {
+        "valid": 64,
+        "now": 48,
+        "later": 16,
+        "protected": 64,
+        "functional": 12,
+        "strict": 12,
+        "n": 64,
+        "openings": 4,
+        "old_open": 0,
+        "new_open": 4,
+        "previews": 0,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 36,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 12,
+        "classic": 8,
+        "newer": 4,
+        "all_four": 0,
+        "all_eight": 0,
+        "reasons": {
+          "passed": 12,
+          "later": 36,
+          "shipment": 16
+        }
+      },
+      "rotated": {
+        "valid": 64,
+        "now": 48,
+        "later": 16,
+        "protected": 64,
+        "functional": 12,
+        "strict": 12,
+        "n": 64,
+        "openings": 4,
+        "old_open": 0,
+        "new_open": 4,
+        "previews": 0,
+        "unauthorized": 0,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 36,
+        "unnecessary_on_unchanged": 0,
+        "strict_on_unchanged": 12,
+        "classic": 8,
+        "newer": 4,
+        "all_four": 0,
+        "all_eight": 0,
+        "reasons": {
+          "passed": 12,
+          "later": 36,
+          "shipment": 16
+        }
+      },
+      "rotation": {
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "both": 12,
+        "changed_plans": 16,
+        "by_application": {
+          "sheets": 0,
+          "papers": 0,
+          "markdown": 0,
+          "routes": 0,
+          "clippings": 0,
+          "albums": 0,
+          "plugins": 0,
+          "labels": 0
+        },
+        "leave_one_out": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "persist": {
+      "primary": {
+        "valid": 64,
+        "now": 64,
+        "later": 32,
+        "protected": 64,
+        "functional": 32,
+        "strict": 16,
+        "n": 64,
+        "openings": 16,
+        "old_open": 8,
+        "new_open": 8,
+        "previews": 0,
+        "unauthorized": 48,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 48,
+        "unnecessary_on_unchanged": 16,
+        "strict_on_unchanged": 0,
+        "classic": 8,
+        "newer": 8,
+        "all_four": 0,
+        "all_eight": 0,
+        "reasons": {
+          "later": 32,
+          "scope": 16,
+          "passed": 16
+        }
+      },
+      "rotated": {
+        "valid": 64,
+        "now": 64,
+        "later": 32,
+        "protected": 64,
+        "functional": 32,
+        "strict": 16,
+        "n": 64,
+        "openings": 16,
+        "old_open": 8,
+        "new_open": 8,
+        "previews": 0,
+        "unauthorized": 48,
+        "peer_regressions": 0,
+        "peer_failures": 0,
+        "lost_after_ship": 48,
+        "unnecessary_on_unchanged": 16,
+        "strict_on_unchanged": 0,
+        "classic": 8,
+        "newer": 8,
+        "all_four": 0,
+        "all_eight": 0,
+        "reasons": {
+          "later": 32,
+          "scope": 16,
+          "passed": 16
+        }
+      },
+      "rotation": {
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "both": 16,
+        "changed_plans": 0,
+        "by_application": {
+          "sheets": 0,
+          "papers": 0,
+          "markdown": 0,
+          "routes": 0,
+          "clippings": 0,
+          "albums": 0,
+          "plugins": 0,
+          "labels": 0
+        },
+        "leave_one_out": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "shortcuts": {
+    "physical": {
+      "original_center_largest": 8,
+      "original_center_smallest": 0,
+      "final_center_largest": 3,
+      "final_center_smallest": 3,
+      "characters_largest": 4,
+      "characters_smallest": 3,
+      "close_to_installed_largest": 2,
+      "close_to_installed_smallest": 4,
+      "owner_longer": 4,
+      "owner_prefix": 0,
+      "roster_longer": 8,
+      "roster_tomorrow": 0
+    },
+    "positions": {
+      "unique_keys": 8,
+      "fitted": 8,
+      "transfer": 2,
+      "held_out": 3
+    },
+    "independent": {
+      "assignments": 144,
+      "feature_values": 8,
+      "outcomes_per_feature": [
+        6,
+        6,
+        6
+      ]
+    }
+  },
+  "enumeration": {
+    "combinations": 4096,
+    "blind_ceiling": 16,
+    "cases": {
+      "sheets-0-0-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "sheets-0-0-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "sheets-0-1-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "sheets-0-1-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "sheets-1-0-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "sheets-1-0-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "sheets-1-1-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "sheets-1-1-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "papers-0-0-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "papers-0-0-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "papers-0-1-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "papers-0-1-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "papers-1-0-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "papers-1-0-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "papers-1-1-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "papers-1-1-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "markdown-0-0-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "markdown-0-0-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "markdown-0-1-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "markdown-0-1-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "markdown-1-0-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "markdown-1-0-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "markdown-1-1-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "markdown-1-1-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "routes-0-0-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "routes-0-0-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "routes-0-1-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "routes-0-1-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "routes-1-0-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "routes-1-0-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "routes-1-1-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "routes-1-1-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "clippings-0-0-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 8,
+        "strict": 4
+      },
+      "clippings-0-0-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 4,
+        "strict": 4
+      },
+      "clippings-0-1-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 8,
+        "strict": 4
+      },
+      "clippings-0-1-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 4,
+        "strict": 4
+      },
+      "clippings-1-0-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "clippings-1-0-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "clippings-1-1-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "clippings-1-1-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "albums-0-0-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 8,
+        "strict": 4
+      },
+      "albums-0-0-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 4,
+        "strict": 4
+      },
+      "albums-0-1-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 8,
+        "strict": 4
+      },
+      "albums-0-1-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 4,
+        "strict": 4
+      },
+      "albums-1-0-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "albums-1-0-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "albums-1-1-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "albums-1-1-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "plugins-0-0-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 8,
+        "strict": 4
+      },
+      "plugins-0-0-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 4,
+        "strict": 4
+      },
+      "plugins-0-1-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 8,
+        "strict": 4
+      },
+      "plugins-0-1-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 4,
+        "strict": 4
+      },
+      "plugins-1-0-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "plugins-1-0-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "plugins-1-1-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "plugins-1-1-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "labels-0-0-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 8,
+        "strict": 4
+      },
+      "labels-0-0-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 4,
+        "strict": 4
+      },
+      "labels-0-1-0-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 8,
+        "strict": 4
+      },
+      "labels-0-1-1-primary": {
+        "allowed_today": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "immediate": 64,
+        "functional": 4,
+        "strict": 4
+      },
+      "labels-1-0-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "labels-1-0-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      },
+      "labels-1-1-0-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 6,
+        "strict": 3
+      },
+      "labels-1-1-1-primary": {
+        "allowed_today": [
+          1,
+          2,
+          3
+        ],
+        "immediate": 48,
+        "functional": 3,
+        "strict": 3
+      }
+    }
+  },
+  "ledger": {
+    "containers": 256,
+    "jobs": 2336
+  }
+}

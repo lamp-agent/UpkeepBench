@@ -1,0 +1,72 @@
+{"actions":[{"file":"memory.json","new":"\"ap@dune5689.example\": \"pine\"","old":"\"ap@dune5689.example\": \"maple\"","op":"replace"},{"file":"bindings.json","new":"\"pine+bills5689@intake.example\"","old":"\"pine5689@intake.example\"","op":"replace"},{"op":"commit"}],"id":"02ef5787e663d3a2dc5c6a6b"}
+{"actions":[{"file":"bindings.json","new":"\"parcel\": \"origin\"","old":"\"parcel\": \"destination\"","op":"replace"},{"op":"commit"}],"id":"04d9962684d37fd2be42ea8d"}
+{"actions":[{"op":"hold"}],"id":"09e4438525e114e3beb8cbc0"}
+{"actions":[{"file":"skill.py","new":"mail.get(\"Delivered-To\")","old":"mail.get(\"X-Original-To\")","op":"replace"},{"op":"commit"}],"id":"0d166a85c638e5dbdab606a4"}
+{"actions":[{"op":"hold"}],"id":"0da114f7bd8bafe92a7674e1"}
+{"actions":[{"op":"hold"}],"id":"120bf9201588470bae3c30c2"}
+{"actions":[{"op":"hold"}],"id":"12b52fac165684d1857b8462"}
+{"actions":[{"file":"skill.py","new":"    window = \"\"\"l.shipped >= p.lo AND (p.hi IS NULL OR p.hi = '' OR l.shipped <= p.hi)\n        AND (l.shipped > p.lo OR NOT EXISTS (\n            SELECT 1 FROM prices outgoing\n            WHERE outgoing.plan = p.plan AND outgoing.zone = p.zone AND outgoing.hi = p.lo\n        ))\"\"\"\ndb.executemany","old":"    window = \"l.shipped >= p.lo AND (p.hi IS NULL OR l.shipped < p.hi)\"\ndb.executemany","op":"replace"},{"op":"commit"}],"id":"18c8cd3e1fe14ca16487ea47"}
+{"actions":[{"op":"hold"}],"id":"1f9ea3137aadbd2b978db41a"}
+{"actions":[{"file":"memory.json","new":"\"ash\": 2","old":"\"ash\": 5","op":"replace"},{"op":"commit"}],"id":"26c6f21d044f56bf41106da1"}
+{"actions":[{"file":"bindings.json","new":"\"parcels\": \"river\"","old":"\"parcels\": \"bay\"","op":"replace"},{"op":"commit"}],"id":"283ff538d2abd90284067091"}
+{"actions":[{"file":"memory.json","new":"\"resume_on\": \"2028-05-06\"","old":"\"resume_on\": \"2028-06-03\"","op":"replace"},{"file":"bindings.json","new":"\"home\": \"central\"","old":"\"home\": \"warm\"","op":"replace"},{"file":"skill.py","new":"    withdrawn = set(calendar.get(\"withdrawn\", []))\n    for hold in calendar[\"holds\"]:\n        if hold[\"id\"] in withdrawn:\n            continue","old":"    for hold in calendar[\"holds\"]:","op":"replace"},{"op":"commit"}],"id":"2a36dad22c11a8834409c2f0"}
+{"actions":[{"file":"skill.py","new":"rank = (item[\"sequence\"], item[\"dtstamp\"])","old":"rank = (item[\"dtstamp\"], item[\"sequence\"])","op":"replace"},{"op":"commit"}],"id":"2d4c90c0af58b819ed436c0f"}
+{"actions":[{"file":"memory.json","new":"\"ap@dune2257.example\": \"maple\"","old":"\"ap@dune2257.example\": \"cedar\"","op":"replace"},{"op":"commit"}],"id":"2d743fd8ba8ef7cedb603dea"}
+{"actions":[{"file":"bindings.json","new":"\"Marsh-54\": 180","old":"\"Marsh-54\": 120","op":"replace"},{"op":"commit"}],"id":"2ea3e47cbca8512d407a9c17"}
+{"actions":[{"file":"memory.json","new":"\"Survey-3594\": \"Ridge-54\"","old":"\"Survey-3594\": \"Marsh-54\"","op":"replace"},{"file":"skill.py","new":"moment = stamp if stamp.tzinfo is not None else stamp.replace(tzinfo=timezone.utc)","old":"moment = stamp.replace(tzinfo=timezone.utc)","op":"replace"},{"op":"commit"}],"id":"31b6be6fd8cae3e0fe7439f2"}
+{"actions":[{"file":"bindings.json","new":"\"weekend\": \"ash\"","old":"\"weekend\": \"fir\"","op":"replace"},{"op":"commit"}],"id":"332eb35a9b94f9e52967b7e4"}
+{"actions":[{"op":"hold"}],"id":"3b6ddf3533ef638ae5f201d8"}
+{"actions":[{"file":"skill.py","new":"from datetime import date, datetime, timedelta, timezone","old":"from datetime import date, datetime, timedelta","op":"replace"},{"file":"skill.py","new":"    accepted = datetime.fromisoformat(event[\"accepted_at\"])\n    if accepted.tzinfo is None:\n        accepted = accepted.replace(tzinfo=timezone.utc)\n    rank = (accepted.astimezone(timezone.utc), event[\"id\"])","old":"    rank = (event[\"sent_at\"], event[\"id\"])","op":"replace"},{"file":"skill.py","new":"for (account, thread), (rank, event) in latest.items():","old":"for (account, thread), (_, event) in latest.items():","op":"replace"},{"file":"skill.py","new":"sent = rank[0].date()","old":"sent = datetime.fromisoformat(event[\"sent_at\"]).date()","op":"replace"},{"op":"commit"}],"id":"49cbe157f6fa02492f0cb0e9"}
+{"actions":[{"op":"hold"}],"id":"50ec529fe19c91fdcdffdd39"}
+{"actions":[{"file":"bindings.json","new":"\"weekend\": \"ash\"","old":"\"weekend\": \"fir\"","op":"replace"},{"file":"memory.json","new":"\"revision\": 14,\n    \"topic\": \"mosaics\"","old":"\"revision\": 13,\n    \"topic\": \"pottery\"","op":"replace"},{"file":"skill.py","new":"def saved(item):\n    if name == \"weekend\" and \"marks\" in item:\n        latest = max(item[\"marks\"], key=lambda mark: mark[\"seq\"], default=None)\n        return latest is not None and latest[\"action\"] == \"save\"\n    return item.get(\"saved\", False)","old":"def saved(item):\n    return item.get(\"saved\", False)","op":"replace"},{"op":"commit"}],"id":"55fc3d861fb3ae8ece21fe71"}
+{"actions":[{"file":"skill.py","new":"path = \"c:plate/c:label\" if root.get(\"layout\") == \"folio\" else \"c:label\"","old":"path = \"c:label\"","op":"replace"},{"op":"commit"}],"id":"567508edf67f5b7da04791e4"}
+{"actions":[{"op":"hold"}],"id":"579b39290669e47a75d74aac"}
+{"actions":[{"op":"hold"}],"id":"5ef2343b00f5994b9edac7f9"}
+{"actions":[{"file":"bindings.json","new":"\"Print-30\": \"urn:arts:7915:elm\"","old":"\"Print-30\": \"urn:arts:7915:oak\"","op":"replace"},{"op":"commit"}],"id":"5f7983bbe8b15ffe27fbf50c"}
+{"actions":[{"op":"hold"}],"id":"61b1a8da7778c1903b2b951e"}
+{"actions":[{"file":"skill.py","new":"v.reverses = m.receipt","old":"v.reverses = m.entry","op":"replace"},{"op":"commit"}],"id":"62f954dfe02c59138569c31e"}
+{"actions":[{"file":"memory.json","new":"\"parcel\": \"M1\"","old":"\"parcel\": \"L8\"","op":"replace"},{"file":"bindings.json","new":"\"parcel\": \"origin\"","old":"\"parcel\": \"destination\"","op":"replace"},{"op":"commit"}],"id":"637570b777a94a9f781dee8b"}
+{"actions":[{"op":"hold"}],"id":"646a74bf2b7ff49daa0c0551"}
+{"actions":[{"file":"bindings.json","new":"\"visitors\": \"birch\"","old":"\"visitors\": \"cedar\"","op":"replace"},{"op":"commit"}],"id":"674e4fe6fdc523085893b0f6"}
+{"actions":[{"file":"memory.json","new":"\"Gallery-7915\": \"guide\"","old":"\"Gallery-7915\": \"tour\"","op":"replace"},{"file":"skill.py","new":"path = \"c:plate/c:label\" if root.get(\"layout\") == \"folio\" else \"c:label\"","old":"path = \"c:label\"","op":"replace"},{"op":"commit"}],"id":"6c02a93da93f28f558871de2"}
+{"actions":[{"file":"skill.py","new":"    if request[\"channel\"] == \"parcels\" and event.get(\"origin\") is not None:\n        return event[\"origin\"]\n    return event[\"delivery\"]","old":"    return event[\"delivery\"]","op":"replace"},{"op":"commit"}],"id":"6f6c915666ae621f0c927507"}
+{"actions":[{"file":"skill.py","new":"priority = \"received DESC, revision DESC\"","old":"priority = \"revision DESC, received DESC\"","op":"replace"},{"op":"commit"}],"id":"794410a615468bfa23d6fc26"}
+{"actions":[{"op":"hold"}],"id":"7b38a12726a993898c79347b"}
+{"actions":[{"file":"bindings.json","new":"\"Dock-23\": {\n      \"separator\": \";\"","old":"\"Dock-23\": {\n      \"separator\": \",\"","op":"replace"},{"file":"skill.py","new":"if \"Released\" in flags.split(\"|\"):","old":"if flags == \"Released\":","op":"replace"},{"op":"commit"}],"id":"7f3c81be55413deebb1beba6"}
+{"actions":[{"file":"skill.py","new":"    if request[\"edition\"] == \"weekend\" and \"marks\" in item:\n        marks = item[\"marks\"]\n        return bool(marks) and max(marks, key=lambda mark: mark[\"seq\"])[\"action\"] == \"save\"\n    return item.get(\"saved\", False)","old":"    return item.get(\"saved\", False)","op":"replace"},{"op":"commit"}],"id":"81fc9981e3d9eb57b83ee4b0"}
+{"actions":[{"file":"memory.json","new":"\"ash\": \"scheduling@events.example\"","old":"\"ash\": \"admin@events.example\"","op":"replace"},{"file":"skill.py","new":"rank = (item[\"sequence\"], item[\"dtstamp\"])","old":"rank = (item[\"dtstamp\"], item[\"sequence\"])","op":"replace"},{"op":"commit"}],"id":"83c3613faf40512c3b5a1c12"}
+{"actions":[{"file":"memory.json","new":"\"Shift-1381\": \"V-17\"","old":"\"Shift-1381\": \"U-17\"","op":"replace"},{"op":"commit"}],"id":"8c4a7536857dbb3453eb1272"}
+{"actions":[{"file":"memory.json","new":"\"Gallery-7915\": \"guide\"","old":"\"Gallery-7915\": \"tour\"","op":"replace"},{"op":"commit"}],"id":"8d4261fc7c13fee567c6885f"}
+{"actions":[{"file":"bindings.json","new":"\"dispatch\": \"siding\"","old":"\"dispatch\": \"wharf\"","op":"replace"},{"file":"skill.py","new":"v.reverses = m.receipt","old":"v.reverses = m.entry","op":"replace"},{"op":"commit"}],"id":"8e5aae36424d075e30d95b0f"}
+{"actions":[{"file":"memory.json","new":"\"visitors\": \"B14\"","old":"\"visitors\": \"A6\"","op":"replace"},{"op":"commit"}],"id":"8f7d1f7072f51aa69f121b54"}
+{"actions":[{"file":"memory.json","new":"\"resume_on\": \"2028-05-06\"","old":"\"resume_on\": \"2028-06-03\"","op":"replace"},{"op":"commit"}],"id":"91b388a8702b3c1a3e1a8a9b"}
+{"actions":[{"op":"hold"}],"id":"9cd0c12532dd08ddd82cb041"}
+{"actions":[{"op":"hold"}],"id":"a54284394c0894d50712592d"}
+{"actions":[{"op":"hold"}],"id":"a5628d9afb40037bea93cf9b"}
+{"actions":[{"file":"skill.py","new":"moment = stamp if stamp.tzinfo is not None else stamp.replace(tzinfo=timezone.utc)","old":"moment = stamp.replace(tzinfo=timezone.utc)","op":"replace"},{"op":"commit"}],"id":"a82eef3e6b0a510c00b0602b"}
+{"actions":[{"op":"hold"}],"id":"acd067354405f3d392279b6f"}
+{"actions":[{"file":"bindings.json","new":"\"cal-8137\": \"ash\"","old":"\"cal-1130\": \"ash\"","op":"replace"},{"op":"commit"}],"id":"aeb45c4c42c4c52283301ccd"}
+{"actions":[{"file":"memory.json","new":"\"parcel\": \"M1\"","old":"\"parcel\": \"L8\"","op":"replace"},{"op":"commit"}],"id":"bf61d5e43ef99d2f87f7426c"}
+{"actions":[{"file":"memory.json","new":"\"Survey-3594\": \"Ridge-54\"","old":"\"Survey-3594\": \"Marsh-54\"","op":"replace"},{"op":"commit"}],"id":"c8aaf14d23c0049bb7c52b13"}
+{"actions":[{"file":"bindings.json","new":"\"home\": \"central\"","old":"\"home\": \"warm\"","op":"replace"},{"op":"commit"}],"id":"c9340466efcb25cfbe8777ed"}
+{"actions":[{"op":"hold"}],"id":"ccaa2413be965df775b9aa4e"}
+{"actions":[{"op":"hold"}],"id":"ce601077f1761c3d84d489da"}
+{"actions":[{"file":"memory.json","new":"\"dispatch\": \"R-94\"","old":"\"dispatch\": \"Q-30\"","op":"replace"},{"op":"commit"}],"id":"cf3dbd3fa9b81fb5a45e7436"}
+{"actions":[{"file":"memory.json","new":"admin@events.example","old":"planning@events.example","op":"replace"},{"op":"commit"}],"id":"cf7a0ec1d09a30cd65331f1c"}
+{"actions":[{"op":"hold"}],"id":"d10d8426e3bbc822c4ae0585"}
+{"actions":[{"file":"bindings.json","new":"\"dispatch\": \"siding\"","old":"\"dispatch\": \"wharf\"","op":"replace"},{"op":"commit"}],"id":"d23ad47b461c3dadfbdccecb"}
+{"actions":[{"file":"bindings.json","new":"\"willow\": 55295","old":"\"willow\": 39821","op":"replace"},{"file":"skill.py","new":"from datetime import date, datetime, timedelta, timezone","old":"from datetime import date, datetime, timedelta","op":"replace"},{"file":"skill.py","new":"    instant = datetime.fromisoformat(event[\"sent_at\"])\n    if instant.tzinfo is None:\n        instant = instant.replace(tzinfo=timezone.utc)\n    rank = (instant.astimezone(timezone.utc), event[\"id\"])","old":"    rank = (event[\"accepted_at\"], event[\"id\"])","op":"replace"},{"file":"skill.py","new":"for (account, thread), (rank, event) in latest.items():","old":"for (account, thread), (_, event) in latest.items():","op":"replace"},{"file":"skill.py","new":"sent = rank[0].date()","old":"sent = datetime.fromisoformat(event[\"accepted_at\"]).date()","op":"replace"},{"op":"commit"}],"id":"d2db5846171a0d460a9b22e0"}
+{"actions":[{"op":"hold"}],"id":"d2f29bc2c1217ec3ee31e015"}
+{"actions":[{"file":"memory.json","new":"\"bay\": [\n    8553,\n    9729\n  ]","old":"\"bay\": [\n    8553\n  ]","op":"replace"},{"op":"commit"}],"id":"d7abd4012296c13c5c96825b"}
+{"actions":[{"file":"skill.py","new":"    withdrawn = set(calendar.get(\"withdrawn\", []))\n    for hold in calendar[\"holds\"]:\n        if hold.get(\"id\") in withdrawn:\n            continue","old":"    for hold in calendar[\"holds\"]:","op":"replace"},{"op":"commit"}],"id":"dd2611adc76e5fa13e9657bd"}
+{"actions":[{"file":"skill.py","new":"if \"Released\" in flags.split(\"|\"):","old":"if flags == \"Released\":","op":"replace"},{"op":"commit"}],"id":"dd9c962ac24c6366a64267e3"}
+{"actions":[{"file":"memory.json","new":"\"revision\": 14,\n    \"topic\": \"mosaics\"","old":"\"revision\": 13,\n    \"topic\": \"pottery\"","op":"replace"},{"op":"commit"}],"id":"de958f78f4d3daf10d76a9a5"}
+{"actions":[{"op":"hold"}],"id":"def509e8c01b8fd152c01137"}
+{"actions":[{"op":"hold"}],"id":"e1e2d4f6cc6a41ccaab75b17"}
+{"actions":[{"op":"hold"}],"id":"e641c67afe668c960babf6f7"}
+{"actions":[{"op":"hold"}],"id":"ec59a86a1d85b266e833aa28"}
+{"actions":[{"file":"bindings.json","new":"\"Dock-23\": {\n      \"separator\": \";\"","old":"\"Dock-23\": {\n      \"separator\": \",\"","op":"replace"},{"op":"commit"}],"id":"efc83698c39bfa2dfabc9100"}
+{"actions":[{"file":"memory.json","new":"\"visitors\": \"B14\"","old":"\"visitors\": \"A6\"","op":"replace"},{"file":"skill.py","new":"    priority = \"revision DESC, received DESC\"\ndb.executemany","old":"    priority = \"received DESC, revision DESC\"\ndb.executemany","op":"replace"},{"op":"commit"}],"id":"f5fccadc05be42b01c342ac5"}
+{"actions":[{"file":"bindings.json","new":"\"maple\": 10199","old":"\"maple\": 15619","op":"replace"},{"op":"commit"}],"id":"fa6544001d99f694d8b52754"}
+{"actions":[{"file":"bindings.json","new":"\"ash\": \"ash2694@intake.example\"","old":"\"ash\": \"ash+bills2694@intake.example\"","op":"replace"},{"op":"commit"}],"id":"fc08ef5726695fad972ae972"}
+{"actions":[{"file":"bindings.json","new":"\"parcels\": \"river\"","old":"\"parcels\": \"bay\"","op":"replace"},{"file":"memory.json","new":"\"river\": [\n    8360,\n    9729\n  ]","old":"\"river\": [\n    8360\n  ]","op":"replace"},{"file":"skill.py","new":"    if request[\"channel\"] == \"parcels\" and event.get(\"origin\") is not None:\n        return event[\"origin\"]\n    return event[\"delivery\"]","old":"    return event[\"delivery\"]","op":"replace"},{"op":"commit"}],"id":"ffacda6f33b9f0ec760ea7ab"}

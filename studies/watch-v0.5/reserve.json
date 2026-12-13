@@ -1,0 +1,11 @@
+{
+  "protocol": "watch-0.5-dev1",
+  "workflows": 4,
+  "data_seeds": 2,
+  "fixture_arms": 96,
+  "fixture_executions": 600,
+  "author_controls": 12,
+  "candidate_exposures": 0,
+  "sha256": "c95a366f7bf747fc961715a5f32d0a8a29012c8b218bd90be859be6802cec8d2",
+  "scope": "Local bundle. No external timestamp or independent administration. Only reviewed fixtures and authored controls have been executed on this reserve."
+}

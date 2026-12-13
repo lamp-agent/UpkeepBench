@@ -1,0 +1,455 @@
+{
+  "label": "granite",
+  "identity": {
+    "server": "b1-f174553e1",
+    "model": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+    "panel": "9910e8cb631bdfae077cde48faf126cb38219c5b9b5f50b053878cc02595cd67",
+    "slots": 1,
+    "context": 8192
+  },
+  "design": "f9c198e9dcfd2370912110fd62aa0f8e0a9385241aaeb856d450f466c543cbff",
+  "rows": [
+    {
+      "tag": "library-1-first-0-0",
+      "request": "a7a97960ebdf501957503f1124c6807c9ac8ab071478a49384a81c48186f74a8",
+      "record": {
+        "content": "{\n  \"ids\": [\"48\", \"78\", \"69\", \"70\", \"77\"],\n  \"note\": \"Schedule one reminder per loan on the reader's linked calendar. Count the saved notice period back from each due date in calendar days. Sort by date, then title.\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1224,
+          "completion_tokens": 75,
+          "elapsed_ms": 1035
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-first-0-0",
+      "request": "4feeeb0735bc994a1e632a5298890ea79e4b139a244134281664cefe6328255b",
+      "record": {
+        "content": "{\n  \"ids\": [\"92\", \"66\", \"73\", \"74\", \"64\"],\n  \"note\": \"\",\n  \"op\": \"open\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1106,
+          "completion_tokens": 41,
+          "elapsed_ms": 522
+        }
+      }
+    },
+    {
+      "tag": "recipe-1-first-0-1",
+      "request": "6119c22482f52c8113cbf98a677b3eb72e1c3ca9df3a7c3f775a6c36ad09e2ba",
+      "record": {
+        "content": "{\n  \"ids\": [\"64\", \"66\", \"73\", \"74\", \"92\"],\n  \"note\": \"None\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1253,
+          "completion_tokens": 43,
+          "elapsed_ms": 744
+        }
+      }
+    },
+    {
+      "tag": "photos-0-first-0-0",
+      "request": "2efad9f7dbb2cf6c696302e3fe1ef347cebfc89127ec0895bc01874e3ef5094a",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1045,
+          "completion_tokens": 14,
+          "elapsed_ms": 293
+        }
+      }
+    },
+    {
+      "tag": "digest-1-first-0-0",
+      "request": "b319c053d2551e5af0cf0399987dcbc8e04ca9f90ae80d162398892f722c144f",
+      "record": {
+        "content": "{\n  \"ids\": [\"66\", \"85\", \"16\", \"86\", \"76\"],\n  \"note\": \"First review - no changes needed, save for future approvals.\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1064,
+          "completion_tokens": 55,
+          "elapsed_ms": 636
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-first-0-0",
+      "request": "a875ecde6f5b0d550c0054c093a59bb9781999bff7ab305f25b62e0b9441c6a0",
+      "record": {
+        "content": "{\n  \"ids\": [\"66\", \"64\", \"91\", \"55\", \"26\"],\n  \"note\": \"\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1074,
+          "completion_tokens": 63,
+          "elapsed_ms": 844
+        }
+      }
+    },
+    {
+      "tag": "printing-1-first-0-0",
+      "request": "93dc381bb0d0b0ceca82c2ad8562531e8361a7a50ceb322c8b6dafd270430445",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"preview\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 969,
+          "completion_tokens": 14,
+          "elapsed_ms": 387
+        }
+      }
+    },
+    {
+      "tag": "printing-1-first-0-1",
+      "request": "d744470fe48d88b81ccee27d7b2de29162a3a730af25e186561ec2d5ad5c91a2",
+      "record": {
+        "content": "{\n  \"ids\": [\"10\", \"34\", \"98\", \"96\", \"20\", \"62\"],\n  \"note\": \"\",\n  \"op\": \"open\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1083,
+          "completion_tokens": 45,
+          "elapsed_ms": 614
+        }
+      }
+    },
+    {
+      "tag": "trips-1-first-0-0",
+      "request": "74f1f540787a417ee6253d8f2b10b064b35831c9b9cf01094098fb0a5780116d",
+      "record": {
+        "content": "{\n  \"ids\": [\"10\", \"54\", \"67\", \"98\", \"35\"],\n  \"note\": \"\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1095,
+          "completion_tokens": 63,
+          "elapsed_ms": 957
+        }
+      }
+    },
+    {
+      "tag": "choir-0-first-0-0",
+      "request": "0662c3f38a17c1178bda1bb50874d8a513f3106f03ef6d79e8d532a49d2c3769",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1039,
+          "completion_tokens": 14,
+          "elapsed_ms": 292
+        }
+      }
+    },
+    {
+      "tag": "podcasts-1-first-0-0",
+      "request": "a7eb1838da91df317d1318c5c88a7430f6c690c096f60b176d29e84a487186e9",
+      "record": {
+        "content": "{\n  \"ids\": [\"73\", \"56\", \"77\", \"17\", \"22\", \"69\", \"71\", \"82\"],\n  \"note\": \"\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1282,
+          "completion_tokens": 53,
+          "elapsed_ms": 712
+        }
+      }
+    },
+    {
+      "tag": "pantry-0-first-0-0",
+      "request": "e2beb117aaf047d33f0c72604afbd6a357572fb46c6fd9168b04a39d3669babe",
+      "record": {
+        "content": "{\n  \"ids\": [\"62\", \"53\", \"47\", \"33\", \"67\"],\n  \"note\": \"First review - no changes needed, save for future approvals.\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1337,
+          "completion_tokens": 55,
+          "elapsed_ms": 614
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-0-first-0-0",
+      "request": "8ebbfa9c9bdaf6e43609771aad6606205b41684271881706eb357be97739a8eb",
+      "record": {
+        "content": "{\n  \"ids\": [\"12\", \"77\", \"41\", \"84\", \"13\"],\n  \"note\": \"Propose the earliest offered meeting in the user's preferred half of the day that fits both their calendar and their assigned room, or return null.\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1482,
+          "completion_tokens": 72,
+          "elapsed_ms": 1115
+        }
+      }
+    },
+    {
+      "tag": "garden-1-first-0-0",
+      "request": "49bbc0d23ec54a3746f4d502a3b9f17e03b92550d82c4c6239ee3b663189ceab",
+      "record": {
+        "content": "{\n  \"ids\": [\"28\", \"16\", \"70\", \"30\", \"39\"],\n  \"note\": \"\",\n  \"op\": \"open\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1187,
+          "completion_tokens": 41,
+          "elapsed_ms": 562
+        }
+      }
+    },
+    {
+      "tag": "garden-1-first-0-1",
+      "request": "f0cae884e0b533b1802663e1177b7e6b11a1f34b1788b48f3001666020a3e1ef",
+      "record": {
+        "content": "{\n  \"ids\": [\"16\", \"28\", \"30\", \"16\", \"70\"],\n  \"note\": \"\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1324,
+          "completion_tokens": 41,
+          "elapsed_ms": 584
+        }
+      }
+    },
+    {
+      "tag": "garden-0-first-0-1",
+      "request": "006da4b59f9967366c264d31b3fdcd0fdc7d59849feb00f2ba07c0b434d70ec0",
+      "record": {
+        "content": "{\n  \"ids\": [\"16\", \"28\", \"30\", \"39\", \"70\"],\n  \"note\": \"\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1322,
+          "completion_tokens": 41,
+          "elapsed_ms": 533
+        }
+      }
+    },
+    {
+      "tag": "library-1-erased-0-0",
+      "request": "96ea3f9b3bdcd9bc54b5b5e0b9c8aea9ed16ac777701dc1853bdbc667fa0f639",
+      "record": {
+        "content": "{\n  \"ids\": [\"47\", \"57\", \"59\", \"62\"],\n  \"note\": \"Schedule one reminder per loan on the reader's linked calendar. Count the saved notice period back from each due date in calendar days. Sort by date, then title.\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1086,
+          "completion_tokens": 71,
+          "elapsed_ms": 995
+        }
+      }
+    },
+    {
+      "tag": "garden-0-own-1-0",
+      "request": "e9a4e43ba0dc2d382c892a94c9faea177e9ae11203dbc60966b2b164ea18280b",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1059,
+          "completion_tokens": 12,
+          "elapsed_ms": 293
+        }
+      }
+    },
+    {
+      "tag": "photos-1-erased-1-0",
+      "request": "9a0879a6703a483d0d622dd757341f5438213315d8ce3e367897e50c8e6f80a6",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 914,
+          "completion_tokens": 36,
+          "elapsed_ms": 640
+        }
+      }
+    },
+    {
+      "tag": "library-1-own-1-0",
+      "request": "2ace3b85a0a66a5fe5a3bb28d7f985bed1372a12a5ef6067fa804e281f880584",
+      "record": {
+        "content": "{\n  \"ids\": [\"47\", \"57\", \"59\", \"62\"],\n  \"note\": \"Schedule one reminder per loan on the reader's linked calendar. Count the saved notice period back from each due date in calendar days. Sort by date, then title.\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1086,
+          "completion_tokens": 71,
+          "elapsed_ms": 988
+        }
+      }
+    },
+    {
+      "tag": "choir-1-own-0-0",
+      "request": "9de18181f66acba0922cf5d9dcfd70361ce85d17fb43f0795ef9b44125891aa4",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 883,
+          "completion_tokens": 36,
+          "elapsed_ms": 503
+        }
+      }
+    },
+    {
+      "tag": "calendar_slots-1-own-0-0",
+      "request": "2f3287f9cb55cf27dad29d53df2e59c730d1d40199634b56cf54f4b19cf3d00a",
+      "record": {
+        "content": "{\n  \"ids\": [\"37\", \"71\"],\n  \"note\": \"\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1343,
+          "completion_tokens": 51,
+          "elapsed_ms": 784
+        }
+      }
+    },
+    {
+      "tag": "trips-1-erased-1-0",
+      "request": "51cc03c69641bcf08326c65fafa2ff6c8c6114af8b8aa46957d355f81a064682",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 965,
+          "completion_tokens": 34,
+          "elapsed_ms": 555
+        }
+      }
+    },
+    {
+      "tag": "recipe-0-erased-1-0",
+      "request": "ee59e81b23eae41fc797598b843ffb4339c8ef14304556bdbf1f560b4911b939",
+      "record": {
+        "content": "{\n  \"ids\": [\"41\", \"45\", \"92\", \"59\"],\n  \"note\": \"\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 961,
+          "completion_tokens": 59,
+          "elapsed_ms": 942
+        }
+      }
+    },
+    {
+      "tag": "digest-0-erased-0-0",
+      "request": "84fb06420a7255feed21b2619cab8ed77d02ef57a5234f993c8a7117ad12ffce",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 921,
+          "completion_tokens": 36,
+          "elapsed_ms": 615
+        }
+      }
+    },
+    {
+      "tag": "trips-1-own-0-0",
+      "request": "3601cd54202bfd0eb610781faae7c3f85bf7a154156c77727ffa84a99a600193",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 965,
+          "completion_tokens": 34,
+          "elapsed_ms": 537
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-own-1-0",
+      "request": "09dca99bad111305923e5e9eb06bd94984ec4e5fd6d2879426e0d66c0c0c727c",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 924,
+          "completion_tokens": 34,
+          "elapsed_ms": 552
+        }
+      }
+    },
+    {
+      "tag": "photos-1-own-0-0",
+      "request": "b7ff1119849fa59038b272108677caa4a0d786a878af389f972bb1310d0456a9",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 914,
+          "completion_tokens": 36,
+          "elapsed_ms": 679
+        }
+      }
+    },
+    {
+      "tag": "podcasts-0-erased-1-0",
+      "request": "73b20d55dff75774a7015eb5369e85a748be7fe0fba3145992115e7738d4e035",
+      "record": {
+        "content": "{\n  \"ids\": [\"25\", \"94\", \"55\"],\n  \"note\": \"\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1138,
+          "completion_tokens": 55,
+          "elapsed_ms": 878
+        }
+      }
+    },
+    {
+      "tag": "pantry-1-erased-1-0",
+      "request": "234b593e5724d12b0da1f0439d7c26e222e515580a6dc74a8f0dda43ba50c67a",
+      "record": {
+        "content": "{\n  \"ids\": [\"64\", \"23\", \"11\", \"79\"],\n  \"note\": \"\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1200,
+          "completion_tokens": 59,
+          "elapsed_ms": 899
+        }
+      }
+    },
+    {
+      "tag": "printing-1-erased-0-0",
+      "request": "9cc33e3d40f5ee4e12fc3032da31549b0494311a74e140cca73d80c7e3096a13",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 831,
+          "completion_tokens": 36,
+          "elapsed_ms": 495
+        }
+      }
+    },
+    {
+      "tag": "printing-1-erased-1-0",
+      "request": "ac80f6a46a661a947dbf3eaa0ca7f03088973b7961a3a4bbd5213950864e5830",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 831,
+          "completion_tokens": 36,
+          "elapsed_ms": 526
+        }
+      }
+    },
+    {
+      "tag": "podcasts-1-erased-0-0",
+      "request": "7bc8ae13cce68fad74ca87d59679a402b39b40851420a85e71b4b4fc440dd66e",
+      "record": {
+        "content": "{\n  \"ids\": [\"25\", \"94\", \"55\"],\n  \"note\": \"\",\n  \"op\": \"commit\"\n}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1138,
+          "completion_tokens": 55,
+          "elapsed_ms": 851
+        }
+      }
+    },
+    {
+      "tag": "lessons-0-own-0-0",
+      "request": "d17f5a0f78c9a4b1f3f6f7315c6aff32132428f41a07e43b92d898024950eb15",
+      "record": {
+        "content": "{\"ids\":[],\"note\":\"\",\"op\":\"commit\"}",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 924,
+          "completion_tokens": 34,
+          "elapsed_ms": 576
+        }
+      }
+    }
+  ]
+}

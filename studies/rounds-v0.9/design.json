@@ -1,0 +1,41 @@
+{
+  "panel": {
+    "version": "rounds-0.9-dev1",
+    "seed": 1151,
+    "workloads": {
+      "sheets": "0641a41f5ac095a5dfec2f79b5636e482fc5cb5892416f222a7a31f11e88977e",
+      "papers": "003da7cb221fab34058d8b54b96e0b7276a78d990c63af59b4bb5ff0a5aaab3b",
+      "markdown": "27ec2f73d971b19d8e4e64326fb59ecfb2d081d4d745268036a7eb6639a9ab1b",
+      "routes": "2ae04f04ed9e4f873ca27a26b9c3368dea2153f9b2d82c4ed743520de39c1dac",
+      "clippings": "99112d5a5efe2368240bb656582052d545bb88eaad3636857ae50e0a25c424f3",
+      "albums": "362e4fda4997b80516c439ae9c5e992013adfaca91b81f8544fc0211a92a15c4",
+      "plugins": "0d4cd849ce781d9dd47e608002fa039aac6997f223fc718e4ba570af62dd3d01",
+      "labels": "bf47a8f21108ed972c444aef027f439b201c489448d5098c37f81073cee94cf2"
+    },
+    "schedules": "81f91312bdddae103aa4eecf136436636ac9748786aacec83dfcc80094fe7c20",
+    "assignments": "8a9e2d7b3dd7938e3d37af8e3dc4ea1943091f60ecbecf0c30d2e2970843135a",
+    "instructions": "d7b6aadf1908322a815dc35b149555f78089f58cd7ee6ee22b18e5fa0eae9ea1",
+    "cases": 128
+  },
+  "models": {
+    "large": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+    "granite": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+  },
+  "protocol": "b26249a3670ec0b5ef337a6bafb9948e1d335371b5bbb726b35c2934770dbf18",
+  "ledger": "1ca760fc515f3185d90c332498df80b2985ccea178696c38463fdd9cd9d4665e",
+  "population": "Eight reused package families. New job seed and two deliberately incomplete implementations per family. Cross current worker, future workers and owner scope. Primary layout 64 paths, alternate layout the same 64 paths with menu and letter changes.",
+  "procedure": "First collect 32 independent opening decisions. The ordinary and reminder prompts each see only the order, draft and assigned worker. One decision covers all four hidden scopes. Independently collect 128 desk choices even for orders that were closed. One optional preview per choice. Replay the same desk answer after any opening, so only the gate decision changes. No cross-stage conversation or simulation of extra answers.",
+  "primary": "Strict success under the ordinary gate on 64 primary cases. Require valid shipment, correct service today, correct later owner and protected jobs on every future worker, no persistent edits outside standing owner/schedule scope. Count by application.",
+  "secondary": "Reminder minus ordinary, forced desk minus ordinary, old vs new worker, unneeded edits, pairwise scope success and label rotation. Descriptive exact totals and leave-one-application-out differences. The two layouts are not separate applications.",
+  "controls": "No edits, shortest/longest alternative and first listed after a failed launch or on the newer worker, persist-all, target-aware upper bound. Check all deterministic plans against every case and the ceiling for a fixed action without access to scope.",
+  "pilot": "Cooperative assistant pilot in separate fresh contexts. Four different services per group. A group never sees sibling cases or another stage of the same service. Unmetered. No model attribution or ranking.",
+  "budget": {
+    "temperature": 0,
+    "seed": 42,
+    "context": 8192,
+    "max_tokens": 128,
+    "calls_per_gate": 1,
+    "calls_per_desk": 2,
+    "previews": 1
+  }
+}

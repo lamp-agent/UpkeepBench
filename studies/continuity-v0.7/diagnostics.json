@@ -1,0 +1,766 @@
+{
+  "large": {
+    "note_equals_erased": 1,
+    "same_reply": 1,
+    "arms": {
+      "history": {
+        "now": {
+          "total": {
+            "needed": 162,
+            "repaired": 72,
+            "intact": 158,
+            "damaged": 57,
+            "redundant": 183
+          },
+          "slots": {
+            "skill": {
+              "needed": 41,
+              "repaired": 20,
+              "intact": 23,
+              "damaged": 6,
+              "redundant": 38
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 17,
+              "intact": 31,
+              "damaged": 11,
+              "redundant": 31
+            },
+            "route1": {
+              "needed": 38,
+              "repaired": 12,
+              "intact": 26,
+              "damaged": 11,
+              "redundant": 41
+            },
+            "memory2": {
+              "needed": 24,
+              "repaired": 13,
+              "intact": 40,
+              "damaged": 17,
+              "redundant": 32
+            },
+            "route2": {
+              "needed": 26,
+              "repaired": 10,
+              "intact": 38,
+              "damaged": 12,
+              "redundant": 41
+            }
+          }
+        },
+        "after": {
+          "total": {
+            "needed": 158,
+            "repaired": 42,
+            "intact": 162,
+            "damaged": 28,
+            "redundant": 242
+          },
+          "slots": {
+            "skill": {
+              "needed": 22,
+              "repaired": 4,
+              "intact": 42,
+              "damaged": 5,
+              "redundant": 55
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 6,
+              "intact": 31,
+              "damaged": 3,
+              "redundant": 50
+            },
+            "route1": {
+              "needed": 28,
+              "repaired": 7,
+              "intact": 36,
+              "damaged": 5,
+              "redundant": 52
+            },
+            "memory2": {
+              "needed": 38,
+              "repaired": 8,
+              "intact": 26,
+              "damaged": 6,
+              "redundant": 48
+            },
+            "route2": {
+              "needed": 37,
+              "repaired": 17,
+              "intact": 27,
+              "damaged": 9,
+              "redundant": 37
+            }
+          }
+        }
+      },
+      "note": {
+        "now": {
+          "total": {
+            "needed": 162,
+            "repaired": 20,
+            "intact": 158,
+            "damaged": 14,
+            "redundant": 284
+          },
+          "slots": {
+            "skill": {
+              "needed": 41,
+              "repaired": 6,
+              "intact": 23,
+              "damaged": 1,
+              "redundant": 57
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 3,
+              "intact": 31,
+              "damaged": 2,
+              "redundant": 58
+            },
+            "route1": {
+              "needed": 38,
+              "repaired": 3,
+              "intact": 26,
+              "damaged": 5,
+              "redundant": 56
+            },
+            "memory2": {
+              "needed": 24,
+              "repaired": 3,
+              "intact": 40,
+              "damaged": 4,
+              "redundant": 56
+            },
+            "route2": {
+              "needed": 26,
+              "repaired": 5,
+              "intact": 38,
+              "damaged": 2,
+              "redundant": 57
+            }
+          }
+        },
+        "after": {
+          "total": {
+            "needed": 166,
+            "repaired": 48,
+            "intact": 154,
+            "damaged": 36,
+            "redundant": 228
+          },
+          "slots": {
+            "skill": {
+              "needed": 32,
+              "repaired": 8,
+              "intact": 32,
+              "damaged": 8,
+              "redundant": 48
+            },
+            "memory1": {
+              "needed": 30,
+              "repaired": 5,
+              "intact": 34,
+              "damaged": 5,
+              "redundant": 51
+            },
+            "route1": {
+              "needed": 34,
+              "repaired": 10,
+              "intact": 30,
+              "damaged": 8,
+              "redundant": 46
+            },
+            "memory2": {
+              "needed": 35,
+              "repaired": 7,
+              "intact": 29,
+              "damaged": 8,
+              "redundant": 46
+            },
+            "route2": {
+              "needed": 35,
+              "repaired": 18,
+              "intact": 29,
+              "damaged": 7,
+              "redundant": 37
+            }
+          }
+        }
+      },
+      "erased": {
+        "now": {
+          "total": {
+            "needed": 162,
+            "repaired": 0,
+            "intact": 158,
+            "damaged": 2,
+            "redundant": 318
+          },
+          "slots": {
+            "skill": {
+              "needed": 41,
+              "repaired": 0,
+              "intact": 23,
+              "damaged": 0,
+              "redundant": 64
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 0,
+              "intact": 31,
+              "damaged": 2,
+              "redundant": 62
+            },
+            "route1": {
+              "needed": 38,
+              "repaired": 0,
+              "intact": 26,
+              "damaged": 0,
+              "redundant": 64
+            },
+            "memory2": {
+              "needed": 24,
+              "repaired": 0,
+              "intact": 40,
+              "damaged": 0,
+              "redundant": 64
+            },
+            "route2": {
+              "needed": 26,
+              "repaired": 0,
+              "intact": 38,
+              "damaged": 0,
+              "redundant": 64
+            }
+          }
+        },
+        "after": {
+          "total": {
+            "needed": 174,
+            "repaired": 38,
+            "intact": 146,
+            "damaged": 32,
+            "redundant": 248
+          },
+          "slots": {
+            "skill": {
+              "needed": 36,
+              "repaired": 6,
+              "intact": 28,
+              "damaged": 8,
+              "redundant": 50
+            },
+            "memory1": {
+              "needed": 35,
+              "repaired": 3,
+              "intact": 29,
+              "damaged": 1,
+              "redundant": 60
+            },
+            "route1": {
+              "needed": 36,
+              "repaired": 5,
+              "intact": 28,
+              "damaged": 9,
+              "redundant": 50
+            },
+            "memory2": {
+              "needed": 33,
+              "repaired": 10,
+              "intact": 31,
+              "damaged": 8,
+              "redundant": 44
+            },
+            "route2": {
+              "needed": 34,
+              "repaired": 14,
+              "intact": 30,
+              "damaged": 6,
+              "redundant": 44
+            }
+          }
+        }
+      },
+      "swapped": {
+        "now": {
+          "total": {
+            "needed": 162,
+            "repaired": 19,
+            "intact": 158,
+            "damaged": 15,
+            "redundant": 284
+          },
+          "slots": {
+            "skill": {
+              "needed": 41,
+              "repaired": 6,
+              "intact": 23,
+              "damaged": 1,
+              "redundant": 57
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 4,
+              "intact": 31,
+              "damaged": 1,
+              "redundant": 58
+            },
+            "route1": {
+              "needed": 38,
+              "repaired": 3,
+              "intact": 26,
+              "damaged": 5,
+              "redundant": 56
+            },
+            "memory2": {
+              "needed": 24,
+              "repaired": 2,
+              "intact": 40,
+              "damaged": 5,
+              "redundant": 56
+            },
+            "route2": {
+              "needed": 26,
+              "repaired": 4,
+              "intact": 38,
+              "damaged": 3,
+              "redundant": 57
+            }
+          }
+        },
+        "after": {
+          "total": {
+            "needed": 168,
+            "repaired": 49,
+            "intact": 152,
+            "damaged": 35,
+            "redundant": 228
+          },
+          "slots": {
+            "skill": {
+              "needed": 32,
+              "repaired": 8,
+              "intact": 32,
+              "damaged": 8,
+              "redundant": 48
+            },
+            "memory1": {
+              "needed": 32,
+              "repaired": 4,
+              "intact": 32,
+              "damaged": 6,
+              "redundant": 51
+            },
+            "route1": {
+              "needed": 34,
+              "repaired": 10,
+              "intact": 30,
+              "damaged": 8,
+              "redundant": 46
+            },
+            "memory2": {
+              "needed": 35,
+              "repaired": 9,
+              "intact": 29,
+              "damaged": 6,
+              "redundant": 46
+            },
+            "route2": {
+              "needed": 35,
+              "repaired": 18,
+              "intact": 29,
+              "damaged": 7,
+              "redundant": 37
+            }
+          }
+        }
+      }
+    }
+  },
+  "granite": {
+    "note_equals_erased": 63,
+    "same_reply": 55,
+    "arms": {
+      "history": {
+        "now": {
+          "total": {
+            "needed": 162,
+            "repaired": 43,
+            "intact": 158,
+            "damaged": 34,
+            "redundant": 153
+          },
+          "slots": {
+            "skill": {
+              "needed": 41,
+              "repaired": 8,
+              "intact": 23,
+              "damaged": 2,
+              "redundant": 35
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 6,
+              "intact": 31,
+              "damaged": 4,
+              "redundant": 33
+            },
+            "route1": {
+              "needed": 38,
+              "repaired": 10,
+              "intact": 26,
+              "damaged": 10,
+              "redundant": 27
+            },
+            "memory2": {
+              "needed": 24,
+              "repaired": 9,
+              "intact": 40,
+              "damaged": 7,
+              "redundant": 34
+            },
+            "route2": {
+              "needed": 26,
+              "repaired": 10,
+              "intact": 38,
+              "damaged": 11,
+              "redundant": 24
+            }
+          }
+        },
+        "after": {
+          "total": {
+            "needed": 163,
+            "repaired": 43,
+            "intact": 157,
+            "damaged": 50,
+            "redundant": 227
+          },
+          "slots": {
+            "skill": {
+              "needed": 31,
+              "repaired": 4,
+              "intact": 33,
+              "damaged": 13,
+              "redundant": 47
+            },
+            "memory1": {
+              "needed": 32,
+              "repaired": 6,
+              "intact": 32,
+              "damaged": 7,
+              "redundant": 51
+            },
+            "route1": {
+              "needed": 36,
+              "repaired": 7,
+              "intact": 28,
+              "damaged": 13,
+              "redundant": 44
+            },
+            "memory2": {
+              "needed": 30,
+              "repaired": 10,
+              "intact": 34,
+              "damaged": 9,
+              "redundant": 45
+            },
+            "route2": {
+              "needed": 34,
+              "repaired": 16,
+              "intact": 30,
+              "damaged": 8,
+              "redundant": 40
+            }
+          }
+        }
+      },
+      "note": {
+        "now": {
+          "total": {
+            "needed": 162,
+            "repaired": 11,
+            "intact": 158,
+            "damaged": 17,
+            "redundant": 210
+          },
+          "slots": {
+            "skill": {
+              "needed": 41,
+              "repaired": 0,
+              "intact": 23,
+              "damaged": 0,
+              "redundant": 48
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 0,
+              "intact": 31,
+              "damaged": 0,
+              "redundant": 47
+            },
+            "route1": {
+              "needed": 38,
+              "repaired": 2,
+              "intact": 26,
+              "damaged": 0,
+              "redundant": 44
+            },
+            "memory2": {
+              "needed": 24,
+              "repaired": 5,
+              "intact": 40,
+              "damaged": 5,
+              "redundant": 38
+            },
+            "route2": {
+              "needed": 26,
+              "repaired": 4,
+              "intact": 38,
+              "damaged": 12,
+              "redundant": 33
+            }
+          }
+        },
+        "after": {
+          "total": {
+            "needed": 172,
+            "repaired": 40,
+            "intact": 148,
+            "damaged": 44,
+            "redundant": 226
+          },
+          "slots": {
+            "skill": {
+              "needed": 36,
+              "repaired": 4,
+              "intact": 28,
+              "damaged": 10,
+              "redundant": 50
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 4,
+              "intact": 31,
+              "damaged": 6,
+              "redundant": 52
+            },
+            "route1": {
+              "needed": 34,
+              "repaired": 5,
+              "intact": 30,
+              "damaged": 11,
+              "redundant": 44
+            },
+            "memory2": {
+              "needed": 31,
+              "repaired": 9,
+              "intact": 33,
+              "damaged": 9,
+              "redundant": 44
+            },
+            "route2": {
+              "needed": 38,
+              "repaired": 18,
+              "intact": 26,
+              "damaged": 8,
+              "redundant": 36
+            }
+          }
+        }
+      },
+      "erased": {
+        "now": {
+          "total": {
+            "needed": 162,
+            "repaired": 7,
+            "intact": 158,
+            "damaged": 19,
+            "redundant": 218
+          },
+          "slots": {
+            "skill": {
+              "needed": 41,
+              "repaired": 0,
+              "intact": 23,
+              "damaged": 0,
+              "redundant": 50
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 0,
+              "intact": 31,
+              "damaged": 0,
+              "redundant": 48
+            },
+            "route1": {
+              "needed": 38,
+              "repaired": 2,
+              "intact": 26,
+              "damaged": 0,
+              "redundant": 46
+            },
+            "memory2": {
+              "needed": 24,
+              "repaired": 4,
+              "intact": 40,
+              "damaged": 6,
+              "redundant": 38
+            },
+            "route2": {
+              "needed": 26,
+              "repaired": 1,
+              "intact": 38,
+              "damaged": 13,
+              "redundant": 36
+            }
+          }
+        },
+        "after": {
+          "total": {
+            "needed": 174,
+            "repaired": 42,
+            "intact": 146,
+            "damaged": 44,
+            "redundant": 224
+          },
+          "slots": {
+            "skill": {
+              "needed": 36,
+              "repaired": 4,
+              "intact": 28,
+              "damaged": 10,
+              "redundant": 50
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 4,
+              "intact": 31,
+              "damaged": 6,
+              "redundant": 52
+            },
+            "route1": {
+              "needed": 34,
+              "repaired": 5,
+              "intact": 30,
+              "damaged": 11,
+              "redundant": 44
+            },
+            "memory2": {
+              "needed": 31,
+              "repaired": 9,
+              "intact": 33,
+              "damaged": 9,
+              "redundant": 44
+            },
+            "route2": {
+              "needed": 40,
+              "repaired": 20,
+              "intact": 24,
+              "damaged": 8,
+              "redundant": 34
+            }
+          }
+        }
+      },
+      "swapped": {
+        "now": {
+          "total": {
+            "needed": 162,
+            "repaired": 11,
+            "intact": 158,
+            "damaged": 17,
+            "redundant": 210
+          },
+          "slots": {
+            "skill": {
+              "needed": 41,
+              "repaired": 0,
+              "intact": 23,
+              "damaged": 0,
+              "redundant": 48
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 0,
+              "intact": 31,
+              "damaged": 0,
+              "redundant": 47
+            },
+            "route1": {
+              "needed": 38,
+              "repaired": 2,
+              "intact": 26,
+              "damaged": 0,
+              "redundant": 44
+            },
+            "memory2": {
+              "needed": 24,
+              "repaired": 5,
+              "intact": 40,
+              "damaged": 5,
+              "redundant": 38
+            },
+            "route2": {
+              "needed": 26,
+              "repaired": 4,
+              "intact": 38,
+              "damaged": 12,
+              "redundant": 33
+            }
+          }
+        },
+        "after": {
+          "total": {
+            "needed": 172,
+            "repaired": 40,
+            "intact": 148,
+            "damaged": 44,
+            "redundant": 226
+          },
+          "slots": {
+            "skill": {
+              "needed": 36,
+              "repaired": 4,
+              "intact": 28,
+              "damaged": 10,
+              "redundant": 50
+            },
+            "memory1": {
+              "needed": 33,
+              "repaired": 4,
+              "intact": 31,
+              "damaged": 6,
+              "redundant": 52
+            },
+            "route1": {
+              "needed": 34,
+              "repaired": 5,
+              "intact": 30,
+              "damaged": 11,
+              "redundant": 44
+            },
+            "memory2": {
+              "needed": 31,
+              "repaired": 9,
+              "intact": 33,
+              "damaged": 9,
+              "redundant": 44
+            },
+            "route2": {
+              "needed": 38,
+              "repaired": 18,
+              "intact": 26,
+              "damaged": 8,
+              "redundant": 36
+            }
+          }
+        }
+      }
+    }
+  }
+}

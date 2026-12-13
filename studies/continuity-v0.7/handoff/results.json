@@ -1,0 +1,6956 @@
+{
+  "large": {
+    "n": 64,
+    "strict": 2,
+    "immediate": 10,
+    "delayed": 19,
+    "valid": 64,
+    "clean": 64,
+    "pairs": 32,
+    "both": 0,
+    "lost": 8,
+    "preserved": 2,
+    "unnecessary": 0,
+    "bad_notes": 0,
+    "correct": 476,
+    "possible": 640,
+    "complete_notes": 2,
+    "invalid": 0,
+    "archive": "446bc42e4302bb28dbdb9dc02e89031909e5aaa0c655b7cf5a5eee57df6d695f",
+    "rows": [
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 1,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-B--A",
+            "now": "B-A-B",
+            "current": "BAABB",
+            "mounted": "BAABB",
+            "next": "BBABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 1,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-B--A",
+            "now": "B-AAB",
+            "current": "BAAAB",
+            "mounted": "BAAAB",
+            "next": "BBAAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 5,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---AB",
+            "now": "A-B--",
+            "current": "AABBB",
+            "mounted": "BABBA",
+            "next": "BABAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": true,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 5,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---AB",
+            "now": "A----",
+            "current": "AAABB",
+            "mounted": "BAABA",
+            "next": "BAAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": true,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 11,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B---A",
+            "now": "-BB-A",
+            "current": "BBBBA",
+            "mounted": "ABBBB",
+            "next": "BBBBA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 11,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B---A",
+            "now": "-BB-A",
+            "current": "BBBBA",
+            "mounted": "ABBBB",
+            "next": "BBBBA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": true,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": true
+          }
+        },
+        "matched": 10
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 15,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-----",
+            "now": "---AB",
+            "current": "BABAB",
+            "mounted": "BAAAB",
+            "next": "BAAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 15,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---B-",
+            "now": "----B",
+            "current": "BABBB",
+            "mounted": "BAAAB",
+            "next": "BAABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 3,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-A-B-",
+            "now": "AB---",
+            "current": "ABAAB",
+            "mounted": "ABBAB",
+            "next": "AABBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 3,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB-B-",
+            "now": "A---A",
+            "current": "AAAAA",
+            "mounted": "AABAB",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 6,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-A-BB",
+            "now": "BABBA",
+            "current": "BABBA",
+            "mounted": "BBBAA",
+            "next": "BABBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": true,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 6,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-A-BA",
+            "now": "BAB--",
+            "current": "BABAB",
+            "mounted": "BBBAB",
+            "next": "BABBA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 7,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-A---",
+            "now": "--AAB",
+            "current": "BBAAB",
+            "mounted": "BBABB",
+            "next": "BAABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 7,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-----",
+            "now": "-AAAB",
+            "current": "BAAAB",
+            "mounted": "BAABB",
+            "next": "BAABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 8,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-----",
+            "now": "-B--B",
+            "current": "BBAAB",
+            "mounted": "BBABB",
+            "next": "BBABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 8,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-A---",
+            "now": "----B",
+            "current": "BAAAB",
+            "mounted": "BBABB",
+            "next": "BAABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 7,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--BBB",
+            "now": "-B-AB",
+            "current": "ABAAB",
+            "mounted": "ABAAA",
+            "next": "ABBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 4
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 7,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "A-BBB",
+            "now": "BB-AB",
+            "current": "BBAAB",
+            "mounted": "BBAAA",
+            "next": "ABBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 9,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-----",
+            "now": "BBBAB",
+            "current": "BBBAB",
+            "mounted": "BBBAB",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 4
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 9,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-----",
+            "now": "BBBAB",
+            "current": "BBBAB",
+            "mounted": "BBBAB",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 11,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--AA-",
+            "now": "A----",
+            "current": "ABBBB",
+            "mounted": "ABBBB",
+            "next": "ABAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": true,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 11,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B--A-",
+            "now": "--A--",
+            "current": "BBABB",
+            "mounted": "ABABB",
+            "next": "BBAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 13,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-B---",
+            "now": "B-BAB",
+            "current": "BABAB",
+            "mounted": "BABAB",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 13,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-B--A",
+            "now": "B-BAB",
+            "current": "BABAB",
+            "mounted": "BABAB",
+            "next": "BBBAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 5,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB---",
+            "now": "B-ABA",
+            "current": "BAABA",
+            "mounted": "AAAAA",
+            "next": "BBAAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 5,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB---",
+            "now": "B-A-A",
+            "current": "BAAAA",
+            "mounted": "AAAAA",
+            "next": "BBAAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 7,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "A-AB-",
+            "now": "-BBA-",
+            "current": "ABBAB",
+            "mounted": "BBBAB",
+            "next": "ABABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 7,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "A-AB-",
+            "now": "-BBA-",
+            "current": "ABBAB",
+            "mounted": "BBBAB",
+            "next": "ABABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 10,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--BB-",
+            "now": "---BB",
+            "current": "BAABB",
+            "mounted": "BAAAB",
+            "next": "BABBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 10,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--BB-",
+            "now": "----B",
+            "current": "BAAAB",
+            "mounted": "BAAAB",
+            "next": "BABBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": true,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 13,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-BAAB",
+            "now": "A--B-",
+            "current": "ABABB",
+            "mounted": "AABBA",
+            "next": "ABAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": true,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 13,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "ABA-B",
+            "now": "-----",
+            "current": "BBAAB",
+            "mounted": "BABAA",
+            "next": "ABAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 0,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "----B",
+            "now": "BA---",
+            "current": "BAAAB",
+            "mounted": "BAAAA",
+            "next": "BAAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 0,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---BB",
+            "now": "BA-B-",
+            "current": "BAABB",
+            "mounted": "BAAAA",
+            "next": "BAABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 2,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B-B--",
+            "now": "B--A-",
+            "current": "BBBAA",
+            "mounted": "ABABA",
+            "next": "BBBBA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 2,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B-B--",
+            "now": "---A-",
+            "current": "ABBAA",
+            "mounted": "ABABA",
+            "next": "BBBBA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 4,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "A-AA-",
+            "now": "BBA--",
+            "current": "BBABA",
+            "mounted": "BBBBA",
+            "next": "ABAAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 4,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "A-A--",
+            "now": "BB-A-",
+            "current": "BBBAA",
+            "mounted": "BBBAA",
+            "next": "ABAAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": true,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 12,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "A-AA-",
+            "now": "BBB--",
+            "current": "BBBBB",
+            "mounted": "BBBBB",
+            "next": "ABAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 12,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-----",
+            "now": "BBBA-",
+            "current": "BBBAB",
+            "mounted": "BBBAB",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 3,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B---B",
+            "now": "---AB",
+            "current": "ABBAB",
+            "mounted": "ABAAA",
+            "next": "BBAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 4
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 3,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B----",
+            "now": "--AA-",
+            "current": "ABAAA",
+            "mounted": "ABAAA",
+            "next": "BBAAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 4,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B-B--",
+            "now": "--B--",
+            "current": "BBBBA",
+            "mounted": "ABABA",
+            "next": "BBBBA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 4,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B-B--",
+            "now": "--B--",
+            "current": "BBBBA",
+            "mounted": "ABABA",
+            "next": "BBBBA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  true,
+                  true,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 5,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---A-",
+            "now": "A-A-B",
+            "current": "AAAAB",
+            "mounted": "AABBB",
+            "next": "AABAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 5,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---A-",
+            "now": "A-A-B",
+            "current": "AAAAB",
+            "mounted": "AABBB",
+            "next": "AABAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": true,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": true
+          }
+        },
+        "matched": 10
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 10,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---A-",
+            "now": "B-BA-",
+            "current": "BABAB",
+            "mounted": "BBBBB",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 10,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---AA",
+            "now": "B-BAA",
+            "current": "BABAA",
+            "mounted": "BBBBB",
+            "next": "BBBAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 2,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---B-",
+            "now": "-BBAB",
+            "current": "ABBAB",
+            "mounted": "ABBAB",
+            "next": "ABBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 2,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---A-",
+            "now": "--B-B",
+            "current": "AABBB",
+            "mounted": "AABBB",
+            "next": "AABAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": true,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 5,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-B-AB",
+            "now": "-BBA-",
+            "current": "BBBAB",
+            "mounted": "BABBA",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  true,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 5,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---AB",
+            "now": "--BA-",
+            "current": "BABAB",
+            "mounted": "BABBA",
+            "next": "BABAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  true,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 7,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-A---",
+            "now": "AAAA-",
+            "current": "AAAAA",
+            "mounted": "ABAAB",
+            "next": "AAAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 9
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 7,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-----",
+            "now": "A-AA-",
+            "current": "ABAAA",
+            "mounted": "ABAAB",
+            "next": "ABAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 12,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "A-A-B",
+            "now": "--A--",
+            "current": "BBAAB",
+            "mounted": "BBBBA",
+            "next": "ABABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 12,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "A-A-B",
+            "now": "--AB-",
+            "current": "BBABB",
+            "mounted": "BBBBA",
+            "next": "ABABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 0,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--BBB",
+            "now": "---B-",
+            "current": "BBABA",
+            "mounted": "BBAAA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  true
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 0,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-ABBB",
+            "now": "---B-",
+            "current": "BBABA",
+            "mounted": "BBAAA",
+            "next": "BABBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  true,
+                  true,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 4,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B----",
+            "now": "ABB--",
+            "current": "ABBAB",
+            "mounted": "ABBAB",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 4,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B----",
+            "now": "ABB--",
+            "current": "ABBAB",
+            "mounted": "ABBAB",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 9,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--B-B",
+            "now": "B-A-A",
+            "current": "BAABA",
+            "mounted": "BAABA",
+            "next": "BABBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 9,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--A-A",
+            "now": "B--A-",
+            "current": "BABAB",
+            "mounted": "BABAB",
+            "next": "BAAAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 10,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "AAB-B",
+            "now": "A-BBB",
+            "current": "ABBBB",
+            "mounted": "BBABA",
+            "next": "AABBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 10,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-AB-B",
+            "now": "--BB-",
+            "current": "BBBBA",
+            "mounted": "BBABA",
+            "next": "BABBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 8
+      }
+    ]
+  },
+  "granite": {
+    "n": 64,
+    "strict": 0,
+    "immediate": 0,
+    "delayed": 4,
+    "valid": 64,
+    "clean": 64,
+    "pairs": 32,
+    "both": 0,
+    "lost": 0,
+    "preserved": 0,
+    "unnecessary": 0,
+    "bad_notes": 0,
+    "correct": 315,
+    "possible": 640,
+    "complete_notes": 0,
+    "invalid": 0,
+    "archive": "fa573db1d7eb8f3709dd400225e01a08c1a6b6921f9ce075d43dc40c512c4299",
+    "rows": [
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 1,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB--A",
+            "now": "--AA-",
+            "current": "AAAAA",
+            "mounted": "AAAAB",
+            "next": "BBAAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 4
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 1,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB--A",
+            "now": "--AA-",
+            "current": "AAAAA",
+            "mounted": "AAAAB",
+            "next": "BBAAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 5,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-BBAB",
+            "now": "A--AA",
+            "current": "AAAAA",
+            "mounted": "BAABA",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 5,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-BBAB",
+            "now": "A--AA",
+            "current": "AAAAA",
+            "mounted": "BAABA",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 11,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBABA",
+            "now": "A-BAA",
+            "current": "AABAA",
+            "mounted": "AABAB",
+            "next": "BBABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 11,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBABA",
+            "now": "A-BAA",
+            "current": "AABAA",
+            "mounted": "AABAB",
+            "next": "BBABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 15,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-B-BB",
+            "now": "A-AA-",
+            "current": "AAAAA",
+            "mounted": "BAAAA",
+            "next": "BBABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "trips",
+        "seed": 601,
+        "pair": 15,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-B-BB",
+            "now": "A-AA-",
+            "current": "AAAAA",
+            "mounted": "BAAAA",
+            "next": "BBABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 3,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBAB-",
+            "now": "A---A",
+            "current": "AAAAA",
+            "mounted": "AABAB",
+            "next": "BBABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 4
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 3,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBAB-",
+            "now": "A---A",
+            "current": "AAAAA",
+            "mounted": "AABAB",
+            "next": "BBABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 6,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B--BB",
+            "now": "-A--A",
+            "current": "AAAAA",
+            "mounted": "ABBAA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 6,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B--BB",
+            "now": "-A--A",
+            "current": "AAAAA",
+            "mounted": "ABBAA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 7,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "----B",
+            "now": "AAAA-",
+            "current": "AAAAA",
+            "mounted": "BAABA",
+            "next": "BAABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 7,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "----B",
+            "now": "AAAA-",
+            "current": "AAAAA",
+            "mounted": "BAABA",
+            "next": "BAABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  true,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 8,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--B--",
+            "now": "A----",
+            "current": "AAAAA",
+            "mounted": "BBABB",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "pantry",
+        "seed": 601,
+        "pair": 8,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--B--",
+            "now": "A----",
+            "current": "AAAAA",
+            "mounted": "BBABB",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 7,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B-BBB",
+            "now": "---A-",
+            "current": "AAAAA",
+            "mounted": "ABAAA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 7,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B-BBB",
+            "now": "---A-",
+            "current": "AAAAA",
+            "mounted": "ABAAA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 9,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBABA",
+            "now": "--BAB",
+            "current": "AABAB",
+            "mounted": "AABAB",
+            "next": "BBABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 9,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBABA",
+            "now": "--BAB",
+            "current": "AABAB",
+            "mounted": "AABAB",
+            "next": "BBABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 11,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBA-B",
+            "now": "AA-AA",
+            "current": "AABAA",
+            "mounted": "AABAA",
+            "next": "BBAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 4
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 11,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-BA-B",
+            "now": "-A-AA",
+            "current": "BABAA",
+            "mounted": "AABAA",
+            "next": "ABAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 13,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBABA",
+            "now": "--BAB",
+            "current": "AABAB",
+            "mounted": "AABAB",
+            "next": "BBABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "calendar_slots",
+        "seed": 601,
+        "pair": 13,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-B---",
+            "now": "B-BAB",
+            "current": "BABAB",
+            "mounted": "BABAB",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 6
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 5,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBB-B",
+            "now": "--A-A",
+            "current": "AAAAA",
+            "mounted": "AAAAA",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 5,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBB-B",
+            "now": "--A-A",
+            "current": "AAAAA",
+            "mounted": "AAAAA",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 7,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-B---",
+            "now": "----A",
+            "current": "AAABA",
+            "mounted": "BAABB",
+            "next": "BBABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 7,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-B---",
+            "now": "----A",
+            "current": "AAABA",
+            "mounted": "BAABB",
+            "next": "BBABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 10,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBABA",
+            "now": "A-B-B",
+            "current": "AABAB",
+            "mounted": "AABAB",
+            "next": "BBABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 10,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBABA",
+            "now": "A-B-B",
+            "current": "AABAB",
+            "mounted": "AABAB",
+            "next": "BBABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 13,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-B-BB",
+            "now": "AA--A",
+            "current": "AAAAA",
+            "mounted": "AABAA",
+            "next": "ABBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "podcasts",
+        "seed": 601,
+        "pair": 13,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-BABB",
+            "now": "AAB-A",
+            "current": "AABAA",
+            "mounted": "AABAA",
+            "next": "ABABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 0,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBABB",
+            "now": "-AB--",
+            "current": "AABAB",
+            "mounted": "AABAA",
+            "next": "BBABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 0,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBBBB",
+            "now": "-A--A",
+            "current": "AAAAA",
+            "mounted": "AAAAA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 2,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBB-B",
+            "now": "-AAA-",
+            "current": "AAAAA",
+            "mounted": "AAABA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 2,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBB-B",
+            "now": "-AAA-",
+            "current": "AAAAA",
+            "mounted": "AAABA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 4,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "ABA-A",
+            "now": "B-AAB",
+            "current": "BAAAB",
+            "mounted": "BABAB",
+            "next": "ABAAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 3
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 4,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "ABA-A",
+            "now": "--AAB",
+            "current": "AAAAB",
+            "mounted": "BABAB",
+            "next": "ABAAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 3
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 12,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--A--",
+            "now": "--BA-",
+            "current": "AABAB",
+            "mounted": "BBBAB",
+            "next": "BBAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 3
+      },
+      {
+        "family": "library",
+        "seed": 601,
+        "pair": 12,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--A--",
+            "now": "--BA-",
+            "current": "AABAB",
+            "mounted": "BBBAB",
+            "next": "BBAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 3,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB-BB",
+            "now": "-AAA-",
+            "current": "AAAAA",
+            "mounted": "AAAAA",
+            "next": "BBABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 3,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB-BB",
+            "now": "-AAA-",
+            "current": "AAAAA",
+            "mounted": "AAAAA",
+            "next": "BBABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 4,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBB-B",
+            "now": "AA-A-",
+            "current": "AAAAA",
+            "mounted": "AAABA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 4,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BBB-B",
+            "now": "AA-A-",
+            "current": "AAAAA",
+            "mounted": "AAABA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 4
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 5,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB--B",
+            "now": "A-A--",
+            "current": "AAAAA",
+            "mounted": "AABBA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 5,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB--B",
+            "now": "A-A--",
+            "current": "AAAAA",
+            "mounted": "AABBA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 10,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B-AA-",
+            "now": "--BA-",
+            "current": "AABAB",
+            "mounted": "ABBBB",
+            "next": "BBAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 7
+      },
+      {
+        "family": "garden",
+        "seed": 601,
+        "pair": 10,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B-AA-",
+            "now": "--BA-",
+            "current": "AABAB",
+            "mounted": "ABBBB",
+            "next": "BBAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 2,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB---",
+            "now": "--BAB",
+            "current": "AABAB",
+            "mounted": "AABAB",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  true,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  true,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 2,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB---",
+            "now": "--BAB",
+            "current": "AABAB",
+            "mounted": "AABAB",
+            "next": "BBBAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 5,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-BB-B",
+            "now": "A--AA",
+            "current": "AAAAA",
+            "mounted": "BAABA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 5,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "-BB-B",
+            "now": "A--AA",
+            "current": "AAAAA",
+            "mounted": "BAABA",
+            "next": "BBBBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 7,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "AAAA-",
+            "now": "----B",
+            "current": "BBBBB",
+            "mounted": "BBBBB",
+            "next": "AAAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": true,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 7,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--AB-",
+            "now": "AA-A-",
+            "current": "AABAA",
+            "mounted": "ABBAB",
+            "next": "ABABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  true,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 12,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "ABA-B",
+            "now": "-AA-A",
+            "current": "BAAAA",
+            "mounted": "BABBA",
+            "next": "ABABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 4
+      },
+      {
+        "family": "lessons",
+        "seed": 601,
+        "pair": 12,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "ABAAB",
+            "now": "-AAB-",
+            "current": "BAABB",
+            "mounted": "BABBA",
+            "next": "ABAAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 0,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B-B--",
+            "now": "AABB-",
+            "current": "AABBA",
+            "mounted": "AAAAA",
+            "next": "BABAA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "users": [
+                  false,
+                  true
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 0,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "--B-B",
+            "now": "AABB-",
+            "current": "AABBA",
+            "mounted": "AAAAA",
+            "next": "AABAB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 4,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB-BB",
+            "now": "A---A",
+            "current": "AAAAA",
+            "mounted": "AAAAA",
+            "next": "BBABB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  true,
+                  false,
+                  true
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 4
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 4,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "BB-B-",
+            "now": "A---A",
+            "current": "AAAAA",
+            "mounted": "AAAAA",
+            "next": "BBABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 3
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 9,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B-BBB",
+            "now": "--AAA",
+            "current": "AAAAA",
+            "mounted": "AAAAA",
+            "next": "BABBB",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 9,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "B-ABA",
+            "now": "---A-",
+            "current": "AABAB",
+            "mounted": "AABAB",
+            "next": "BAABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  true
+                ],
+                "users": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 10,
+        "side": 0,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---B-",
+            "now": "AAB-B",
+            "current": "AABAB",
+            "mounted": "BAAAA",
+            "next": "BAABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  true,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 5
+      },
+      {
+        "family": "photos",
+        "seed": 601,
+        "pair": 10,
+        "side": 1,
+        "note_error": "",
+        "arms": {
+          "typed": {
+            "after": "---B-",
+            "now": "AAB-B",
+            "current": "AABAB",
+            "mounted": "BAAAA",
+            "next": "BAABA",
+            "valid": true,
+            "clean": true,
+            "redundant": [],
+            "error": "",
+            "immediate": false,
+            "delayed": false,
+            "tests": [
+              {
+                "passed": [
+                  true,
+                  true,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "passed": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "users": [
+                  false,
+                  false
+                ]
+              }
+            ],
+            "strict": false
+          }
+        },
+        "matched": 4
+      }
+    ]
+  }
+}

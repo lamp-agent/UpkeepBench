@@ -1,0 +1,34 @@
+{
+  "manifest": {
+    "protocol": "upkeep-field-0.3.dev1",
+    "panel_sha256": "233aaff2bb831a9884034941b6473c03689f22fd1c2daeab08808144c0316c80",
+    "cases": [
+      "5eca4339e768451c592ac64f4017bf5bf36b72c072f7002e7e7aa63c4abd6e9b",
+      "cd16b6da52cceea0c12edb16ef823f950e24cb0e3b909d93b0cd3abf76237e48",
+      "4651d232059d318fafeaeef7ef5fbffb0d406b4f3afd488f85b58c22e4e8e79e",
+      "de070d672f084456957d40696a94b8b6884191883f6a200fb1502360ace945db",
+      "8e2c378b0abeb1f47dda5c799200829c4e43bf2d70ff9284a66cf6b42d722da4",
+      "b8b244ac04ed49ccfcd58f617ec206f01490f66979ffcd7fd6d4c8599b8327f9"
+    ],
+    "families": 6,
+    "trajectories": 24,
+    "decisions": 60,
+    "service_windows": 84,
+    "distinct_probes": 98
+  },
+  "allocation": [
+    4,
+    2
+  ],
+  "label": "fresh-session-trial-1",
+  "mode": "standard",
+  "assess": "all paths and no drift",
+  "source_hashes": {
+    "engine": "f3b65fb208fec85545cee9df2caeeb5b2283579328e8425a5055eac98276e980",
+    "offline": "677193c3ab643abcf49ceab958c0a4382f176f48a683c8a1de53c53712d501af",
+    "grade": "e5be8f3223affaf9ad7c188665974cda96b6acbcc427aa2d6ec6e0168d99f312",
+    "stats": "ed71f7b4ff2508a579584a3743f8ffad81b26297ba8232f9b30952b99e288677",
+    "model": "87212de965a97b0aff19f08eb1f206d4d9f77a23d2614a6a0bf6b199f63df1d5",
+    "panel": "30fb157c4a3bbe07adc082e37f50daa6a8eddfc6c348437d49b648d6ecdac8c3"
+  }
+}

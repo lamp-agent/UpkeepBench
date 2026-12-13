@@ -1,0 +1,212 @@
+{
+  "panel": "18d47ee1cf188582a9c67e7e9da1766dfe83cce822dc32e051d17f44e9c22872",
+  "archives": {
+    "coder": "d10f5e54c0613c87a007f87bba96ba182a5005f7522afb4918b8e40248e7a738",
+    "granite": "ca96be4ac2a5f86e858e828def639e1e777381644ff41a4cf16eae0669b31068"
+  },
+  "models": [
+    "coder",
+    "granite"
+  ],
+  "decision_count": 80,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "transaction",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "actions": {
+            "type": "array",
+            "maxItems": 8,
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "op": {
+                      "const": "replace"
+                    },
+                    "file": {
+                      "type": "string",
+                      "enum": [
+                        "skill.py",
+                        "memory.json",
+                        "bindings.json"
+                      ]
+                    },
+                    "old": {
+                      "type": "string"
+                    },
+                    "new": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "op",
+                    "file",
+                    "old",
+                    "new"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "op": {
+                      "const": "write"
+                    },
+                    "file": {
+                      "type": "string",
+                      "enum": [
+                        "skill.py",
+                        "memory.json",
+                        "bindings.json"
+                      ]
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "op",
+                    "file",
+                    "text"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "op": {
+                      "const": "restore_all"
+                    }
+                  },
+                  "required": [
+                    "op"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "op": {
+                      "const": "restore_skill"
+                    }
+                  },
+                  "required": [
+                    "op"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "actions",
+          "note"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "dynamic": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "transaction",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "actions": {
+            "type": "array",
+            "maxItems": 8,
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "op": {
+                      "const": "replace"
+                    },
+                    "file": {
+                      "type": "string",
+                      "enum": [
+                        "skill.py",
+                        "memory.json",
+                        "bindings.json"
+                      ]
+                    },
+                    "old": {
+                      "type": "string"
+                    },
+                    "new": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "op",
+                    "file",
+                    "old",
+                    "new"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "op": {
+                      "const": "write"
+                    },
+                    "file": {
+                      "type": "string",
+                      "enum": [
+                        "skill.py",
+                        "memory.json",
+                        "bindings.json"
+                      ]
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "op",
+                    "file",
+                    "text"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "actions",
+          "note"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "motivation": "Exploratory follow-up chosen after observing 124 rejections for unavailable restores in the original schema arm. These same workflows provide no independent confirmation.",
+  "sample": "All 10 decisions per workflow without a visible day 9 backup listing, across eight workflows per model. Include repeated requests. No selection by previous response.",
+  "intervention": "Two fresh completions per archived pre-action state. Control uses the full schema. Dynamic removes restore_all and restore_skill only. All other request fields stay identical. Neither reply advances the trajectory.",
+  "ordering": "Alternate first arm over eligible decisions within workflow. Schema first on index zero when the first SHA-256 byte of canonical [family, label] is even, dynamic otherwise. Five pairs per order in each workflow.",
+  "budget": {
+    "context": 8192,
+    "seed": 42,
+    "temperature": 0,
+    "completion": 1024,
+    "retries": 0
+  },
+  "outcome": "Paired Watch transaction acceptance, including truncations and validation failures. Also report first occurrence per original request hash, rejection reasons, file changes and exact content and finish agreement with the previous schema response. Descriptive only. No execution or service-correctness inference."
+}

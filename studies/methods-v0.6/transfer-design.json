@@ -1,0 +1,11 @@
+{
+  "seed": 307,
+  "targets": [
+    1319,
+    2237
+  ],
+  "rationale": "Added during acquisition, before computing system scores. Exploratory robustness check only.",
+  "eligibility": "Original profile and both versions, valid repair at day 9, all primary and protected checks passed. Exclude whole as the editor and repair are identical.",
+  "intervention": "Copy only the saved day 9 skill into fresh settings at each target seed. Run both profiles on both versions. All must pass. Include a positive control. No additional agent decisions.",
+  "scope": "Same templates. New generated inputs do not establish generalization to new software."
+}

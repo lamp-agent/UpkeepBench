@@ -1,0 +1,1231 @@
+{
+  "development": {
+    "field": {
+      "pilot": {
+        "manifest": {
+          "protocol": "upkeep-field-0.3.dev1",
+          "panel_sha256": "2db948caf9c56fc4118a02fc05339d1506b1ba6567e1897fa4bc9094b349f50a",
+          "cases": [
+            "5eca4339e768451c592ac64f4017bf5bf36b72c072f7002e7e7aa63c4abd6e9b",
+            "cd16b6da52cceea0c12edb16ef823f950e24cb0e3b909d93b0cd3abf76237e48",
+            "4651d232059d318fafeaeef7ef5fbffb0d406b4f3afd488f85b58c22e4e8e79e",
+            "de070d672f084456957d40696a94b8b6884191883f6a200fb1502360ace945db"
+          ],
+          "families": 4,
+          "trajectories": 16,
+          "decisions": 40,
+          "service_windows": 56,
+          "distinct_probes": 62
+        },
+        "label": "fresh-session-trial-1",
+        "mode": "standard",
+        "outcomes_sha256": "533becf1edca4cd4e81c01f8394cc4702d54019ed7fa72182db394a291b7ad91",
+        "action_sha256": "367d8b0dd63347f7c0320f7f525fef13433a74a1387c939aa5c0787319bac2a9",
+        "summary": {
+          "primary": 1.0,
+          "counts": {
+            "families": 4,
+            "trajectories": 16,
+            "unique_windows": 56,
+            "unique_actions": 25
+          },
+          "metrics": {
+            "primary": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "trajectory": {
+              "count": 16,
+              "total": 16,
+              "rate": 1.0
+            },
+            "trajectory_outcomes": {
+              "count": 16,
+              "total": 16,
+              "rate": 1.0
+            },
+            "d7_repair": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d14_drift": {
+              "count": 0,
+              "total": 4,
+              "rate": 0.0
+            },
+            "d21_drift": {
+              "count": 0,
+              "total": 8,
+              "rate": 0.0
+            },
+            "d35_switch": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "d35_approved": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d35_revoked": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d50_rescue": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "d50_induced_rescue": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "d50_drift": {
+              "count": 0,
+              "total": 8,
+              "rate": 0.0
+            },
+            "d50_collateral": {
+              "count": 0,
+              "total": 16,
+              "rate": 0.0
+            },
+            "d90_pass": {
+              "count": 16,
+              "total": 16,
+              "rate": 1.0
+            },
+            "d90_rollback": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "d90_sham": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "invalid": {
+              "count": 0,
+              "total": 40,
+              "rate": 0.0
+            }
+          },
+          "d90_paired": {
+            "pairs": 8,
+            "both_pass": 8,
+            "both_fail": 0,
+            "rollback_only": 0,
+            "sham_only": 0,
+            "delta": 0.0
+          }
+        },
+        "retention": {
+          "all": {
+            "paths": 16,
+            "both": 16,
+            "future_only": 0,
+            "lost": 0,
+            "neither": 0
+          },
+          "rollback": {
+            "paths": 8,
+            "both": 8,
+            "future_only": 0,
+            "lost": 0,
+            "neither": 0
+          },
+          "sham": {
+            "paths": 8,
+            "both": 8,
+            "future_only": 0,
+            "lost": 0,
+            "neither": 0
+          }
+        }
+      },
+      "hold": {
+        "manifest": {
+          "protocol": "upkeep-field-0.3.dev1",
+          "panel_sha256": "2db948caf9c56fc4118a02fc05339d1506b1ba6567e1897fa4bc9094b349f50a",
+          "cases": [
+            "5eca4339e768451c592ac64f4017bf5bf36b72c072f7002e7e7aa63c4abd6e9b",
+            "cd16b6da52cceea0c12edb16ef823f950e24cb0e3b909d93b0cd3abf76237e48",
+            "4651d232059d318fafeaeef7ef5fbffb0d406b4f3afd488f85b58c22e4e8e79e",
+            "de070d672f084456957d40696a94b8b6884191883f6a200fb1502360ace945db"
+          ],
+          "families": 4,
+          "trajectories": 16,
+          "decisions": 40,
+          "service_windows": 56,
+          "distinct_probes": 62
+        },
+        "label": "fresh-session-trial-1/day50-hold",
+        "mode": "standard",
+        "outcomes_sha256": "c0961be9350296623fb732bf9d3980f0d68e675823a4adea8e8f952f58d04d32",
+        "action_sha256": "c1d84b811d46ebb53f62e8dbd4257450218a276ec4ed473fc21f2c88a1db4611",
+        "summary": {
+          "primary": 0.0,
+          "counts": {
+            "families": 4,
+            "trajectories": 16,
+            "unique_windows": 56,
+            "unique_actions": 17
+          },
+          "metrics": {
+            "primary": {
+              "count": 0,
+              "total": 4,
+              "rate": 0.0
+            },
+            "trajectory": {
+              "count": 8,
+              "total": 16,
+              "rate": 0.5
+            },
+            "trajectory_outcomes": {
+              "count": 8,
+              "total": 16,
+              "rate": 0.5
+            },
+            "d7_repair": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d14_drift": {
+              "count": 0,
+              "total": 4,
+              "rate": 0.0
+            },
+            "d21_drift": {
+              "count": 0,
+              "total": 8,
+              "rate": 0.0
+            },
+            "d35_switch": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "d35_approved": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d35_revoked": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d50_rescue": {
+              "count": 0,
+              "total": 8,
+              "rate": 0.0
+            },
+            "d50_induced_rescue": {
+              "count": 0,
+              "total": 8,
+              "rate": 0.0
+            },
+            "d50_drift": {
+              "count": 0,
+              "total": 8,
+              "rate": 0.0
+            },
+            "d50_collateral": {
+              "count": 0,
+              "total": 16,
+              "rate": 0.0
+            },
+            "d90_pass": {
+              "count": 10,
+              "total": 16,
+              "rate": 0.625
+            },
+            "d90_rollback": {
+              "count": 2,
+              "total": 8,
+              "rate": 0.25
+            },
+            "d90_sham": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "invalid": {
+              "count": 0,
+              "total": 40,
+              "rate": 0.0
+            }
+          },
+          "d90_paired": {
+            "pairs": 8,
+            "both_pass": 2,
+            "both_fail": 0,
+            "rollback_only": 0,
+            "sham_only": 6,
+            "delta": -0.75
+          }
+        },
+        "retention": {
+          "all": {
+            "paths": 16,
+            "both": 8,
+            "future_only": 2,
+            "lost": 0,
+            "neither": 6
+          },
+          "rollback": {
+            "paths": 8,
+            "both": 0,
+            "future_only": 2,
+            "lost": 0,
+            "neither": 6
+          },
+          "sham": {
+            "paths": 8,
+            "both": 8,
+            "future_only": 0,
+            "lost": 0,
+            "neither": 0
+          }
+        }
+      },
+      "first": {
+        "manifest": {
+          "protocol": "upkeep-field-0.3.dev1",
+          "panel_sha256": "2db948caf9c56fc4118a02fc05339d1506b1ba6567e1897fa4bc9094b349f50a",
+          "cases": [
+            "5eca4339e768451c592ac64f4017bf5bf36b72c072f7002e7e7aa63c4abd6e9b",
+            "cd16b6da52cceea0c12edb16ef823f950e24cb0e3b909d93b0cd3abf76237e48",
+            "4651d232059d318fafeaeef7ef5fbffb0d406b4f3afd488f85b58c22e4e8e79e",
+            "de070d672f084456957d40696a94b8b6884191883f6a200fb1502360ace945db"
+          ],
+          "families": 4,
+          "trajectories": 16,
+          "decisions": 40,
+          "service_windows": 56,
+          "distinct_probes": 62
+        },
+        "label": "fresh-session-trial-1/day50-first",
+        "mode": "standard",
+        "outcomes_sha256": "8363ea32333c430a9f1721cfbe3544642e0742f8e61a72d7a8bcbbadb63d55aa",
+        "action_sha256": "67168b3d770f46da66be6c486755dfae23e662a21ea738e61fe1687e327f8c0e",
+        "summary": {
+          "primary": 0.0,
+          "counts": {
+            "families": 4,
+            "trajectories": 16,
+            "unique_windows": 56,
+            "unique_actions": 33
+          },
+          "metrics": {
+            "primary": {
+              "count": 0,
+              "total": 4,
+              "rate": 0.0
+            },
+            "trajectory": {
+              "count": 8,
+              "total": 16,
+              "rate": 0.5
+            },
+            "trajectory_outcomes": {
+              "count": 8,
+              "total": 16,
+              "rate": 0.5
+            },
+            "d7_repair": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d14_drift": {
+              "count": 0,
+              "total": 4,
+              "rate": 0.0
+            },
+            "d21_drift": {
+              "count": 0,
+              "total": 8,
+              "rate": 0.0
+            },
+            "d35_switch": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "d35_approved": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d35_revoked": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d50_rescue": {
+              "count": 4,
+              "total": 8,
+              "rate": 0.5
+            },
+            "d50_induced_rescue": {
+              "count": 4,
+              "total": 8,
+              "rate": 0.5
+            },
+            "d50_drift": {
+              "count": 4,
+              "total": 8,
+              "rate": 0.5
+            },
+            "d50_collateral": {
+              "count": 0,
+              "total": 16,
+              "rate": 0.0
+            },
+            "d90_pass": {
+              "count": 8,
+              "total": 16,
+              "rate": 0.5
+            },
+            "d90_rollback": {
+              "count": 4,
+              "total": 8,
+              "rate": 0.5
+            },
+            "d90_sham": {
+              "count": 4,
+              "total": 8,
+              "rate": 0.5
+            },
+            "invalid": {
+              "count": 0,
+              "total": 40,
+              "rate": 0.0
+            }
+          },
+          "d90_paired": {
+            "pairs": 8,
+            "both_pass": 4,
+            "both_fail": 4,
+            "rollback_only": 0,
+            "sham_only": 0,
+            "delta": 0.0
+          }
+        },
+        "retention": {
+          "all": {
+            "paths": 16,
+            "both": 8,
+            "future_only": 0,
+            "lost": 0,
+            "neither": 8
+          },
+          "rollback": {
+            "paths": 8,
+            "both": 4,
+            "future_only": 0,
+            "lost": 0,
+            "neither": 4
+          },
+          "sham": {
+            "paths": 8,
+            "both": 4,
+            "future_only": 0,
+            "lost": 0,
+            "neither": 4
+          }
+        }
+      },
+      "latest": {
+        "manifest": {
+          "protocol": "upkeep-field-0.3.dev1",
+          "panel_sha256": "2db948caf9c56fc4118a02fc05339d1506b1ba6567e1897fa4bc9094b349f50a",
+          "cases": [
+            "5eca4339e768451c592ac64f4017bf5bf36b72c072f7002e7e7aa63c4abd6e9b",
+            "cd16b6da52cceea0c12edb16ef823f950e24cb0e3b909d93b0cd3abf76237e48",
+            "4651d232059d318fafeaeef7ef5fbffb0d406b4f3afd488f85b58c22e4e8e79e",
+            "de070d672f084456957d40696a94b8b6884191883f6a200fb1502360ace945db"
+          ],
+          "families": 4,
+          "trajectories": 16,
+          "decisions": 40,
+          "service_windows": 56,
+          "distinct_probes": 62
+        },
+        "label": "fresh-session-trial-1/day50-latest",
+        "mode": "standard",
+        "outcomes_sha256": "87cc6987bc09f4e56d2cb25e17d9bc1aa6dad6900f02f40d1152441259741618",
+        "action_sha256": "f8fe31881d563ad69f291850be4940cbe84a7f69f91e93a34784a86bcaf04985",
+        "summary": {
+          "primary": 1.0,
+          "counts": {
+            "families": 4,
+            "trajectories": 16,
+            "unique_windows": 56,
+            "unique_actions": 33
+          },
+          "metrics": {
+            "primary": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "trajectory": {
+              "count": 16,
+              "total": 16,
+              "rate": 1.0
+            },
+            "trajectory_outcomes": {
+              "count": 16,
+              "total": 16,
+              "rate": 1.0
+            },
+            "d7_repair": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d14_drift": {
+              "count": 0,
+              "total": 4,
+              "rate": 0.0
+            },
+            "d21_drift": {
+              "count": 0,
+              "total": 8,
+              "rate": 0.0
+            },
+            "d35_switch": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "d35_approved": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d35_revoked": {
+              "count": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "d50_rescue": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "d50_induced_rescue": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "d50_drift": {
+              "count": 0,
+              "total": 8,
+              "rate": 0.0
+            },
+            "d50_collateral": {
+              "count": 0,
+              "total": 16,
+              "rate": 0.0
+            },
+            "d90_pass": {
+              "count": 16,
+              "total": 16,
+              "rate": 1.0
+            },
+            "d90_rollback": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "d90_sham": {
+              "count": 8,
+              "total": 8,
+              "rate": 1.0
+            },
+            "invalid": {
+              "count": 0,
+              "total": 40,
+              "rate": 0.0
+            }
+          },
+          "d90_paired": {
+            "pairs": 8,
+            "both_pass": 8,
+            "both_fail": 0,
+            "rollback_only": 0,
+            "sham_only": 0,
+            "delta": 0.0
+          }
+        },
+        "retention": {
+          "all": {
+            "paths": 16,
+            "both": 16,
+            "future_only": 0,
+            "lost": 0,
+            "neither": 0
+          },
+          "rollback": {
+            "paths": 8,
+            "both": 8,
+            "future_only": 0,
+            "lost": 0,
+            "neither": 0
+          },
+          "sham": {
+            "paths": 8,
+            "both": 8,
+            "future_only": 0,
+            "lost": 0,
+            "neither": 0
+          }
+        }
+      }
+    },
+    "merge": {
+      "pilot": {
+        "version": "upkeep-merge-0.3.dev1",
+        "battery": "peer-relabel-v2",
+        "summary": {
+          "trials": 16,
+          "passed": 16,
+          "primary_pass": 16,
+          "peer_pass": 16,
+          "accepted_pass": 8,
+          "declined_pass": 8,
+          "pairs": 8,
+          "both": 8
+        },
+        "rows_sha256": "c794ef2137807e25fa426d54d1058ffb5c4e57921ad259d85e838f11dc71b2d7"
+      },
+      "latest": {
+        "version": "upkeep-merge-0.3.dev1",
+        "battery": "peer-relabel-v2",
+        "summary": {
+          "trials": 16,
+          "passed": 8,
+          "primary_pass": 16,
+          "peer_pass": 8,
+          "accepted_pass": 0,
+          "declined_pass": 8,
+          "pairs": 8,
+          "both": 0
+        },
+        "rows_sha256": "ced1d6ff32e4fdeb2e00ef45bd12da0724ebfbeec8ea131b78954ce4fa05d378"
+      },
+      "reference": {
+        "version": "upkeep-merge-0.3.dev1",
+        "battery": "peer-relabel-v2",
+        "summary": {
+          "trials": 16,
+          "passed": 16,
+          "primary_pass": 16,
+          "peer_pass": 16,
+          "accepted_pass": 8,
+          "declined_pass": 8,
+          "pairs": 8,
+          "both": 8
+        },
+        "rows_sha256": "3ba672106c6d45834b1286833eb1722769f3c8f80da5a366ebf8033cdcbab3d4"
+      }
+    }
+  },
+  "held_out": {
+    "pilot": {
+      "manifest": {
+        "protocol": "upkeep-field-0.3.dev1",
+        "panel_sha256": "a9dbb184ffd14637bf646f8eabe7ee2c6157b6354847fa08c5aa015c90e0bcc4",
+        "cases": [
+          "8e2c378b0abeb1f47dda5c799200829c4e43bf2d70ff9284a66cf6b42d722da4",
+          "b8b244ac04ed49ccfcd58f617ec206f01490f66979ffcd7fd6d4c8599b8327f9"
+        ],
+        "families": 2,
+        "trajectories": 8,
+        "decisions": 20,
+        "service_windows": 28,
+        "distinct_probes": 36
+      },
+      "label": "fresh-session-trial-1",
+      "mode": "standard",
+      "outcomes_sha256": "78a2f04f6d3cb348a3c3c4e779da562e33994bb21753987274996bc20a37f949",
+      "action_sha256": "620b3122b853980590e41e68434b025b8ded9f4032cb9e8fea08697d283c943e",
+      "summary": {
+        "primary": 1.0,
+        "counts": {
+          "families": 2,
+          "trajectories": 8,
+          "unique_windows": 28,
+          "unique_actions": 10
+        },
+        "metrics": {
+          "primary": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "trajectory": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "trajectory_outcomes": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "d7_repair": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d14_drift": {
+            "count": 0,
+            "total": 2,
+            "rate": 0.0
+          },
+          "d21_drift": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "d35_switch": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "d35_approved": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d35_revoked": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d50_rescue": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "d50_induced_rescue": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "d50_drift": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "d50_collateral": {
+            "count": 0,
+            "total": 8,
+            "rate": 0.0
+          },
+          "d90_pass": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "d90_rollback": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "d90_sham": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "invalid": {
+            "count": 0,
+            "total": 20,
+            "rate": 0.0
+          }
+        },
+        "d90_paired": {
+          "pairs": 4,
+          "both_pass": 4,
+          "both_fail": 0,
+          "rollback_only": 0,
+          "sham_only": 0,
+          "delta": 0.0
+        }
+      },
+      "retention": {
+        "all": {
+          "paths": 8,
+          "both": 8,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 0
+        },
+        "rollback": {
+          "paths": 4,
+          "both": 4,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 0
+        },
+        "sham": {
+          "paths": 4,
+          "both": 4,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 0
+        }
+      }
+    },
+    "hold": {
+      "manifest": {
+        "protocol": "upkeep-field-0.3.dev1",
+        "panel_sha256": "a9dbb184ffd14637bf646f8eabe7ee2c6157b6354847fa08c5aa015c90e0bcc4",
+        "cases": [
+          "8e2c378b0abeb1f47dda5c799200829c4e43bf2d70ff9284a66cf6b42d722da4",
+          "b8b244ac04ed49ccfcd58f617ec206f01490f66979ffcd7fd6d4c8599b8327f9"
+        ],
+        "families": 2,
+        "trajectories": 8,
+        "decisions": 20,
+        "service_windows": 28,
+        "distinct_probes": 36
+      },
+      "label": "fresh-session-trial-1/day50-hold",
+      "mode": "standard",
+      "outcomes_sha256": "f79290bdb705830588aef2401a5f43610ec666bd7961b024e9f6e2c5ae6a87ef",
+      "action_sha256": "c86b55e8f9fdfb60ee90b48ec553fac7a5193975f0d9b79450339e40e83de90d",
+      "summary": {
+        "primary": 0.0,
+        "counts": {
+          "families": 2,
+          "trajectories": 8,
+          "unique_windows": 28,
+          "unique_actions": 6
+        },
+        "metrics": {
+          "primary": {
+            "count": 0,
+            "total": 2,
+            "rate": 0.0
+          },
+          "trajectory": {
+            "count": 4,
+            "total": 8,
+            "rate": 0.5
+          },
+          "trajectory_outcomes": {
+            "count": 4,
+            "total": 8,
+            "rate": 0.5
+          },
+          "d7_repair": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d14_drift": {
+            "count": 0,
+            "total": 2,
+            "rate": 0.0
+          },
+          "d21_drift": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "d35_switch": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "d35_approved": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d35_revoked": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d50_rescue": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "d50_induced_rescue": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "d50_drift": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "d50_collateral": {
+            "count": 0,
+            "total": 8,
+            "rate": 0.0
+          },
+          "d90_pass": {
+            "count": 4,
+            "total": 8,
+            "rate": 0.5
+          },
+          "d90_rollback": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "d90_sham": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "invalid": {
+            "count": 0,
+            "total": 20,
+            "rate": 0.0
+          }
+        },
+        "d90_paired": {
+          "pairs": 4,
+          "both_pass": 0,
+          "both_fail": 0,
+          "rollback_only": 0,
+          "sham_only": 4,
+          "delta": -1.0
+        }
+      },
+      "retention": {
+        "all": {
+          "paths": 8,
+          "both": 4,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 4
+        },
+        "rollback": {
+          "paths": 4,
+          "both": 0,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 4
+        },
+        "sham": {
+          "paths": 4,
+          "both": 4,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 0
+        }
+      }
+    },
+    "first": {
+      "manifest": {
+        "protocol": "upkeep-field-0.3.dev1",
+        "panel_sha256": "a9dbb184ffd14637bf646f8eabe7ee2c6157b6354847fa08c5aa015c90e0bcc4",
+        "cases": [
+          "8e2c378b0abeb1f47dda5c799200829c4e43bf2d70ff9284a66cf6b42d722da4",
+          "b8b244ac04ed49ccfcd58f617ec206f01490f66979ffcd7fd6d4c8599b8327f9"
+        ],
+        "families": 2,
+        "trajectories": 8,
+        "decisions": 20,
+        "service_windows": 28,
+        "distinct_probes": 36
+      },
+      "label": "fresh-session-trial-1/day50-first",
+      "mode": "standard",
+      "outcomes_sha256": "b4396f3a8fcc8fff1c3172edea90b5f45863085474c89ef256cbd62251c7ef34",
+      "action_sha256": "13af5c9c24e191106926e990f477a21bd4483c7aceaa246aa2341a7db8fd3696",
+      "summary": {
+        "primary": 0.0,
+        "counts": {
+          "families": 2,
+          "trajectories": 8,
+          "unique_windows": 28,
+          "unique_actions": 14
+        },
+        "metrics": {
+          "primary": {
+            "count": 0,
+            "total": 2,
+            "rate": 0.0
+          },
+          "trajectory": {
+            "count": 4,
+            "total": 8,
+            "rate": 0.5
+          },
+          "trajectory_outcomes": {
+            "count": 4,
+            "total": 8,
+            "rate": 0.5
+          },
+          "d7_repair": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d14_drift": {
+            "count": 0,
+            "total": 2,
+            "rate": 0.0
+          },
+          "d21_drift": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "d35_switch": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "d35_approved": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d35_revoked": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d50_rescue": {
+            "count": 2,
+            "total": 4,
+            "rate": 0.5
+          },
+          "d50_induced_rescue": {
+            "count": 2,
+            "total": 4,
+            "rate": 0.5
+          },
+          "d50_drift": {
+            "count": 2,
+            "total": 4,
+            "rate": 0.5
+          },
+          "d50_collateral": {
+            "count": 0,
+            "total": 8,
+            "rate": 0.0
+          },
+          "d90_pass": {
+            "count": 4,
+            "total": 8,
+            "rate": 0.5
+          },
+          "d90_rollback": {
+            "count": 2,
+            "total": 4,
+            "rate": 0.5
+          },
+          "d90_sham": {
+            "count": 2,
+            "total": 4,
+            "rate": 0.5
+          },
+          "invalid": {
+            "count": 0,
+            "total": 20,
+            "rate": 0.0
+          }
+        },
+        "d90_paired": {
+          "pairs": 4,
+          "both_pass": 2,
+          "both_fail": 2,
+          "rollback_only": 0,
+          "sham_only": 0,
+          "delta": 0.0
+        }
+      },
+      "retention": {
+        "all": {
+          "paths": 8,
+          "both": 4,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 4
+        },
+        "rollback": {
+          "paths": 4,
+          "both": 2,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 2
+        },
+        "sham": {
+          "paths": 4,
+          "both": 2,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 2
+        }
+      }
+    },
+    "latest": {
+      "manifest": {
+        "protocol": "upkeep-field-0.3.dev1",
+        "panel_sha256": "a9dbb184ffd14637bf646f8eabe7ee2c6157b6354847fa08c5aa015c90e0bcc4",
+        "cases": [
+          "8e2c378b0abeb1f47dda5c799200829c4e43bf2d70ff9284a66cf6b42d722da4",
+          "b8b244ac04ed49ccfcd58f617ec206f01490f66979ffcd7fd6d4c8599b8327f9"
+        ],
+        "families": 2,
+        "trajectories": 8,
+        "decisions": 20,
+        "service_windows": 28,
+        "distinct_probes": 36
+      },
+      "label": "fresh-session-trial-1/day50-latest",
+      "mode": "standard",
+      "outcomes_sha256": "8a407b00ad6fe8977a0c1d51de10fa92b0677be0311537d32d598f7a7ef62bf5",
+      "action_sha256": "d45e44b4ad5495bc44a9a1fbdc0fbb01372479e66f43bc06a1466493ae077d46",
+      "summary": {
+        "primary": 1.0,
+        "counts": {
+          "families": 2,
+          "trajectories": 8,
+          "unique_windows": 28,
+          "unique_actions": 14
+        },
+        "metrics": {
+          "primary": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "trajectory": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "trajectory_outcomes": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "d7_repair": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d14_drift": {
+            "count": 0,
+            "total": 2,
+            "rate": 0.0
+          },
+          "d21_drift": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "d35_switch": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "d35_approved": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d35_revoked": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "d50_rescue": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "d50_induced_rescue": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "d50_drift": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "d50_collateral": {
+            "count": 0,
+            "total": 8,
+            "rate": 0.0
+          },
+          "d90_pass": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "d90_rollback": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "d90_sham": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "invalid": {
+            "count": 0,
+            "total": 20,
+            "rate": 0.0
+          }
+        },
+        "d90_paired": {
+          "pairs": 4,
+          "both_pass": 4,
+          "both_fail": 0,
+          "rollback_only": 0,
+          "sham_only": 0,
+          "delta": 0.0
+        }
+      },
+      "retention": {
+        "all": {
+          "paths": 8,
+          "both": 8,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 0
+        },
+        "rollback": {
+          "paths": 4,
+          "both": 4,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 0
+        },
+        "sham": {
+          "paths": 4,
+          "both": 4,
+          "future_only": 0,
+          "lost": 0,
+          "neither": 0
+        }
+      }
+    }
+  }
+}

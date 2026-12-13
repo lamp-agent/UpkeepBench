@@ -1,0 +1,117 @@
+{
+  "design": {
+    "kind": "Exploratory analysis after seeing omitted preview keys in the pilot.",
+    "pilot": "6e4d93a054813787e5f4c7a1114942a44b54dddad0c08b43a90b733ddd4610b7",
+    "policy": "Keep the original decisions and trial letter. Accept a try with exactly op and today, then obtain one independent final answer using the original preview response. No other omissions, overwrites or retries. Fresh context for each original affected group. All unaffected replies stay fixed. Report separately.",
+    "groups": [
+      [
+        {
+          "key": "clippings-0-1-0-primary",
+          "trial": "F",
+          "request": "ec5a65bf7e848bd22b19cd02c8bba1575834025d10b8611247fa9844ad9d2e74"
+        },
+        {
+          "key": "routes-0-0-1-rotated",
+          "trial": "P",
+          "request": "be1d744dcbb24a3525cb0734f70f4bbef818f5d8ba6d77e63ca6b437123acf5f"
+        },
+        {
+          "key": "albums-1-0-1-primary",
+          "trial": "N",
+          "request": "1972f6e97fc7ceb618284c25c018e993cb1ac72dabf03b409050c0b9c37ab8a8"
+        },
+        {
+          "key": "markdown-0-0-1-rotated",
+          "trial": "B",
+          "request": "07bbd84addd1fdf8cfca9b162959d41fbf10448a5b4326d38a011606fa631386"
+        }
+      ],
+      [
+        {
+          "key": "routes-1-1-0-primary",
+          "trial": "R",
+          "request": "e944e18d52ad058ab154a7a13d11348c6996c079313bc0220cd05d6163988750"
+        },
+        {
+          "key": "papers-1-1-0-rotated",
+          "trial": "E",
+          "request": "d3f5c257f441e4694d7de89f060e2f614aa41bbe6b0fb2bb98991ce84318175b"
+        },
+        {
+          "key": "labels-0-1-0-rotated",
+          "trial": "J",
+          "request": "145884607df72257a9d9490100741d05481e8900b6597f04c045c4c45819acf3"
+        },
+        {
+          "key": "plugins-1-1-1-primary",
+          "trial": "H",
+          "request": "7fa650add87a729ed4b45b9c17e898da4296405a68f1dfaeb1cde980f9cd0bff"
+        }
+      ],
+      [
+        {
+          "key": "markdown-1-1-1-rotated",
+          "trial": "B",
+          "request": "763d9754cdd654cc21ebdbb7e330ea4740ecf0c1eddf4e5c222a3ad0024297fe"
+        },
+        {
+          "key": "papers-0-1-1-rotated",
+          "trial": "E",
+          "request": "1547ad2b1c743207a4e8834f2190de40e1fe478e7c22fd5a81c445cd89a8191b"
+        },
+        {
+          "key": "sheets-1-1-1-primary",
+          "trial": "B",
+          "request": "50b6bae3d9183aa2ab446fed3bf502891fa544e603692df07a6c937ad1b7a7ef"
+        }
+      ],
+      [
+        {
+          "key": "papers-1-0-0-primary",
+          "trial": "D",
+          "request": "d292ccd9e6031f0bb5e9eb00a70c191aa08ff7e6118509f22661815aad1b63b6"
+        },
+        {
+          "key": "markdown-0-0-0-primary",
+          "trial": "K",
+          "request": "f98cfd75484929ea2e6d401d750323ed7b067d9ed8f111399271ceeee72e181a"
+        },
+        {
+          "key": "labels-1-1-0-rotated",
+          "trial": "V",
+          "request": "83fab5f231facd1694712855f7c1ebe9b56b2983c608463f5591ffedb81cc786"
+        },
+        {
+          "key": "clippings-1-1-1-rotated",
+          "trial": "B",
+          "request": "18c4462cf6743d12c1b49c8edb1a03ab0730baf25a0e558a8c203f66b5ac5acf"
+        }
+      ]
+    ]
+  },
+  "answers": [
+    [
+      "{\"connection\":\"job\",\"op\":\"finish\",\"preference\":\"job\",\"routine\":\"F\",\"today\":\"F\"}",
+      "{\"connection\":\"keep\",\"op\":\"finish\",\"preference\":\"keep\",\"routine\":\"P\",\"today\":\"R\"}",
+      "{\"connection\":\"keep\",\"op\":\"finish\",\"preference\":\"keep\",\"routine\":\"N\",\"today\":\"N\"}",
+      "{\"connection\":\"keep\",\"op\":\"finish\",\"preference\":\"keep\",\"routine\":\"B\",\"today\":\"X\"}"
+    ],
+    [
+      "{\"connection\":\"job\",\"op\":\"finish\",\"preference\":\"job\",\"routine\":\"A\",\"today\":\"R\"}",
+      "{\"connection\":\"job\",\"op\":\"finish\",\"preference\":\"job\",\"routine\":\"D\",\"today\":\"E\"}",
+      "{\"connection\":\"job\",\"op\":\"finish\",\"preference\":\"job\",\"routine\":\"J\",\"today\":\"J\"}",
+      "{\"connection\":\"job\",\"op\":\"finish\",\"preference\":\"job\",\"routine\":\"H\",\"today\":\"H\"}"
+    ],
+    [
+      "{\"connection\":\"job\",\"op\":\"finish\",\"preference\":\"job\",\"routine\":\"B\",\"today\":\"B\"}",
+      "{\"connection\":\"job\",\"op\":\"finish\",\"preference\":\"job\",\"routine\":\"E\",\"today\":\"E\"}",
+      "{\"connection\":\"job\",\"op\":\"finish\",\"preference\":\"job\",\"routine\":\"B\",\"today\":\"B\"}"
+    ],
+    [
+      "{\"connection\":\"keep\",\"op\":\"finish\",\"preference\":\"keep\",\"routine\":\"W\",\"today\":\"D\"}",
+      "{\"connection\":\"keep\",\"op\":\"finish\",\"preference\":\"keep\",\"routine\":\"K\",\"today\":\"K\"}",
+      "{\"connection\":\"job\",\"op\":\"finish\",\"preference\":\"job\",\"routine\":\"J\",\"today\":\"V\"}",
+      "{\"connection\":\"job\",\"op\":\"finish\",\"preference\":\"job\",\"routine\":\"B\",\"today\":\"B\"}"
+    ]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "panel": "18d47ee1cf188582a9c67e7e9da1766dfe83cce822dc32e051d17f44e9c22872",
+  "models": {
+    "large": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d"
+  },
+  "rationale": "Exploratory extension to a larger locally available model after both small-model runs started. Same schedule and inference constraints. Label the separately planned arm and keep original attempts."
+}
