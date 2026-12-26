@@ -54,6 +54,12 @@ jobs:
       - run: python -m upkeepbench.memory.impact demo --out runs/impact.json
       - run: python -m upkeepbench.memory.impact inspect runs/impact.json
       - run: python -m upkeepbench.memory.impact check
+      - run: python -m upkeepbench.memory.variation plan
+      - run: python -m upkeepbench.memory.variation plan --speakers
+      - run: python -m upkeepbench.memory.variation check --csv runs/pairs.csv
+      - run: python -m upkeepbench.memory.variation check --speakers --csv runs/speakers.csv
+      - run: python scripts/variation_report.py runs/pairs.html --lang en
+      - run: python scripts/speaker_report.py runs/speakers.html
       - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html
       - run: python scripts/attention_report.py runs/attention.html

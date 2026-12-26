@@ -44,6 +44,12 @@ python scripts/memory_report.py runs/memory.html
 
 旧版存储下，两种策略都问了 **108 次**。一种能依据指令完成 **162 批**，另一种完成 **198 批**。对于无法确认的 18 批，两者都没有打扰用户。可以[逐批查看差异](docs/CLARIFY.zh-CN.md)，或运行 `python -m upkeepbench.memory.clarify demo`。
 
+## 同事换个说法，为什么我的默认目录也变了？
+
+Quinn 说，只有那张打印机发票放到 Birch，以后照常用 Cedar。两次试验里，Quinn 的话一字未变。只改写了同事 Jules 的两条消息，Qwen2.5-Coder 1.5B 就把 Quinn 的默认目录从 Cedar 改成了 Birch。两次都立即放行，Jules 的目录都正确。
+
+[逐条对照原话与存档](docs/VARIATION.zh-CN.md)，或运行 `python scripts/speaker_report.py runs/speakers.html` 查看这组例子。
+
 ## 接入自己的助手
 
 ```sh

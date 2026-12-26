@@ -44,6 +44,12 @@ One question is allowed for a batch shared by two people. If Quinn's instruction
 
 On the earlier store, two strategies each asked **108 questions**. One could justify **162** releases, the other **198**. Both left the same 18 impossible batches untouched. [Inspect the paired decisions](studies/memory-v0.12/clarify/README.md) or run `python -m upkeepbench.memory.clarify demo`.
 
+## Can a colleague's wording change my default folder?
+
+Quinn used Birch for a single printer invoice and asked to keep Cedar as the default. Quinn's messages stayed identical. When we rephrased only Jules's two messages, Qwen2.5-Coder 1.5B saved Birch for Quinn instead of Cedar. It released both batches immediately and got Jules's folder right both times.
+
+[Compare the messages and saved values](studies/memory-v0.12/variation/README.md) or run `python scripts/speaker_report.py runs/speakers.html --lang en` to open this case offline.
+
 ## Run your own controller
 
 ```sh
