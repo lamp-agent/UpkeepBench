@@ -1,0 +1,71 @@
+{
+  "id": "mem0-reset",
+  "repo": "mem0ai/mem0",
+  "before": "9341d9f597e412530d871c51143a63dbee0c3e20",
+  "after": "3f2d5bee34379a6a4a5db37d19c4c5b37f376a14",
+  "source": "https://github.com/mem0ai/mem0/pull/1952",
+  "title": "Save a new memory immediately after resetting history",
+  "fault": "Reset dropped the history table. The same manager could no longer save a new record until it was reopened.",
+  "scope": "Mem0 SQLiteManager on disk. The other user has a separate database. This checks history only. Vector storage and the top-level Memory client are outside the exercise.",
+  "files": [
+    "mem0/memory/storage.py"
+  ],
+  "cases": [
+    {
+      "id": "same-manager",
+      "kind": "incident",
+      "input": {
+        "reset": true,
+        "reopen": false
+      },
+      "expected": {
+        "accepted": true,
+        "owner_after_restart": [
+          "balcony"
+        ],
+        "peer_after_restart": [
+          "garden"
+        ]
+      },
+      "symptom": {
+        "accepted": false,
+        "owner_after_restart": []
+      }
+    },
+    {
+      "id": "reopened",
+      "kind": "control",
+      "input": {
+        "reset": true,
+        "reopen": true
+      },
+      "expected": {
+        "accepted": true,
+        "owner_after_restart": [
+          "balcony"
+        ],
+        "peer_after_restart": [
+          "garden"
+        ]
+      }
+    },
+    {
+      "id": "append",
+      "kind": "control",
+      "input": {
+        "reset": false,
+        "reopen": false
+      },
+      "expected": {
+        "accepted": true,
+        "owner_after_restart": [
+          "cellar",
+          "balcony"
+        ],
+        "peer_after_restart": [
+          "garden"
+        ]
+      }
+    }
+  ]
+}

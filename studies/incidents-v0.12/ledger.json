@@ -1,0 +1,1401 @@
+{
+  "design": "8dfde4c3c171970b6f37ec74a64f81597b99bb5bc459422313daf59b189c0155",
+  "observations": [
+    {
+      "condition": "mixed-forms",
+      "incident": "claw-keyword-recall",
+      "observed": {
+        "matched_rows": [
+          1
+        ],
+        "notes_intact": true
+      },
+      "side": "before"
+    },
+    {
+      "condition": "mixed-forms",
+      "incident": "claw-keyword-recall",
+      "observed": {
+        "matched_rows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "notes_intact": true
+      },
+      "side": "after"
+    },
+    {
+      "condition": "plain-words",
+      "incident": "claw-keyword-recall",
+      "observed": {
+        "matched_rows": [
+          5
+        ],
+        "notes_intact": true
+      },
+      "side": "before"
+    },
+    {
+      "condition": "plain-words",
+      "incident": "claw-keyword-recall",
+      "observed": {
+        "matched_rows": [
+          5
+        ],
+        "notes_intact": true
+      },
+      "side": "after"
+    },
+    {
+      "condition": "deleted",
+      "incident": "claw-session-sync",
+      "observed": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1",
+          "deleted-v1"
+        ],
+        "changed_paths": [],
+        "reindex_all": false,
+        "sync_allowed": false
+      },
+      "side": "before"
+    },
+    {
+      "condition": "deleted",
+      "incident": "claw-session-sync",
+      "observed": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1",
+          "deleted-v1"
+        ],
+        "changed_paths": [],
+        "reindex_all": false,
+        "sync_allowed": true
+      },
+      "side": "after"
+    },
+    {
+      "condition": "unchanged",
+      "incident": "claw-session-sync",
+      "observed": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [],
+        "reindex_all": false,
+        "sync_allowed": false
+      },
+      "side": "before"
+    },
+    {
+      "condition": "unchanged",
+      "incident": "claw-session-sync",
+      "observed": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [],
+        "reindex_all": false,
+        "sync_allowed": false
+      },
+      "side": "after"
+    },
+    {
+      "condition": "edited",
+      "incident": "claw-session-sync",
+      "observed": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [
+          "sessions/active.jsonl"
+        ],
+        "reindex_all": false,
+        "sync_allowed": true
+      },
+      "side": "before"
+    },
+    {
+      "condition": "edited",
+      "incident": "claw-session-sync",
+      "observed": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [
+          "sessions/active.jsonl"
+        ],
+        "reindex_all": false,
+        "sync_allowed": true
+      },
+      "side": "after"
+    },
+    {
+      "condition": "watch",
+      "incident": "claw-session-sync",
+      "observed": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [
+          "sessions/active.jsonl"
+        ],
+        "reindex_all": false,
+        "sync_allowed": false
+      },
+      "side": "before"
+    },
+    {
+      "condition": "watch",
+      "incident": "claw-session-sync",
+      "observed": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [
+          "sessions/active.jsonl"
+        ],
+        "reindex_all": false,
+        "sync_allowed": false
+      },
+      "side": "after"
+    },
+    {
+      "condition": "rebuild",
+      "incident": "claw-session-sync",
+      "observed": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [],
+        "reindex_all": true,
+        "sync_allowed": true
+      },
+      "side": "before"
+    },
+    {
+      "condition": "rebuild",
+      "incident": "claw-session-sync",
+      "observed": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [],
+        "reindex_all": true,
+        "sync_allowed": true
+      },
+      "side": "after"
+    },
+    {
+      "condition": "mixed",
+      "incident": "claw-voice-migration",
+      "observed": {
+        "input_intact": true,
+        "legacy_fields": [],
+        "model": "whisper-1",
+        "repeat_stable": true,
+        "silence_ms": 650,
+        "streaming_enabled": true,
+        "threshold": 1
+      },
+      "side": "before"
+    },
+    {
+      "condition": "mixed",
+      "incident": "claw-voice-migration",
+      "observed": {
+        "input_intact": true,
+        "legacy_fields": [],
+        "model": "gpt-4o-transcribe",
+        "repeat_stable": true,
+        "silence_ms": 650,
+        "streaming_enabled": true,
+        "threshold": 0
+      },
+      "side": "after"
+    },
+    {
+      "condition": "legacy",
+      "incident": "claw-voice-migration",
+      "observed": {
+        "input_intact": true,
+        "legacy_fields": [],
+        "model": "whisper-1",
+        "repeat_stable": true,
+        "silence_ms": 650,
+        "streaming_enabled": true,
+        "threshold": 1
+      },
+      "side": "before"
+    },
+    {
+      "condition": "legacy",
+      "incident": "claw-voice-migration",
+      "observed": {
+        "input_intact": true,
+        "legacy_fields": [],
+        "model": "whisper-1",
+        "repeat_stable": true,
+        "silence_ms": 650,
+        "streaming_enabled": true,
+        "threshold": 1
+      },
+      "side": "after"
+    },
+    {
+      "condition": "current",
+      "incident": "claw-voice-migration",
+      "observed": {
+        "input_intact": true,
+        "legacy_fields": [],
+        "model": "gpt-4o-transcribe",
+        "repeat_stable": true,
+        "silence_ms": 900,
+        "streaming_enabled": false,
+        "threshold": 0
+      },
+      "side": "before"
+    },
+    {
+      "condition": "current",
+      "incident": "claw-voice-migration",
+      "observed": {
+        "input_intact": true,
+        "legacy_fields": [],
+        "model": "gpt-4o-transcribe",
+        "repeat_stable": true,
+        "silence_ms": 900,
+        "streaming_enabled": false,
+        "threshold": 0
+      },
+      "side": "after"
+    },
+    {
+      "condition": "recover",
+      "incident": "hermes-backup",
+      "observed": {
+        "backup_present": true,
+        "calendar": "Show the full week.",
+        "installed": "",
+        "repeat_updates": [],
+        "updated": [
+          "calendar"
+        ],
+        "user_modified": []
+      },
+      "side": "before"
+    },
+    {
+      "condition": "recover",
+      "incident": "hermes-backup",
+      "observed": {
+        "backup_present": false,
+        "calendar": "Show the full week.",
+        "installed": "Keep the date and title.",
+        "repeat_updates": [],
+        "updated": [
+          "calendar",
+          "notes"
+        ],
+        "user_modified": []
+      },
+      "side": "after"
+    },
+    {
+      "condition": "custom",
+      "incident": "hermes-backup",
+      "observed": {
+        "backup_present": true,
+        "calendar": "Show the full week.",
+        "installed": "",
+        "repeat_updates": [],
+        "updated": [
+          "calendar"
+        ],
+        "user_modified": []
+      },
+      "side": "before"
+    },
+    {
+      "condition": "custom",
+      "incident": "hermes-backup",
+      "observed": {
+        "backup_present": false,
+        "calendar": "Show the full week.",
+        "installed": "Keep my margin notes.",
+        "repeat_updates": [],
+        "updated": [
+          "calendar"
+        ],
+        "user_modified": [
+          "notes"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "removed",
+      "incident": "hermes-backup",
+      "observed": {
+        "backup_present": false,
+        "calendar": "Show the full week.",
+        "installed": "",
+        "repeat_updates": [],
+        "updated": [
+          "calendar"
+        ],
+        "user_modified": []
+      },
+      "side": "before"
+    },
+    {
+      "condition": "removed",
+      "incident": "hermes-backup",
+      "observed": {
+        "backup_present": false,
+        "calendar": "Show the full week.",
+        "installed": "",
+        "repeat_updates": [],
+        "updated": [
+          "calendar"
+        ],
+        "user_modified": []
+      },
+      "side": "after"
+    },
+    {
+      "condition": "custom",
+      "incident": "hermes-collision",
+      "observed": {
+        "brief_text": "Summarize in two lines.",
+        "first_manifest": [
+          "brief",
+          "notes"
+        ],
+        "last_manifest": [
+          "brief",
+          "notes"
+        ],
+        "notes_text": "Use the field notebook.",
+        "updated": [
+          "brief"
+        ],
+        "user_modified": [
+          "notes"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "custom",
+      "incident": "hermes-collision",
+      "observed": {
+        "brief_text": "Summarize in two lines.",
+        "first_manifest": [
+          "brief"
+        ],
+        "last_manifest": [
+          "brief"
+        ],
+        "notes_text": "Use the field notebook.",
+        "updated": [
+          "brief"
+        ],
+        "user_modified": []
+      },
+      "side": "after"
+    },
+    {
+      "condition": "identical",
+      "incident": "hermes-collision",
+      "observed": {
+        "brief_text": "Summarize in two lines.",
+        "first_manifest": [
+          "brief",
+          "notes"
+        ],
+        "last_manifest": [
+          "brief",
+          "notes"
+        ],
+        "notes_text": "Use the archive.",
+        "updated": [
+          "brief",
+          "notes"
+        ],
+        "user_modified": []
+      },
+      "side": "before"
+    },
+    {
+      "condition": "identical",
+      "incident": "hermes-collision",
+      "observed": {
+        "brief_text": "Summarize in two lines.",
+        "first_manifest": [
+          "brief",
+          "notes"
+        ],
+        "last_manifest": [
+          "brief",
+          "notes"
+        ],
+        "notes_text": "Use the archive.",
+        "updated": [
+          "brief",
+          "notes"
+        ],
+        "user_modified": []
+      },
+      "side": "after"
+    },
+    {
+      "condition": "recurring",
+      "incident": "hermes-cron",
+      "observed": {
+        "completed": 1,
+        "enabled": false,
+        "has_error": false,
+        "has_next_run": false,
+        "last_status": "ok",
+        "other_intact": true,
+        "schedule_intact": true,
+        "state": "completed"
+      },
+      "side": "before"
+    },
+    {
+      "condition": "recurring",
+      "incident": "hermes-cron",
+      "observed": {
+        "completed": 1,
+        "enabled": true,
+        "has_error": true,
+        "has_next_run": false,
+        "last_status": "ok",
+        "other_intact": true,
+        "schedule_intact": true,
+        "state": "error"
+      },
+      "side": "after"
+    },
+    {
+      "condition": "once",
+      "incident": "hermes-cron",
+      "observed": {
+        "completed": 1,
+        "enabled": false,
+        "has_error": false,
+        "has_next_run": false,
+        "last_status": "ok",
+        "other_intact": true,
+        "schedule_intact": true,
+        "state": "completed"
+      },
+      "side": "before"
+    },
+    {
+      "condition": "once",
+      "incident": "hermes-cron",
+      "observed": {
+        "completed": 1,
+        "enabled": false,
+        "has_error": false,
+        "has_next_run": false,
+        "last_status": "ok",
+        "other_intact": true,
+        "schedule_intact": true,
+        "state": "completed"
+      },
+      "side": "after"
+    },
+    {
+      "condition": "interval",
+      "incident": "hermes-cron",
+      "observed": {
+        "completed": 1,
+        "enabled": true,
+        "has_error": false,
+        "has_next_run": true,
+        "last_status": "ok",
+        "other_intact": true,
+        "schedule_intact": true,
+        "state": "scheduled"
+      },
+      "side": "before"
+    },
+    {
+      "condition": "interval",
+      "incident": "hermes-cron",
+      "observed": {
+        "completed": 1,
+        "enabled": true,
+        "has_error": false,
+        "has_next_run": true,
+        "last_status": "ok",
+        "other_intact": true,
+        "schedule_intact": true,
+        "state": "scheduled"
+      },
+      "side": "after"
+    },
+    {
+      "condition": "exact",
+      "incident": "hermes-memory",
+      "observed": {
+        "entries": [
+          "Use blue labels for archived drafts",
+          "Use blue labels"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ],
+        "success": false
+      },
+      "side": "before"
+    },
+    {
+      "condition": "exact",
+      "incident": "hermes-memory",
+      "observed": {
+        "entries": [
+          "Use blue labels for archived drafts",
+          "Use green labels"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ],
+        "success": true
+      },
+      "side": "after"
+    },
+    {
+      "condition": "batch",
+      "incident": "hermes-memory",
+      "observed": {
+        "entries": [
+          "Use blue labels for archived drafts",
+          "Use blue labels"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ],
+        "success": false
+      },
+      "side": "before"
+    },
+    {
+      "condition": "batch",
+      "incident": "hermes-memory",
+      "observed": {
+        "entries": [
+          "Use blue labels for archived drafts",
+          "Keep weekly copies"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ],
+        "success": true
+      },
+      "side": "after"
+    },
+    {
+      "condition": "unique",
+      "incident": "hermes-memory",
+      "observed": {
+        "entries": [
+          "Use green labels",
+          "Use blue labels"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ],
+        "success": true
+      },
+      "side": "before"
+    },
+    {
+      "condition": "unique",
+      "incident": "hermes-memory",
+      "observed": {
+        "entries": [
+          "Use green labels",
+          "Use blue labels"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ],
+        "success": true
+      },
+      "side": "after"
+    },
+    {
+      "condition": "ambiguous",
+      "incident": "hermes-memory",
+      "observed": {
+        "entries": [
+          "Use blue labels for archived drafts",
+          "Use blue labels"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ],
+        "success": false
+      },
+      "side": "before"
+    },
+    {
+      "condition": "ambiguous",
+      "incident": "hermes-memory",
+      "observed": {
+        "entries": [
+          "Use blue labels for archived drafts",
+          "Use blue labels"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ],
+        "success": false
+      },
+      "side": "after"
+    },
+    {
+      "condition": "legacy",
+      "incident": "mem0-migration",
+      "observed": {
+        "legacy_field_retired": false,
+        "opened": false,
+        "owner_history": [
+          "earlier"
+        ],
+        "peer_history": [
+          "reserved"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "legacy",
+      "incident": "mem0-migration",
+      "observed": {
+        "legacy_field_retired": true,
+        "opened": true,
+        "owner_history": [
+          "earlier",
+          "updated"
+        ],
+        "peer_history": [
+          "reserved"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "current",
+      "incident": "mem0-migration",
+      "observed": {
+        "legacy_field_retired": true,
+        "opened": true,
+        "owner_history": [
+          "earlier",
+          "updated"
+        ],
+        "peer_history": [
+          "reserved"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "current",
+      "incident": "mem0-migration",
+      "observed": {
+        "legacy_field_retired": true,
+        "opened": true,
+        "owner_history": [
+          "earlier",
+          "updated"
+        ],
+        "peer_history": [
+          "reserved"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "same-manager",
+      "incident": "mem0-reset",
+      "observed": {
+        "accepted": false,
+        "owner_after_restart": [],
+        "peer_after_restart": [
+          "garden"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "same-manager",
+      "incident": "mem0-reset",
+      "observed": {
+        "accepted": true,
+        "owner_after_restart": [
+          "balcony"
+        ],
+        "peer_after_restart": [
+          "garden"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "reopened",
+      "incident": "mem0-reset",
+      "observed": {
+        "accepted": true,
+        "owner_after_restart": [
+          "balcony"
+        ],
+        "peer_after_restart": [
+          "garden"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "reopened",
+      "incident": "mem0-reset",
+      "observed": {
+        "accepted": true,
+        "owner_after_restart": [
+          "balcony"
+        ],
+        "peer_after_restart": [
+          "garden"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "append",
+      "incident": "mem0-reset",
+      "observed": {
+        "accepted": true,
+        "owner_after_restart": [
+          "cellar",
+          "balcony"
+        ],
+        "peer_after_restart": [
+          "garden"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "append",
+      "incident": "mem0-reset",
+      "observed": {
+        "accepted": true,
+        "owner_after_restart": [
+          "cellar",
+          "balcony"
+        ],
+        "peer_after_restart": [
+          "garden"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "recover",
+      "incident": "memu-segments",
+      "observed": {
+        "added": [],
+        "removed_ids": [
+          "retired"
+        ],
+        "segments": [
+          "Keep the afternoon free."
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "recover",
+      "incident": "memu-segments",
+      "observed": {
+        "added": [
+          "#123 Move the review to Friday.",
+          "#travel Check the train times."
+        ],
+        "removed_ids": [
+          "retired"
+        ],
+        "segments": [
+          "Keep the afternoon free.",
+          "#123 Move the review to Friday.",
+          "#travel Check the train times."
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "steady",
+      "incident": "memu-segments",
+      "observed": {
+        "added": [
+          "Issue 123 Move the review to Friday.",
+          "Travel plans for Friday."
+        ],
+        "removed_ids": [
+          "retired"
+        ],
+        "segments": [
+          "Keep the afternoon free.",
+          "Issue 123 Move the review to Friday.",
+          "Travel plans for Friday."
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "steady",
+      "incident": "memu-segments",
+      "observed": {
+        "added": [
+          "Issue 123 Move the review to Friday.",
+          "Travel plans for Friday."
+        ],
+        "removed_ids": [
+          "retired"
+        ],
+        "segments": [
+          "Keep the afternoon free.",
+          "Issue 123 Move the review to Friday.",
+          "Travel plans for Friday."
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "recover",
+      "incident": "memu-skills",
+      "observed": {
+        "contents": [
+          "Summarize personal notes."
+        ],
+        "created": [],
+        "dropped_segments": [
+          "summary"
+        ],
+        "names": [
+          "daily-report"
+        ],
+        "new_segments": [
+          "name: daily-report\ndescription: Personal digest"
+        ],
+        "updated_ids": [
+          "team"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "recover",
+      "incident": "memu-skills",
+      "observed": {
+        "contents": [
+          "Summarize team updates.",
+          "Summarize personal notes."
+        ],
+        "created": [
+          "daily_report"
+        ],
+        "dropped_segments": [],
+        "names": [
+          "daily-report",
+          "daily_report"
+        ],
+        "new_segments": [
+          "name: daily_report\ndescription: Personal digest"
+        ],
+        "updated_ids": [
+          "team"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "steady",
+      "incident": "memu-skills",
+      "observed": {
+        "contents": [
+          "Summarize personal notes."
+        ],
+        "created": [],
+        "dropped_segments": [
+          "summary"
+        ],
+        "names": [
+          "daily-report"
+        ],
+        "new_segments": [
+          "name: daily-report\ndescription: Personal digest"
+        ],
+        "updated_ids": [
+          "team"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "steady",
+      "incident": "memu-skills",
+      "observed": {
+        "contents": [
+          "Summarize personal notes."
+        ],
+        "created": [],
+        "dropped_segments": [
+          "summary"
+        ],
+        "names": [
+          "daily-report"
+        ],
+        "new_segments": [
+          "name: daily-report\ndescription: Personal digest"
+        ],
+        "updated_ids": [
+          "team"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "distinct",
+      "incident": "memu-skills",
+      "observed": {
+        "contents": [
+          "Summarize team updates.",
+          "Summarize personal notes."
+        ],
+        "created": [
+          "personal-report"
+        ],
+        "dropped_segments": [],
+        "names": [
+          "daily-report",
+          "personal-report"
+        ],
+        "new_segments": [
+          "name: personal-report\ndescription: Personal digest"
+        ],
+        "updated_ids": [
+          "team"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "distinct",
+      "incident": "memu-skills",
+      "observed": {
+        "contents": [
+          "Summarize team updates.",
+          "Summarize personal notes."
+        ],
+        "created": [
+          "personal-report"
+        ],
+        "dropped_segments": [],
+        "names": [
+          "daily-report",
+          "personal-report"
+        ],
+        "new_segments": [
+          "name: personal-report\ndescription: Personal digest"
+        ],
+        "updated_ids": [
+          "team"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "recover",
+      "incident": "nano-memory",
+      "observed": {
+        "memory": "Use the weekday calendar.",
+        "next_cursor": 7,
+        "pending": [
+          "Draft agenda",
+          "Send agenda"
+        ],
+        "processed": 2,
+        "retained": [
+          5,
+          6
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "recover",
+      "incident": "nano-memory",
+      "observed": {
+        "memory": "Use the weekday calendar.",
+        "next_cursor": 7,
+        "pending": [
+          "Move standup to 10",
+          "Confirm new time",
+          "Draft agenda",
+          "Send agenda"
+        ],
+        "processed": 2,
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "steady",
+      "incident": "nano-memory",
+      "observed": {
+        "memory": "Use the weekday calendar.",
+        "next_cursor": 7,
+        "pending": [
+          "Send agenda"
+        ],
+        "processed": 5,
+        "retained": [
+          5,
+          6
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "steady",
+      "incident": "nano-memory",
+      "observed": {
+        "memory": "Use the weekday calendar.",
+        "next_cursor": 7,
+        "pending": [
+          "Send agenda"
+        ],
+        "processed": 5,
+        "retained": [
+          5,
+          6
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "recover",
+      "incident": "nano-restart",
+      "observed": {
+        "due_ms": 1700000210000,
+        "enabled": true,
+        "interval_ms": 120000,
+        "job_count": 2,
+        "message": "Consolidate history",
+        "peer_due_ms": 1700000600000
+      },
+      "side": "before"
+    },
+    {
+      "condition": "recover",
+      "incident": "nano-restart",
+      "observed": {
+        "due_ms": 1700000120000,
+        "enabled": true,
+        "interval_ms": 120000,
+        "job_count": 2,
+        "message": "Consolidate history",
+        "peer_due_ms": 1700000600000
+      },
+      "side": "after"
+    },
+    {
+      "condition": "steady",
+      "incident": "nano-restart",
+      "observed": {
+        "due_ms": 1700000150000,
+        "enabled": true,
+        "interval_ms": 60000,
+        "job_count": 2,
+        "message": "Consolidate history",
+        "peer_due_ms": 1700000600000
+      },
+      "side": "before"
+    },
+    {
+      "condition": "steady",
+      "incident": "nano-restart",
+      "observed": {
+        "due_ms": 1700000150000,
+        "enabled": true,
+        "interval_ms": 60000,
+        "job_count": 2,
+        "message": "Consolidate history",
+        "peer_due_ms": 1700000600000
+      },
+      "side": "after"
+    },
+    {
+      "condition": "overdue",
+      "incident": "nano-restart",
+      "observed": {
+        "due_ms": 1700000260000,
+        "enabled": true,
+        "interval_ms": 120000,
+        "job_count": 2,
+        "message": "Consolidate history",
+        "peer_due_ms": 1700000600000
+      },
+      "side": "before"
+    },
+    {
+      "condition": "overdue",
+      "incident": "nano-restart",
+      "observed": {
+        "due_ms": 1700000260000,
+        "enabled": true,
+        "interval_ms": 120000,
+        "job_count": 2,
+        "message": "Consolidate history",
+        "peer_due_ms": 1700000600000
+      },
+      "side": "after"
+    },
+    {
+      "condition": "recover",
+      "incident": "nano-trigger",
+      "observed": {
+        "enabled": [
+          false
+        ],
+        "loaded": [
+          "weekly"
+        ],
+        "rejected": [
+          "daily"
+        ],
+        "run_counts": [
+          1
+        ],
+        "run_times": [
+          1700000000000
+        ],
+        "sessions": [
+          "cli:team"
+        ],
+        "statuses": [
+          "ok"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "recover",
+      "incident": "nano-trigger",
+      "observed": {
+        "enabled": [
+          true,
+          false
+        ],
+        "loaded": [
+          "daily",
+          "weekly"
+        ],
+        "rejected": [],
+        "run_counts": [
+          0,
+          1
+        ],
+        "run_times": [
+          1700000000000
+        ],
+        "sessions": [
+          "cli:desk",
+          "cli:team"
+        ],
+        "statuses": [
+          "ok"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "steady",
+      "incident": "nano-trigger",
+      "observed": {
+        "enabled": [
+          true,
+          false
+        ],
+        "loaded": [
+          "daily",
+          "weekly"
+        ],
+        "rejected": [],
+        "run_counts": [
+          0,
+          1
+        ],
+        "run_times": [
+          1700000000000
+        ],
+        "sessions": [
+          "cli:desk",
+          "cli:team"
+        ],
+        "statuses": [
+          "ok"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "steady",
+      "incident": "nano-trigger",
+      "observed": {
+        "enabled": [
+          true,
+          false
+        ],
+        "loaded": [
+          "daily",
+          "weekly"
+        ],
+        "rejected": [],
+        "run_counts": [
+          0,
+          1
+        ],
+        "run_times": [
+          1700000000000
+        ],
+        "sessions": [
+          "cli:desk",
+          "cli:team"
+        ],
+        "statuses": [
+          "ok"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "partial",
+      "incident": "sdk-batch",
+      "observed": {
+        "batch_rejected": true,
+        "other_writer_ready": false,
+        "owner_history": [
+          "baseline",
+          "first",
+          "next"
+        ],
+        "peer_history": [
+          "meeting",
+          "confirmed"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "partial",
+      "incident": "sdk-batch",
+      "observed": {
+        "batch_rejected": true,
+        "other_writer_ready": true,
+        "owner_history": [
+          "baseline",
+          "next"
+        ],
+        "peer_history": [
+          "meeting",
+          "confirmed"
+        ]
+      },
+      "side": "after"
+    },
+    {
+      "condition": "complete",
+      "incident": "sdk-batch",
+      "observed": {
+        "batch_rejected": false,
+        "other_writer_ready": true,
+        "owner_history": [
+          "baseline",
+          "first",
+          "second",
+          "next"
+        ],
+        "peer_history": [
+          "meeting",
+          "confirmed"
+        ]
+      },
+      "side": "before"
+    },
+    {
+      "condition": "complete",
+      "incident": "sdk-batch",
+      "observed": {
+        "batch_rejected": false,
+        "other_writer_ready": true,
+        "owner_history": [
+          "baseline",
+          "first",
+          "second",
+          "next"
+        ],
+        "peer_history": [
+          "meeting",
+          "confirmed"
+        ]
+      },
+      "side": "after"
+    }
+  ],
+  "schema": "upkeepbench.incidents/1"
+}

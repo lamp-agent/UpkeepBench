@@ -12,6 +12,24 @@ The archived model responses provide evidence for reproducing the studies.
 The repository does not bundle third-party packages or model weights.
 For adapted material, identify its source and explain your right to share it.
 
+## A historical regression
+
+Start with [one existing change](upkeepbench/incidents/cases/nano-memory.json)
+and its [probe](upkeepbench/incidents/probes/nano-memory.py). Include a link to
+the original change, full commit IDs, the exact source paths and a small input
+that fails before the change. Add a nearby healthy condition. Specify which
+observable fields differ in the historical failure and which must stay intact.
+Use the same probe and inputs for both revisions.
+
+Report what ran, including any import placeholders, and where the observation
+ends. A plan to write an index and a verified write on disk answer different
+questions. Preserve old results when an interface changes. Include the
+unsuccessful attempts when you publish a new dependency profile.
+
+Use the [incident guide](studies/incidents-v0.12/README.md) to run a pinned
+comparison. Submit new examples separately from frozen panels so reviewers
+can reproduce them before they enter a new version.
+
 ## A useful case
 
 Start from a recurring job that once worked. Describe what the owner

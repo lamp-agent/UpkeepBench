@@ -1,0 +1,73 @@
+{
+  "id": "claw-keyword-recall",
+  "repo": "openclaw/openclaw",
+  "before": "c715a8a2fc56cb58d5113dabedfa5976aa90694c",
+  "after": "17a1d10a94d9da83508d88fd3cbedcc9818df89d",
+  "source": "https://github.com/openclaw/openclaw/pull/150968",
+  "title": "Find old notes across Unicode spellings",
+  "fault": "A keyword search missed stored notes when accented letters in the query and the index used canonically equivalent Unicode forms.",
+  "scope": "Runs buildFtsQuery against a real SQLite FTS5 trigram index in memory. Both workspace aliases resolve to original TypeScript modules. The probe excludes ranking, query fallback and the embedding service.",
+  "files": [
+    "extensions/memory-core/src/memory/keyword-query.ts",
+    "src/plugin-sdk/string-coerce-runtime.ts",
+    "packages/normalization-core/src/string-coerce.ts",
+    "packages/normalization-core/src/number-coercion.ts",
+    "packages/normalization-core/src/record-coerce.ts",
+    "packages/normalization-core/src/string-normalization.ts",
+    "packages/normalization-core/src/utf16-slice.ts",
+    "src/utils/boolean.ts",
+    "src/shared/string-sample.ts"
+  ],
+  "cases": [
+    {
+      "id": "mixed-forms",
+      "kind": "incident",
+      "input": {
+        "notes": [
+          "André booked the München hotel",
+          "André booked the München flight",
+          "André booked the München train",
+          "André booked the München shuttle",
+          "André booked the Berlin hotel",
+          "Lou booked the München hotel"
+        ],
+        "query": "André München"
+      },
+      "expected": {
+        "matched_rows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "notes_intact": true
+      },
+      "symptom": {
+        "matched_rows": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "plain-words",
+      "kind": "control",
+      "input": {
+        "notes": [
+          "André booked the München hotel",
+          "André booked the München flight",
+          "André booked the München train",
+          "André booked the München shuttle",
+          "André booked the Berlin hotel",
+          "Lou booked the München hotel"
+        ],
+        "query": "Berlin hotel"
+      },
+      "expected": {
+        "matched_rows": [
+          5
+        ],
+        "notes_intact": true
+      }
+    }
+  ]
+}

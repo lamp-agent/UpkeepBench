@@ -1,0 +1,205 @@
+{
+  "id": "claw-session-sync",
+  "repo": "openclaw/openclaw",
+  "before": "1ced7441eb6a18d9e639b8bdad001dcbf4dd8e83",
+  "after": "d6317094a9eac42c0b86dbd87221ddf9ba883dac",
+  "source": "https://github.com/openclaw/openclaw/pull/121665",
+  "title": "Schedule cleanup when an indexed session disappears",
+  "fault": "Startup reconciliation overlooked deleted sessions when no surviving file had changed. Cleanup should run without rebuilding every live session.",
+  "scope": "The upstream startup scan returns changed paths in both APIs and a stale-row flag where supported. The probe passes those signals into shouldSyncSessionsForReindex and inspects the sync plan. A full rebuild counts only for an admitted sync. Uses canonical file metadata without running deletion or embedding.",
+  "files": [
+    "extensions/memory-core/src/memory/manager-session-reindex.ts",
+    "extensions/memory-core/src/memory/manager-session-sync-state.ts"
+  ],
+  "cases": [
+    {
+      "id": "deleted",
+      "kind": "incident",
+      "input": {
+        "reason": "session-startup-catchup",
+        "live": [
+          {
+            "absPath": "sessions/active.jsonl",
+            "path": "sessions/active.jsonl",
+            "mtimeMs": 1000,
+            "size": 144
+          }
+        ],
+        "index": [
+          {
+            "path": "sessions/active.jsonl",
+            "hash": "active-v1",
+            "mtime": 1000,
+            "size": 144
+          },
+          {
+            "path": "sessions/deleted.jsonl",
+            "hash": "deleted-v1",
+            "mtime": 900,
+            "size": 81
+          }
+        ],
+        "rebuild": false
+      },
+      "expected": {
+        "sync_allowed": true,
+        "reindex_all": false,
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1",
+          "deleted-v1"
+        ],
+        "changed_paths": []
+      },
+      "symptom": {
+        "sync_allowed": false
+      }
+    },
+    {
+      "id": "unchanged",
+      "kind": "control",
+      "input": {
+        "reason": "session-startup-catchup",
+        "live": [
+          {
+            "absPath": "sessions/active.jsonl",
+            "path": "sessions/active.jsonl",
+            "mtimeMs": 1000,
+            "size": 144
+          }
+        ],
+        "index": [
+          {
+            "path": "sessions/active.jsonl",
+            "hash": "active-v1",
+            "mtime": 1000,
+            "size": 144
+          }
+        ],
+        "rebuild": false
+      },
+      "expected": {
+        "sync_allowed": false,
+        "reindex_all": false,
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": []
+      }
+    },
+    {
+      "id": "edited",
+      "kind": "control",
+      "input": {
+        "reason": "session-startup-catchup",
+        "live": [
+          {
+            "absPath": "sessions/active.jsonl",
+            "path": "sessions/active.jsonl",
+            "mtimeMs": 1100,
+            "size": 144
+          }
+        ],
+        "index": [
+          {
+            "path": "sessions/active.jsonl",
+            "hash": "active-v1",
+            "mtime": 1000,
+            "size": 144
+          }
+        ],
+        "rebuild": false
+      },
+      "expected": {
+        "sync_allowed": true,
+        "reindex_all": false,
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [
+          "sessions/active.jsonl"
+        ]
+      }
+    },
+    {
+      "id": "watch",
+      "kind": "control",
+      "input": {
+        "reason": "watch",
+        "live": [
+          {
+            "absPath": "sessions/active.jsonl",
+            "path": "sessions/active.jsonl",
+            "mtimeMs": 1100,
+            "size": 144
+          }
+        ],
+        "index": [
+          {
+            "path": "sessions/active.jsonl",
+            "hash": "active-v1",
+            "mtime": 1000,
+            "size": 144
+          }
+        ],
+        "rebuild": false
+      },
+      "expected": {
+        "sync_allowed": false,
+        "reindex_all": false,
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [
+          "sessions/active.jsonl"
+        ]
+      }
+    },
+    {
+      "id": "rebuild",
+      "kind": "control",
+      "input": {
+        "reason": "session-startup-catchup",
+        "live": [
+          {
+            "absPath": "sessions/active.jsonl",
+            "path": "sessions/active.jsonl",
+            "mtimeMs": 1000,
+            "size": 144
+          }
+        ],
+        "index": [
+          {
+            "path": "sessions/active.jsonl",
+            "hash": "active-v1",
+            "mtime": 1000,
+            "size": 144
+          }
+        ],
+        "rebuild": true
+      },
+      "expected": {
+        "sync_allowed": true,
+        "reindex_all": true,
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": []
+      }
+    }
+  ]
+}

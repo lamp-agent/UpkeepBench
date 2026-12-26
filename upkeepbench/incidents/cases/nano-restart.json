@@ -1,0 +1,84 @@
+{
+  "id": "nano-restart",
+  "repo": "HKUDS/nanobot",
+  "before": "6670dd72da75b05952692e9488347cc8f8e98b28",
+  "after": "6dd3788e05edb1dc6ef1b3c0b20dcedb3df07020",
+  "source": "https://github.com/HKUDS/nanobot/commit/6dd3788e05edb1dc6ef1b3c0b20dcedb3df07020",
+  "title": "Keep a pending interval job on time across restarts",
+  "fault": "Re-registering an unchanged system job after a restart delays its next run by the elapsed part of the interval.",
+  "scope": "CronService.register_system_job writes a real jobs file and fresh service instances reload it. A fixed clock models the restart. Logging, the unused action lock and token encoder use stand-ins. No timers or callbacks run.",
+  "files": [
+    "nanobot/cron/service.py",
+    "nanobot/cron/binding.py",
+    "nanobot/cron/session_turns.py",
+    "nanobot/cron/types.py",
+    "nanobot/session/automation_spec.py",
+    "nanobot/runtime_context.py",
+    "nanobot/utils/dict_keys.py",
+    "nanobot/utils/run_records.py",
+    "nanobot/utils/helpers.py",
+    "nanobot/utils/file_io.py"
+  ],
+  "cases": [
+    {
+      "id": "recover",
+      "kind": "incident",
+      "input": {
+        "started_ms": 1700000000000,
+        "restarted_ms": 1700000090000,
+        "initial_interval_ms": 120000,
+        "restart_interval_ms": 120000,
+        "peer_interval_ms": 600000
+      },
+      "expected": {
+        "due_ms": 1700000120000,
+        "interval_ms": 120000,
+        "message": "Consolidate history",
+        "enabled": true,
+        "peer_due_ms": 1700000600000,
+        "job_count": 2
+      },
+      "symptom": {
+        "due_ms": 1700000210000
+      }
+    },
+    {
+      "id": "steady",
+      "kind": "control",
+      "input": {
+        "started_ms": 1700000000000,
+        "restarted_ms": 1700000090000,
+        "initial_interval_ms": 120000,
+        "restart_interval_ms": 60000,
+        "peer_interval_ms": 600000
+      },
+      "expected": {
+        "due_ms": 1700000150000,
+        "interval_ms": 60000,
+        "message": "Consolidate history",
+        "enabled": true,
+        "peer_due_ms": 1700000600000,
+        "job_count": 2
+      }
+    },
+    {
+      "id": "overdue",
+      "kind": "control",
+      "input": {
+        "started_ms": 1700000000000,
+        "restarted_ms": 1700000140000,
+        "initial_interval_ms": 120000,
+        "restart_interval_ms": 120000,
+        "peer_interval_ms": 600000
+      },
+      "expected": {
+        "due_ms": 1700000260000,
+        "interval_ms": 120000,
+        "message": "Consolidate history",
+        "enabled": true,
+        "peer_due_ms": 1700000600000,
+        "job_count": 2
+      }
+    }
+  ]
+}

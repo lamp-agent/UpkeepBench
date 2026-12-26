@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-26",
+  "dependencies": {
+    "pydantic/alias_generators.py": {
+      "bytes": 2124,
+      "repo": "pydantic/pydantic",
+      "revision": "bd2d0dd0137dfa1a8fdff2529b9dfb1547980150",
+      "sha256": "28cd67deee097cb48197552e620de1a181f35c90fecaf82b9eaf2ed5c73087f0"
+    }
+  },
+  "profiles": {
+    "claw-voice-migration": {
+      "files": [
+        "extensions/voice-call/src/config-migration.ts",
+        "packages/normalization-core/src/number-coercion.ts",
+        "packages/normalization-core/src/record-coerce.ts",
+        "packages/normalization-core/src/string-coerce.ts",
+        "packages/normalization-core/src/string-normalization.ts",
+        "packages/normalization-core/src/utf16-slice.ts",
+        "src/plugin-sdk/string-coerce-runtime.ts",
+        "src/shared/string-sample.ts",
+        "src/utils/boolean.ts"
+      ],
+      "for": [
+        "claw-voice-migration"
+      ],
+      "scope": "The voice migration API is unchanged. The SDK now also re-exports truncateUtf16Safe, so the source set includes the upstream UTF-16 helper."
+    },
+    "hermes-memory": {
+      "files": [
+        "approval/threat_patterns.py",
+        "hermes_constants.py",
+        "hermes_dir_acl.py",
+        "hermes_scope.py",
+        "terminal_backends/hosted_scope.py",
+        "tools/context.py",
+        "tools/memory_tool.py",
+        "tools/memory_tool_store.py",
+        "tools/registry.py",
+        "utils/__init__.py",
+        "utils/env.py",
+        "utils/files.py",
+        "utils/urls.py"
+      ],
+      "for": [
+        "hermes-memory"
+      ],
+      "scope": "Uses the relocated approval scanner, upstream scope and context modules, and the split utils package. An empty hermes_yaml module covers an unused import. Memory matching, file locks and writes use upstream code."
+    },
+    "hermes-skills": {
+      "files": [
+        "agent/skill_utils.py",
+        "hermes_cli/_startup_fast.py",
+        "hermes_cli/config_backend.py",
+        "hermes_cli/config_backend_selection.py",
+        "hermes_cli/stale_modules.py",
+        "hermes_constants.py",
+        "hermes_dir_acl.py",
+        "tools/skill_usage.py",
+        "tools/skills_sync.py",
+        "tools/skills_sync_optional.py",
+        "utils/__init__.py",
+        "utils/env.py",
+        "utils/files.py",
+        "utils/urls.py"
+      ],
+      "for": [
+        "hermes-backup",
+        "hermes-collision"
+      ],
+      "scope": "Uses the split sync helpers, config backend and utils package. Empty hermes_yaml and skill catalog provenance modules cover unused imports. The upstream code handles file writes and all skill decisions."
+    },
+    "nano-memory": {
+      "files": [
+        "nanobot/agent/context_governance.py",
+        "nanobot/agent/memory.py",
+        "nanobot/bus/delivery.py",
+        "nanobot/bus/events.py",
+        "nanobot/bus/outbound_events.py",
+        "nanobot/command_copy.py",
+        "nanobot/config/home.py",
+        "nanobot/config/paths.py",
+        "nanobot/context_sources.py",
+        "nanobot/events.py",
+        "nanobot/llm_usage/context.py",
+        "nanobot/llm_usage/types.py",
+        "nanobot/providers/base.py",
+        "nanobot/providers/compaction.py",
+        "nanobot/providers/conversation_state.py",
+        "nanobot/providers/generation.py",
+        "nanobot/providers/image_input.py",
+        "nanobot/providers/model_options.py",
+        "nanobot/runtime_context.py",
+        "nanobot/session/automation_spec.py",
+        "nanobot/session/automation_turns.py",
+        "nanobot/session/history_visibility.py",
+        "nanobot/session/image_attachments.py",
+        "nanobot/session/location.py",
+        "nanobot/session/manager.py",
+        "nanobot/session/message_content.py",
+        "nanobot/session/summary.py",
+        "nanobot/session/types.py",
+        "nanobot/utils/atomic_file.py",
+        "nanobot/utils/cancellation.py",
+        "nanobot/utils/file_io.py",
+        "nanobot/utils/gitstore.py",
+        "nanobot/utils/helpers.py",
+        "nanobot/utils/prompt_templates.py",
+        "nanobot/utils/runtime.py",
+        "nanobot/utils/token_encoding.py",
+        "nanobot/utils/workspace_prompts.py"
+      ],
+      "for": [
+        "nano-memory"
+      ],
+      "scope": "MemoryStore still owns history and cursor I/O. The snapshot adds context and session imports. FileLock, json_repair, tool discovery and the fallback provider are import-only placeholders outside the probe path."
+    },
+    "nano-restart": {
+      "dependencies": [
+        "pydantic/alias_generators.py"
+      ],
+      "files": [
+        "nanobot/cron/binding.py",
+        "nanobot/cron/service.py",
+        "nanobot/cron/session_turns.py",
+        "nanobot/cron/types.py",
+        "nanobot/runtime_admission.py",
+        "nanobot/runtime_context.py",
+        "nanobot/utils/atomic_file.py",
+        "nanobot/utils/cancellation.py",
+        "nanobot/utils/dict_keys.py",
+        "nanobot/utils/file_io.py",
+        "nanobot/utils/helpers.py",
+        "nanobot/utils/run_records.py"
+      ],
+      "for": [
+        "nano-restart"
+      ],
+      "scope": "CronService keeps its registration and reload APIs. The snapshot imports runtime admission, atomic file and cancellation helpers and uses Pydantic's to_camel for stored field names."
+    },
+    "nano-trigger": {
+      "dependencies": [
+        "pydantic/alias_generators.py"
+      ],
+      "files": [
+        "nanobot/channels/notification_routes.py",
+        "nanobot/triggers/local_types.py",
+        "nanobot/utils/dict_keys.py"
+      ],
+      "for": [
+        "nano-trigger"
+      ],
+      "scope": "LocalTrigger keeps its original API. The snapshot additionally uses notification routing and Pydantic's to_camel for stored field names."
+    },
+    "sdk-batch": {
+      "files": [
+        "src/agents/memory/session.py",
+        "src/agents/memory/sqlite_session.py"
+      ],
+      "for": [
+        "sdk-batch"
+      ],
+      "scope": "Load the SDK's real mutation and compaction helpers before the probe installs its older module placeholders. TypedDict comes from Python. Item types and unused settings still use placeholders."
+    }
+  },
+  "targets": {
+    "HKUDS/nanobot": "6847c70b0e99da5f46742d0666df1f7e07fe936d",
+    "NevaMind-AI/memU": "c284861d55282754e8e9cf66a1978cdde21dcc1c",
+    "NousResearch/hermes-agent": "77547537b604293eceae8d81e5a6a216e1b51ee6",
+    "mem0ai/mem0": "01e71093f862b7a76d83384433f7be3a955da06e",
+    "openai/openai-agents-python": "9df823344a055f074ff9758cf97e3887b0f0c586",
+    "openclaw/openclaw": "dcfc3d72edac5a91743e8591ec6020678b62db1e"
+  },
+  "unported": {
+    "claw-keyword-recall": "The search API now returns a structured query instead of a string for SQLite MATCH.",
+    "claw-session-sync": "The standalone reindex function moved into a manager method.",
+    "hermes-cron": "The job writer now depends on the full configuration package. Its functions run during a save."
+  }
+}

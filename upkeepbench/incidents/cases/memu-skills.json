@@ -1,0 +1,175 @@
+{
+  "id": "memu-skills",
+  "repo": "NevaMind-AI/memU",
+  "before": "62b8d2aa2f5cc113d883ce9c10268a8cbeecf173",
+  "after": "797d4c4f23a1823151fd41fdc90aabae442aa516",
+  "source": "https://github.com/NevaMind-AI/memU/pull/973",
+  "title": "Keep similarly named skills distinct when planning an update",
+  "fault": "Replacing underscores with hyphens merges two skill names and directs a new skill's content to an existing record.",
+  "scope": "AgenticMixin._plan_recall_files plans updates against a read-only fixture containing one skill and its search segment. Pydantic and AtomicDatabase are import placeholders. The probe stops before embedding or database writes.",
+  "files": [
+    "src/memu/app/agentic.py"
+  ],
+  "cases": [
+    {
+      "id": "recover",
+      "kind": "incident",
+      "input": {
+        "existing": {
+          "id": "team",
+          "name": "daily-report",
+          "description": "Team digest"
+        },
+        "segment": {
+          "id": "summary",
+          "text": "name: daily-report\ndescription: Team digest"
+        },
+        "files": [
+          {
+            "name": "daily-report",
+            "track": "skill",
+            "description": "Team digest",
+            "content": "Summarize team updates."
+          },
+          {
+            "name": "daily_report",
+            "track": "skill",
+            "description": "Personal digest",
+            "content": "Summarize personal notes."
+          }
+        ]
+      },
+      "expected": {
+        "names": [
+          "daily-report",
+          "daily_report"
+        ],
+        "contents": [
+          "Summarize team updates.",
+          "Summarize personal notes."
+        ],
+        "updated_ids": [
+          "team"
+        ],
+        "created": [
+          "daily_report"
+        ],
+        "dropped_segments": [],
+        "new_segments": [
+          "name: daily_report\ndescription: Personal digest"
+        ]
+      },
+      "symptom": {
+        "contents": [
+          "Summarize personal notes."
+        ],
+        "created": [],
+        "dropped_segments": [
+          "summary"
+        ],
+        "names": [
+          "daily-report"
+        ],
+        "new_segments": [
+          "name: daily-report\ndescription: Personal digest"
+        ]
+      }
+    },
+    {
+      "id": "steady",
+      "kind": "control",
+      "input": {
+        "existing": {
+          "id": "team",
+          "name": "daily-report",
+          "description": "Team digest"
+        },
+        "segment": {
+          "id": "summary",
+          "text": "name: daily-report\ndescription: Team digest"
+        },
+        "files": [
+          {
+            "name": "daily-report",
+            "track": "skill",
+            "description": "Team digest",
+            "content": "Summarize team updates."
+          },
+          {
+            "name": " daily-report ",
+            "track": "skill",
+            "description": "Personal digest",
+            "content": "Summarize personal notes."
+          }
+        ]
+      },
+      "expected": {
+        "names": [
+          "daily-report"
+        ],
+        "contents": [
+          "Summarize personal notes."
+        ],
+        "updated_ids": [
+          "team"
+        ],
+        "created": [],
+        "dropped_segments": [
+          "summary"
+        ],
+        "new_segments": [
+          "name: daily-report\ndescription: Personal digest"
+        ]
+      }
+    },
+    {
+      "id": "distinct",
+      "kind": "control",
+      "input": {
+        "existing": {
+          "id": "team",
+          "name": "daily-report",
+          "description": "Team digest"
+        },
+        "segment": {
+          "id": "summary",
+          "text": "name: daily-report\ndescription: Team digest"
+        },
+        "files": [
+          {
+            "name": "daily-report",
+            "track": "skill",
+            "description": "Team digest",
+            "content": "Summarize team updates."
+          },
+          {
+            "name": "personal-report",
+            "track": "skill",
+            "description": "Personal digest",
+            "content": "Summarize personal notes."
+          }
+        ]
+      },
+      "expected": {
+        "names": [
+          "daily-report",
+          "personal-report"
+        ],
+        "contents": [
+          "Summarize team updates.",
+          "Summarize personal notes."
+        ],
+        "updated_ids": [
+          "team"
+        ],
+        "created": [
+          "personal-report"
+        ],
+        "dropped_segments": [],
+        "new_segments": [
+          "name: personal-report\ndescription: Personal digest"
+        ]
+      }
+    }
+  ]
+}

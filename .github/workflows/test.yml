@@ -30,6 +30,10 @@ jobs:
       - run: python -m upkeepbench.rounds check
       - run: python -m upkeepbench.attention check
       - run: python -m upkeepbench.relay check
+      - run: python -m upkeepbench.incidents demo
+      - run: python -m upkeepbench.incidents check
+      - run: python -m upkeepbench.incidents snapshot check
+      - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html
       - run: python scripts/attention_report.py runs/attention.html
       - run: python examples/attention_client.py --fresh-layout --out runs/shift-actions.json

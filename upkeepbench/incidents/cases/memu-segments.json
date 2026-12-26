@@ -1,0 +1,83 @@
+{
+  "id": "memu-segments",
+  "repo": "NevaMind-AI/memU",
+  "before": "ca805eab1ab4c93bc6a0ab689b0edc4e222647f0",
+  "after": "d4a4f2fb833be0b29deb2d02718d006f05d3a120",
+  "source": "https://github.com/NevaMind-AI/memU/pull/889",
+  "title": "Index issue numbers and hashtags in memory notes",
+  "fault": "The memory index skips every line beginning with a hash, hiding issue references and tags alongside Markdown headings.",
+  "scope": "AgenticMixin._commit_segment_texts_for_file and _plan_segments compute searchable text and index changes for an edited note. Stored segments come from a read-only fixture. Pydantic and AtomicDatabase are import placeholders. No embeddings, database writes or search queries run.",
+  "files": [
+    "src/memu/app/agentic.py"
+  ],
+  "cases": [
+    {
+      "id": "recover",
+      "kind": "incident",
+      "input": {
+        "stored": [
+          {
+            "id": "standing",
+            "text": "Keep the afternoon free."
+          },
+          {
+            "id": "retired",
+            "text": "Reserve a meeting room."
+          }
+        ],
+        "content": "# Plans\nKeep the afternoon free.\n\n##\tFollow-up\n#123 Move the review to Friday.\n#travel Check the train times.\n#travel Check the train times.\n###\n"
+      },
+      "expected": {
+        "segments": [
+          "Keep the afternoon free.",
+          "#123 Move the review to Friday.",
+          "#travel Check the train times."
+        ],
+        "added": [
+          "#123 Move the review to Friday.",
+          "#travel Check the train times."
+        ],
+        "removed_ids": [
+          "retired"
+        ]
+      },
+      "symptom": {
+        "added": [],
+        "segments": [
+          "Keep the afternoon free."
+        ]
+      }
+    },
+    {
+      "id": "steady",
+      "kind": "control",
+      "input": {
+        "stored": [
+          {
+            "id": "standing",
+            "text": "Keep the afternoon free."
+          },
+          {
+            "id": "retired",
+            "text": "Reserve a meeting room."
+          }
+        ],
+        "content": "# Plans\nKeep the afternoon free.\n\n##\tFollow-up\nIssue 123 Move the review to Friday.\nTravel plans for Friday.\nTravel plans for Friday.\n###\n"
+      },
+      "expected": {
+        "segments": [
+          "Keep the afternoon free.",
+          "Issue 123 Move the review to Friday.",
+          "Travel plans for Friday."
+        ],
+        "added": [
+          "Issue 123 Move the review to Friday.",
+          "Travel plans for Friday."
+        ],
+        "removed_ids": [
+          "retired"
+        ]
+      }
+    }
+  ]
+}

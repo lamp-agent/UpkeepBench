@@ -1,0 +1,74 @@
+{
+  "id": "hermes-collision",
+  "repo": "NousResearch/hermes-agent",
+  "before": "91d6ea07c86b5539021b7620dac6e46ce205ffe4",
+  "after": "3a97fb3d477299637a6cb6253cad705b38388733",
+  "source": "https://github.com/NousResearch/hermes-agent/commit/3a97fb3d477299637a6cb6253cad705b38388733",
+  "title": "Keep custom skills out of the bundle manifest",
+  "fault": "A first sync claimed ownership of an unrelated local skill at a bundled path. Later syncs repeatedly reported the local skill as an edited bundle.",
+  "scope": "tools.skills_sync.sync_skills on a synthetic profile and two bundle revisions. Observes the saved manifest, reported changes and installed text. Uses the upstream home resolver.",
+  "files": [
+    "tools/skills_sync.py",
+    "hermes_constants.py"
+  ],
+  "cases": [
+    {
+      "id": "custom",
+      "kind": "incident",
+      "input": {
+        "local_text": "Use the field notebook."
+      },
+      "expected": {
+        "first_manifest": [
+          "brief"
+        ],
+        "last_manifest": [
+          "brief"
+        ],
+        "user_modified": [],
+        "updated": [
+          "brief"
+        ],
+        "notes_text": "Use the field notebook.",
+        "brief_text": "Summarize in two lines."
+      },
+      "symptom": {
+        "first_manifest": [
+          "brief",
+          "notes"
+        ],
+        "last_manifest": [
+          "brief",
+          "notes"
+        ],
+        "user_modified": [
+          "notes"
+        ]
+      }
+    },
+    {
+      "id": "identical",
+      "kind": "control",
+      "input": {
+        "local_text": "Use the inbox."
+      },
+      "expected": {
+        "first_manifest": [
+          "brief",
+          "notes"
+        ],
+        "last_manifest": [
+          "brief",
+          "notes"
+        ],
+        "user_modified": [],
+        "updated": [
+          "brief",
+          "notes"
+        ],
+        "notes_text": "Use the archive.",
+        "brief_text": "Summarize in two lines."
+      }
+    }
+  ]
+}

@@ -1,0 +1,670 @@
+{
+  "incidents": {
+    "claw-keyword-recall": {
+      "files": {
+        "after": {
+          "extensions/memory-core/src/memory/keyword-query.ts": {
+            "bytes": 7597,
+            "sha256": "738cf43831a32f20f4f9055f227bae3809d6d7fddbe0593b2dc1decd33e903d9"
+          },
+          "packages/normalization-core/src/number-coercion.ts": {
+            "bytes": 12851,
+            "sha256": "59296d074f0f4c81068c124f0499be87b5f6ed9fc542d5a62a7a864d859549a7"
+          },
+          "packages/normalization-core/src/record-coerce.ts": {
+            "bytes": 2390,
+            "sha256": "6c0f118fc25744b5bb400faa6d06a36f146f3ff001210a6d07cf008ebd829616"
+          },
+          "packages/normalization-core/src/string-coerce.ts": {
+            "bytes": 4946,
+            "sha256": "9d0648121488d3cbbb47716c4b3048faa4c94f607bfaafe7ed6617562d4fc3c3"
+          },
+          "packages/normalization-core/src/string-normalization.ts": {
+            "bytes": 5930,
+            "sha256": "3150b04501197ef417d2e2d1efa1e3160cc41ddec7505a6f4d756a654138ae3c"
+          },
+          "packages/normalization-core/src/utf16-slice.ts": {
+            "bytes": 2445,
+            "sha256": "12fd3212b08522a1523263c92f654151ad01605ee48a0ff58a1256889fb7cb5f"
+          },
+          "src/plugin-sdk/string-coerce-runtime.ts": {
+            "bytes": 1894,
+            "sha256": "9b3d30c868101d6005cadd5990dbcb62bf9afe91171aaf35191c996005484c47"
+          },
+          "src/shared/string-sample.ts": {
+            "bytes": 986,
+            "sha256": "1e74084de2585effde0b0ef0c6f0b410da6c5602a2d80ccdb01b24c651221795"
+          },
+          "src/utils/boolean.ts": {
+            "bytes": 1328,
+            "sha256": "45ae6b249b06da03a2100bbc91c142872e1e7b03091eff51c1e55a9bffc09a3a"
+          }
+        },
+        "before": {
+          "extensions/memory-core/src/memory/keyword-query.ts": {
+            "bytes": 684,
+            "sha256": "a6f1e009e484ae99a2e2d5a673339ec392124416455669564136ff6f194d9850"
+          },
+          "packages/normalization-core/src/number-coercion.ts": {
+            "bytes": 12851,
+            "sha256": "59296d074f0f4c81068c124f0499be87b5f6ed9fc542d5a62a7a864d859549a7"
+          },
+          "packages/normalization-core/src/record-coerce.ts": {
+            "bytes": 2390,
+            "sha256": "6c0f118fc25744b5bb400faa6d06a36f146f3ff001210a6d07cf008ebd829616"
+          },
+          "packages/normalization-core/src/string-coerce.ts": {
+            "bytes": 4946,
+            "sha256": "9d0648121488d3cbbb47716c4b3048faa4c94f607bfaafe7ed6617562d4fc3c3"
+          },
+          "packages/normalization-core/src/string-normalization.ts": {
+            "bytes": 5930,
+            "sha256": "3150b04501197ef417d2e2d1efa1e3160cc41ddec7505a6f4d756a654138ae3c"
+          },
+          "packages/normalization-core/src/utf16-slice.ts": {
+            "bytes": 2445,
+            "sha256": "12fd3212b08522a1523263c92f654151ad01605ee48a0ff58a1256889fb7cb5f"
+          },
+          "src/plugin-sdk/string-coerce-runtime.ts": {
+            "bytes": 1894,
+            "sha256": "9b3d30c868101d6005cadd5990dbcb62bf9afe91171aaf35191c996005484c47"
+          },
+          "src/shared/string-sample.ts": {
+            "bytes": 986,
+            "sha256": "1e74084de2585effde0b0ef0c6f0b410da6c5602a2d80ccdb01b24c651221795"
+          },
+          "src/utils/boolean.ts": {
+            "bytes": 1328,
+            "sha256": "45ae6b249b06da03a2100bbc91c142872e1e7b03091eff51c1e55a9bffc09a3a"
+          }
+        }
+      },
+      "language": "node",
+      "probe": "f85e6f1c367e875cf103f7b247f48fde38374499d00c8485564dedec8035f5e0",
+      "spec": "cc1c40adaf7857e5d34fa3174a85e32c9638d267a1719f2da649c2eb71f08b2e"
+    },
+    "claw-session-sync": {
+      "files": {
+        "after": {
+          "extensions/memory-core/src/memory/manager-session-reindex.ts": {
+            "bytes": 973,
+            "sha256": "23800806f148cce93c7f4f47db9033f69285ed4afc93d1f476f1549764c93782"
+          },
+          "extensions/memory-core/src/memory/manager-session-sync-state.ts": {
+            "bytes": 2398,
+            "sha256": "d2e3f2a72c7b837f23227a28b4420356ec492422e89caef08cff4ff7f43f2a0d"
+          }
+        },
+        "before": {
+          "extensions/memory-core/src/memory/manager-session-reindex.ts": {
+            "bytes": 1042,
+            "sha256": "fd07e881f991a9ffb12d3d3596232ee722dfd1a62c40629c5c98ff978dc56f52"
+          },
+          "extensions/memory-core/src/memory/manager-session-sync-state.ts": {
+            "bytes": 2251,
+            "sha256": "f9093629f8a35f6e9df5bd1f591910aabe5670ae35942735671b6a3e09acd43b"
+          }
+        }
+      },
+      "language": "node",
+      "probe": "4541e461700d8aa097b5fbe69fa6bc93e623c79346501c2219f3d62d70e8b54d",
+      "spec": "5cffb64304a34ff0d35216d297904d68e5aab4b8e7218640481d12f9f6cb1166"
+    },
+    "claw-voice-migration": {
+      "files": {
+        "after": {
+          "extensions/voice-call/src/config-migration.ts": {
+            "bytes": 4468,
+            "sha256": "54ddfab6d426fde8dffbe20bdbc26f0a9ff334b3bfc6a23743316392f769498e"
+          },
+          "packages/normalization-core/src/number-coercion.ts": {
+            "bytes": 14497,
+            "sha256": "41ebc6521f2a60ee20fb27d7b153d16f649f25d157c1202c109db32383f04806"
+          },
+          "packages/normalization-core/src/record-coerce.ts": {
+            "bytes": 2481,
+            "sha256": "a5f7df2bfb3218e403448d43491a79ad90a70ed496754e82cb2d424e770c4b28"
+          },
+          "packages/normalization-core/src/string-coerce.ts": {
+            "bytes": 4915,
+            "sha256": "8df47fcd91cd520eacfe003fe81cb941d3a2e868b88f8e1f6cbc246bd738613c"
+          },
+          "packages/normalization-core/src/string-normalization.ts": {
+            "bytes": 5809,
+            "sha256": "2c9a2719335cd4890953f634e9f6e3190daa142cd86e74dd1ee8c5b4ded52598"
+          },
+          "src/plugin-sdk/string-coerce-runtime.ts": {
+            "bytes": 1796,
+            "sha256": "d7799be4f3e8cea59a5b28a4e53c9b48a516c731bfbf8b23e929a747725320dd"
+          },
+          "src/shared/string-sample.ts": {
+            "bytes": 1134,
+            "sha256": "676a7bfc2c1d2ed84453cfe7fe19cd3dd76800fab83e42fc274b218cd8e3f943"
+          },
+          "src/utils/boolean.ts": {
+            "bytes": 2129,
+            "sha256": "3c88a5bbbc1488d9ee5965e649284948a2a18ddb0d115a0fb80290011c90a1c7"
+          }
+        },
+        "before": {
+          "extensions/voice-call/src/config-migration.ts": {
+            "bytes": 5598,
+            "sha256": "59988081b540863a98b21e3541a6ebbc20f10fd545fd5620bd206c5871133af4"
+          },
+          "packages/normalization-core/src/number-coercion.ts": {
+            "bytes": 14497,
+            "sha256": "41ebc6521f2a60ee20fb27d7b153d16f649f25d157c1202c109db32383f04806"
+          },
+          "packages/normalization-core/src/record-coerce.ts": {
+            "bytes": 2481,
+            "sha256": "a5f7df2bfb3218e403448d43491a79ad90a70ed496754e82cb2d424e770c4b28"
+          },
+          "packages/normalization-core/src/string-coerce.ts": {
+            "bytes": 4915,
+            "sha256": "8df47fcd91cd520eacfe003fe81cb941d3a2e868b88f8e1f6cbc246bd738613c"
+          },
+          "packages/normalization-core/src/string-normalization.ts": {
+            "bytes": 5809,
+            "sha256": "2c9a2719335cd4890953f634e9f6e3190daa142cd86e74dd1ee8c5b4ded52598"
+          },
+          "src/plugin-sdk/string-coerce-runtime.ts": {
+            "bytes": 1796,
+            "sha256": "d7799be4f3e8cea59a5b28a4e53c9b48a516c731bfbf8b23e929a747725320dd"
+          },
+          "src/shared/string-sample.ts": {
+            "bytes": 1134,
+            "sha256": "676a7bfc2c1d2ed84453cfe7fe19cd3dd76800fab83e42fc274b218cd8e3f943"
+          },
+          "src/utils/boolean.ts": {
+            "bytes": 2129,
+            "sha256": "3c88a5bbbc1488d9ee5965e649284948a2a18ddb0d115a0fb80290011c90a1c7"
+          }
+        }
+      },
+      "language": "node",
+      "probe": "981328eeec2c929b0a05fc886a0329eafc6123a9654dd660df034c091671f213",
+      "spec": "821e4429ab198219df0885ac0b95058ac52f147d2c13cf0e2740de19d0ff3c84"
+    },
+    "hermes-backup": {
+      "files": {
+        "after": {
+          "agent/skill_utils.py": {
+            "bytes": 24148,
+            "sha256": "19bfb0014226dbaa5294aec996255c06950992a0e8efb886e8a4d9c813f5be6c"
+          },
+          "hermes_constants.py": {
+            "bytes": 17548,
+            "sha256": "6468440a65244beb6002c0f18afb92a0ad627624fc6fadfdf2bfe6b831f81fc5"
+          },
+          "tools/skill_usage.py": {
+            "bytes": 33159,
+            "sha256": "b66e61ca8f17fd2c0563f8d350cdf5bd0803ca5dfc0862fa10031761dcf75fef"
+          },
+          "tools/skills_sync.py": {
+            "bytes": 37661,
+            "sha256": "0e6e8971c974f807a5876c8e516b9df318a7dd8d9b556b13cf5408fed72cf408"
+          },
+          "utils.py": {
+            "bytes": 15556,
+            "sha256": "572b08bcbdf4a37116f49d1fc72d22854897a5fd8968c2d358103a97589c206c"
+          }
+        },
+        "before": {
+          "agent/skill_utils.py": {
+            "bytes": 24148,
+            "sha256": "19bfb0014226dbaa5294aec996255c06950992a0e8efb886e8a4d9c813f5be6c"
+          },
+          "hermes_constants.py": {
+            "bytes": 17548,
+            "sha256": "6468440a65244beb6002c0f18afb92a0ad627624fc6fadfdf2bfe6b831f81fc5"
+          },
+          "tools/skill_usage.py": {
+            "bytes": 33159,
+            "sha256": "b66e61ca8f17fd2c0563f8d350cdf5bd0803ca5dfc0862fa10031761dcf75fef"
+          },
+          "tools/skills_sync.py": {
+            "bytes": 35709,
+            "sha256": "155796966e93d7eadf98de38f070a5fb3fadfb3bd2c37be973c0d3070f8dc1db"
+          },
+          "utils.py": {
+            "bytes": 15556,
+            "sha256": "572b08bcbdf4a37116f49d1fc72d22854897a5fd8968c2d358103a97589c206c"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "f09fa7ac494b969cddd47b7a13a45b60b2e1de88ea1ca6bb6555b7ced47e0005",
+      "spec": "529fe6c36d2c80d9a72e3eb2ad67241fb28ec761a725fdfa787379a18249af32"
+    },
+    "hermes-collision": {
+      "files": {
+        "after": {
+          "hermes_constants.py": {
+            "bytes": 10400,
+            "sha256": "0fdf2eea455415a310731c91f34526e3f8b64c8fdcc79be52364be561e04a16c"
+          },
+          "tools/skills_sync.py": {
+            "bytes": 16142,
+            "sha256": "a2124593247c26cbdc7490cba015a79c4d265923cffe9451ce00946d585d39cb"
+          }
+        },
+        "before": {
+          "hermes_constants.py": {
+            "bytes": 10400,
+            "sha256": "0fdf2eea455415a310731c91f34526e3f8b64c8fdcc79be52364be561e04a16c"
+          },
+          "tools/skills_sync.py": {
+            "bytes": 15450,
+            "sha256": "6146f790e89ab2f1d310b033245f4e88e434a733cdb060689b9a42cf1c76bfe2"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "ce03c5750baa206a5b5af1d0acd9759940676cd2ceb5f5d088e36dbc590d8fe3",
+      "spec": "12a5cc98208da753be974dc72c2ba3ce04ff5cb7bd44b0f330bc3b8f58f0848f"
+    },
+    "hermes-cron": {
+      "files": {
+        "after": {
+          "cron/jobs.py": {
+            "bytes": 32456,
+            "sha256": "f8b2a29e579e77cbbba6e68438c1411fcf1696e514407a8392f3e49e9727d945"
+          },
+          "hermes_constants.py": {
+            "bytes": 10400,
+            "sha256": "0fdf2eea455415a310731c91f34526e3f8b64c8fdcc79be52364be561e04a16c"
+          },
+          "hermes_time.py": {
+            "bytes": 3209,
+            "sha256": "439d70c31a7f839dca688c826d64a88df9542cb1239315e280cbc8ed41a7eea1"
+          }
+        },
+        "before": {
+          "cron/jobs.py": {
+            "bytes": 30841,
+            "sha256": "3e4f529b4581263d2bc55f43a2c7769a2c2275c3bde95f099246a4c258a6e7d5"
+          },
+          "hermes_constants.py": {
+            "bytes": 10400,
+            "sha256": "0fdf2eea455415a310731c91f34526e3f8b64c8fdcc79be52364be561e04a16c"
+          },
+          "hermes_time.py": {
+            "bytes": 3209,
+            "sha256": "439d70c31a7f839dca688c826d64a88df9542cb1239315e280cbc8ed41a7eea1"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "4cda171e57c8ef7ddfe787c4760759dacf0e522a637b2c46ce14d21277043774",
+      "spec": "7c9db792b1eeb44abcbe42b3a9688baee80c4ccb19e0c7551104bfb9217b85b2"
+    },
+    "hermes-memory": {
+      "files": {
+        "after": {
+          "hermes_constants.py": {
+            "bytes": 72215,
+            "sha256": "026ce08a0f1287d151a53a6af88c934d85f2bb7ce528d419a5e25742f7f02bb8"
+          },
+          "tools/memory_tool.py": {
+            "bytes": 20728,
+            "sha256": "ed9c5db6b3144b88425f7039280239b29a047143aa8ffdfd3b7f47bf7e707143"
+          },
+          "tools/memory_tool_store.py": {
+            "bytes": 25771,
+            "sha256": "7014a4d4c25c0630c277b671e029235d03e2ec78e307bad38885e4b7f405e5d1"
+          },
+          "tools/registry.py": {
+            "bytes": 50001,
+            "sha256": "08ffd01f156a9b9ce0c4df73686649ca3cdd7918aa9d282c2b60a1a0b394c399"
+          },
+          "tools/threat_patterns.py": {
+            "bytes": 10616,
+            "sha256": "a27cb85ce18e93485959537cf054608df76b9e78c36607be5865069f679c7664"
+          },
+          "utils.py": {
+            "bytes": 28774,
+            "sha256": "110337817a9f6a70aa3e165839db47ff9ce99ba3d13c7f947aa0e06d5585dbc7"
+          }
+        },
+        "before": {
+          "hermes_constants.py": {
+            "bytes": 72215,
+            "sha256": "026ce08a0f1287d151a53a6af88c934d85f2bb7ce528d419a5e25742f7f02bb8"
+          },
+          "tools/memory_tool.py": {
+            "bytes": 20728,
+            "sha256": "ed9c5db6b3144b88425f7039280239b29a047143aa8ffdfd3b7f47bf7e707143"
+          },
+          "tools/memory_tool_store.py": {
+            "bytes": 25382,
+            "sha256": "04602d67d0ab16bc5608f4c1fe4ab77976bfba03e5bd7d9db131abaf5211dd69"
+          },
+          "tools/registry.py": {
+            "bytes": 50001,
+            "sha256": "08ffd01f156a9b9ce0c4df73686649ca3cdd7918aa9d282c2b60a1a0b394c399"
+          },
+          "tools/threat_patterns.py": {
+            "bytes": 10616,
+            "sha256": "a27cb85ce18e93485959537cf054608df76b9e78c36607be5865069f679c7664"
+          },
+          "utils.py": {
+            "bytes": 28774,
+            "sha256": "110337817a9f6a70aa3e165839db47ff9ce99ba3d13c7f947aa0e06d5585dbc7"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "ae3c7d347e3096b9ae7e0ecf897cd25db1d6b8bdedb4e37caacfa14a00b20725",
+      "spec": "a2189286bc0310cd7cd221d65678a560b3aaad11bd81dac5344f0082bc0b5a6e"
+    },
+    "mem0-migration": {
+      "files": {
+        "after": {
+          "mem0/memory/storage.py": {
+            "bytes": 7675,
+            "sha256": "7cc563d2cb63f5662ccdc4fe4bf861e7dd2ac8dbb3cacdd0499dfb18f35c1890"
+          }
+        },
+        "before": {
+          "mem0/memory/storage.py": {
+            "bytes": 5006,
+            "sha256": "c39dd84187550b1d0b765f5a95292ffca77a7b0107e542da9f5d2d0df647b505"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "e8ea9f13570da0c15151247f418086354ca1c1eef1976c920cbe2509248c2824",
+      "spec": "b3768c57fba48dffadbda7ff70f13bb644316e251332f3bcd53eae5b7c1a1544"
+    },
+    "mem0-reset": {
+      "files": {
+        "after": {
+          "mem0/memory/storage.py": {
+            "bytes": 4853,
+            "sha256": "2cf1235410f3997871420bac25cb52f8dfb10bb0090a71d165d7656878c5248c"
+          }
+        },
+        "before": {
+          "mem0/memory/storage.py": {
+            "bytes": 4812,
+            "sha256": "413c7ba127f0a55c8fc48587e2acc748b741f58363db09d9316a5a6f778e324e"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "fbd51675c7882c540b9e3c8a5a5d62a3caf352b6296bb9f5fbbc58a3ade60a27",
+      "spec": "46b33a64e3da7cbb5e8cc83f40bba70545f04d2af5c4476590f3c41e508306d8"
+    },
+    "memu-segments": {
+      "files": {
+        "after": {
+          "src/memu/app/agentic.py": {
+            "bytes": 30380,
+            "sha256": "dc5e72a860c20b36c68f3c143f7e685289851c6fe8e015a612e1917a9ef6adaa"
+          }
+        },
+        "before": {
+          "src/memu/app/agentic.py": {
+            "bytes": 30202,
+            "sha256": "ceff2cb1536cbd8097e08a8c2e394a3b14c303ed004e81cf77ffaaa4d2864672"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "00ea1c7d04c37593f175f2a3fb3cbcb2b11b0f2b67774b50f62622c3056d2693",
+      "spec": "b844321c968a49eda69b707502f4dbed983dba5af1ab045b756a146c065c2d30"
+    },
+    "memu-skills": {
+      "files": {
+        "after": {
+          "src/memu/app/agentic.py": {
+            "bytes": 30056,
+            "sha256": "ceed60600f0a376f7db1e9717a57ce1c2291375d393430bde0efef6bd163512e"
+          }
+        },
+        "before": {
+          "src/memu/app/agentic.py": {
+            "bytes": 30380,
+            "sha256": "dc5e72a860c20b36c68f3c143f7e685289851c6fe8e015a612e1917a9ef6adaa"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "7d154532e1ac466067c1daba4e176de2faa7efde46d41cf35ed41a5dca72c580",
+      "spec": "141642169edb2118817d3af6633cddbe893f874d6cf7537a3eaa398611dd6e11"
+    },
+    "nano-memory": {
+      "files": {
+        "after": {
+          "nanobot/agent/memory.py": {
+            "bytes": 47700,
+            "sha256": "848ab8fbc7cfa2cfec71ce6bbb213927695e5eb752388f54a0f0be2684210898"
+          },
+          "nanobot/config/paths.py": {
+            "bytes": 2429,
+            "sha256": "522396c53016df1647e23f936e52f2b65bfe5e951cf92060e0c8bc61d4b2ed8d"
+          },
+          "nanobot/runtime_context.py": {
+            "bytes": 8399,
+            "sha256": "d6e012e9d9682007aef36bffbf652416e5820db4d23250d743018038bf32b31c"
+          },
+          "nanobot/session/manager.py": {
+            "bytes": 38431,
+            "sha256": "6d3823635a632b08f0498b58d0f5e7da5b4b4f7055a57d1814c21b6f0171282b"
+          },
+          "nanobot/utils/gitstore.py": {
+            "bytes": 20808,
+            "sha256": "1be88581e9a6ffad8b754b12cd900d29e58a08735777f53e497434b6eb2adbb0"
+          },
+          "nanobot/utils/helpers.py": {
+            "bytes": 31282,
+            "sha256": "ea6f080872efaa4e534c26c558b78844f169c16630bcc34f2b587b817cdac33f"
+          },
+          "nanobot/utils/prompt_templates.py": {
+            "bytes": 1192,
+            "sha256": "6d052c2d5c0c974adb5e46cde2f3e0358f4657d3eb400c757797abd6efe39020"
+          },
+          "nanobot/utils/subagent_channel_display.py": {
+            "bytes": 2139,
+            "sha256": "e8c04a0f5b253ce6875cf73c56501129a2a96637e16f5fc79a12cfe788d5554e"
+          },
+          "nanobot/utils/workspace_prompts.py": {
+            "bytes": 1910,
+            "sha256": "b75c85dd5ddf71a258ec61d9bceee3f43f583a6488e4beccaa33c5a7ed9edc96"
+          }
+        },
+        "before": {
+          "nanobot/agent/memory.py": {
+            "bytes": 46935,
+            "sha256": "fefc22cfc05b7f7b418b3244ef9f7e2bc609dca1f92e55faa98e08a15ab09c13"
+          },
+          "nanobot/config/paths.py": {
+            "bytes": 2429,
+            "sha256": "522396c53016df1647e23f936e52f2b65bfe5e951cf92060e0c8bc61d4b2ed8d"
+          },
+          "nanobot/runtime_context.py": {
+            "bytes": 8399,
+            "sha256": "d6e012e9d9682007aef36bffbf652416e5820db4d23250d743018038bf32b31c"
+          },
+          "nanobot/session/manager.py": {
+            "bytes": 38431,
+            "sha256": "6d3823635a632b08f0498b58d0f5e7da5b4b4f7055a57d1814c21b6f0171282b"
+          },
+          "nanobot/utils/gitstore.py": {
+            "bytes": 20808,
+            "sha256": "1be88581e9a6ffad8b754b12cd900d29e58a08735777f53e497434b6eb2adbb0"
+          },
+          "nanobot/utils/helpers.py": {
+            "bytes": 31282,
+            "sha256": "ea6f080872efaa4e534c26c558b78844f169c16630bcc34f2b587b817cdac33f"
+          },
+          "nanobot/utils/prompt_templates.py": {
+            "bytes": 1192,
+            "sha256": "6d052c2d5c0c974adb5e46cde2f3e0358f4657d3eb400c757797abd6efe39020"
+          },
+          "nanobot/utils/subagent_channel_display.py": {
+            "bytes": 2139,
+            "sha256": "e8c04a0f5b253ce6875cf73c56501129a2a96637e16f5fc79a12cfe788d5554e"
+          },
+          "nanobot/utils/workspace_prompts.py": {
+            "bytes": 1910,
+            "sha256": "b75c85dd5ddf71a258ec61d9bceee3f43f583a6488e4beccaa33c5a7ed9edc96"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "322b85424b9a0afcdca131dada8ae5e498687b96c026405dbb469f8311a7762b",
+      "spec": "8f4e1a2acd22dcb6a841747b105dd20ae83cb67218190f44f94c049a9eadae07"
+    },
+    "nano-restart": {
+      "files": {
+        "after": {
+          "nanobot/cron/binding.py": {
+            "bytes": 810,
+            "sha256": "409c1e46eedadf53277ba884a0b00cbc97805871663c2287f909094980d421b8"
+          },
+          "nanobot/cron/service.py": {
+            "bytes": 39141,
+            "sha256": "359ee22517fa57d0e3a4b8691d0d6e0dde5b413b3376a31cf68be8c7d065562f"
+          },
+          "nanobot/cron/session_turns.py": {
+            "bytes": 2240,
+            "sha256": "bcc45829186d0da6c16c31e3fda321d8d17ade6c77ed14f367c70494aa7af571"
+          },
+          "nanobot/cron/types.py": {
+            "bytes": 7309,
+            "sha256": "996fa7d39814cdee36d20e6f56909ce8b23c7596a4afd8310c0e114530a921f1"
+          },
+          "nanobot/runtime_context.py": {
+            "bytes": 8985,
+            "sha256": "e74c50b8d7d68a063721c0aa7ee52af5737e13875d8e88efaa490cc87da026ce"
+          },
+          "nanobot/session/automation_spec.py": {
+            "bytes": 1742,
+            "sha256": "3d878b707e827d9ed0fcf996424cd3b348e4a3649f72274c21b66d18494f4482"
+          },
+          "nanobot/utils/dict_keys.py": {
+            "bytes": 426,
+            "sha256": "52cb11210a9074db37e5c1c7ae3d5ecd3ffead8ba6765b2e3fc485d01249ad21"
+          },
+          "nanobot/utils/file_io.py": {
+            "bytes": 1095,
+            "sha256": "863436efe9428d45dc5e6714c57dead250490814a75a2630498132955fd01365"
+          },
+          "nanobot/utils/helpers.py": {
+            "bytes": 37029,
+            "sha256": "4df93c7be26848ed506f2377a3e76a5a4deacdd42f72dc74a8aaa6945665928a"
+          },
+          "nanobot/utils/run_records.py": {
+            "bytes": 926,
+            "sha256": "d81fe716bca9f5e74e719ca41461f4bf050ebad5fdca84b529c05f4936f81b4a"
+          }
+        },
+        "before": {
+          "nanobot/cron/binding.py": {
+            "bytes": 810,
+            "sha256": "409c1e46eedadf53277ba884a0b00cbc97805871663c2287f909094980d421b8"
+          },
+          "nanobot/cron/service.py": {
+            "bytes": 37975,
+            "sha256": "2bd959e1b6359efc87710db1b60540e00858bc5e2a1d61ff87b7d966dd4cff6b"
+          },
+          "nanobot/cron/session_turns.py": {
+            "bytes": 2240,
+            "sha256": "bcc45829186d0da6c16c31e3fda321d8d17ade6c77ed14f367c70494aa7af571"
+          },
+          "nanobot/cron/types.py": {
+            "bytes": 7309,
+            "sha256": "996fa7d39814cdee36d20e6f56909ce8b23c7596a4afd8310c0e114530a921f1"
+          },
+          "nanobot/runtime_context.py": {
+            "bytes": 8985,
+            "sha256": "e74c50b8d7d68a063721c0aa7ee52af5737e13875d8e88efaa490cc87da026ce"
+          },
+          "nanobot/session/automation_spec.py": {
+            "bytes": 1742,
+            "sha256": "3d878b707e827d9ed0fcf996424cd3b348e4a3649f72274c21b66d18494f4482"
+          },
+          "nanobot/utils/dict_keys.py": {
+            "bytes": 426,
+            "sha256": "52cb11210a9074db37e5c1c7ae3d5ecd3ffead8ba6765b2e3fc485d01249ad21"
+          },
+          "nanobot/utils/file_io.py": {
+            "bytes": 1095,
+            "sha256": "863436efe9428d45dc5e6714c57dead250490814a75a2630498132955fd01365"
+          },
+          "nanobot/utils/helpers.py": {
+            "bytes": 37029,
+            "sha256": "4df93c7be26848ed506f2377a3e76a5a4deacdd42f72dc74a8aaa6945665928a"
+          },
+          "nanobot/utils/run_records.py": {
+            "bytes": 926,
+            "sha256": "d81fe716bca9f5e74e719ca41461f4bf050ebad5fdca84b529c05f4936f81b4a"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "fe2202d0ccdd672cd168db1ad930bfa516f3c54e58bbbda1ab900f9a6749b7ed",
+      "spec": "62fb91549b004c37cff9ab669d5027a196fc2bcc3162838dc424584d0e719cb3"
+    },
+    "nano-trigger": {
+      "files": {
+        "after": {
+          "nanobot/triggers/local_types.py": {
+            "bytes": 5040,
+            "sha256": "ddd35b7d3fa22d1a0fc1fe487da7d92080236b559ce07126ba912df42c09c2ca"
+          },
+          "nanobot/utils/dict_keys.py": {
+            "bytes": 426,
+            "sha256": "52cb11210a9074db37e5c1c7ae3d5ecd3ffead8ba6765b2e3fc485d01249ad21"
+          }
+        },
+        "before": {
+          "nanobot/triggers/local_types.py": {
+            "bytes": 5000,
+            "sha256": "354a3ea4bb56b26fb9d0839825456daec12b7d0f024862c2424e9977c1e61161"
+          },
+          "nanobot/utils/dict_keys.py": {
+            "bytes": 426,
+            "sha256": "52cb11210a9074db37e5c1c7ae3d5ecd3ffead8ba6765b2e3fc485d01249ad21"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "d4785f4b904910bae9efbb9e1f2114df74eddce4d9ffe3af57e7a01857f4cdf8",
+      "spec": "0f49ca0d6aff5959704c46347763d5641f9c3bd939d23ec21df309c618aaf462"
+    },
+    "sdk-batch": {
+      "files": {
+        "after": {
+          "src/agents/memory/sqlite_session.py": {
+            "bytes": 15646,
+            "sha256": "29a8b1b906b49ccf3cd6a1f6fd76123fac7012d86c3e50b4c9dfedabecff096e"
+          }
+        },
+        "before": {
+          "src/agents/memory/sqlite_session.py": {
+            "bytes": 15093,
+            "sha256": "8904277cb3ca878054d86b91fcaa1b74927904296d9552a50056daf864d2b46b"
+          }
+        }
+      },
+      "language": "python",
+      "probe": "42003542087160c4dfa232c0b58cb870349c04da5f9c44c9f592223d76fdcb59",
+      "spec": "64e65b618b0f34ab121d06585fd4a89b44435d55b987a9c5839400fe95d07e2f"
+    }
+  },
+  "schema": "upkeepbench.incidents/1",
+  "workers": {
+    "node": {
+      "image": "node@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4",
+      "launcher": "61ceec7df72ddcd9152cee757ce2abca21fd94dfd6e0dd8a71742260e66b9af3",
+      "platform": "linux/amd64"
+    },
+    "python": {
+      "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "launcher": "abd2f2129ccf956b700e3ae4dcf7f3cff9a9d1096c87dcb9ee8dc13e3ae1b475",
+      "platform": "linux/amd64"
+    }
+  }
+}

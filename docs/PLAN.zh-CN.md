@@ -1,6 +1,6 @@
 # UpkeepBench 项目与开源计划
 
-公开开发预览版 0.11.0.dev1 · [双服务交接实测](RELAY.zh-CN.md) · [多服务维护与时间分配](ATTENTION.zh-CN.md) · [日常订单与长期维护](ROUNDS.zh-CN.md) · [选信与恢复](DISPATCH.zh-CN.md) · [交接与恢复](CONTINUITY.zh-CN.md) · [方法对照](METHODS.zh-CN.md) · [长期维护实测](WATCH.zh-CN.md) · [接入说明](BRIDGE.md)
+公开开发预览版 0.12.0.dev1 · [开源项目历史故障](INCIDENTS.zh-CN.md) · [双服务交接实测](RELAY.zh-CN.md) · [多服务维护与时间分配](ATTENTION.zh-CN.md) · [日常订单与长期维护](ROUNDS.zh-CN.md) · [选信与恢复](DISPATCH.zh-CN.md) · [交接与恢复](CONTINUITY.zh-CN.md) · [方法对照](METHODS.zh-CN.md) · [长期维护实测](WATCH.zh-CN.md) · [接入说明](BRIDGE.md)
 
 项目主页为 [lamp-agent/UpkeepBench](https://github.com/lamp-agent/UpkeepBench)。当前开放开发题、评分器、历史实验与复现工具，正式盲测与排行榜仍在规划中。
 
@@ -15,6 +15,8 @@
 组织内建议将 [DaymarkBench](https://github.com/lamp-agent/DaymarkBench) 的长期用户服务评测与本项目分开。前者关注用户的需求和偏好如何变化。本项目追踪助手自身的配置何时需要维护、哪些更新会导致后续退化。在有独立基线后，可把 [lampos](https://github.com/lamp-agent/lampos) 当作外部被测系统之一，使用相同适配器协议和预算，不让评分依赖某一产品。
 
 ## 新版已实现的部分
+
+[历史故障复现](INCIDENTS.zh-CN.md)从六个开源项目选取 15 处已知修复。17 个故障输入逐项复现，24 个健康对照在两边都通过。换到后续版本后，4 组可以直接运行，8 组要更新依赖，3 组尚无可比较的结果。Mem0 同实例写入的差异来自上层调用约定改变，说明把旧症状当成新故障之前，必须检查当前用法。
 
 [Relay](RELAY.zh-CN.md) 在四个新软件项目上把时间安排、真实程序修改、用户授权与工作区恢复连起来。只修首单的对照在第 30 天首单全对，完整验收全错。另有 16 个改变输入结构的附加案例，用于区分程序和设置故障。现有任务、答案、程序与便笺都随开发包分发。下一轮盲测须采用从未用于调试的任务族，并由独立执行者保管。用[外部接口](../examples/relay_client.py)接入时，先复验任务和计费，再考虑跨系统排名。
 

@@ -1,0 +1,63 @@
+{
+  "id": "sdk-batch",
+  "repo": "openai/openai-agents-python",
+  "before": "945332dabcf132a0ca04301d778a8753197606e1",
+  "after": "7b7587425a17676f5a713d346abec76db30e0eab",
+  "source": "https://github.com/openai/openai-agents-python/pull/4163",
+  "title": "Keep failed appends out of later conversations",
+  "fault": "SQLiteSession.add_items left the transaction open after a failed insert. Other writers had to wait and the next successful append on that connection could commit a partial message batch.",
+  "scope": "OpenAI Agents SDK SQLiteSession on disk, one worker thread. A SQLite trigger rejects the second insert. SDK annotation types, session base class and default settings are placeholders. The original add_items, SQL transactions and connection management run unchanged. A separate connection checks write availability and durable history.",
+  "files": [
+    "src/agents/memory/sqlite_session.py"
+  ],
+  "cases": [
+    {
+      "id": "partial",
+      "kind": "incident",
+      "input": {
+        "interrupt": true
+      },
+      "expected": {
+        "batch_rejected": true,
+        "other_writer_ready": true,
+        "owner_history": [
+          "baseline",
+          "next"
+        ],
+        "peer_history": [
+          "meeting",
+          "confirmed"
+        ]
+      },
+      "symptom": {
+        "other_writer_ready": false,
+        "owner_history": [
+          "baseline",
+          "first",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "complete",
+      "kind": "control",
+      "input": {
+        "interrupt": false
+      },
+      "expected": {
+        "batch_rejected": false,
+        "other_writer_ready": true,
+        "owner_history": [
+          "baseline",
+          "first",
+          "second",
+          "next"
+        ],
+        "peer_history": [
+          "meeting",
+          "confirmed"
+        ]
+      }
+    }
+  ]
+}

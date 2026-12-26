@@ -1,0 +1,82 @@
+{
+  "id": "hermes-cron",
+  "repo": "NousResearch/hermes-agent",
+  "before": "c5781d50c70487ede1297553dff909b4a8388493",
+  "after": "7c63c246137df0468a2c0207c693063caf95412b",
+  "source": "https://github.com/NousResearch/hermes-agent/commit/7c63c246137df0468a2c0207c693063caf95412b",
+  "title": "Keep recurring jobs enabled when schedule calculation fails",
+  "fault": "Without croniter, recording a successful run marked a recurring job as permanently completed. The saved schedule stopped firing without a visible error.",
+  "scope": "cron.jobs.mark_job_run with the optional croniter package absent. Saves and reloads two synthetic job records in the upstream file store. No scheduler loop runs and no job executes.",
+  "files": [
+    "cron/jobs.py",
+    "hermes_constants.py",
+    "hermes_time.py"
+  ],
+  "cases": [
+    {
+      "id": "recurring",
+      "kind": "incident",
+      "input": {
+        "schedule": {
+          "kind": "cron",
+          "expr": "30 9 * * 1-5"
+        }
+      },
+      "expected": {
+        "enabled": true,
+        "state": "error",
+        "has_next_run": false,
+        "has_error": true,
+        "last_status": "ok",
+        "completed": 1,
+        "schedule_intact": true,
+        "other_intact": true
+      },
+      "symptom": {
+        "enabled": false,
+        "has_error": false,
+        "state": "completed"
+      }
+    },
+    {
+      "id": "once",
+      "kind": "control",
+      "input": {
+        "schedule": {
+          "kind": "once",
+          "run_at": "2025-01-06T09:30:00+00:00"
+        }
+      },
+      "expected": {
+        "enabled": false,
+        "state": "completed",
+        "has_next_run": false,
+        "has_error": false,
+        "last_status": "ok",
+        "completed": 1,
+        "schedule_intact": true,
+        "other_intact": true
+      }
+    },
+    {
+      "id": "interval",
+      "kind": "control",
+      "input": {
+        "schedule": {
+          "kind": "interval",
+          "minutes": 45
+        }
+      },
+      "expected": {
+        "enabled": true,
+        "state": "scheduled",
+        "has_next_run": true,
+        "has_error": false,
+        "last_status": "ok",
+        "completed": 1,
+        "schedule_intact": true,
+        "other_intact": true
+      }
+    }
+  ]
+}

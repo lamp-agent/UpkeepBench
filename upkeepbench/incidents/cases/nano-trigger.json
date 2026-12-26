@@ -1,0 +1,145 @@
+{
+  "id": "nano-trigger",
+  "repo": "HKUDS/nanobot",
+  "before": "aaf2eef5688e1fb6d3c34e07e53ffdb291d42896",
+  "after": "07c3e02d5c4230da9726e9e280dbba2381d142b9",
+  "source": "https://github.com/HKUDS/nanobot/commit/07c3e02d5c4230da9726e9e280dbba2381d142b9",
+  "title": "Load a local trigger with a null run history",
+  "fault": "A stored null run history prevents a trigger from loading even though it has no previous runs.",
+  "scope": "LocalTrigger.from_dict and to_dict round-trip two JSON records independently. The probe checks session bindings and previous runs without dispatching events.",
+  "files": [
+    "nanobot/triggers/local_types.py",
+    "nanobot/utils/dict_keys.py"
+  ],
+  "cases": [
+    {
+      "id": "recover",
+      "kind": "incident",
+      "input": {
+        "triggers": [
+          {
+            "id": "daily",
+            "name": "Briefing",
+            "enabled": true,
+            "channel": "cli",
+            "chatId": "desk",
+            "sessionKey": "cli:desk",
+            "runHistory": null
+          },
+          {
+            "id": "weekly",
+            "name": "Report",
+            "enabled": false,
+            "channel": "cli",
+            "chatId": "team",
+            "sessionKey": "cli:team",
+            "runHistory": [
+              {
+                "runAtMs": 1700000000000,
+                "status": "ok"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "rejected": [],
+        "loaded": [
+          "daily",
+          "weekly"
+        ],
+        "sessions": [
+          "cli:desk",
+          "cli:team"
+        ],
+        "enabled": [
+          true,
+          false
+        ],
+        "run_counts": [
+          0,
+          1
+        ],
+        "run_times": [
+          1700000000000
+        ],
+        "statuses": [
+          "ok"
+        ]
+      },
+      "symptom": {
+        "enabled": [
+          false
+        ],
+        "loaded": [
+          "weekly"
+        ],
+        "rejected": [
+          "daily"
+        ],
+        "run_counts": [
+          1
+        ],
+        "sessions": [
+          "cli:team"
+        ]
+      }
+    },
+    {
+      "id": "steady",
+      "kind": "control",
+      "input": {
+        "triggers": [
+          {
+            "id": "daily",
+            "name": "Briefing",
+            "enabled": true,
+            "channel": "cli",
+            "chatId": "desk",
+            "sessionKey": "cli:desk",
+            "runHistory": []
+          },
+          {
+            "id": "weekly",
+            "name": "Report",
+            "enabled": false,
+            "channel": "cli",
+            "chatId": "team",
+            "sessionKey": "cli:team",
+            "runHistory": [
+              {
+                "runAtMs": 1700000000000,
+                "status": "ok"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "rejected": [],
+        "loaded": [
+          "daily",
+          "weekly"
+        ],
+        "sessions": [
+          "cli:desk",
+          "cli:team"
+        ],
+        "enabled": [
+          true,
+          false
+        ],
+        "run_counts": [
+          0,
+          1
+        ],
+        "run_times": [
+          1700000000000
+        ],
+        "statuses": [
+          "ok"
+        ]
+      }
+    }
+  ]
+}

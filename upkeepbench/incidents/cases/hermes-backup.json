@@ -1,0 +1,88 @@
+{
+  "id": "hermes-backup",
+  "repo": "NousResearch/hermes-agent",
+  "before": "bf8effad023b275aca2ea4b674efc45f4ba7e88f",
+  "after": "3581131e7de1560633c921b4782ea87dcbac3a9e",
+  "source": "https://github.com/NousResearch/hermes-agent/commit/3581131e7de1560633c921b4782ea87dcbac3a9e",
+  "title": "Recover skills left in backup directories after an interrupted update",
+  "fault": "Sync treated a missing skill directory as a deliberate deletion even when the previous copy still existed beside it in a .bak directory.",
+  "scope": "tools.skills_sync.sync_skills on a staged post-interruption directory tree. Exercises manifest writes, recovery, another skill's upgrade and a repeat sync. An empty yaml module satisfies an unused import in utils.",
+  "files": [
+    "tools/skills_sync.py",
+    "hermes_constants.py",
+    "agent/skill_utils.py",
+    "tools/skill_usage.py",
+    "utils.py"
+  ],
+  "cases": [
+    {
+      "id": "recover",
+      "kind": "incident",
+      "input": {
+        "backup": true,
+        "edited": false
+      },
+      "expected": {
+        "installed": "Keep the date and title.",
+        "backup_present": false,
+        "user_modified": [],
+        "updated": [
+          "calendar",
+          "notes"
+        ],
+        "calendar": "Show the full week.",
+        "repeat_updates": []
+      },
+      "symptom": {
+        "backup_present": true,
+        "installed": "",
+        "updated": [
+          "calendar"
+        ]
+      }
+    },
+    {
+      "id": "custom",
+      "kind": "incident",
+      "input": {
+        "backup": true,
+        "edited": true
+      },
+      "expected": {
+        "installed": "Keep my margin notes.",
+        "backup_present": false,
+        "user_modified": [
+          "notes"
+        ],
+        "updated": [
+          "calendar"
+        ],
+        "calendar": "Show the full week.",
+        "repeat_updates": []
+      },
+      "symptom": {
+        "backup_present": true,
+        "installed": "",
+        "user_modified": []
+      }
+    },
+    {
+      "id": "removed",
+      "kind": "control",
+      "input": {
+        "backup": false,
+        "edited": false
+      },
+      "expected": {
+        "installed": "",
+        "backup_present": false,
+        "user_modified": [],
+        "updated": [
+          "calendar"
+        ],
+        "calendar": "Show the full week.",
+        "repeat_updates": []
+      }
+    }
+  ]
+}

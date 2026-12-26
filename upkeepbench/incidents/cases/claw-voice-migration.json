@@ -1,0 +1,102 @@
+{
+  "id": "claw-voice-migration",
+  "repo": "openclaw/openclaw",
+  "before": "cd0f6f487e1819b006b6c11968233ed76523754e",
+  "after": "bbe43410ed8ad76986f6bd5ef5351900e828feef",
+  "source": "https://github.com/openclaw/openclaw/pull/134018",
+  "title": "Keep current voice settings during migration",
+  "fault": "Legacy speech recognition settings overwrote newer choices in the provider configuration when both shapes existed.",
+  "scope": "Calls migrateVoiceCallLegacyConfigInput twice on in-memory model and timing settings. Both workspace aliases resolve to original TypeScript modules. The probe excludes Doctor orchestration, file writes and calls to providers.",
+  "files": [
+    "extensions/voice-call/src/config-migration.ts",
+    "src/plugin-sdk/string-coerce-runtime.ts",
+    "packages/normalization-core/src/string-coerce.ts",
+    "packages/normalization-core/src/number-coercion.ts",
+    "packages/normalization-core/src/record-coerce.ts",
+    "packages/normalization-core/src/string-normalization.ts",
+    "src/utils/boolean.ts",
+    "src/shared/string-sample.ts"
+  ],
+  "cases": [
+    {
+      "id": "mixed",
+      "kind": "incident",
+      "input": {
+        "streaming": {
+          "enabled": true,
+          "provider": "openai",
+          "sttModel": "whisper-1",
+          "silenceDurationMs": 650,
+          "vadThreshold": 1,
+          "providers": {
+            "openai": {
+              "model": "gpt-4o-transcribe",
+              "vadThreshold": 0
+            }
+          }
+        }
+      },
+      "expected": {
+        "model": "gpt-4o-transcribe",
+        "silence_ms": 650,
+        "threshold": 0,
+        "streaming_enabled": true,
+        "legacy_fields": [],
+        "input_intact": true,
+        "repeat_stable": true
+      },
+      "symptom": {
+        "model": "whisper-1",
+        "threshold": 1
+      }
+    },
+    {
+      "id": "legacy",
+      "kind": "control",
+      "input": {
+        "streaming": {
+          "enabled": true,
+          "provider": "openai",
+          "sttModel": "whisper-1",
+          "silenceDurationMs": 650,
+          "vadThreshold": 1
+        }
+      },
+      "expected": {
+        "model": "whisper-1",
+        "silence_ms": 650,
+        "threshold": 1,
+        "streaming_enabled": true,
+        "legacy_fields": [],
+        "input_intact": true,
+        "repeat_stable": true
+      }
+    },
+    {
+      "id": "current",
+      "kind": "control",
+      "input": {
+        "streaming": {
+          "enabled": false,
+          "provider": "openai",
+          "providers": {
+            "openai": {
+              "model": "gpt-4o-transcribe",
+              "silenceDurationMs": 900,
+              "vadThreshold": 0
+            }
+          }
+        }
+      },
+      "expected": {
+        "model": "gpt-4o-transcribe",
+        "silence_ms": 900,
+        "threshold": 0,
+        "streaming_enabled": false,
+        "legacy_fields": [],
+        "input_intact": true,
+        "repeat_stable": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="438" viewBox="0 0 1280 438" role="img" aria-labelledby="title desc">
+<title id="title">Which events survive compaction?</title>
+<desc id="desc">After event two has been processed, the original store drops events three and four as well. The fixed store keeps all pending events. When five are processed, both keep only five and six.</desc>
+<rect x="0" y="0" width="1280" height="438" rx="20" fill="#f4f7f5"/>
+<text x="42" y="46" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#006b5a">UPKEEPBENCH    /    NANOBOT    /    MEMORY</text>
+<text x="42" y="97" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="39" font-weight="650" letter-spacing="0" fill="#112f40">Which events survive compaction?</text>
+<text x="1237" y="94" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="0" fill="#112f40">History limit   2</text>
+<rect x="36" y="124" width="1208" height="122" rx="12" fill="#ffffff"/>
+<text x="56" y="175" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="650" letter-spacing="0" fill="#112f40">Processed through 2</text>
+<text x="56" y="210" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="0" fill="#586e76">Pending events lost</text>
+<text x="345" y="166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="0" fill="#112f40">Before</text>
+<rect x="456" y="137" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="494" y="167" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">1</text>
+<rect x="542" y="137" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="580" y="167" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">2</text>
+<rect x="628" y="137" width="76" height="42" rx="8" fill="#ffe9d8"/>
+<text x="666" y="167" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#9b3d0d">3</text>
+<rect x="714" y="137" width="76" height="42" rx="8" fill="#ffe9d8"/>
+<text x="752" y="167" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#9b3d0d">4</text>
+<rect x="800" y="137" width="76" height="42" rx="8" fill="#006858"/>
+<text x="838" y="167" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="white">5</text>
+<rect x="886" y="137" width="76" height="42" rx="8" fill="#006858"/>
+<text x="924" y="167" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="white">6</text>
+<text x="996" y="166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="0" fill="#9b3d0d">Lost 3 and 4</text>
+<text x="345" y="217" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="0" fill="#112f40">After</text>
+<rect x="456" y="188" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="494" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">1</text>
+<rect x="542" y="188" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="580" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">2</text>
+<rect x="628" y="188" width="76" height="42" rx="8" fill="#006858"/>
+<text x="666" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="white">3</text>
+<rect x="714" y="188" width="76" height="42" rx="8" fill="#006858"/>
+<text x="752" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="white">4</text>
+<rect x="800" y="188" width="76" height="42" rx="8" fill="#006858"/>
+<text x="838" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="white">5</text>
+<rect x="886" y="188" width="76" height="42" rx="8" fill="#006858"/>
+<text x="924" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="white">6</text>
+<text x="996" y="217" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="0" fill="#006858">All pending kept</text>
+<rect x="36" y="256" width="1208" height="122" rx="12" fill="#ffffff"/>
+<text x="56" y="307" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="650" letter-spacing="0" fill="#112f40">Processed through 5</text>
+<text x="56" y="342" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="0" fill="#586e76">Healthy control</text>
+<text x="345" y="298" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="0" fill="#112f40">Before</text>
+<rect x="456" y="269" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="494" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">1</text>
+<rect x="542" y="269" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="580" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">2</text>
+<rect x="628" y="269" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="666" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">3</text>
+<rect x="714" y="269" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="752" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">4</text>
+<rect x="800" y="269" width="76" height="42" rx="8" fill="#006858"/>
+<text x="838" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="white">5</text>
+<rect x="886" y="269" width="76" height="42" rx="8" fill="#006858"/>
+<text x="924" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="white">6</text>
+<text x="996" y="298" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="0" fill="#006858">Last two kept</text>
+<text x="345" y="349" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="0" fill="#112f40">After</text>
+<rect x="456" y="320" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="494" y="350" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">1</text>
+<rect x="542" y="320" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="580" y="350" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">2</text>
+<rect x="628" y="320" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="666" y="350" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">3</text>
+<rect x="714" y="320" width="76" height="42" rx="8" fill="#eef1f3"/>
+<text x="752" y="350" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#697f86">4</text>
+<rect x="800" y="320" width="76" height="42" rx="8" fill="#006858"/>
+<text x="838" y="350" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="white">5</text>
+<rect x="886" y="320" width="76" height="42" rx="8" fill="#006858"/>
+<text x="924" y="350" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="white">6</text>
+<text x="996" y="349" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="0" fill="#006858">Last two kept</text>
+<rect x="42" y="402" width="16" height="16" rx="4" fill="#006858"/>
+<text x="68" y="416" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0" fill="#112f40">Retained</text>
+<rect x="240" y="402" width="16" height="16" rx="4" fill="#d7e0e2"/>
+<text x="266" y="416" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0" fill="#112f40">Dropped after processing</text>
+<rect x="600" y="402" width="16" height="16" rx="4" fill="#f3bb94"/>
+<text x="626" y="416" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0" fill="#112f40">Dropped while pending</text>
+<text x="1236" y="416" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0" fill="#51696f">6 events   /   2 revisions</text>
+</svg>

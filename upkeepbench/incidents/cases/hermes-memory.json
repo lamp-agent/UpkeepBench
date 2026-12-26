@@ -1,0 +1,106 @@
+{
+  "id": "hermes-memory",
+  "repo": "NousResearch/hermes-agent",
+  "before": "a7b44e70a57f60130d76e243c96c5f54df43a862",
+  "after": "c2bc93588f10f18c5611f8b68f0754d2d9c7a9fa",
+  "source": "https://github.com/NousResearch/hermes-agent/commit/c2bc93588f10f18c5611f8b68f0754d2d9c7a9fa",
+  "title": "Edit an exact memory entry that also appears in a longer note",
+  "fault": "When a saved note also appeared inside another entry, the store rejected even an exact match as ambiguous. A batch containing the same edit was rolled back.",
+  "scope": "tools.memory_tool_store.MemoryStore.replace and apply_batch with a fresh store reading MEMORY.md and USER.md after each edit. Uses the upstream file writer and locking code. Placeholder base classes satisfy unrelated YAML imports in utils.",
+  "files": [
+    "tools/memory_tool_store.py",
+    "tools/memory_tool.py",
+    "tools/registry.py",
+    "tools/threat_patterns.py",
+    "hermes_constants.py",
+    "utils.py"
+  ],
+  "cases": [
+    {
+      "id": "exact",
+      "kind": "incident",
+      "input": {
+        "batch": false,
+        "query": "Use blue labels"
+      },
+      "expected": {
+        "success": true,
+        "entries": [
+          "Use blue labels for archived drafts",
+          "Use green labels"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ]
+      },
+      "symptom": {
+        "entries": [
+          "Use blue labels for archived drafts",
+          "Use blue labels"
+        ],
+        "success": false
+      }
+    },
+    {
+      "id": "batch",
+      "kind": "incident",
+      "input": {
+        "batch": true,
+        "query": "Use blue labels"
+      },
+      "expected": {
+        "success": true,
+        "entries": [
+          "Use blue labels for archived drafts",
+          "Keep weekly copies"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ]
+      },
+      "symptom": {
+        "entries": [
+          "Use blue labels for archived drafts",
+          "Use blue labels"
+        ],
+        "success": false
+      }
+    },
+    {
+      "id": "unique",
+      "kind": "control",
+      "input": {
+        "batch": false,
+        "query": "archived drafts"
+      },
+      "expected": {
+        "success": true,
+        "entries": [
+          "Use green labels",
+          "Use blue labels"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ]
+      }
+    },
+    {
+      "id": "ambiguous",
+      "kind": "control",
+      "input": {
+        "batch": true,
+        "query": "blue labels"
+      },
+      "expected": {
+        "success": false,
+        "entries": [
+          "Use blue labels for archived drafts",
+          "Use blue labels"
+        ],
+        "profile": [
+          "Prefers short summaries"
+        ]
+      }
+    }
+  ]
+}

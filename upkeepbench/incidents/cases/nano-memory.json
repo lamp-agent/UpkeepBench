@@ -1,0 +1,96 @@
+{
+  "id": "nano-memory",
+  "repo": "HKUDS/nanobot",
+  "before": "c13df29457c287613c8606c4f9005c0b9f18bf68",
+  "after": "7fd28c9f061a3f8d57ccc1b173588e136224321f",
+  "source": "https://github.com/HKUDS/nanobot/commit/7fd28c9f061a3f8d57ccc1b173588e136224321f",
+  "title": "Protect pending memories during history compaction",
+  "fault": "Trimming the history file to a fixed length can erase events that the memory consolidation process has yet to read.",
+  "scope": "MemoryStore appends events, persists the Dream cursor, compacts history and reopens the workspace. Logging uses a stand-in. Tokenization and template rendering have import-only placeholders. No model or Git operation runs.",
+  "files": [
+    "nanobot/agent/memory.py",
+    "nanobot/runtime_context.py",
+    "nanobot/session/manager.py",
+    "nanobot/config/paths.py",
+    "nanobot/utils/gitstore.py",
+    "nanobot/utils/helpers.py",
+    "nanobot/utils/prompt_templates.py",
+    "nanobot/utils/subagent_channel_display.py",
+    "nanobot/utils/workspace_prompts.py"
+  ],
+  "cases": [
+    {
+      "id": "recover",
+      "kind": "incident",
+      "input": {
+        "limit": 2,
+        "processed": 2,
+        "memory": "Use the weekday calendar.",
+        "events": [
+          "Review inbox",
+          "Sort reminders",
+          "Move standup to 10",
+          "Confirm new time",
+          "Draft agenda",
+          "Send agenda"
+        ]
+      },
+      "expected": {
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "pending": [
+          "Move standup to 10",
+          "Confirm new time",
+          "Draft agenda",
+          "Send agenda"
+        ],
+        "processed": 2,
+        "memory": "Use the weekday calendar.",
+        "next_cursor": 7
+      },
+      "symptom": {
+        "pending": [
+          "Draft agenda",
+          "Send agenda"
+        ],
+        "retained": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": "steady",
+      "kind": "control",
+      "input": {
+        "limit": 2,
+        "processed": 5,
+        "memory": "Use the weekday calendar.",
+        "events": [
+          "Review inbox",
+          "Sort reminders",
+          "Move standup to 10",
+          "Confirm new time",
+          "Draft agenda",
+          "Send agenda"
+        ]
+      },
+      "expected": {
+        "retained": [
+          5,
+          6
+        ],
+        "pending": [
+          "Send agenda"
+        ],
+        "processed": 5,
+        "memory": "Use the weekday calendar.",
+        "next_cursor": 7
+      }
+    }
+  ]
+}

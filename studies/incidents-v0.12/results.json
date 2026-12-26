@@ -1,0 +1,581 @@
+{
+  "changes": {
+    "claw-keyword-recall": {
+      "changed_files": [
+        "extensions/memory-core/src/memory/keyword-query.ts"
+      ],
+      "conditions": [
+        {
+          "id": "mixed-forms",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "matched_rows"
+            ]
+          }
+        },
+        {
+          "id": "plain-words",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "openclaw/openclaw",
+      "reproduced": true
+    },
+    "claw-session-sync": {
+      "changed_files": [
+        "extensions/memory-core/src/memory/manager-session-reindex.ts",
+        "extensions/memory-core/src/memory/manager-session-sync-state.ts"
+      ],
+      "conditions": [
+        {
+          "id": "deleted",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "sync_allowed"
+            ]
+          }
+        },
+        {
+          "id": "unchanged",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        },
+        {
+          "id": "edited",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        },
+        {
+          "id": "watch",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        },
+        {
+          "id": "rebuild",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "openclaw/openclaw",
+      "reproduced": true
+    },
+    "claw-voice-migration": {
+      "changed_files": [
+        "extensions/voice-call/src/config-migration.ts"
+      ],
+      "conditions": [
+        {
+          "id": "mixed",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "model",
+              "threshold"
+            ]
+          }
+        },
+        {
+          "id": "legacy",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        },
+        {
+          "id": "current",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "openclaw/openclaw",
+      "reproduced": true
+    },
+    "hermes-backup": {
+      "changed_files": [
+        "tools/skills_sync.py"
+      ],
+      "conditions": [
+        {
+          "id": "recover",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "backup_present",
+              "installed",
+              "updated"
+            ]
+          }
+        },
+        {
+          "id": "custom",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "backup_present",
+              "installed",
+              "user_modified"
+            ]
+          }
+        },
+        {
+          "id": "removed",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "NousResearch/hermes-agent",
+      "reproduced": true
+    },
+    "hermes-collision": {
+      "changed_files": [
+        "tools/skills_sync.py"
+      ],
+      "conditions": [
+        {
+          "id": "custom",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "first_manifest",
+              "last_manifest",
+              "user_modified"
+            ]
+          }
+        },
+        {
+          "id": "identical",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "NousResearch/hermes-agent",
+      "reproduced": true
+    },
+    "hermes-cron": {
+      "changed_files": [
+        "cron/jobs.py"
+      ],
+      "conditions": [
+        {
+          "id": "recurring",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "enabled",
+              "has_error",
+              "state"
+            ]
+          }
+        },
+        {
+          "id": "once",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        },
+        {
+          "id": "interval",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "NousResearch/hermes-agent",
+      "reproduced": true
+    },
+    "hermes-memory": {
+      "changed_files": [
+        "tools/memory_tool_store.py"
+      ],
+      "conditions": [
+        {
+          "id": "exact",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "entries",
+              "success"
+            ]
+          }
+        },
+        {
+          "id": "batch",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "entries",
+              "success"
+            ]
+          }
+        },
+        {
+          "id": "unique",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        },
+        {
+          "id": "ambiguous",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "NousResearch/hermes-agent",
+      "reproduced": true
+    },
+    "mem0-migration": {
+      "changed_files": [
+        "mem0/memory/storage.py"
+      ],
+      "conditions": [
+        {
+          "id": "legacy",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "legacy_field_retired",
+              "opened",
+              "owner_history"
+            ]
+          }
+        },
+        {
+          "id": "current",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "mem0ai/mem0",
+      "reproduced": true
+    },
+    "mem0-reset": {
+      "changed_files": [
+        "mem0/memory/storage.py"
+      ],
+      "conditions": [
+        {
+          "id": "same-manager",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "accepted",
+              "owner_after_restart"
+            ]
+          }
+        },
+        {
+          "id": "reopened",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        },
+        {
+          "id": "append",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "mem0ai/mem0",
+      "reproduced": true
+    },
+    "memu-segments": {
+      "changed_files": [
+        "src/memu/app/agentic.py"
+      ],
+      "conditions": [
+        {
+          "id": "recover",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "added",
+              "segments"
+            ]
+          }
+        },
+        {
+          "id": "steady",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "NevaMind-AI/memU",
+      "reproduced": true
+    },
+    "memu-skills": {
+      "changed_files": [
+        "src/memu/app/agentic.py"
+      ],
+      "conditions": [
+        {
+          "id": "recover",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "contents",
+              "created",
+              "dropped_segments",
+              "names",
+              "new_segments"
+            ]
+          }
+        },
+        {
+          "id": "steady",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        },
+        {
+          "id": "distinct",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "NevaMind-AI/memU",
+      "reproduced": true
+    },
+    "nano-memory": {
+      "changed_files": [
+        "nanobot/agent/memory.py"
+      ],
+      "conditions": [
+        {
+          "id": "recover",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "pending",
+              "retained"
+            ]
+          }
+        },
+        {
+          "id": "steady",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "HKUDS/nanobot",
+      "reproduced": true
+    },
+    "nano-restart": {
+      "changed_files": [
+        "nanobot/cron/service.py"
+      ],
+      "conditions": [
+        {
+          "id": "recover",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "due_ms"
+            ]
+          }
+        },
+        {
+          "id": "steady",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        },
+        {
+          "id": "overdue",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "HKUDS/nanobot",
+      "reproduced": true
+    },
+    "nano-trigger": {
+      "changed_files": [
+        "nanobot/triggers/local_types.py"
+      ],
+      "conditions": [
+        {
+          "id": "recover",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "enabled",
+              "loaded",
+              "rejected",
+              "run_counts",
+              "sessions"
+            ]
+          }
+        },
+        {
+          "id": "steady",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "HKUDS/nanobot",
+      "reproduced": true
+    },
+    "sdk-batch": {
+      "changed_files": [
+        "src/agents/memory/sqlite_session.py"
+      ],
+      "conditions": [
+        {
+          "id": "partial",
+          "kind": "incident",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": [
+              "other_writer_ready",
+              "owner_history"
+            ]
+          }
+        },
+        {
+          "id": "complete",
+          "kind": "control",
+          "matched": true,
+          "mismatches": {
+            "after": [],
+            "before": []
+          }
+        }
+      ],
+      "repo": "openai/openai-agents-python",
+      "reproduced": true
+    }
+  },
+  "design": "8dfde4c3c171970b6f37ec74a64f81597b99bb5bc459422313daf59b189c0155",
+  "ledger": "b788d86cf672eabe887a941c532e2466e5fba4bbaef53c32908611612e79c609",
+  "schema": "upkeepbench.incidents/1",
+  "totals": {
+    "changes": 15,
+    "controls": 24,
+    "corrected": 17,
+    "incidents": 17,
+    "observations": 82,
+    "preserved": 24,
+    "projects": 6,
+    "reproduced": 15
+  }
+}
