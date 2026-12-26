@@ -16,3 +16,4 @@ include = ["upkeepbench*"]
 
 [tool.setuptools.package-data]
 "upkeepbench.incidents" = ["cases/*.json", "probes/*.py", "probes/*.mjs", "adapters/*.json", "adapters/*.py"]
+"upkeepbench.memory" = ["cases.json"]

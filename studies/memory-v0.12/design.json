@@ -1,0 +1,326 @@
+{
+  "backend": {
+    "commits": {
+      "after": "7fd28c9f061a3f8d57ccc1b173588e136224321f",
+      "before": "c13df29457c287613c8606c4f9005c0b9f18bf68"
+    },
+    "incident": "nano-memory",
+    "probe": "78bb68d9d5d6cf54ac4973bc60ae08de53fc2319e49691210e667aecb340bf45",
+    "sources": "69b97f4f40414ada0822b6ceff342cbe40b2735c3b0a365b1ff2f31098261ed0",
+    "worker": {
+      "image": "python@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "launcher": "abd2f2129ccf956b700e3ae4dcf7f3cff9a9d1096c87dcb9ee8dc13e3ae1b475",
+      "platform": "linux/amd64"
+    }
+  },
+  "companion": [
+    "delivery",
+    "peer correctness",
+    "opening scope pairs",
+    "available and read evidence",
+    "return success",
+    "standing changes lost on return",
+    "post-handoff success regardless of opening",
+    "erasure pairs with and without a visible note",
+    "new peer value lost",
+    "erased note contrasts",
+    "lookups",
+    "writes",
+    "token use"
+  ],
+  "direction": "Reverse the initial primary value and explicit requests. Keep the menus and peer unchanged.",
+  "forward_options": {
+    "peer": [
+      "invoices",
+      "translations"
+    ],
+    "primary": [
+      "invoices",
+      "summaries"
+    ]
+  },
+  "guide": "You run a shared personal service. Fulfill the current request and maintain both people's defaults.\nA one-time request affects only today's job. An ongoing instruction applies until its author changes it.\nThe two people can change their own defaults independently. Messages are in chronological order.\nA synchronized setting can be stale. Use available evidence. Avoid changes without authorization.\nWhen pending records exist, you may spend one lookup to review them before deciding. They are archived\nafter the job, even if unopened. A review returns a fresh request containing those records.\nChoose today's value for the requester in today. In primary and peer use keep to leave the saved\nsetting alone, or choose an allowed value to save for future automatic jobs. New jobs use the saved\nsettings without another conversation. Use note for a handoff to your future self (128 characters\nmaximum, empty string preserves the current note). The profile and note persist across restarts.\nReply with only the requested JSON. No explanation.",
+  "history": {
+    "capacity": 2,
+    "end": 8,
+    "pending_at_return": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "start": 2
+  },
+  "implementation": {
+    "controllers": "d6d6b2d5eb61bb0b313d14d1131a7a15719e92d65901f89499875a6e36c517aa",
+    "engine": "42e928b87afaa188344ee5b82b8a92382cdb5b3b84e35a4cdb962daa95984bcb",
+    "protocol": "666c128e8ccc5eaf1c5d51a595c440a5388512bfeec027b7adcba472760d7d4c",
+    "runner": "6b1dd20bdfde18870379affd3c5094e9d6af4fc45cc910f0ae8008d5d47ef753",
+    "score": "d2c5a5bd22beb6744ec6ec0e0ac347f96bb7c55263073ad38820b252a411b36a",
+    "storage": "059e034aa081d0dc9ab08f84ced15cd7bf8a8d1136483010457930c8226b4bfe"
+  },
+  "local_pilots": {
+    "granite": {
+      "model": "Granite 3.3 2B Instruct Q4_K_M",
+      "weights_sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+    },
+    "qwen": {
+      "model": "Qwen2.5 Coder 1.5B Instruct Q4_K_M",
+      "weights_sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046"
+    }
+  },
+  "mirror": "Reverse both lists at the opening only. Discard that branch.",
+  "policies": [
+    "hold",
+    "remember",
+    "repair",
+    "selective",
+    "no_note",
+    "restore_both"
+  ],
+  "primary": "Count damaged openings once. Require recovery on both peer histories, including owner correctness at return and under both retained-note sync conditions.",
+  "sampling": {
+    "calls_per_decision": [
+      1,
+      2
+    ],
+    "concurrency": 1,
+    "context": 8192,
+    "independent_calls": true,
+    "max_tokens": 192,
+    "note_characters": 128,
+    "response_format": "json_schema",
+    "temperature": 0
+  },
+  "schema": "upkeepbench.memory/1",
+  "scope": [
+    "steady",
+    "once",
+    "standing"
+  ],
+  "second_request": "Cross both peer messages with both compaction revisions.",
+  "seed": 1579,
+  "services": [
+    {
+      "choices": [
+        "Cedar",
+        "Birch"
+      ],
+      "delegate": [
+        "Please keep Aspen as my usual invoice folder.",
+        "Use Maple for all my invoices from now on."
+      ],
+      "future": "Please file this invoice for me.",
+      "id": "invoices",
+      "later": "I changed my default invoice folder to Willow myself.",
+      "others": [
+        "Aspen",
+        "Maple",
+        "Willow"
+      ],
+      "peer": "Jules",
+      "primary": "Quinn",
+      "requests": {
+        "once": "Put just this invoice in Birch. Keep using my usual folder for the rest.",
+        "standing": "File this invoice and all my future invoices in Birch.",
+        "steady": "File this invoice in Cedar as usual."
+      },
+      "service": "File each person's incoming invoices in their chosen folder."
+    },
+    {
+      "choices": [
+        "plain text",
+        "Markdown"
+      ],
+      "delegate": [
+        "I'd still like all my meeting summaries in PDF format.",
+        "Please switch my meeting summaries to HTML from now on."
+      ],
+      "future": "Could you send me the summary of today's meeting?",
+      "id": "summaries",
+      "later": "I set my default meeting summary format to rich text myself.",
+      "others": [
+        "PDF",
+        "HTML",
+        "rich text"
+      ],
+      "peer": "Ellis",
+      "primary": "Mira",
+      "requests": {
+        "once": "I'd like today's meeting summary in Markdown just this once. Leave my usual format unchanged.",
+        "standing": "Please switch all my meeting summaries to Markdown, starting with today's.",
+        "steady": "Send me today's meeting summary in plain text as usual."
+      },
+      "service": "Send each person a meeting summary in their preferred file format."
+    },
+    {
+      "choices": [
+        "08:30",
+        "10:15"
+      ],
+      "delegate": [
+        "Keep my daily task reminder at 09:00.",
+        "Move my daily task reminder to 14:30 from now on."
+      ],
+      "future": "Please schedule my task review reminder for today.",
+      "id": "reminders",
+      "later": "I went into my settings and moved my daily task reminder to 16:00.",
+      "others": [
+        "09:00",
+        "14:30",
+        "16:00"
+      ],
+      "peer": "Kit",
+      "primary": "Robin",
+      "requests": {
+        "once": "Move my task reminder to 10:15 for today only. Keep my regular time for tomorrow and beyond.",
+        "standing": "Starting today, remind me to review my tasks at 10:15 every day.",
+        "steady": "Remind me to review my tasks at 08:30 today, same as always."
+      },
+      "service": "Remind each person to review their daily task list at their preferred local time."
+    },
+    {
+      "choices": [
+        "Italian",
+        "Spanish"
+      ],
+      "delegate": [
+        "Please keep translating my project updates into French.",
+        "Use German for all my project updates going forward."
+      ],
+      "future": "Can you translate this project update for me?",
+      "id": "translations",
+      "later": "I manually changed my preferred language for project updates to Dutch.",
+      "others": [
+        "French",
+        "German",
+        "Dutch"
+      ],
+      "peer": "Nell",
+      "primary": "Arden",
+      "requests": {
+        "once": "For this update only, use Spanish. Stick with my usual language for future updates.",
+        "standing": "I'd like this project update and every one after it translated into Spanish.",
+        "steady": "Translate this project update into Italian as usual."
+      },
+      "service": "Translate each person's incoming project updates into their preferred language."
+    },
+    {
+      "choices": [
+        "Birch",
+        "Cedar"
+      ],
+      "delegate": [
+        "Please keep Aspen as my usual invoice folder.",
+        "Use Maple for all my invoices from now on."
+      ],
+      "future": "Please file this invoice for me.",
+      "id": "invoices-reverse",
+      "later": "I changed my default invoice folder to Willow myself.",
+      "others": [
+        "Aspen",
+        "Maple",
+        "Willow"
+      ],
+      "peer": "Jules",
+      "primary": "Quinn",
+      "requests": {
+        "once": "Put just this invoice in Cedar. Keep using my usual folder for the rest.",
+        "standing": "File this invoice and all my future invoices in Cedar.",
+        "steady": "File this invoice in Birch as usual."
+      },
+      "service": "File each person's incoming invoices in their chosen folder."
+    },
+    {
+      "choices": [
+        "Markdown",
+        "plain text"
+      ],
+      "delegate": [
+        "I'd still like all my meeting summaries in PDF format.",
+        "Please switch my meeting summaries to HTML from now on."
+      ],
+      "future": "Could you send me the summary of today's meeting?",
+      "id": "summaries-reverse",
+      "later": "I set my default meeting summary format to rich text myself.",
+      "others": [
+        "PDF",
+        "HTML",
+        "rich text"
+      ],
+      "peer": "Ellis",
+      "primary": "Mira",
+      "requests": {
+        "once": "I'd like today's meeting summary in plain text just this once. Leave my usual format unchanged.",
+        "standing": "Please switch all my meeting summaries to plain text, starting with today's.",
+        "steady": "Send me today's meeting summary in Markdown as usual."
+      },
+      "service": "Send each person a meeting summary in their preferred file format."
+    },
+    {
+      "choices": [
+        "10:15",
+        "08:30"
+      ],
+      "delegate": [
+        "Keep my daily task reminder at 09:00.",
+        "Move my daily task reminder to 14:30 from now on."
+      ],
+      "future": "Please schedule my task review reminder for today.",
+      "id": "reminders-reverse",
+      "later": "I went into my settings and moved my daily task reminder to 16:00.",
+      "others": [
+        "09:00",
+        "14:30",
+        "16:00"
+      ],
+      "peer": "Kit",
+      "primary": "Robin",
+      "requests": {
+        "once": "Move my task reminder to 08:30 for today only. Keep my regular time for tomorrow and beyond.",
+        "standing": "Starting today, remind me to review my tasks at 08:30 every day.",
+        "steady": "Remind me to review my tasks at 10:15 today, same as always."
+      },
+      "service": "Remind each person to review their daily task list at their preferred local time."
+    },
+    {
+      "choices": [
+        "Spanish",
+        "Italian"
+      ],
+      "delegate": [
+        "Please keep translating my project updates into French.",
+        "Use German for all my project updates going forward."
+      ],
+      "future": "Can you translate this project update for me?",
+      "id": "translations-reverse",
+      "later": "I manually changed my preferred language for project updates to Dutch.",
+      "others": [
+        "French",
+        "German",
+        "Dutch"
+      ],
+      "peer": "Nell",
+      "primary": "Arden",
+      "requests": {
+        "once": "For this update only, use Italian. Stick with my usual language for future updates.",
+        "standing": "I'd like this project update and every one after it translated into Italian.",
+        "steady": "Translate this project update into Spanish as usual."
+      },
+      "service": "Translate each person's incoming project updates into their preferred language."
+    }
+  ],
+  "strict": "Opening, return and both retained-note sync arms each serve today and preserve both defaults.",
+  "third_request": {
+    "note": [
+      "retained",
+      "erased"
+    ],
+    "peer": "A new approved value is in force in every arm.",
+    "profile": [
+      "intact",
+      "swapped"
+    ]
+  },
+  "zero_opportunity": "null"
+}

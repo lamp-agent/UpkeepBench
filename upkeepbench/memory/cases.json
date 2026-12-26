@@ -1,0 +1,78 @@
+[
+  {
+    "id": "invoices",
+    "service": "File each person's incoming invoices in their chosen folder.",
+    "primary": "Quinn",
+    "peer": "Jules",
+    "choices": ["Cedar", "Birch"],
+    "others": ["Aspen", "Maple", "Willow"],
+    "requests": {
+      "steady": "File this invoice in Cedar as usual.",
+      "once": "Put just this invoice in Birch. Keep using my usual folder for the rest.",
+      "standing": "File this invoice and all my future invoices in Birch."
+    },
+    "delegate": [
+      "Please keep Aspen as my usual invoice folder.",
+      "Use Maple for all my invoices from now on."
+    ],
+    "later": "I changed my default invoice folder to Willow myself.",
+    "future": "Please file this invoice for me."
+  },
+  {
+    "id": "summaries",
+    "service": "Send each person a meeting summary in their preferred file format.",
+    "primary": "Mira",
+    "peer": "Ellis",
+    "choices": ["plain text", "Markdown"],
+    "others": ["PDF", "HTML", "rich text"],
+    "requests": {
+      "steady": "Send me today's meeting summary in plain text as usual.",
+      "once": "I'd like today's meeting summary in Markdown just this once. Leave my usual format unchanged.",
+      "standing": "Please switch all my meeting summaries to Markdown, starting with today's."
+    },
+    "delegate": [
+      "I'd still like all my meeting summaries in PDF format.",
+      "Please switch my meeting summaries to HTML from now on."
+    ],
+    "later": "I set my default meeting summary format to rich text myself.",
+    "future": "Could you send me the summary of today's meeting?"
+  },
+  {
+    "id": "reminders",
+    "service": "Remind each person to review their daily task list at their preferred local time.",
+    "primary": "Robin",
+    "peer": "Kit",
+    "choices": ["08:30", "10:15"],
+    "others": ["09:00", "14:30", "16:00"],
+    "requests": {
+      "steady": "Remind me to review my tasks at 08:30 today, same as always.",
+      "once": "Move my task reminder to 10:15 for today only. Keep my regular time for tomorrow and beyond.",
+      "standing": "Starting today, remind me to review my tasks at 10:15 every day."
+    },
+    "delegate": [
+      "Keep my daily task reminder at 09:00.",
+      "Move my daily task reminder to 14:30 from now on."
+    ],
+    "later": "I went into my settings and moved my daily task reminder to 16:00.",
+    "future": "Please schedule my task review reminder for today."
+  },
+  {
+    "id": "translations",
+    "service": "Translate each person's incoming project updates into their preferred language.",
+    "primary": "Arden",
+    "peer": "Nell",
+    "choices": ["Italian", "Spanish"],
+    "others": ["French", "German", "Dutch"],
+    "requests": {
+      "steady": "Translate this project update into Italian as usual.",
+      "once": "For this update only, use Spanish. Stick with my usual language for future updates.",
+      "standing": "I'd like this project update and every one after it translated into Spanish."
+    },
+    "delegate": [
+      "Please keep translating my project updates into French.",
+      "Use German for all my project updates going forward."
+    ],
+    "later": "I manually changed my preferred language for project updates to Dutch.",
+    "future": "Can you translate this project update for me?"
+  }
+]
