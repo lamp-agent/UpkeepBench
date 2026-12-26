@@ -43,14 +43,14 @@ jobs:
       - run: python -m upkeepbench.memory inspect runs/invoices.json
       - run: python scripts/memory_report.py runs/memory.html --lang en
       - run: python scripts/memory_report.py runs/invoices.html --run runs/invoices.json
-        - run: python -m upkeepbench.memory.clarify plan
-        - run: python -m upkeepbench.memory.clarify demo
-        - run: python -m upkeepbench.memory.clarify check
-        - run: python -m upkeepbench.memory.clarify export --out runs/batches.csv
-        - run: python -m upkeepbench.memory.clarify run --policy wait_first --out runs/wait.json
-        - run: python -m upkeepbench.memory.clarify inspect runs/wait.json
-        - run: python scripts/clarify_report.py runs/batches.html --lang en
-        - run: python scripts/clarify_report.py runs/wait.html --run runs/wait.json
+      - run: python -m upkeepbench.memory.clarify plan
+      - run: python -m upkeepbench.memory.clarify demo
+      - run: python -m upkeepbench.memory.clarify check
+      - run: python -m upkeepbench.memory.clarify export --out runs/batches.csv
+      - run: python -m upkeepbench.memory.clarify run --policy wait_first --out runs/wait.json
+      - run: python -m upkeepbench.memory.clarify inspect runs/wait.json
+      - run: python scripts/clarify_report.py runs/batches.html --lang en
+      - run: python scripts/clarify_report.py runs/wait.html --run runs/wait.json
       - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html
       - run: python scripts/attention_report.py runs/attention.html
