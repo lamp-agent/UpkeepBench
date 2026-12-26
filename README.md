@@ -2,26 +2,53 @@
 
 **Can a personal agent maintain its memory, skills and working environment without breaking the next task?**
 
-[中文](README.zh-CN.md) · [Historical fixes](studies/incidents-v0.12/README.md) · [Agent studies](docs/STUDIES.md) · [Connect an agent](studies/relay-v0.11/README.md) · [Contribute](CONTRIBUTING.md) · [CI](https://github.com/lamp-agent/UpkeepBench/actions)
+[中文](README.zh-CN.md) · [Memory study](studies/memory-v0.12/README.md) · [Connect a controller](studies/memory-v0.12/GUIDE.md) · [Historical fixes](studies/incidents-v0.12/README.md) · [All studies](docs/STUDIES.md) · [Contribute](CONTRIBUTING.md) · [CI](https://github.com/lamp-agent/UpkeepBench/actions)
 
-An assistant has processed two of six events. Its history limit is two. A cleanup that keeps the last two events silently loses work. Now move the progress marker to event five. The same cleanup is correct.
+> Put just this invoice in Birch. Keep using my usual folder for the rest.
 
-![Nanobot retained only events 5 and 6 before the fix. With two processed, the fix keeps 3 through 6. With five processed, both versions keep 5 and 6.](docs/images/pending-history.png)
+The agent files the invoice in Birch. It also saves Birch as the default. Today's delivery looks perfect. The next invoice will go to the wrong folder.
 
-This [Nanobot change](https://github.com/HKUDS/nanobot/commit/7fd28c9f061a3f8d57ccc1b173588e136224321f) is one of **15 upstream fixes** in UpkeepBench. Each has fault inputs and nearby healthy controls. Agent studies add a second question. Given a normal request, will the assistant recognize a lasting problem, make the right change and preserve another user's settings?
+UpkeepBench checks the state that survives a restart. It runs the same decision again with just the profile write blocked, then follows the actual profile through history compaction, a colleague's independent update and a later sync.
 
-## Try it in a minute
+## Try it offline
 
-Use Python 3.10+ from a source checkout. These commands work offline with no dependencies or keys.
+From a source checkout, use Python 3.10 or later. These commands need no packages, account or model.
 
 ```sh
-python -m upkeepbench.incidents demo
-python scripts/incidents_report.py runs/incidents.html
+python -m upkeepbench.memory demo
+python scripts/memory_report.py runs/memory.html --lang en
 ```
 
-Open the HTML file locally. Inspect the inputs, original commits, before and after observations, and a later revision. Choose a new output filename for another run.
+Open `runs/memory.html`. Switch the request to a permanent change, inspect the original decisions and see what changes when the handoff note disappears. Use a new filename for each report.
 
-## What can I evaluate?
+## What went wrong?
+
+Two simple policies delivered **24 of 24** first jobs correctly. Both passed **16 of 24** checks that included the saved settings.
+
+| Policy | Temporary requests made permanent | Permanent changes missed |
+|---|---:|---:|
+| Always save the requested value | 8 / 8 | 0 / 8 |
+| Always keep the old value | 0 / 8 | 8 / 8 |
+
+The remedy depends on what survived. In the invoice case, event 3 says “just this invoice.” Event 4 is the colleague's instruction. A [Nanobot change](https://github.com/HKUDS/nanobot/commit/7fd28c9f061a3f8d57ccc1b173588e136224321f) determines whether either instruction survives compaction.
+
+![Nanobot history compaction with a limit of two. If only two events have been processed, the earlier version loses pending events three and four. With five processed, both versions correctly retain the final two.](docs/images/pending-history.png)
+
+One scripted controller saved the old value and checked the history on return. With the earlier store it recovered **0 of 8** damaged defaults across restarts. With the updated store it recovered **8 of 8**. The initial mistakes still counted, so only **32 of 48** paths passed from start to finish.
+
+The [memory study](studies/memory-v0.12/README.md) includes six transparent policies, two small local models and a separate test of indiscriminate rollback. These are synthetic service requests backed by a real storage component. The report separates what was available, what the controller read and what it later saved.
+
+## Run your own controller
+
+```sh
+python -m upkeepbench.memory run --simulate --client examples/memory_client.py --service invoices --out runs/mine.json
+python -m upkeepbench.memory inspect runs/mine.json
+python scripts/memory_report.py runs/mine.html --run runs/mine.json --lang en
+```
+
+The [sample adapter](examples/memory_client.py) runs in a fresh Python process for each call. The simulator predicts file operations offline. The [connection guide](studies/memory-v0.12/GUIDE.md) explains how to verify those operations with Docker, run a local model and export one row per decision.
+
+## Other questions
 
 | Goal | Start here | Evidence |
 |---|---|---|
@@ -33,6 +60,8 @@ Open the HTML file locally. Inspect the inputs, original commits, before and aft
 ### Reproduce a known failure
 
 ```sh
+python -m upkeepbench.incidents demo
+python scripts/incidents_report.py runs/incidents.html
 python -m upkeepbench.incidents check
 python -m upkeepbench.incidents snapshot check
 ```

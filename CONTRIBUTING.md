@@ -12,6 +12,27 @@ The archived model responses provide evidence for reproducing the studies.
 The repository does not bundle third-party packages or model weights.
 For adapted material, identify its source and explain your right to share it.
 
+## A memory maintenance case
+
+Use the [adapter guide](studies/memory-v0.12/GUIDE.md) and the
+[small client](examples/memory_client.py) to try a controller locally.
+Start with an existing service and run the [offline simulator](upkeepbench/memory/reference.py).
+Use the pinned Docker worker to check the resulting file operations.
+
+For a new case, show what the assistant actually saved and what would
+have happened without that write. Include a legitimate lasting change
+that must survive the proposed fix. Give a second person a later edit.
+If opposite instructions can yield identical observations, count how
+often any deterministic decision could be correct on those inputs.
+Keep new cases separate from the [frozen study](studies/memory-v0.12/DESIGN.md).
+Share aggregate counts and a small public example. Check any response
+text before attaching a report.
+
+```sh
+python -m unittest discover -s tests -p "test_memory*.py"
+python -m upkeepbench.memory check
+```
+
 ## A historical regression
 
 Start with [one existing change](upkeepbench/incidents/cases/nano-memory.json)

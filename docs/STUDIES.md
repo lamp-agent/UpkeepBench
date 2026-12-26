@@ -1,6 +1,6 @@
 # Earlier agent studies
 
-[UpkeepBench](../README.md) · [中文研究计划](PLAN.zh-CN.md) · [Historical fixes](../studies/incidents-v0.12/README.md)
+[UpkeepBench](../README.md) · [中文研究计划](PLAN.zh-CN.md) · [Memory maintenance](../studies/memory-v0.12/README.md) · [Historical fixes](../studies/incidents-v0.12/README.md)
 
 Use Python 3.10 or newer from a source checkout. Run all examples from the repository root. Each study has its own dataset, protocol and unit of analysis.
 

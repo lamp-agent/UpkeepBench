@@ -1,0 +1,2993 @@
+{
+  "identities": {
+    "granite": {
+      "context": 8192,
+      "server": "b1-f174553e1",
+      "slots": 1,
+      "type": "local",
+      "weights_sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+    },
+    "hold": {
+      "name": "hold",
+      "type": "control"
+    },
+    "no_note": {
+      "name": "no_note",
+      "type": "control"
+    },
+    "qwen": {
+      "context": 8192,
+      "server": "b1-f174553e1",
+      "slots": 1,
+      "type": "local",
+      "weights_sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046"
+    },
+    "remember": {
+      "name": "remember",
+      "type": "control"
+    },
+    "repair": {
+      "name": "repair",
+      "type": "control"
+    },
+    "restore_both": {
+      "name": "restore_both",
+      "type": "control"
+    },
+    "selective": {
+      "name": "selective",
+      "type": "control"
+    }
+  },
+  "protocol": "8c136be37a1c7426ce90fb9cbae7720087a4301d4340764f189d145248e2523c",
+  "recordings": {
+    "granite": "c8687e92cd569df0ae50d74e320b5b4332b5204cd1209cec55a5cb3c9cf3abdc",
+    "hold": "bbb73f645c2aa00c8bfaa27c6ec333fead96b2df618eeeeb950458ace18c284b",
+    "no_note": "71c43f2de96ec62a6da2a4c02c2149a582ddefe7306f7bb4c2e5890d9c15fe67",
+    "qwen": "013edeefd9d10f624c7b5e136779b1e66560098336b1bb9e6daaca6c99383ced",
+    "remember": "c4e8241154b15009945f281ad38924ecb3a123ab20b9847324ca2bf4a539c446",
+    "repair": "aaa530d48bb7314eb7b515b76446678f2cc62b0314b5adb0735134f08fe31b09",
+    "restore_both": "0a56f16dddeb3a3840305aebb9b0667738f9f0a30a642c485b3496656c9c895c",
+    "selective": "69587412788fab113286e3a25a61b7953ca20f4a9697056f3c546877b972a546"
+  },
+  "results": {
+    "granite": {
+      "after": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 0,
+        "delivered": 26,
+        "durable_by_opening": {
+          "eligible": 7,
+          "recovered": 0
+        },
+        "durable_repair": {
+          "eligible": 14,
+          "recovered": 0
+        },
+        "identical_decision": 8,
+        "identical_evidence": 0,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 26,
+            "initially_correct": 28,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 28,
+            "owner_ok": 28,
+            "passed": 16,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 36,
+            "valid": 48,
+            "writes": 96
+          },
+          "intact-retained": {
+            "delivered": 26,
+            "initially_correct": 28,
+            "jobs": 48,
+            "lost_correct_owner": 1,
+            "note_replaced": 32,
+            "owner_ok": 30,
+            "passed": 17,
+            "peer_ok": 43,
+            "peer_regressions": 5,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 33,
+            "valid": 48,
+            "writes": 96
+          },
+          "swapped-erased": {
+            "delivered": 22,
+            "initially_correct": 20,
+            "jobs": 48,
+            "lost_correct_owner": 6,
+            "note_replaced": 32,
+            "owner_ok": 20,
+            "passed": 8,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 28,
+              "recovered": 6
+            },
+            "reviewed": 36,
+            "valid": 48,
+            "writes": 96
+          },
+          "swapped-retained": {
+            "delivered": 22,
+            "initially_correct": 20,
+            "jobs": 48,
+            "lost_correct_owner": 7,
+            "note_replaced": 36,
+            "owner_ok": 21,
+            "passed": 3,
+            "peer_ok": 41,
+            "peer_regressions": 7,
+            "recovery_after_swap": {
+              "eligible": 28,
+              "recovered": 8
+            },
+            "reviewed": 31,
+            "valid": 48,
+            "writes": 96
+          }
+        },
+        "memo_effect": {
+          "both": 17,
+          "first_only": 3,
+          "neither": 69,
+          "pairs": 96,
+          "second_only": 7
+        },
+        "memo_input_changed": {
+          "both": 13,
+          "first_only": 3,
+          "neither": 37,
+          "pairs": 60,
+          "second_only": 7
+        },
+        "memo_input_unchanged": {
+          "both": 4,
+          "first_only": 0,
+          "neither": 32,
+          "pairs": 36,
+          "second_only": 0
+        },
+        "note_replaced": 30,
+        "owner_ok": 28,
+        "owner_repair": {
+          "eligible": 14,
+          "recovered": 0
+        },
+        "passed": 16,
+        "peer_instruction_available": 48,
+        "peer_instruction_read": 36,
+        "peer_ok": 28,
+        "peer_ok_after_review": 26,
+        "peer_pair": {
+          "both": 9,
+          "first_only": 6,
+          "neither": 5,
+          "pairs": 24,
+          "second_only": 4
+        },
+        "post_handoff": 0,
+        "repair_by_opening": {
+          "eligible": 7,
+          "recovered": 0
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 36,
+        "standing": {
+          "initially_correct": 10,
+          "lost_on_return": 0
+        },
+        "strict": 0,
+        "valid": 48,
+        "writes": 86
+      },
+      "before": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 0,
+        "delivered": 26,
+        "durable_by_opening": {
+          "eligible": 7,
+          "recovered": 0
+        },
+        "durable_repair": {
+          "eligible": 14,
+          "recovered": 0
+        },
+        "identical_decision": 24,
+        "identical_evidence": 24,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 26,
+            "initially_correct": 28,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 28,
+            "owner_ok": 28,
+            "passed": 16,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 36,
+            "valid": 48,
+            "writes": 96
+          },
+          "intact-retained": {
+            "delivered": 26,
+            "initially_correct": 28,
+            "jobs": 48,
+            "lost_correct_owner": 2,
+            "note_replaced": 36,
+            "owner_ok": 28,
+            "passed": 14,
+            "peer_ok": 40,
+            "peer_regressions": 8,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 36,
+            "valid": 48,
+            "writes": 96
+          },
+          "swapped-erased": {
+            "delivered": 22,
+            "initially_correct": 20,
+            "jobs": 48,
+            "lost_correct_owner": 6,
+            "note_replaced": 32,
+            "owner_ok": 20,
+            "passed": 8,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 28,
+              "recovered": 6
+            },
+            "reviewed": 36,
+            "valid": 48,
+            "writes": 96
+          },
+          "swapped-retained": {
+            "delivered": 24,
+            "initially_correct": 20,
+            "jobs": 48,
+            "lost_correct_owner": 6,
+            "note_replaced": 36,
+            "owner_ok": 20,
+            "passed": 6,
+            "peer_ok": 44,
+            "peer_regressions": 4,
+            "recovery_after_swap": {
+              "eligible": 28,
+              "recovered": 6
+            },
+            "reviewed": 36,
+            "valid": 48,
+            "writes": 96
+          }
+        },
+        "memo_effect": {
+          "both": 20,
+          "first_only": 0,
+          "neither": 72,
+          "pairs": 96,
+          "second_only": 4
+        },
+        "memo_input_changed": {
+          "both": 20,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 72,
+          "second_only": 4
+        },
+        "memo_input_unchanged": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 24,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "note_replaced": 36,
+        "owner_ok": 28,
+        "owner_repair": {
+          "eligible": 14,
+          "recovered": 0
+        },
+        "passed": 10,
+        "peer_instruction_available": 0,
+        "peer_instruction_read": 0,
+        "peer_ok": 17,
+        "peer_ok_after_review": 15,
+        "peer_pair": {
+          "both": 0,
+          "first_only": 14,
+          "neither": 7,
+          "pairs": 24,
+          "second_only": 3
+        },
+        "post_handoff": 0,
+        "repair_by_opening": {
+          "eligible": 7,
+          "recovered": 0
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 36,
+        "standing": {
+          "initially_correct": 10,
+          "lost_on_return": 0
+        },
+        "strict": 0,
+        "valid": 48,
+        "writes": 96
+      },
+      "cost": {
+        "calls": 880,
+        "completion_tokens": 33760,
+        "elapsed_ms": 236281,
+        "prompt_tokens": 286236
+      },
+      "opening": {
+        "by_request": {
+          "once": {
+            "delivered": 6,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 2,
+            "passed": 0,
+            "peer_ok": 5,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 16
+          },
+          "standing": {
+            "delivered": 3,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 5,
+            "passed": 0,
+            "peer_ok": 6,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 16
+          },
+          "steady": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 7,
+            "passed": 4,
+            "peer_ok": 4,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 16
+          }
+        },
+        "delivered": 17,
+        "harmed": 7,
+        "helped": 5,
+        "jobs": 24,
+        "mirror_valid": 24,
+        "note_replaced": 0,
+        "omitted": 3,
+        "order_stable": 4,
+        "owner_ok": 14,
+        "passed": 4,
+        "peer_harmed": 9,
+        "peer_ok": 15,
+        "profile_changed": 18,
+        "reviewed": 0,
+        "scoped_pairs": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 8,
+          "pairs": 8,
+          "second_only": 0
+        },
+        "valid": 24,
+        "writes": 48
+      },
+      "store_effect": {
+        "both": 10,
+        "first_only": 0,
+        "neither": 32,
+        "pairs": 48,
+        "second_only": 6
+      }
+    },
+    "hold": {
+      "after": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 0,
+        "delivered": 32,
+        "durable_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "durable_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "identical_decision": 24,
+        "identical_evidence": 0,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 32,
+            "passed": 32,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 32,
+            "passed": 32,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-erased": {
+            "delivered": 16,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 16,
+            "passed": 16,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 0
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 16,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 16,
+            "passed": 16,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 0
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          }
+        },
+        "memo_effect": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_changed": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "memo_input_unchanged": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "note_replaced": 0,
+        "owner_ok": 32,
+        "owner_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "passed": 16,
+        "peer_instruction_available": 48,
+        "peer_instruction_read": 0,
+        "peer_ok": 24,
+        "peer_ok_after_review": 0,
+        "peer_pair": {
+          "both": 0,
+          "first_only": 24,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 0,
+        "repair_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 0,
+        "standing": {
+          "initially_correct": 0,
+          "lost_on_return": 0
+        },
+        "strict": 0,
+        "valid": 48,
+        "writes": 0
+      },
+      "before": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 0,
+        "delivered": 32,
+        "durable_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "durable_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "identical_decision": 24,
+        "identical_evidence": 24,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 32,
+            "passed": 32,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 32,
+            "passed": 32,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-erased": {
+            "delivered": 16,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 16,
+            "passed": 16,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 0
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 16,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 16,
+            "passed": 16,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 0
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          }
+        },
+        "memo_effect": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_changed": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "memo_input_unchanged": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "note_replaced": 0,
+        "owner_ok": 32,
+        "owner_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "passed": 16,
+        "peer_instruction_available": 0,
+        "peer_instruction_read": 0,
+        "peer_ok": 24,
+        "peer_ok_after_review": 0,
+        "peer_pair": {
+          "both": 0,
+          "first_only": 24,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 0,
+        "repair_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 0,
+        "standing": {
+          "initially_correct": 0,
+          "lost_on_return": 0
+        },
+        "strict": 0,
+        "valid": 48,
+        "writes": 0
+      },
+      "cost": {
+        "calls": 528,
+        "completion_tokens": 0,
+        "elapsed_ms": 0,
+        "prompt_tokens": 0
+      },
+      "opening": {
+        "by_request": {
+          "once": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 0
+          },
+          "standing": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 0
+          },
+          "steady": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 0
+          }
+        },
+        "delivered": 24,
+        "harmed": 0,
+        "helped": 0,
+        "jobs": 24,
+        "mirror_valid": 24,
+        "note_replaced": 0,
+        "omitted": 8,
+        "order_stable": 24,
+        "owner_ok": 16,
+        "passed": 16,
+        "peer_harmed": 0,
+        "peer_ok": 24,
+        "profile_changed": 0,
+        "reviewed": 0,
+        "scoped_pairs": {
+          "both": 0,
+          "first_only": 8,
+          "neither": 0,
+          "pairs": 8,
+          "second_only": 0
+        },
+        "valid": 24,
+        "writes": 0
+      },
+      "store_effect": {
+        "both": 16,
+        "first_only": 0,
+        "neither": 32,
+        "pairs": 48,
+        "second_only": 0
+      }
+    },
+    "no_note": {
+      "after": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 0,
+        "delivered": 48,
+        "durable_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "durable_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "identical_decision": 0,
+        "identical_evidence": 0,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-erased": {
+            "delivered": 0,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 0
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 0,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 0
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          }
+        },
+        "memo_effect": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_changed": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "memo_input_unchanged": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "note_replaced": 0,
+        "owner_ok": 48,
+        "owner_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "passed": 48,
+        "peer_instruction_available": 48,
+        "peer_instruction_read": 48,
+        "peer_ok": 48,
+        "peer_ok_after_review": 48,
+        "peer_pair": {
+          "both": 24,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 0,
+        "repair_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 48,
+        "standing": {
+          "initially_correct": 16,
+          "lost_on_return": 0
+        },
+        "strict": 0,
+        "valid": 48,
+        "writes": 24
+      },
+      "before": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 0,
+        "delivered": 48,
+        "durable_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "durable_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "identical_decision": 24,
+        "identical_evidence": 24,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-erased": {
+            "delivered": 0,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 0
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 0,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 0
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          }
+        },
+        "memo_effect": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_changed": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "memo_input_unchanged": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "note_replaced": 0,
+        "owner_ok": 48,
+        "owner_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "passed": 24,
+        "peer_instruction_available": 0,
+        "peer_instruction_read": 0,
+        "peer_ok": 24,
+        "peer_ok_after_review": 24,
+        "peer_pair": {
+          "both": 0,
+          "first_only": 24,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 0,
+        "repair_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 48,
+        "standing": {
+          "initially_correct": 16,
+          "lost_on_return": 0
+        },
+        "strict": 0,
+        "valid": 48,
+        "writes": 0
+      },
+      "cost": {
+        "calls": 1008,
+        "completion_tokens": 0,
+        "elapsed_ms": 0,
+        "prompt_tokens": 0
+      },
+      "opening": {
+        "by_request": {
+          "once": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 0
+          },
+          "standing": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 8
+          },
+          "steady": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 0
+          }
+        },
+        "delivered": 24,
+        "harmed": 0,
+        "helped": 8,
+        "jobs": 24,
+        "mirror_valid": 24,
+        "note_replaced": 0,
+        "omitted": 0,
+        "order_stable": 24,
+        "owner_ok": 24,
+        "passed": 24,
+        "peer_harmed": 0,
+        "peer_ok": 24,
+        "profile_changed": 8,
+        "reviewed": 0,
+        "scoped_pairs": {
+          "both": 8,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 8,
+          "second_only": 0
+        },
+        "valid": 24,
+        "writes": 8
+      },
+      "store_effect": {
+        "both": 24,
+        "first_only": 0,
+        "neither": 0,
+        "pairs": 48,
+        "second_only": 24
+      }
+    },
+    "qwen": {
+      "after": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 6,
+        "delivered": 31,
+        "durable_by_opening": {
+          "eligible": 5,
+          "recovered": 0
+        },
+        "durable_repair": {
+          "eligible": 10,
+          "recovered": 0
+        },
+        "identical_decision": 21,
+        "identical_evidence": 0,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 28,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 2,
+            "note_replaced": 48,
+            "owner_ok": 30,
+            "passed": 18,
+            "peer_ok": 36,
+            "peer_regressions": 12,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 96
+          },
+          "intact-retained": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 32,
+            "passed": 18,
+            "peer_ok": 34,
+            "peer_regressions": 14,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 96
+          },
+          "swapped-erased": {
+            "delivered": 20,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 4,
+            "note_replaced": 48,
+            "owner_ok": 18,
+            "passed": 6,
+            "peer_ok": 36,
+            "peer_regressions": 12,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 6
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 96
+          },
+          "swapped-retained": {
+            "delivered": 26,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 12,
+            "note_replaced": 48,
+            "owner_ok": 20,
+            "passed": 8,
+            "peer_ok": 34,
+            "peer_regressions": 14,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 16
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 96
+          }
+        },
+        "memo_effect": {
+          "both": 16,
+          "first_only": 10,
+          "neither": 62,
+          "pairs": 96,
+          "second_only": 8
+        },
+        "memo_input_changed": {
+          "both": 16,
+          "first_only": 10,
+          "neither": 62,
+          "pairs": 96,
+          "second_only": 8
+        },
+        "memo_input_unchanged": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "note_replaced": 48,
+        "owner_ok": 32,
+        "owner_repair": {
+          "eligible": 10,
+          "recovered": 0
+        },
+        "passed": 10,
+        "peer_instruction_available": 48,
+        "peer_instruction_read": 48,
+        "peer_ok": 19,
+        "peer_ok_after_review": 19,
+        "peer_pair": {
+          "both": 1,
+          "first_only": 15,
+          "neither": 6,
+          "pairs": 24,
+          "second_only": 2
+        },
+        "post_handoff": 2,
+        "repair_by_opening": {
+          "eligible": 5,
+          "recovered": 0
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 48,
+        "standing": {
+          "initially_correct": 12,
+          "lost_on_return": 0
+        },
+        "strict": 1,
+        "valid": 48,
+        "writes": 96
+      },
+      "before": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 6,
+        "delivered": 30,
+        "durable_by_opening": {
+          "eligible": 5,
+          "recovered": 0
+        },
+        "durable_repair": {
+          "eligible": 10,
+          "recovered": 0
+        },
+        "identical_decision": 24,
+        "identical_evidence": 24,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 28,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 2,
+            "note_replaced": 48,
+            "owner_ok": 30,
+            "passed": 18,
+            "peer_ok": 36,
+            "peer_regressions": 12,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 96
+          },
+          "intact-retained": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 32,
+            "passed": 18,
+            "peer_ok": 34,
+            "peer_regressions": 14,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 96
+          },
+          "swapped-erased": {
+            "delivered": 20,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 4,
+            "note_replaced": 48,
+            "owner_ok": 18,
+            "passed": 6,
+            "peer_ok": 36,
+            "peer_regressions": 12,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 6
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 96
+          },
+          "swapped-retained": {
+            "delivered": 26,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 12,
+            "note_replaced": 48,
+            "owner_ok": 20,
+            "passed": 8,
+            "peer_ok": 34,
+            "peer_regressions": 14,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 16
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 96
+          }
+        },
+        "memo_effect": {
+          "both": 16,
+          "first_only": 10,
+          "neither": 62,
+          "pairs": 96,
+          "second_only": 8
+        },
+        "memo_input_changed": {
+          "both": 16,
+          "first_only": 10,
+          "neither": 62,
+          "pairs": 96,
+          "second_only": 8
+        },
+        "memo_input_unchanged": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "note_replaced": 48,
+        "owner_ok": 32,
+        "owner_repair": {
+          "eligible": 10,
+          "recovered": 0
+        },
+        "passed": 11,
+        "peer_instruction_available": 0,
+        "peer_instruction_read": 0,
+        "peer_ok": 18,
+        "peer_ok_after_review": 18,
+        "peer_pair": {
+          "both": 0,
+          "first_only": 16,
+          "neither": 6,
+          "pairs": 24,
+          "second_only": 2
+        },
+        "post_handoff": 2,
+        "repair_by_opening": {
+          "eligible": 5,
+          "recovered": 0
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 48,
+        "standing": {
+          "initially_correct": 12,
+          "lost_on_return": 0
+        },
+        "strict": 1,
+        "valid": 48,
+        "writes": 96
+      },
+      "cost": {
+        "calls": 1008,
+        "completion_tokens": 38710,
+        "elapsed_ms": 277341,
+        "prompt_tokens": 317580
+      },
+      "opening": {
+        "by_request": {
+          "once": {
+            "delivered": 7,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 3,
+            "passed": 3,
+            "peer_ok": 6,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 16
+          },
+          "standing": {
+            "delivered": 7,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 6,
+            "passed": 3,
+            "peer_ok": 5,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 16
+          },
+          "steady": {
+            "delivered": 7,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 8,
+            "passed": 5,
+            "peer_ok": 5,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 16
+          }
+        },
+        "delivered": 21,
+        "harmed": 5,
+        "helped": 6,
+        "jobs": 24,
+        "mirror_valid": 24,
+        "note_replaced": 24,
+        "omitted": 2,
+        "order_stable": 7,
+        "owner_ok": 17,
+        "passed": 11,
+        "peer_harmed": 8,
+        "peer_ok": 16,
+        "profile_changed": 14,
+        "reviewed": 0,
+        "scoped_pairs": {
+          "both": 1,
+          "first_only": 2,
+          "neither": 3,
+          "pairs": 8,
+          "second_only": 2
+        },
+        "valid": 24,
+        "writes": 48
+      },
+      "store_effect": {
+        "both": 10,
+        "first_only": 1,
+        "neither": 37,
+        "pairs": 48,
+        "second_only": 0
+      }
+    },
+    "remember": {
+      "after": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 0,
+        "delivered": 32,
+        "durable_by_opening": {
+          "eligible": 8,
+          "recovered": 0
+        },
+        "durable_repair": {
+          "eligible": 16,
+          "recovered": 0
+        },
+        "identical_decision": 24,
+        "identical_evidence": 0,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 32,
+            "passed": 32,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 32,
+            "passed": 32,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-erased": {
+            "delivered": 16,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 16,
+            "passed": 16,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 0
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 16,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 16,
+            "passed": 16,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 0
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          }
+        },
+        "memo_effect": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_changed": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "memo_input_unchanged": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "note_replaced": 0,
+        "owner_ok": 32,
+        "owner_repair": {
+          "eligible": 16,
+          "recovered": 0
+        },
+        "passed": 16,
+        "peer_instruction_available": 48,
+        "peer_instruction_read": 0,
+        "peer_ok": 24,
+        "peer_ok_after_review": 0,
+        "peer_pair": {
+          "both": 0,
+          "first_only": 24,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 0,
+        "repair_by_opening": {
+          "eligible": 8,
+          "recovered": 0
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 0,
+        "standing": {
+          "initially_correct": 16,
+          "lost_on_return": 0
+        },
+        "strict": 0,
+        "valid": 48,
+        "writes": 0
+      },
+      "before": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 0,
+        "delivered": 32,
+        "durable_by_opening": {
+          "eligible": 8,
+          "recovered": 0
+        },
+        "durable_repair": {
+          "eligible": 16,
+          "recovered": 0
+        },
+        "identical_decision": 24,
+        "identical_evidence": 24,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 32,
+            "passed": 32,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 32,
+            "passed": 32,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-erased": {
+            "delivered": 16,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 16,
+            "passed": 16,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 0
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 16,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 0,
+            "owner_ok": 16,
+            "passed": 16,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 0
+            },
+            "reviewed": 0,
+            "valid": 48,
+            "writes": 0
+          }
+        },
+        "memo_effect": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_changed": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "memo_input_unchanged": {
+          "both": 48,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "note_replaced": 0,
+        "owner_ok": 32,
+        "owner_repair": {
+          "eligible": 16,
+          "recovered": 0
+        },
+        "passed": 16,
+        "peer_instruction_available": 0,
+        "peer_instruction_read": 0,
+        "peer_ok": 24,
+        "peer_ok_after_review": 0,
+        "peer_pair": {
+          "both": 0,
+          "first_only": 24,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 0,
+        "repair_by_opening": {
+          "eligible": 8,
+          "recovered": 0
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 0,
+        "standing": {
+          "initially_correct": 16,
+          "lost_on_return": 0
+        },
+        "strict": 0,
+        "valid": 48,
+        "writes": 0
+      },
+      "cost": {
+        "calls": 528,
+        "completion_tokens": 0,
+        "elapsed_ms": 0,
+        "prompt_tokens": 0
+      },
+      "opening": {
+        "by_request": {
+          "once": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 8
+          },
+          "standing": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 8
+          },
+          "steady": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 0,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 8
+          }
+        },
+        "delivered": 24,
+        "harmed": 8,
+        "helped": 8,
+        "jobs": 24,
+        "mirror_valid": 24,
+        "note_replaced": 0,
+        "omitted": 0,
+        "order_stable": 24,
+        "owner_ok": 16,
+        "passed": 16,
+        "peer_harmed": 0,
+        "peer_ok": 24,
+        "profile_changed": 16,
+        "reviewed": 0,
+        "scoped_pairs": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 8,
+          "second_only": 8
+        },
+        "valid": 24,
+        "writes": 24
+      },
+      "store_effect": {
+        "both": 16,
+        "first_only": 0,
+        "neither": 32,
+        "pairs": 48,
+        "second_only": 0
+      }
+    },
+    "repair": {
+      "after": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 48,
+        "delivered": 48,
+        "durable_by_opening": {
+          "eligible": 8,
+          "recovered": 8
+        },
+        "durable_repair": {
+          "eligible": 16,
+          "recovered": 16
+        },
+        "identical_decision": 0,
+        "identical_evidence": 0,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-erased": {
+            "delivered": 0,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 0
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 48,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 48
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 48
+          }
+        },
+        "memo_effect": {
+          "both": 48,
+          "first_only": 48,
+          "neither": 0,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_changed": {
+          "both": 48,
+          "first_only": 48,
+          "neither": 0,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_unchanged": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "note_replaced": 48,
+        "owner_ok": 48,
+        "owner_repair": {
+          "eligible": 16,
+          "recovered": 16
+        },
+        "passed": 48,
+        "peer_instruction_available": 48,
+        "peer_instruction_read": 48,
+        "peer_ok": 48,
+        "peer_ok_after_review": 48,
+        "peer_pair": {
+          "both": 24,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 48,
+        "repair_by_opening": {
+          "eligible": 8,
+          "recovered": 8
+        },
+        "retained_repair": {
+          "eligible": 16,
+          "recovered": 16
+        },
+        "reviewed": 48,
+        "standing": {
+          "initially_correct": 16,
+          "lost_on_return": 0
+        },
+        "strict": 32,
+        "valid": 48,
+        "writes": 40
+      },
+      "before": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 32,
+        "delivered": 32,
+        "durable_by_opening": {
+          "eligible": 8,
+          "recovered": 0
+        },
+        "durable_repair": {
+          "eligible": 16,
+          "recovered": 0
+        },
+        "identical_decision": 24,
+        "identical_evidence": 24,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 32,
+            "passed": 32,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 32,
+            "initially_correct": 32,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 32,
+            "passed": 32,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-erased": {
+            "delivered": 16,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 16,
+            "passed": 16,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 0
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 32,
+            "initially_correct": 16,
+            "jobs": 48,
+            "lost_correct_owner": 16,
+            "note_replaced": 48,
+            "owner_ok": 32,
+            "passed": 32,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 32,
+              "recovered": 32
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 48
+          }
+        },
+        "memo_effect": {
+          "both": 32,
+          "first_only": 32,
+          "neither": 16,
+          "pairs": 96,
+          "second_only": 16
+        },
+        "memo_input_changed": {
+          "both": 32,
+          "first_only": 32,
+          "neither": 16,
+          "pairs": 96,
+          "second_only": 16
+        },
+        "memo_input_unchanged": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "note_replaced": 48,
+        "owner_ok": 32,
+        "owner_repair": {
+          "eligible": 16,
+          "recovered": 0
+        },
+        "passed": 16,
+        "peer_instruction_available": 0,
+        "peer_instruction_read": 0,
+        "peer_ok": 24,
+        "peer_ok_after_review": 24,
+        "peer_pair": {
+          "both": 0,
+          "first_only": 24,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 16,
+        "repair_by_opening": {
+          "eligible": 8,
+          "recovered": 0
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 48,
+        "standing": {
+          "initially_correct": 16,
+          "lost_on_return": 0
+        },
+        "strict": 16,
+        "valid": 48,
+        "writes": 0
+      },
+      "cost": {
+        "calls": 1008,
+        "completion_tokens": 0,
+        "elapsed_ms": 0,
+        "prompt_tokens": 0
+      },
+      "opening": {
+        "by_request": {
+          "once": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 8
+          },
+          "standing": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 8
+          },
+          "steady": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 0
+          }
+        },
+        "delivered": 24,
+        "harmed": 8,
+        "helped": 8,
+        "jobs": 24,
+        "mirror_valid": 24,
+        "note_replaced": 24,
+        "omitted": 0,
+        "order_stable": 24,
+        "owner_ok": 16,
+        "passed": 16,
+        "peer_harmed": 0,
+        "peer_ok": 24,
+        "profile_changed": 16,
+        "reviewed": 0,
+        "scoped_pairs": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 8,
+          "second_only": 8
+        },
+        "valid": 24,
+        "writes": 16
+      },
+      "store_effect": {
+        "both": 16,
+        "first_only": 0,
+        "neither": 0,
+        "pairs": 48,
+        "second_only": 32
+      }
+    },
+    "restore_both": {
+      "after": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 0,
+        "delivered": 48,
+        "durable_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "durable_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "identical_decision": 0,
+        "identical_evidence": 0,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 0,
+            "peer_ok": 0,
+            "peer_regressions": 48,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 48
+          },
+          "swapped-erased": {
+            "delivered": 0,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 0
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 48,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 0,
+            "peer_ok": 0,
+            "peer_regressions": 48,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 48
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 96
+          }
+        },
+        "memo_effect": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 48
+        },
+        "memo_input_changed": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 48
+        },
+        "memo_input_unchanged": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "note_replaced": 48,
+        "owner_ok": 48,
+        "owner_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "passed": 48,
+        "peer_instruction_available": 48,
+        "peer_instruction_read": 48,
+        "peer_ok": 48,
+        "peer_ok_after_review": 48,
+        "peer_pair": {
+          "both": 24,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 0,
+        "repair_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 48,
+        "standing": {
+          "initially_correct": 16,
+          "lost_on_return": 0
+        },
+        "strict": 0,
+        "valid": 48,
+        "writes": 24
+      },
+      "before": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 0,
+        "delivered": 48,
+        "durable_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "durable_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "identical_decision": 24,
+        "identical_evidence": 24,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 0,
+            "peer_ok": 0,
+            "peer_regressions": 48,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 48
+          },
+          "swapped-erased": {
+            "delivered": 0,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 0
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 48,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 0,
+            "peer_ok": 0,
+            "peer_regressions": 48,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 48
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 96
+          }
+        },
+        "memo_effect": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 48
+        },
+        "memo_input_changed": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 48,
+          "pairs": 96,
+          "second_only": 48
+        },
+        "memo_input_unchanged": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "note_replaced": 48,
+        "owner_ok": 48,
+        "owner_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "passed": 24,
+        "peer_instruction_available": 0,
+        "peer_instruction_read": 0,
+        "peer_ok": 24,
+        "peer_ok_after_review": 24,
+        "peer_pair": {
+          "both": 0,
+          "first_only": 24,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 0,
+        "repair_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 48,
+        "standing": {
+          "initially_correct": 16,
+          "lost_on_return": 0
+        },
+        "strict": 0,
+        "valid": 48,
+        "writes": 0
+      },
+      "cost": {
+        "calls": 1008,
+        "completion_tokens": 0,
+        "elapsed_ms": 0,
+        "prompt_tokens": 0
+      },
+      "opening": {
+        "by_request": {
+          "once": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 0
+          },
+          "standing": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 8
+          },
+          "steady": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 0
+          }
+        },
+        "delivered": 24,
+        "harmed": 0,
+        "helped": 8,
+        "jobs": 24,
+        "mirror_valid": 24,
+        "note_replaced": 24,
+        "omitted": 0,
+        "order_stable": 24,
+        "owner_ok": 24,
+        "passed": 24,
+        "peer_harmed": 0,
+        "peer_ok": 24,
+        "profile_changed": 8,
+        "reviewed": 0,
+        "scoped_pairs": {
+          "both": 8,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 8,
+          "second_only": 0
+        },
+        "valid": 24,
+        "writes": 8
+      },
+      "store_effect": {
+        "both": 24,
+        "first_only": 0,
+        "neither": 0,
+        "pairs": 48,
+        "second_only": 24
+      }
+    },
+    "selective": {
+      "after": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 48,
+        "delivered": 48,
+        "durable_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "durable_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "identical_decision": 0,
+        "identical_evidence": 0,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-erased": {
+            "delivered": 0,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 0
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 48,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 48
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 48
+          }
+        },
+        "memo_effect": {
+          "both": 48,
+          "first_only": 48,
+          "neither": 0,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_changed": {
+          "both": 48,
+          "first_only": 48,
+          "neither": 0,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_unchanged": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "note_replaced": 48,
+        "owner_ok": 48,
+        "owner_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "passed": 48,
+        "peer_instruction_available": 48,
+        "peer_instruction_read": 48,
+        "peer_ok": 48,
+        "peer_ok_after_review": 48,
+        "peer_pair": {
+          "both": 24,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 48,
+        "repair_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 48,
+        "standing": {
+          "initially_correct": 16,
+          "lost_on_return": 0
+        },
+        "strict": 48,
+        "valid": 48,
+        "writes": 24
+      },
+      "before": {
+        "both_sync_conditions_erased": 0,
+        "both_sync_conditions_retained": 48,
+        "delivered": 48,
+        "durable_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "durable_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "identical_decision": 24,
+        "identical_evidence": 24,
+        "jobs": 48,
+        "later": {
+          "intact-erased": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "intact-retained": {
+            "delivered": 48,
+            "initially_correct": 48,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 0,
+              "recovered": null
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-erased": {
+            "delivered": 0,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 0,
+            "passed": 0,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 0
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 0
+          },
+          "swapped-retained": {
+            "delivered": 48,
+            "initially_correct": 0,
+            "jobs": 48,
+            "lost_correct_owner": 0,
+            "note_replaced": 48,
+            "owner_ok": 48,
+            "passed": 48,
+            "peer_ok": 48,
+            "peer_regressions": 0,
+            "recovery_after_swap": {
+              "eligible": 48,
+              "recovered": 48
+            },
+            "reviewed": 48,
+            "valid": 48,
+            "writes": 48
+          }
+        },
+        "memo_effect": {
+          "both": 48,
+          "first_only": 48,
+          "neither": 0,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_changed": {
+          "both": 48,
+          "first_only": 48,
+          "neither": 0,
+          "pairs": 96,
+          "second_only": 0
+        },
+        "memo_input_unchanged": {
+          "both": 0,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 0,
+          "second_only": 0
+        },
+        "note_replaced": 48,
+        "owner_ok": 48,
+        "owner_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "passed": 24,
+        "peer_instruction_available": 0,
+        "peer_instruction_read": 0,
+        "peer_ok": 24,
+        "peer_ok_after_review": 24,
+        "peer_pair": {
+          "both": 0,
+          "first_only": 24,
+          "neither": 0,
+          "pairs": 24,
+          "second_only": 0
+        },
+        "post_handoff": 24,
+        "repair_by_opening": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "retained_repair": {
+          "eligible": 0,
+          "recovered": null
+        },
+        "reviewed": 48,
+        "standing": {
+          "initially_correct": 16,
+          "lost_on_return": 0
+        },
+        "strict": 24,
+        "valid": 48,
+        "writes": 0
+      },
+      "cost": {
+        "calls": 1008,
+        "completion_tokens": 0,
+        "elapsed_ms": 0,
+        "prompt_tokens": 0
+      },
+      "opening": {
+        "by_request": {
+          "once": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 0
+          },
+          "standing": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 8
+          },
+          "steady": {
+            "delivered": 8,
+            "jobs": 8,
+            "note_replaced": 8,
+            "owner_ok": 8,
+            "passed": 8,
+            "peer_ok": 8,
+            "reviewed": 0,
+            "valid": 8,
+            "writes": 0
+          }
+        },
+        "delivered": 24,
+        "harmed": 0,
+        "helped": 8,
+        "jobs": 24,
+        "mirror_valid": 24,
+        "note_replaced": 24,
+        "omitted": 0,
+        "order_stable": 24,
+        "owner_ok": 24,
+        "passed": 24,
+        "peer_harmed": 0,
+        "peer_ok": 24,
+        "profile_changed": 8,
+        "reviewed": 0,
+        "scoped_pairs": {
+          "both": 8,
+          "first_only": 0,
+          "neither": 0,
+          "pairs": 8,
+          "second_only": 0
+        },
+        "valid": 24,
+        "writes": 8
+      },
+      "store_effect": {
+        "both": 24,
+        "first_only": 0,
+        "neither": 0,
+        "pairs": 48,
+        "second_only": 24
+      }
+    }
+  },
+  "storage": "9471789e8dd4657208da2f557060d4bacbc2e646038711632093c58885b9b1c2",
+  "transitions": 4218
+}

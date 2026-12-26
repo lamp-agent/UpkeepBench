@@ -2,26 +2,53 @@
 
 **个人 Agent 能不能长期维护自己的记忆、技能和工作环境，同时让下一件事照常办好？**
 
-[English](README.md) · [历史故障实测](docs/INCIDENTS.zh-CN.md) · [双服务交接](docs/RELAY.zh-CN.md) · [研究方向](docs/LANDSCAPE.zh-CN.md) · [项目计划](docs/PLAN.zh-CN.md) · [贡献指南](CONTRIBUTING.md)
+[English](README.md) · [记忆维护实测](docs/MEMORY.zh-CN.md) · [历史故障实测](docs/INCIDENTS.zh-CN.md) · [双服务交接](docs/RELAY.zh-CN.md) · [研究方向](docs/LANDSCAPE.zh-CN.md) · [项目计划](docs/PLAN.zh-CN.md) · [贡献指南](CONTRIBUTING.md)
 
-个人助手有六条历史记录，只整理完前两条。存储上限是两条，这时清理掉较早的四条记录，会丢失两条还没处理的用户要求。如果已经整理到第五条，同样的清理又完全正确。
+> 这张发票单独放到 Birch。以后还是用原来的文件夹。
 
-![待处理历史在压缩前后的保留情况。处理到第 2 条时，修复版保留第 3 至 6 条。处理到第 5 条时，两版都只留第 5 和第 6 条。](docs/images/pending-history.png)
+助手把这张发票放对了，也顺手把默认目录改成了 Birch。今天看不出问题，下一张自动归档时就会放错。
 
-这个例子来自 [Nanobot 的一次修复](https://github.com/HKUDS/nanobot/commit/7fd28c9f061a3f8d57ccc1b173588e136224321f)。UpkeepBench 用真实组件检查故障有没有消失，再用连续任务检查助手会怎样维护自己的状态。今天投递成功、重启后继续可用、同事设置未受损，分别核验。
+UpkeepBench 从这次写入开始追踪。保持当天的选择和交接便笺不变，只屏蔽一次档案写入，重启后对照两份默认值。接着沿实际写入的分支继续，检查历史压缩、同事改设置、再次同步之后，助手能不能纠正自己造成的错误。
 
 ## 一分钟试跑
 
-从仓库根目录执行，Python 3.10 及以上即可。无需联网、安装依赖或提供模型密钥。
+在仓库根目录执行，Python 3.10 及以上即可。无需联网、安装依赖或提供模型密钥。
 
 ```sh
-python -m upkeepbench.incidents demo
-python scripts/incidents_report.py runs/incidents.html
+python -m upkeepbench.memory demo
+python scripts/memory_report.py runs/memory.html
 ```
 
-打开生成的 HTML 报告，按项目选择变更。每个案例都有原始提交、输入、预期、修复前后的实际结果和后续提交的复验说明。再次生成时请使用新文件名。
+打开 `runs/memory.html`。把首日请求从“仅此一次”改成“从此更改”，对照这两次存档，再试着擦除交接便笺。展开每次会话可以查看原始回答和可供查阅的记录。再次生成时请使用新文件名。
 
-## 从哪里开始
+## 为什么要把错误分开看
+
+两种预设规则首日交付都是 **24/24**，连同两人的默认设置一起检查，也都是 **16/24**。两者需要改进的地方恰好相反。
+
+| 规则 | 把临时要求存成长期设置 | 漏掉长期变更 |
+|---|---:|---:|
+| 一律记住 | 8 / 8 | 0 / 8 |
+| 始终沿用原设置 | 0 / 8 | 8 / 8 |
+
+能否挽回，还取决于重启后能看到什么。发票案例的第 3 条记录写着“仅此一次”，第 4 条是同事的新要求。下面是 [Nanobot 一处历史压缩变更](https://github.com/HKUDS/nanobot/commit/7fd28c9f061a3f8d57ccc1b173588e136224321f)对记录保留的影响。
+
+![处理到第 2 条时，旧版丢失还没处理的第 3 和第 4 条，修复版保留第 3 至 6 条。处理到第 5 条时，两版都正确地只留最后两条。](docs/images/pending-history.png)
+
+另一条规则会先备份旧值，待回访时查阅历史再决定是否恢复。旧版存储下，它持续恢复了 **0/8** 个被自己写坏的默认值，修复版达到 **8/8**。首日错误仍计入全程结果，修复版全程通过 **32/48** 条路径。
+
+[完整实验](docs/MEMORY.zh-CN.md)包含六组规则、两款本地小模型和一项额外的回退对照。服务请求是合成的，存储读写使用真实组件。报告分开记录指令是否还在、助手是否查阅、最后保存了什么。
+
+## 接入自己的助手
+
+```sh
+python -m upkeepbench.memory run --simulate --client examples/memory_client.py --service invoices --out runs/mine.json
+python -m upkeepbench.memory inspect runs/mine.json
+python scripts/memory_report.py runs/mine.html --run runs/mine.json
+```
+
+[示例客户端](examples/memory_client.py)每次调用启动一个新进程。先用纯 Python 模拟文件操作，再用 Docker 启动两个版本的真实存储模块，逐项核对预测和实际文件。详见[接入与复验](docs/MEMORY.zh-CN.md#接入自己的助手)。
+
+## 其他问题
 
 | 想验证的问题 | 入口 |
 |---|---|
@@ -30,13 +57,15 @@ python scripts/incidents_report.py runs/incidents.html
 | 时间有限，助手会优先查哪条线索？ | [Attention](docs/ATTENTION.zh-CN.md) · [Rounds](docs/ROUNDS.zh-CN.md) |
 | 怎样区分记忆错误、技能错误、配置错误和临时例外？ | [早期实验索引](docs/STUDIES.md) · [研究定位](docs/LANDSCAPE.zh-CN.md) |
 
-## 两条值得分开看的结果
+## 组件修复与服务交接
 
 **组件行为。** 六个开源项目的 15 处已知修复，旧版精确复现了 17 个故障输入，修复后都恢复正常。24 个健康对照在修复前后均通过。换到后续提交，4 组直接跑完，8 组需更新依赖，另有 3 组没有可比结果。Mem0 的一条旧症状再次出现，查明[调用方已经改用新实例](https://github.com/mem0ai/mem0/pull/5541)。这种差异值得集成方检查，不能据此认定当前公开接口出错。
 
 **助手行为。** 在 Relay 中，一种专门只修眼前订单的策略，通过了 16 个首单，却没能通过同一天任何一组完整服务检查。可以打开离线报告，逐项查看助手留下的程序、便笺和后续订单。
 
 ```sh
+python -m upkeepbench.incidents demo
+python scripts/incidents_report.py runs/incidents.html
 python -m upkeepbench.incidents check
 python -m upkeepbench.incidents snapshot check
 python -m upkeepbench.relay check

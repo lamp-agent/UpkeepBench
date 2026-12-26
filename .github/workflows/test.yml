@@ -33,6 +33,16 @@ jobs:
       - run: python -m upkeepbench.incidents demo
       - run: python -m upkeepbench.incidents check
       - run: python -m upkeepbench.incidents snapshot check
+      - run: python -m upkeepbench.memory plan
+      - run: python -m upkeepbench.memory demo
+      - run: python -m upkeepbench.memory window
+      - run: python -m upkeepbench.memory check
+      - run: python -m upkeepbench.memory evidence --out runs/ceilings.json
+      - run: python -m upkeepbench.memory export --out runs/memory.csv
+      - run: python -m upkeepbench.memory run --simulate --policy repair --service invoices --out runs/invoices.json
+      - run: python -m upkeepbench.memory inspect runs/invoices.json
+      - run: python scripts/memory_report.py runs/memory.html --lang en
+      - run: python scripts/memory_report.py runs/invoices.html --run runs/invoices.json
       - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html
       - run: python scripts/attention_report.py runs/attention.html

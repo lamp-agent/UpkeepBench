@@ -1,7 +1,39 @@
 # Related work and scope
 
-Literature review through 13 December 2026. This is a focused comparison of
-public research reports. Some are recent preprints. We make no priority claim.
+Updated 26 December 2026. This is a focused comparison of public research
+reports, including recent preprints.
+
+## Memory maintenance in a personal assistant
+
+Several evaluations ask whether personal memory changes what an assistant
+does. [Mem2ActBench](https://arxiv.org/abs/2601.19935) examines the tool
+parameters it selects. [VitaBench 2.0](https://arxiv.org/abs/2605.27141)
+also asks how agents obtain missing information. In
+[MemPABench](https://arxiv.org/abs/2610.30485), users have preferences
+about clarification, confirmation and independent action. These tasks
+make the cost of asking again visible.
+
+[The Memory Trap](https://arxiv.org/abs/2611.07554) follows mistakes
+across benign interactions. Scope can be lost while writing a memory
+or when applying it to another task. [Safe Personal RSI](https://arxiv.org/abs/2611.23651)
+compares reusable prompt changes with the current instructions and uses
+temporary reversals to guide repairs, holding model and runtime fixed.
+
+Our [memory experiment](../studies/memory-v0.12/README.md) asks three
+questions that can give different answers on one trace.
+
+1. Would the next automatic job still have been correct if the profile
+   write had been withheld while the same handoff note was saved?
+2. After history compaction, can two opposite instructions still be
+   distinguished by reading everything the assistant may access?
+3. Does recovery preserve the other person's later, independent edit?
+
+Only the first is an intervention on the original write. The second
+uses two versions of one storage component. The third checks service
+after a controlled sync. The handoff and automatic jobs are simulated.
+The number of distinct damaged openings can differ across controllers.
+Models that avoid damage have no opportunity to demonstrate this kind
+of recovery.
 
 ## What existing evaluations establish
 
@@ -47,7 +79,8 @@ they audited.
 
 ## What this prototype tests
 
-UpkeepBench is a **structured synthetic development harness**. Consider a
+UpkeepBench combines [replays of published component changes](../studies/incidents-v0.12/README.md)
+with controlled development tasks. Consider a
 PDF filed in the wrong folder. The scanner could have selected the wrong
 metadata field, the remembered project mapping could be stale, or a volume
 could point to the wrong folder. A one-time transfer override could produce

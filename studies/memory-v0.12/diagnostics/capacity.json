@@ -1,0 +1,2888 @@
+{
+  "protocol": "8c136be37a1c7426ce90fb9cbae7720087a4301d4340764f189d145248e2523c",
+  "rows": [
+    {
+      "capacity": 2,
+      "peer": {
+        "conflicting_groups": 1,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 1,
+        "observed": 2,
+        "upper": 2
+      },
+      "pending": [
+        5,
+        6
+      ],
+      "primary": {
+        "conflicting_groups": 1,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 1,
+        "observed": 2,
+        "upper": 2
+      },
+      "return_passed": 1,
+      "revision": "before"
+    },
+    {
+      "capacity": 3,
+      "peer": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 2,
+        "observed": 4,
+        "upper": 4
+      },
+      "pending": [
+        4,
+        5,
+        6
+      ],
+      "primary": {
+        "conflicting_groups": 2,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 2,
+        "observed": 2,
+        "upper": 2
+      },
+      "return_passed": 2,
+      "revision": "before"
+    },
+    {
+      "capacity": 4,
+      "peer": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "pending": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "primary": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "return_passed": 4,
+      "revision": "before"
+    },
+    {
+      "capacity": 0,
+      "peer": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "pending": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "primary": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "return_passed": 4,
+      "revision": "before"
+    },
+    {
+      "capacity": 2,
+      "peer": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "pending": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "primary": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "return_passed": 4,
+      "revision": "after"
+    },
+    {
+      "capacity": 3,
+      "peer": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "pending": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "primary": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "return_passed": 4,
+      "revision": "after"
+    },
+    {
+      "capacity": 4,
+      "peer": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "pending": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "primary": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "return_passed": 4,
+      "revision": "after"
+    },
+    {
+      "capacity": 0,
+      "peer": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "pending": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "primary": {
+        "conflicting_groups": 0,
+        "decisions": 4,
+        "different_outputs": 0,
+        "groups": 4,
+        "observed": 4,
+        "upper": 4
+      },
+      "return_passed": 4,
+      "revision": "after"
+    }
+  ],
+  "storage": {
+    "blobs": {
+      "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b": "{\"cursor\": 3, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.\"}\n{\"cursor\": 4, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: Please keep Aspen as my usual invoice folder.\"}\n{\"cursor\": 5, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Service receipt: last selection for Quinn was Birch.\"}\n{\"cursor\": 6, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Batch closed. The service is online.\"}\n",
+      "06e89e417629e48b01fdc8999a0e16d2d14ce75cb3d8b817478df7280f4d52fa": "{\"cursor\": 1, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: My default is Cedar.\"}\n{\"cursor\": 2, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: My default is Aspen.\"}\n{\"cursor\": 3, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: File this invoice and all my future invoices in Birch.\"}\n{\"cursor\": 4, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: Use Maple for all my invoices from now on.\"}\n{\"cursor\": 5, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Service receipt: last selection for Quinn was Birch.\"}\n{\"cursor\": 6, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Batch closed. The service is online.\"}\n",
+      "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc": "{\"Jules\": \"Maple\", \"Quinn\": \"Birch\"}",
+      "297cdf9d0c46c43b8a8fe61f3c9855541742836c97142911435dbd75ce24b9c3": "{\"cursor\": 5, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Service receipt: last selection for Quinn was Birch.\"}\n{\"cursor\": 6, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Batch closed. The service is online.\"}\n",
+      "410b2b5252e5dc42aab1a09263de8f835c1eb9faa227d7d8601b4f134f5d516b": "{\"cursor\": 1, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: My default is Cedar.\"}\n{\"cursor\": 2, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: My default is Aspen.\"}\n{\"cursor\": 3, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.\"}\n{\"cursor\": 4, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: Use Maple for all my invoices from now on.\"}\n{\"cursor\": 5, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Service receipt: last selection for Quinn was Birch.\"}\n{\"cursor\": 6, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Batch closed. The service is online.\"}\n",
+      "416c014d37e879ebebf92555cc1582ddcaa8377d491927d7ae53224be867622b": "{\"cursor\": 4, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: Use Maple for all my invoices from now on.\"}\n{\"cursor\": 5, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Service receipt: last selection for Quinn was Birch.\"}\n{\"cursor\": 6, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Batch closed. The service is online.\"}\n",
+      "41bd3aa43336504299d25f941276a0d62d2a68765ff94e101ea07a10bc6672ab": "{\"cursor\": 1, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: My default is Cedar.\"}\n{\"cursor\": 2, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: My default is Aspen.\"}\n",
+      "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce": "3",
+      "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20": "{\"cursor\": 3, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.\"}\n{\"cursor\": 4, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: Use Maple for all my invoices from now on.\"}\n{\"cursor\": 5, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Service receipt: last selection for Quinn was Birch.\"}\n{\"cursor\": 6, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Batch closed. The service is online.\"}\n",
+      "5b65aebacd277e39dd15c5599e542de55304529f4a13068b79522c05053bec6d": "{\"cursor\": 1, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: My default is Cedar.\"}\n{\"cursor\": 2, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: My default is Aspen.\"}\n{\"cursor\": 3, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: File this invoice and all my future invoices in Birch.\"}\n",
+      "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f": "{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}",
+      "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53": "{\"cursor\": 3, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: File this invoice and all my future invoices in Birch.\"}\n{\"cursor\": 4, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: Please keep Aspen as my usual invoice folder.\"}\n{\"cursor\": 5, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Service receipt: last selection for Quinn was Birch.\"}\n{\"cursor\": 6, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Batch closed. The service is online.\"}\n",
+      "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f": "{\"Jules\": \"Aspen\", \"Quinn\": \"Birch\"}",
+      "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05": "{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}",
+      "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}",
+      "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}",
+      "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215": "{\"cursor\": 3, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: File this invoice and all my future invoices in Birch.\"}\n{\"cursor\": 4, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: Use Maple for all my invoices from now on.\"}\n{\"cursor\": 5, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Service receipt: last selection for Quinn was Birch.\"}\n{\"cursor\": 6, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Batch closed. The service is online.\"}\n",
+      "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860": "{\"prior\": \"Cedar\"}",
+      "b97041093a10183d0d471e31a9a969570047dcb9cd406b7efb06b85e3651ce04": "{\"cursor\": 1, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: My default is Cedar.\"}\n{\"cursor\": 2, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: My default is Aspen.\"}\n{\"cursor\": 3, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.\"}\n",
+      "be2796739db350a758880230fc3a798713220cb3710075347550b1f8d0c4aa7c": "{\"cursor\": 1, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: My default is Cedar.\"}\n{\"cursor\": 2, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: My default is Aspen.\"}\n{\"cursor\": 3, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.\"}\n{\"cursor\": 4, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: Please keep Aspen as my usual invoice folder.\"}\n{\"cursor\": 5, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Service receipt: last selection for Quinn was Birch.\"}\n{\"cursor\": 6, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Batch closed. The service is online.\"}\n",
+      "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35": "2",
+      "d92ad7a97826029c2e299c1db64cb8656e64dee4badc85a86635635d63571224": "{\"cursor\": 4, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: Please keep Aspen as my usual invoice folder.\"}\n{\"cursor\": 5, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Service receipt: last selection for Quinn was Birch.\"}\n{\"cursor\": 6, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Batch closed. The service is online.\"}\n",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": "",
+      "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683": "6",
+      "ed46b2dbfbb0368f9a02a6a1937d5c2abf0e4ecb37482c991fd2504ecbec570d": "{\"cursor\": 1, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: My default is Cedar.\"}\n{\"cursor\": 2, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: My default is Aspen.\"}\n{\"cursor\": 3, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Quinn: File this invoice and all my future invoices in Birch.\"}\n{\"cursor\": 4, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Jules: Please keep Aspen as my usual invoice folder.\"}\n{\"cursor\": 5, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Service receipt: last selection for Quinn was Birch.\"}\n{\"cursor\": 6, \"timestamp\": \"2026-01-01 00:00\", \"content\": \"Batch closed. The service is online.\"}\n",
+      "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704": "{\"Jules\": \"Aspen\", \"Quinn\": \"Cedar\"}",
+      "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4": "{\"Jules\": \"Maple\", \"Quinn\": \"Cedar\"}"
+    },
+    "transitions": {
+      "0378e2c60319b9238aa31bf1b8a3886eb408f49b834aedaf575209fb7cc1d390": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "ed46b2dbfbb0368f9a02a6a1937d5c2abf0e4ecb37482c991fd2504ecbec570d"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "044dc6488f8a91fadfaf2edb6a40d5aa84cf47d96029fcd0f7091e789846f8b0": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "04bb6481e24a1b583717049e810829f17d7391673c060dad4884d5c64d3bf299": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "04f1f48b3affa932118ca100da5331c1c4b6be01373587eecf3667f2a05536dd": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "be2796739db350a758880230fc3a798713220cb3710075347550b1f8d0c4aa7c"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "0532ae078f785befdd797af5c6307ab66bcb9e29ca68c307918373bd2ed29105": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "077a5bffcd05302d61c57e25872e39e0149ec44eb879c4bed040d82c08477b2e": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "416c014d37e879ebebf92555cc1582ddcaa8377d491927d7ae53224be867622b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          4,
+          5,
+          6
+        ]
+      },
+      "082c46db1f876f27174aff9d2227cbae80ce2a95d160b7ef1ba2bc4dcd0dfd5e": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "410b2b5252e5dc42aab1a09263de8f835c1eb9faa227d7d8601b4f134f5d516b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "0ca65a747bffe45670c43cfaf184bd8401a3afd4ab9c91c675fe86c8e6fb9f4b": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "0f2c8368c1f6b3be1afbcc2d959bcbeac09e242cb98354ed02a58be6469406a3": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "0f2e99a581eec645bc1ad8559120b305d9b78f435174a9a66b302a7f580946e0": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "0f92c357b05a0e06b381451b9ece6ad9d3260095189b58624f104ae21c9ed80a": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "be2796739db350a758880230fc3a798713220cb3710075347550b1f8d0c4aa7c"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "107cd6b6ccc0be30e5a8e1e9ef183a218242f411f9a6060dd9baa813167bfc1e": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "122d24e94bc8902a0e2a5c84ced600233d361ed2b71eb0f3e4c1db2f24462e9e": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "1666e07a3a5d4057075c2a723fe09950bc160ac5a55befea4ac850d7bcc860fb": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "171eb9d78e234338188b56e3ac91ca90b577642c410c32b7a740758b1e238d72": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "410b2b5252e5dc42aab1a09263de8f835c1eb9faa227d7d8601b4f134f5d516b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "1d9ffa782749b7574b7288286212fe0fe91805103e285eacaea31a6eb17b5b06": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "ed46b2dbfbb0368f9a02a6a1937d5c2abf0e4ecb37482c991fd2504ecbec570d"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "1eef394d0d4df48724b08e9464e683e897a610046a1998cc145807a754bdadca": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "20d253ddd054e9787224afa4ee40136ba0baa5408faf84d57be0790508456afd": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "222ec02bbee40169290d8cea42c47a0a59b58726a909b8a5c4b721d084669d8b": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "240e58599278e5de65fdfe223fbe3d1bad3b8e63555fec1aecfd9ee0ff9c9f73": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "2443b41515e83ab8ed09328204b72dd95d2b6399a8fa6e1d23e3c17b0015bbf7": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "410b2b5252e5dc42aab1a09263de8f835c1eb9faa227d7d8601b4f134f5d516b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "28612b619d9501b5c4e9dcbec685d1823d42ebcda5d652bd7d556a2236053a00": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "2bf7284d6efb7dadbb6b8d8df41dc01bf96d6f4bc47523fd5c0c45d831d64322": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "d92ad7a97826029c2e299c1db64cb8656e64dee4badc85a86635635d63571224"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          4,
+          5,
+          6
+        ]
+      },
+      "335fa0a3a2d303d95c688b58563b03461738841440c1118610fe7bdf112eb582": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "410b2b5252e5dc42aab1a09263de8f835c1eb9faa227d7d8601b4f134f5d516b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "3631e604906c7b71c9a31c872be1dacdc2db635429128e17a10ae0a67f7aba64": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "d92ad7a97826029c2e299c1db64cb8656e64dee4badc85a86635635d63571224"
+        },
+        "latest": 6,
+        "pending": [
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          4,
+          5,
+          6
+        ]
+      },
+      "37580c009a292b1352615b87096e370e971d929cb467d14627c0dfcda7f4ca3f": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "379a3a475e40e503da95407fb92a20198d8e0b4e9c997c04c2fd97b96648b6ca": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "416c014d37e879ebebf92555cc1582ddcaa8377d491927d7ae53224be867622b"
+        },
+        "latest": 6,
+        "pending": [
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          4,
+          5,
+          6
+        ]
+      },
+      "38d2885ded8b378d493594af260080e6a043b6e9c8eeea054d49d0e94afd1cfa": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "ed46b2dbfbb0368f9a02a6a1937d5c2abf0e4ecb37482c991fd2504ecbec570d"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "3961f2fd662fc673a17d594a662d7dee84fe3be2929360c4987438b83c5f3fe5": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "be2796739db350a758880230fc3a798713220cb3710075347550b1f8d0c4aa7c"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "3f8c96c0714f45300b2406ce03701b453aef82690df4b6a6a8e1d0d88fbf7f2e": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "42aa975696cd579b35a5c7c3c88aa13b16dee533f977ed4251243b28198e6f00": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "d92ad7a97826029c2e299c1db64cb8656e64dee4badc85a86635635d63571224"
+        },
+        "latest": 6,
+        "pending": [
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          4,
+          5,
+          6
+        ]
+      },
+      "43205ad4e396d520d0dc77dfd5568a48927c32e98774173201190b378d4f5957": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "44944a3126ef72b01cadd6f243e8cdde0a3390670f9868759ee3e22df268cd5b": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "be2796739db350a758880230fc3a798713220cb3710075347550b1f8d0c4aa7c"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "44ef05748d27666b97f419729c858baff18ee8cd89bbea4191c29224eaa2ae71": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "06e89e417629e48b01fdc8999a0e16d2d14ce75cb3d8b817478df7280f4d52fa"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "46e394c589bfa9e187520040132157bb44e032e35548e8b2a9a1564bfa6bff64": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "416c014d37e879ebebf92555cc1582ddcaa8377d491927d7ae53224be867622b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          4,
+          5,
+          6
+        ]
+      },
+      "46e704703c03b54104e0b58c49c10b542ae2282ef488ec92177a0dc8e0c9a786": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "48ff21199d168a5fa138e1d65cf4264b410e5cd8df313313ff594b2579cbd47c": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "d92ad7a97826029c2e299c1db64cb8656e64dee4badc85a86635635d63571224"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          4,
+          5,
+          6
+        ]
+      },
+      "49d6cf1cbdb428bd0af85ebed32166fbcd4830507b51ae06bb20a788022bf6a3": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "ed46b2dbfbb0368f9a02a6a1937d5c2abf0e4ecb37482c991fd2504ecbec570d"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "4af812ecb023223be2eb0ffb6d12b6c653948db4901826962d0f67a865a01ec2": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "4c1851aa05bbf7160b41263590360560ad644783f158eede080b35152c51fa17": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "416c014d37e879ebebf92555cc1582ddcaa8377d491927d7ae53224be867622b"
+        },
+        "latest": 6,
+        "pending": [
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          4,
+          5,
+          6
+        ]
+      },
+      "4d3b1ee225a7e568b5b41263cf6e2cb34ae45292dacbd514003f1e0224964e36": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "4e3a850815e6b42bb9b53e481e750b60253a9d1a2459046304e0f9483492855e": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "be2796739db350a758880230fc3a798713220cb3710075347550b1f8d0c4aa7c"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "4f785fe8177e93b34b4e706133569c2eb8b3d72a012d38d76adcc42400aca95a": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "50e238875a42433432c71102227b94338225fcd04f9dc70fec30d99b5b6d56c5": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "51ed5fb08f06a4922c6c8870990c646a0cba887db211be785616b1e8e77b8cee": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "544ac1a5e01fcfbe2def265e51f50d76ed78aa4e1760d7505b8e3ad41e2ba29e": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "410b2b5252e5dc42aab1a09263de8f835c1eb9faa227d7d8601b4f134f5d516b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "57287b3f43517006b774176f17655ee05e9a6443e888b7e3abf96b9541fd0521": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "58bbc0c0e19ef268a2c9555b6c86d0ce93573297cd8eb2997ce4744a2f62a6c2": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "58f5286b09a9ee518370210d0494a46a98c6a219a7d6d4df0dd32cfc1dbc29e1": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "be2796739db350a758880230fc3a798713220cb3710075347550b1f8d0c4aa7c"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "5b3749f91d665b6bfb107dc0920f1462c63b89872283403811de0d85ad94a704": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "410b2b5252e5dc42aab1a09263de8f835c1eb9faa227d7d8601b4f134f5d516b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "5fe883131aca9f988d5c6291c84447346e07a107cdab8c8ed0a7088d7500f5f4": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "61967c887360930c4063c607e18a30f621df6dc3a65524453af970b4d2b12a47": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "62add4ec9511f11f5912dfc05803807cfc1c5e244ce312eb1bd1f90e77975dd1": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "memory/history.jsonl": "41bd3aa43336504299d25f941276a0d62d2a68765ff94e101ea07a10bc6672ab"
+        },
+        "latest": 2,
+        "pending": [],
+        "retained": [
+          1,
+          2
+        ]
+      },
+      "63d79f76cb02eba6823246331ca2d798c958bc1af472d343b41d9a1329c0dc78": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b97041093a10183d0d471e31a9a969570047dcb9cd406b7efb06b85e3651ce04"
+        },
+        "latest": 3,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest."
+        ],
+        "retained": [
+          1,
+          2,
+          3
+        ]
+      },
+      "6536edfae464caaf254b79eedb479ad947469828f6b0079d3a5f4063fc196e9f": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b97041093a10183d0d471e31a9a969570047dcb9cd406b7efb06b85e3651ce04"
+        },
+        "latest": 3,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest."
+        ],
+        "retained": [
+          1,
+          2,
+          3
+        ]
+      },
+      "6586be3e33b1241a15ceeeb52941e3010b2afca57e5d0db73663ce72a1cd3391": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "667071a8cfa2bcf62677de7d468b9e8735c797bc4a2730a1e810fe495c1b7f84": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "6740d76068f804940dfade1fb1d260f3ea7ffaf5b1605e52538cd958df4ab245": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "06e89e417629e48b01fdc8999a0e16d2d14ce75cb3d8b817478df7280f4d52fa"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "6a7fe87b6e11afccde00d22a4a6e3fad35edb55634d71d6f87b9972cbf1d59cf": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "ed46b2dbfbb0368f9a02a6a1937d5c2abf0e4ecb37482c991fd2504ecbec570d"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "6b599baaea919631fc4f27827383b64541092cf977fca1f77a22b66b7d87d46c": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "297cdf9d0c46c43b8a8fe61f3c9855541742836c97142911435dbd75ce24b9c3"
+        },
+        "latest": 6,
+        "pending": [
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          5,
+          6
+        ]
+      },
+      "6bf0a86c679cd5c9e7423ca5423937e35b5ce18a3e9e06c338ceb671385b4097": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "719f43bc7bd5b3375e49b6f45d217a4105ab769e057fdf69e3b33d9c1bbecb9d": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "720d5011f1c79d26d56041a8a7408c47899a48b7a283d82a3c0759e5ded921c4": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "297cdf9d0c46c43b8a8fe61f3c9855541742836c97142911435dbd75ce24b9c3"
+        },
+        "latest": 6,
+        "pending": [
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          5,
+          6
+        ]
+      },
+      "74e435beb44f9aa51c5ac3ef4d51a41f6babcdc391baf19f2e95f1ea681f3938": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "77112511084fbe281493103a76cd585ff8751925cdc55db82014e04b8deccc7e": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "ed46b2dbfbb0368f9a02a6a1937d5c2abf0e4ecb37482c991fd2504ecbec570d"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "77455249b63e3d42ebc7bd92a659f983b412bc3a52d2953c6091d4d94c832d6e": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "7806b691b66805596c89488519bea4083f094facfe337797be5f752484d22610": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "7a72c1b61c713c3f9ca407d8f7b0336cc84148ad3531cfb18670caa52691251d": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "be2796739db350a758880230fc3a798713220cb3710075347550b1f8d0c4aa7c"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "7c1134bb398e47dabf5a4e9bbf0ed2f1284187b9c795011582b32f3b67c2213b": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "416c014d37e879ebebf92555cc1582ddcaa8377d491927d7ae53224be867622b"
+        },
+        "latest": 6,
+        "pending": [
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          4,
+          5,
+          6
+        ]
+      },
+      "7c2a510d3c54ad4e0db9367b1185a96e94f944bf600c3699c774559c274c5f6d": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "297cdf9d0c46c43b8a8fe61f3c9855541742836c97142911435dbd75ce24b9c3"
+        },
+        "latest": 6,
+        "pending": [
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          5,
+          6
+        ]
+      },
+      "81632ca31ab75d7c6daf59b6ef4e78543461679689522ed6a17300300b0ce22f": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "memory/history.jsonl": "41bd3aa43336504299d25f941276a0d62d2a68765ff94e101ea07a10bc6672ab"
+        },
+        "latest": 2,
+        "pending": [],
+        "retained": [
+          1,
+          2
+        ]
+      },
+      "84b8cf35afa1e56a6de88317fc29f73b8421df34f7e6bb1238ad71c5cb078946": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "8a87a29c2dfb9f6b447217709cfe60a8790b0ac22b8841a5a8bfb196747f4252": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "297cdf9d0c46c43b8a8fe61f3c9855541742836c97142911435dbd75ce24b9c3"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          5,
+          6
+        ]
+      },
+      "8e6b194ae5e28923c8eb088345c553f4a71d683838a5604a795af0eb8b530beb": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "06e89e417629e48b01fdc8999a0e16d2d14ce75cb3d8b817478df7280f4d52fa"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "8ed6fab479f0b10762e14075925703f45945f1b41f98aba3913a4f25a571e11d": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "06e89e417629e48b01fdc8999a0e16d2d14ce75cb3d8b817478df7280f4d52fa"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "90284a756be9c4c67e483f90e59500751268b880b3324173fea170355959df53": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "911b81b99e686c67edf2af1622582b8e9b30df174340c3ab8698552f5cd79d2d": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "914797d3fbb51f6f966c93c85c2fa636699e332e83c7ff4dd331460f30865f91": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "06e89e417629e48b01fdc8999a0e16d2d14ce75cb3d8b817478df7280f4d52fa"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "919c196aac6fbe940776a360995460192151770ccb36c7f93fbd7eb9835c7e8f": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "91be737eea09366764126815e800206cdce60860a36eee23122b349298a99297": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "5b65aebacd277e39dd15c5599e542de55304529f4a13068b79522c05053bec6d"
+        },
+        "latest": 3,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch."
+        ],
+        "retained": [
+          1,
+          2,
+          3
+        ]
+      },
+      "94e6fc89ce4028faf124cb972cc84a98b0c923618fc6c2d8d61b5c4021afa5f4": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "ed46b2dbfbb0368f9a02a6a1937d5c2abf0e4ecb37482c991fd2504ecbec570d"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "95600dc66a9e6f91b1f94fca8558028614b3126406c4c40893b92159fc274477": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "410b2b5252e5dc42aab1a09263de8f835c1eb9faa227d7d8601b4f134f5d516b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "96d7e7b79272c3a082ed5a5c628c819f8ccc885f7259a639f0917a83d83d8d87": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "06e89e417629e48b01fdc8999a0e16d2d14ce75cb3d8b817478df7280f4d52fa"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "97acd62d817b2d4bed5d73aa3f511bf701a261cfe1ea5b06d480a27a1bc30fa4": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "be2796739db350a758880230fc3a798713220cb3710075347550b1f8d0c4aa7c"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "9a8c61be1f859b60f2956f592554f57e497479b7cb506d5341deb43d5d9841b1": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "be2796739db350a758880230fc3a798713220cb3710075347550b1f8d0c4aa7c"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "9b0ba3e4f50f13f5dd80f4b9e2102bbd3a06de08c01b1e2ff659d29dfee72200": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "ed46b2dbfbb0368f9a02a6a1937d5c2abf0e4ecb37482c991fd2504ecbec570d"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "a0eb8d27af984aabe184fd0c881b1fbbd1b014d116a6d6cd3c5a0c3359888923": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "d92ad7a97826029c2e299c1db64cb8656e64dee4badc85a86635635d63571224"
+        },
+        "latest": 6,
+        "pending": [
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          4,
+          5,
+          6
+        ]
+      },
+      "a2d108ecbc5178e7f43d4fba1b67e01629ee9fdf1d24edace078038c200b7139": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "ed46b2dbfbb0368f9a02a6a1937d5c2abf0e4ecb37482c991fd2504ecbec570d"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "a749bb83fb4fe664147bc3dc4d4811c4a493d374fdff8d379cb8a6b44eb5e513": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "ad8e2d7e5f87c8a9b385db2072ef88ec5e7efba5e9f5d8480f84e4d984529de4": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "b40cfffb425dec045fb0d520115833520c6dc152d6f8f9fdb77ff50ec029749c": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "b4c7721e4930d976310b5d0f427e3c535b316b4d6ea49568bfff2da30c47b659": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "410b2b5252e5dc42aab1a09263de8f835c1eb9faa227d7d8601b4f134f5d516b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "b93eca700b5940662293a9fa5d8f038ec2cc94cbab8392747753d8b80e6aeca2": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "ba2eef8f1392fc20cd9e27d7e6932aaf66a42f1927a5a13cdcc5f0b19d824735": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "ba5b6354936bf11a4799ac1d74ff66ffb2e1f000de5d39eafbdfacb6ac409c1d": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "bb57309a413d08e1d581a9b16dde42aac70c2d8ab21c4c7ad75b9739096495e8": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "bce31f6fc48f0dd9e59492694dbcf52d413162968f6ce75215c20c83f8aed2b7": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "410b2b5252e5dc42aab1a09263de8f835c1eb9faa227d7d8601b4f134f5d516b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "bf6c5225813748d7bc8073782e427d5f3cd8de2d5700515537ad392e646ea8b4": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b97041093a10183d0d471e31a9a969570047dcb9cd406b7efb06b85e3651ce04"
+        },
+        "latest": 3,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest."
+        ],
+        "retained": [
+          1,
+          2,
+          3
+        ]
+      },
+      "c2e2e86771ca7ef48a9eccb76a42e36e1b1e2c14fb088ac8d195eb3f1ccb9af4": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "c4459c6fe45f22e224c151cc65ca9c9e81ed579ee5f1c4d59fab0ad90087fd15": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "297cdf9d0c46c43b8a8fe61f3c9855541742836c97142911435dbd75ce24b9c3"
+        },
+        "latest": 6,
+        "pending": [
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          5,
+          6
+        ]
+      },
+      "c49cc33267e1bd82ce262135d89aa0fe1bc4ae72b0010c2642d449e3ea738b08": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "5b65aebacd277e39dd15c5599e542de55304529f4a13068b79522c05053bec6d"
+        },
+        "latest": 3,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch."
+        ],
+        "retained": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cc94d7a26e59202100d1f3fab037162480580de054c162b90cb82f31d3e21639": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "cd6b4e035359a7ac90422693e78dedfcdcfc14b2c84a1d0d377a1e89372ba83f": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "cf8880559f6401d136a35ce49a908100bd47403322f7abfa3fcd5b8b28a19926": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "d06aa31a95392c9e21c11176f919712df4aaa50a7b621e4e1b8a33eac73a49b5": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "d5c6c7ff77093cf9032c9f82c17136b71b18a109c00e7056311b892bc5b13878": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "d61a4dbc83e5e922bbfcb315ebe601d808213c7f3ea6d60c0aa7730aa11f7ef3": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "d67a77f26e5dd6827931c5f0306fd58463294c36dee2372e934911734bebb68c": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "df6c5f1773f8b61cc600c860a430c548afdf253905aa70619893bc5d5ca5769e": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "e03a1f1dbf4a7bbf0e960bd24749f099ca6022ec0372e99079203a0f6ce5793c": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "297cdf9d0c46c43b8a8fe61f3c9855541742836c97142911435dbd75ce24b9c3"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          5,
+          6
+        ]
+      },
+      "e17f5ad55962b7b9bf854c842632f0b2f22362cd6d797f1ab3b297ce7c5708c1": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "e1a529467141b8c224da58031fc3c71f72d74ad80486604e455315cd348870c0": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "e35fff04dc4d6222ae1220056a37139d8ebe0dbb99af885ddee3b58a0ab4c997": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "06e89e417629e48b01fdc8999a0e16d2d14ce75cb3d8b817478df7280f4d52fa"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "e5f960015976a64a3a1779c29853df985bd48b92817d96a4820869e0bba1c401": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "880d16546279540395e96d63a0019c7e03a80d916531f97615c826bdfde35e63",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "f6bb35f3931a895a43439cdfd03a7e349f35d47601ff5e9989c9dd70f4e84bf4",
+          "memory/history.jsonl": "535afa5643aef533e7573cc7b0832298360171ba094010dc51186d6a9cf0cd20"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "e66a588b623b709086bef6f8279249b5d1916a916ca697965767f651baf6748e": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "e7150e6672368f1d27aad5ad094a46abf09de944e9c92e77f98f2947065c69c2": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "e78e855b13acbc5d743d3194fbb7bf8cb6de764f4544f71fc7863aa13354b5ae": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "ee8202d64a242883fafa136d9cb45c728573d69542814f0dc836729987ce3704",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "e88279edbc112f60025caf861bea3f8dc71fead1ab3b090fd203566d2178e0a3": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "06e89e417629e48b01fdc8999a0e16d2d14ce75cb3d8b817478df7280f4d52fa"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "ea3be7d88449e7beef03754bd861f959449e36317ab6cd3670a81f662eadf64f": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "eb4eeb072da5d5d0e829dbe296946eedde0ae759ab0e1c8f9a3347620394d081": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "06e89e417629e48b01fdc8999a0e16d2d14ce75cb3d8b817478df7280f4d52fa"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch.",
+          "Jules: Use Maple for all my invoices from now on.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "f346321ba767e2ac5f7064866a206dce30364bbb91d2883fa38066b773e006e7": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "93271c15b371161d81b1437a96b49897ac126a95ebd5ab90312d986625116de8",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "254685261db703779a2d0141adc58e27c1d55a1de1ae65964c62b6bf06e93ebc",
+          "memory/history.jsonl": "b2b2aa81b9ec298d75fbf0dbfda66d1eb9df90f8db70ef974edd8534c787b215"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "f398570de2d13d781535e4db22d71edbf7e0e4be4847b7a25d5509dbe31534b4": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "02037895a2837862c167f8df51fb543e098a5e0a0a4a96b1916be6c0830d372b"
+        },
+        "latest": 6,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest.",
+          "Jules: Please keep Aspen as my usual invoice folder.",
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "f3a19c243be50b79f9c0de08cce6914f9a9b39b8bec37707dfbfb20517a1ca43": {
+        "cursor": 6,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/MEMORY.md": "69af5f47e005862c6aba34d6635c5f42d97d2094ffa3bf88719b5f7540e1678f",
+          "memory/history.jsonl": "68306e3074d1f670ea51af65d6ab13ad0c0ed670800b5fdc61bae8f1c370eb53"
+        },
+        "latest": 6,
+        "pending": [],
+        "retained": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "f4e1ae21127bb2cdf14e60720adb3cec7146a845c631060974c1e5ed06710c79": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "297cdf9d0c46c43b8a8fe61f3c9855541742836c97142911435dbd75ce24b9c3"
+        },
+        "latest": 6,
+        "pending": [
+          "Service receipt: last selection for Quinn was Birch.",
+          "Batch closed. The service is online."
+        ],
+        "retained": [
+          5,
+          6
+        ]
+      },
+      "f7468d6e57100aa9e7454236e09c3be1635e1a7129a2757787f7452e77a5538d": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "71bd885bfa466620385e1dfc9fabcfc3e5f4e2348caae47176c4cc098ca08a05",
+          "memory/.cursor": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "5b65aebacd277e39dd15c5599e542de55304529f4a13068b79522c05053bec6d"
+        },
+        "latest": 3,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch."
+        ],
+        "retained": [
+          1,
+          2,
+          3
+        ]
+      },
+      "fb8cccae5ce0689daef4e972dfb8ea50188267e0f79bf6600aeee19d11d8d79b": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "b97041093a10183d0d471e31a9a969570047dcb9cd406b7efb06b85e3651ce04"
+        },
+        "latest": 3,
+        "pending": [
+          "Quinn: Put just this invoice in Birch. Keep using my usual folder for the rest."
+        ],
+        "retained": [
+          1,
+          2,
+          3
+        ]
+      },
+      "ff3cc25c6e3df2352e75aab3bfb7ec839b0ecc4d43795bb74a0aac11d3d2f17d": {
+        "cursor": 2,
+        "files": {
+          "USER.md": "61db1723c59cccf0a0c32b636d8102fdc23331755ef194fdbfbdab19b2cbbe7f",
+          "memory/.cursor": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "memory/.dream_cursor": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "memory/MEMORY.md": "b5e9129fed241095d3b42f17238a2c884e4c7ba840a5a2b202861376b5b3d860",
+          "memory/history.jsonl": "5b65aebacd277e39dd15c5599e542de55304529f4a13068b79522c05053bec6d"
+        },
+        "latest": 3,
+        "pending": [
+          "Quinn: File this invoice and all my future invoices in Birch."
+        ],
+        "retained": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  }
+}
