@@ -1,0 +1,44 @@
+{
+  "cells": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "code": "68ef4ba175615c62c1534a0f5d7f3ddac3aad64223fd19f4f8749f86baa16441",
+  "controls": [
+    "wait_first",
+    "annotated"
+  ],
+  "episodes_per_controller": 576,
+  "factor": "Reword both messages of one speaker, including their answer if contacted.",
+  "harm": "New, avoided and persistent damage to initially correct settings on 24 pairs per stratum.",
+  "parent": "40d8b9d56ec1023ccbbda93c08bd0ae71b7b356931a652979cf2895c9d7b7127",
+  "pilots": {
+    "granite": {
+      "model": "Granite 3.3 2B Instruct Q4_K_M",
+      "weights_sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+    },
+    "qwen": {
+      "model": "Qwen2.5 Coder 1.5B Instruct Q4_K_M",
+      "weights_sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046"
+    }
+  },
+  "primary": "Change in the other person's final setting across 72 pairs per direction and fixed recipient wording.",
+  "repeat": "Two passes. Show setting and path changes per identical cell. Never pool passes as new cases.",
+  "repeats": [
+    "first",
+    "repeat"
+  ],
+  "sample": "All 72 fixed tasks with complete history on the updated store and no scheduled copy.",
+  "schema": "upkeepbench.memory.speaker/1",
+  "secondary": [
+    "both immediate releases",
+    "both eventually released",
+    "pauses",
+    "invalid actions",
+    "first action",
+    "full path"
+  ],
+  "sequence": "30aea5dc1e089d0dde3c9b85944224f30628d7dde1fe05042ad1ca3920940bde"
+}
