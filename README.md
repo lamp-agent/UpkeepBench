@@ -58,6 +58,7 @@ The [sample adapter](examples/memory_client.py) runs in a fresh Python process f
 
 | Goal | Start here | Evidence |
 |---|---|---|
+| Check whether a storage change will cost users more questions | [Compare two Nanobot commits](studies/memory-v0.12/impact/README.md) | 72 workspaces, two healthy controls and a CI exit code. Try `python -m upkeepbench.memory.impact demo` |
 | Check a change to an agent component | [Historical incidents](studies/incidents-v0.12/README.md) | 15 changes across Hermes Agent, OpenClaw, Nanobot, Mem0, memU and the OpenAI Agents SDK |
 | Evaluate an assistant maintaining two services | [Relay](studies/relay-v0.11/README.md) · [JSONL client](examples/relay_client.py) | Executable skills, a short handoff, a partial rollback and later jobs for both owners |
 | Measure which jobs get attention | [Attention](studies/attention-v0.10/README.md) · [Rounds](studies/rounds-v0.9/README.md) | Limited time, competing priorities, dependency changes and the consequences of ignoring a letter |

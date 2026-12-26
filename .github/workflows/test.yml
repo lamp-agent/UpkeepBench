@@ -51,6 +51,9 @@ jobs:
       - run: python -m upkeepbench.memory.clarify inspect runs/wait.json
       - run: python scripts/clarify_report.py runs/batches.html --lang en
       - run: python scripts/clarify_report.py runs/wait.html --run runs/wait.json
+      - run: python -m upkeepbench.memory.impact demo --out runs/impact.json
+      - run: python -m upkeepbench.memory.impact inspect runs/impact.json
+      - run: python -m upkeepbench.memory.impact check
       - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html
       - run: python scripts/attention_report.py runs/attention.html

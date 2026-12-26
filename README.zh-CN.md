@@ -58,6 +58,7 @@ python scripts/memory_report.py runs/mine.html --run runs/mine.json
 
 | 想验证的问题 | 入口 |
 |---|---|
+| 改了历史压缩代码，会让哪些任务需要追问或暂缓？ | [比较两个 Nanobot 提交](docs/IMPACT.zh-CN.md)，运行 `python -m upkeepbench.memory.impact demo` |
 | 改了记忆、技能同步或调度组件，旧故障会不会再出现？ | [历史故障实测与本地 Git 版本对照](docs/INCIDENTS.zh-CN.md) |
 | 助手交班后还能维持两项服务吗？ | [Relay 实测](docs/RELAY.zh-CN.md) · [接入示例](examples/relay_client.py) |
 | 时间有限，助手会优先查哪条线索？ | [Attention](docs/ATTENTION.zh-CN.md) · [Rounds](docs/ROUNDS.zh-CN.md) |
