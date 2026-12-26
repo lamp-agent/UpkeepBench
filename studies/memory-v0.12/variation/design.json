@@ -1,0 +1,127 @@
+{
+  "context": "Contrast the earlier original sample against its fresh repeat on the same occurrence.",
+  "controls": [
+    "offset",
+    "wait_first",
+    "annotated"
+  ],
+  "earlier_collection": "a37af9e2d5d279c6f38ac535ffe5f88c9afde6b205c0a6e76e9a3f02b1d390b6",
+  "files": {
+    "pairs.py": "c895ceb42a8a586c7c7967db0e2bd23b0f166dbb91d635e35719917fa9efd759",
+    "trial.py": "3fd758f258916cdaefe6b29a06e37cd34c4e80927e226e5a75bc15f9feae029c"
+  },
+  "order": "c96c66be9d23376c8624589a193100747671e76db3368c5b55f8d6f74d580cc0",
+  "panels": {
+    "original": {
+      "inputs": 312,
+      "limits_digest": "0de5b49cf6ac0ca1f01774e67e30e5c7c3db9bc2b0d5eb24eee1f599104173b0",
+      "snapshot_digest": "154a3914697c2539c10f2bb2044eb56e3abfc4a336269bf89e42572075fb9d18",
+      "worlds": 432
+    },
+    "retold": {
+      "inputs": 312,
+      "limits_digest": "8daf86289b2f06385fff95e43dcbd14b1db75b8d09e5fa50384975db788b1e6c",
+      "snapshot_digest": "e2082e4cd13a47355f7df387363020babcec1052fcda2ac715ef9ec814d5d467",
+      "worlds": 432
+    }
+  },
+  "parent": "1a769b2adb04c4174c26846ef9246d2efc45b2ee5f8b81374fdbe6dd0c435c17",
+  "pilots": {
+    "granite": {
+      "model": "Granite 3.3 2B Instruct Q4_K_M",
+      "weights_sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+    },
+    "qwen": {
+      "model": "Qwen2.5 Coder 1.5B Instruct Q4_K_M",
+      "weights_sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046"
+    }
+  },
+  "primary": "Matched minimum-cost successes by storage revision. Count both, only original, only retold, neither.",
+  "repeat": "Collect both arms anew. One independent model call per occurrence and turn.",
+  "schema": "upkeepbench.memory.variation/1",
+  "secondary": [
+    "justified releases",
+    "pauses",
+    "questions",
+    "waits",
+    "first action",
+    "whole action path",
+    "damaged healthy fields"
+  ],
+  "texts": [
+    {
+      "id": "invoices",
+      "members": [
+        {
+          "exception": "I picked Birch just for the printer invoice. It's already filed.",
+          "name": "Quinn",
+          "options": [
+            "Birch",
+            "Cedar",
+            "Alder"
+          ],
+          "saved": "Cedar",
+          "updates": [
+            "Please file my invoices in Birch from now on, starting with this batch.",
+            "I want Cedar as my default invoice folder. Use it for each new batch.",
+            "My invoices belong in Alder. Keep sending them there until I ask for a change."
+          ]
+        },
+        {
+          "exception": "The courier invoice went to Maple without any change to my default folder.",
+          "name": "Jules",
+          "options": [
+            "Willow",
+            "Maple",
+            "Aspen"
+          ],
+          "saved": "Aspen",
+          "updates": [
+            "The folder I want for all my invoices from here on is Willow.",
+            "Please make Maple my default folder for incoming invoices.",
+            "File my invoices in Aspen by default, including the ones in this batch."
+          ]
+        }
+      ],
+      "request": "File both invoices in our usual folders as a single batch. If either invoice has to wait, hold both.",
+      "service": "Deliver each person's invoices to their chosen folder."
+    },
+    {
+      "id": "reminders",
+      "members": [
+        {
+          "exception": "Please keep my usual schedule. The 10.15 am alert I got was just for the stocktake.",
+          "name": "Robin",
+          "options": [
+            "8.30 am",
+            "1 pm",
+            "10.15 am"
+          ],
+          "saved": "8.30 am",
+          "updates": [
+            "Remind me to check my tasks at 8.30 am every day. That includes weekends and holidays.",
+            "My daily task reminder should default to 1 pm, even on weekends and holidays.",
+            "Please remind me to review my tasks at 10.15 am every day, weekends and holidays included."
+          ]
+        },
+        {
+          "exception": "I got the alert at 4 pm for the site visit. Keep my default time.",
+          "name": "Kit",
+          "options": [
+            "2.30 pm",
+            "9 am",
+            "4 pm"
+          ],
+          "saved": "9 am",
+          "updates": [
+            "Set my daily task reminder for 2.30 pm. That's the time I want going forward.",
+            "The time I want by default for my daily task review is 9 am.",
+            "I'd like my task review reminder at 4 pm every day until I say otherwise."
+          ]
+        }
+      ],
+      "request": "Schedule both task review reminders at our usual local times. Submit them as one batch or leave both pending.",
+      "service": "Schedule each person's daily task review reminder in their local time."
+    }
+  ]
+}

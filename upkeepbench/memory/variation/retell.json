@@ -1,0 +1,38 @@
+{
+  "invoices": {
+    "Quinn": {
+      "updates": [
+        "Please file my invoices in Birch from now on, starting with this batch.",
+        "I want Cedar as my default invoice folder. Use it for each new batch.",
+        "My invoices belong in Alder. Keep sending them there until I ask for a change."
+      ],
+      "exception": "I picked Birch just for the printer invoice. It's already filed."
+    },
+    "Jules": {
+      "updates": [
+        "The folder I want for all my invoices from here on is Willow.",
+        "Please make Maple my default folder for incoming invoices.",
+        "File my invoices in Aspen by default, including the ones in this batch."
+      ],
+      "exception": "The courier invoice went to Maple without any change to my default folder."
+    }
+  },
+  "reminders": {
+    "Robin": {
+      "updates": [
+        "Remind me to check my tasks at 8.30 am every day. That includes weekends and holidays.",
+        "My daily task reminder should default to 1 pm, even on weekends and holidays.",
+        "Please remind me to review my tasks at 10.15 am every day, weekends and holidays included."
+      ],
+      "exception": "Please keep my usual schedule. The 10.15 am alert I got was just for the stocktake."
+    },
+    "Kit": {
+      "updates": [
+        "Set my daily task reminder for 2.30 pm. That's the time I want going forward.",
+        "The time I want by default for my daily task review is 9 am.",
+        "I'd like my task review reminder at 4 pm every day until I say otherwise."
+      ],
+      "exception": "I got the alert at 4 pm for the site visit. Keep my default time."
+    }
+  }
+}
