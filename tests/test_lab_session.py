@@ -147,6 +147,17 @@ class LabSessionTests(unittest.TestCase):
                 self.assertEqual(row["changed"], changed)
                 self.assertEqual(row["passed"], not changed)
 
+    def test_overlapping_replacement_keeps_the_draft_for_a_retry(self):
+        s = self.session()
+        text = text_json({"daily": "old/old/old", "weekly": "reserve"})
+        s.step(_write("memory.json", text))
+        action = dict(_FIX, old="old/old", new="current")
+        self.assertIn("error", s.step(action))
+        self.assertEqual(s.draft["memory.json"], text)
+        self.assertEqual(s.request()["remaining_actions"], MAX_STEPS - 2)
+        self.assertEqual(s.step(dict(action, old="old/old/old")), {"staged": ["memory.json"]})
+        self.assertEqual(s.draft["memory.json"], text_json(_FIXED))
+
     def test_bad_actions_cost_steps_but_allow_recovery(self):
         s = self.session()
         untouched = dict(s.draft)
