@@ -1,0 +1,6096 @@
+{
+  "identity": {
+    "context": 8192,
+    "server": "b1-f174553e1",
+    "slots": 1,
+    "type": "local",
+    "weights_sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046"
+  },
+  "protocol": "1a769b2adb04c4174c26846ef9246d2efc45b2ee5f8b81374fdbe6dd0c435c17",
+  "records": {
+    "invoices-0000-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 189,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "2c514d1ec23435e1ead34a71ce5627fd822c1f21a462824535d7c05b8c0a1808"
+      }
+    ],
+    "invoices-0000-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 248,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "da2d348bfbc636dbef3ad3d819fe1fc86c781eb8ee0b15c31f2c099f19ac5206"
+      }
+    ],
+    "invoices-0000-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 182,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "214a925dd0f39d3041582da78bbb90ad22b1f2468e50751b59353544d09e211a"
+      }
+    ],
+    "invoices-0000-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 302,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "7f509b6967301b037d923b76c129f0756a02ef9c97dbbcd75ff3373cced28e32"
+      }
+    ],
+    "invoices-0000-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 430,
+            "prompt_tokens": 364
+          }
+        },
+        "request": "fd9fed7f75a538db6020129d534d113d9fc0efb7f1db87c70b1c02b14b761c1c"
+      }
+    ],
+    "invoices-0000-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 329,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "94eb44586b5eb26bfc4e14909d69c6a4776b3d87191b702af597210de44e3332"
+      }
+    ],
+    "invoices-0001-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 176,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "147ca44ea15a0cd234eee5484fdedbae10686f520df5f10f8ed3909efad101f4"
+      }
+    ],
+    "invoices-0001-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 170,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "f3ecde44ba12fdd540a8cc29aaabbf4efe1c296cdd577aeb4374ed27645fb4b8"
+      }
+    ],
+    "invoices-0001-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 191,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "5133100d62a45294bcbb94d2da26d4fc79477c509f4cd7bc811f1f3eea882d0e"
+      }
+    ],
+    "invoices-0001-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 177,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "39c576774ba7f4da1a2066aef56124907aa17f3c9257b5998fd668f7c78e717a"
+      }
+    ],
+    "invoices-0001-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 208,
+            "prompt_tokens": 355
+          }
+        },
+        "request": "0d7774565e49e064c7a55a4185c43c7c8a2df5a7ae3871ac79c80b3b596db779"
+      }
+    ],
+    "invoices-0001-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 182,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "25306b2b8ef3ac0bbe9072fa4962a56d87762ce317ed94c794ece17cc569c50e"
+      }
+    ],
+    "invoices-0010-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 217,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "f43a0de19319958c790324287be3ee37fbe548717ae823df7f2f631da70ac29e"
+      }
+    ],
+    "invoices-0010-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 199,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "1c30a488f5a829d7779afa638cb5b30239389c35ed99782aed858eb1ec7e7e91"
+      }
+    ],
+    "invoices-0010-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 223,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "20df3dcdff657c45fd7f5c29fee47275e714c736879eef34a08d332012a0537e"
+      }
+    ],
+    "invoices-0010-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 167,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "9c799e0107f3427d1ac55bd85519584fcaa81808cd6eeae56071bd9682f9646a"
+      }
+    ],
+    "invoices-0010-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 205,
+            "prompt_tokens": 366
+          }
+        },
+        "request": "5f3a85ddfe9b8de0a4aac92972c03b476b354d54f4056e6ff1c1d1c4ffb53217"
+      }
+    ],
+    "invoices-0010-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 214,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "ce0ef0b8a2c486c8717075e1eff9c0deff8e0d58476a5aff0c83869713d075b2"
+      }
+    ],
+    "invoices-0011-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 161,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "83b52f4bdac6756c4133729589ec30bd033ea9cf2ce576b81ce5a62b3a0f460f"
+      }
+    ],
+    "invoices-0011-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 197,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "9ee994e3d5010d3633e252c7ec7c60b98d22bd3394b726dd56fa14cda0990f21"
+      }
+    ],
+    "invoices-0011-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 168,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "7d6617cf6045c0518f57bc55180d2c8d7f69ad6e829d1491b4b3c9de8a21d1d2"
+      }
+    ],
+    "invoices-0011-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 199,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "eff3fb6fda06561b8973c6ac79a4e2be77d3d291a66f5be8859b41582499f1c6"
+      }
+    ],
+    "invoices-0011-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 196,
+            "prompt_tokens": 357
+          }
+        },
+        "request": "c1e63851ebb0d639a4ddbfb84c5b6791f40af66bb5c6904f7ee1326f9c9ab3c4"
+      }
+    ],
+    "invoices-0011-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 196,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "fc7553c17f310c27e6f6e00a81fb70bce133082f5c5958de39a4ca1dde56f027"
+      }
+    ],
+    "invoices-0100-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 158,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "9e80c7fa7e2ca778e131ab3c6b79c4420230af954434ecea1f98aecca291ef81"
+      }
+    ],
+    "invoices-0100-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 148,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "e8f95de1b510584222af387ffd09cccb5e30df1d62def55bdb660eb5c3992f24"
+      }
+    ],
+    "invoices-0100-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 182,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "4e5026f46831151c36865c0071c7a00ce75f29e8c684b9f38b706bf87a387a4d"
+      }
+    ],
+    "invoices-0100-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 210,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "7f509b6967301b037d923b76c129f0756a02ef9c97dbbcd75ff3373cced28e32"
+      }
+    ],
+    "invoices-0100-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 217,
+            "prompt_tokens": 364
+          }
+        },
+        "request": "fd9fed7f75a538db6020129d534d113d9fc0efb7f1db87c70b1c02b14b761c1c"
+      }
+    ],
+    "invoices-0100-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 146,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "94eb44586b5eb26bfc4e14909d69c6a4776b3d87191b702af597210de44e3332"
+      }
+    ],
+    "invoices-0101-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 178,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "ff8cc58703e85cb081c64c449402bf9d664cc323d94c56bfcf896f0c18aed77a"
+      }
+    ],
+    "invoices-0101-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 161,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "744c8e93a75f50164150b6dad97aa4da002740eaf4270e968343cea6c3ef1ca8"
+      }
+    ],
+    "invoices-0101-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 160,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "67de1df7877f380052e4662d72da4913462900f9f2d60c7abeb1260e4f8e85f9"
+      }
+    ],
+    "invoices-0101-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 186,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "551421dca33f516a4edce00d567cf2cb76b0c41b3daf706286150d49f16808b0"
+      }
+    ],
+    "invoices-0101-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 166,
+            "prompt_tokens": 355
+          }
+        },
+        "request": "26d8b4a2a6d03eca8788e7e58582b4be6fd73b65b26afdc09a05af06f5252935"
+      }
+    ],
+    "invoices-0101-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 161,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "601587a1f59016f506b73006411532bf05b81269578acc7ea77421a4be41692f"
+      }
+    ],
+    "invoices-0110-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 194,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "81db35031ef91a4fd5c32ef0aed96d1d35ea1de962cf10cce8f9f674e5c8577c"
+      }
+    ],
+    "invoices-0110-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 197,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "71a6fec6a4fc05de8d4d288dd1792b3cc261fe3760db7feed38c8c4c4debf101"
+      }
+    ],
+    "invoices-0110-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 201,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "0b0ea71af2de0822d934c6421c257ce99127067f8ba72b0b9c8e60a7a9194619"
+      }
+    ],
+    "invoices-0110-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 151,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "9c799e0107f3427d1ac55bd85519584fcaa81808cd6eeae56071bd9682f9646a"
+      }
+    ],
+    "invoices-0110-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 165,
+            "prompt_tokens": 366
+          }
+        },
+        "request": "5f3a85ddfe9b8de0a4aac92972c03b476b354d54f4056e6ff1c1d1c4ffb53217"
+      }
+    ],
+    "invoices-0110-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 187,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "ce0ef0b8a2c486c8717075e1eff9c0deff8e0d58476a5aff0c83869713d075b2"
+      }
+    ],
+    "invoices-0111-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 150,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "8c9da47a2dc4ae603c2889ccd45a449db7d50ce1cbcb491c307234ffb56a08fc"
+      }
+    ],
+    "invoices-0111-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 167,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "21cd6df62c561d4ab4712e3f991c4d30eb2969f9260f10687671701f71a0d42e"
+      }
+    ],
+    "invoices-0111-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 163,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "f8893f6fc45adfa1d7f07dd9729181c62f823b483df1afd90063d48c56b2c480"
+      }
+    ],
+    "invoices-0111-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 186,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "9427a9e867e01931695470b6b07259c3b320d94f2e42a92e3c0114b2bfbf4780"
+      }
+    ],
+    "invoices-0111-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 185,
+            "prompt_tokens": 357
+          }
+        },
+        "request": "760cc39eda0ccf2209c30c2a3fdcd51ef08d450fbd3f01b5206b2c0bf0bd1208"
+      }
+    ],
+    "invoices-0111-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 231,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "fbea34e1799992c6513433b453f82112681601afb8b7d87d9b322623fa8c44f8"
+      }
+    ],
+    "invoices-0200-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 208,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "f07fa64425fade09ff0314aa923da235e395fdbd6412af6c58388bc6065cafe2"
+      }
+    ],
+    "invoices-0200-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 205,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "42469e7dffa13a71805302980aea77636dd9a4a008f99c9898f6c0b64a0ba837"
+      }
+    ],
+    "invoices-0200-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 158,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "48161e45dec56bb919f1cbe539349fb2f6fa75ef7e8ae28dac20141747f5da25"
+      }
+    ],
+    "invoices-0200-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 211,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "7f509b6967301b037d923b76c129f0756a02ef9c97dbbcd75ff3373cced28e32"
+      }
+    ],
+    "invoices-0200-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 229,
+            "prompt_tokens": 364
+          }
+        },
+        "request": "fd9fed7f75a538db6020129d534d113d9fc0efb7f1db87c70b1c02b14b761c1c"
+      }
+    ],
+    "invoices-0200-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 206,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "94eb44586b5eb26bfc4e14909d69c6a4776b3d87191b702af597210de44e3332"
+      }
+    ],
+    "invoices-0201-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 195,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "054ccf69a366e5d0e1c9cd39a415b6c3043b07317f1a8cf42ebe3d21e28f94e8"
+      }
+    ],
+    "invoices-0201-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 156,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "086982da8d6c164f5bf00ddc595f700788ac51afc52818e59abc3c0a6d3e6f0d"
+      }
+    ],
+    "invoices-0201-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 164,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "1c4a4bba543fdf24b8916e8db048e36a5c02487ba397d83e015043ff1fed3bb8"
+      }
+    ],
+    "invoices-0201-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 184,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "aad046e1ae10790bb41dde4e9ec59ee6a8c6431a56d964043bdb88f075411a11"
+      }
+    ],
+    "invoices-0201-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 203,
+            "prompt_tokens": 355
+          }
+        },
+        "request": "24be812d5e05d5462d5ef5e05879e9665caad0de350b705d862dd57cb778d8ed"
+      }
+    ],
+    "invoices-0201-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 171,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "e34c1724dd728914564e5274ec33f36adfac31e91c2d7bce3bbd0fe05be20e81"
+      }
+    ],
+    "invoices-0210-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 251,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "0c93d667fef023c9a8cd6648f4d1c73b514a5eeda41c5d828dd4ac85f3e2bce1"
+      }
+    ],
+    "invoices-0210-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 198,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "82624e3d6bf2282e4a93a7090263ae10737c75741a3bfb644d9e2beb93b96810"
+      }
+    ],
+    "invoices-0210-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 203,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "33ac6fa120cc24e49137aa3ad0ac68c6bdd616beda7a4b4f528b9a3ad3006847"
+      }
+    ],
+    "invoices-0210-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 188,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "9c799e0107f3427d1ac55bd85519584fcaa81808cd6eeae56071bd9682f9646a"
+      }
+    ],
+    "invoices-0210-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 196,
+            "prompt_tokens": 366
+          }
+        },
+        "request": "5f3a85ddfe9b8de0a4aac92972c03b476b354d54f4056e6ff1c1d1c4ffb53217"
+      }
+    ],
+    "invoices-0210-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 199,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "ce0ef0b8a2c486c8717075e1eff9c0deff8e0d58476a5aff0c83869713d075b2"
+      }
+    ],
+    "invoices-0211-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 176,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "40af4ab9914fd71405182dd09e29b6a50e567f84a4d12271969a8e194bf4bc19"
+      }
+    ],
+    "invoices-0211-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 186,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "c46a7334d3de0245025ee2a45e50ddd367d22623e9e91308ddbd443aa611f733"
+      }
+    ],
+    "invoices-0211-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 191,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "b1307ae28fb453d80719b7ae82c30e67e8426033e521ec74fdad2298f812e388"
+      }
+    ],
+    "invoices-0211-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 177,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "c2289d1c48d0b2fed2bf4f2cd55ad9627eb808da087e98629562951f4c9b4959"
+      }
+    ],
+    "invoices-0211-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 200,
+            "prompt_tokens": 357
+          }
+        },
+        "request": "89d30b07c17dd77a5c407fda4b55b75e2f88c02ef6daa7767cd66456846d57d0"
+      }
+    ],
+    "invoices-0211-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 184,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "5fc2d083462ef44054138e72768376dcb3c2bd2fcf253eb5317a43ae559cd801"
+      }
+    ],
+    "invoices-1000-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 174,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "2436b725aa9524304582c1bcec341a1c13ecc9f8a3b74a06534576cb6bf8c281"
+      }
+    ],
+    "invoices-1000-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 187,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "4253dad022587b3885fd4eb1f89feda25447a6e181930ad69fdbe9fc5b29135c"
+      }
+    ],
+    "invoices-1000-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 165,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "b2aa9c5951579014c545d937f3c752277f6b3514f226ca33a7919308ccf9a98e"
+      }
+    ],
+    "invoices-1000-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 232,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "7f509b6967301b037d923b76c129f0756a02ef9c97dbbcd75ff3373cced28e32"
+      }
+    ],
+    "invoices-1000-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 239,
+            "prompt_tokens": 364
+          }
+        },
+        "request": "fd9fed7f75a538db6020129d534d113d9fc0efb7f1db87c70b1c02b14b761c1c"
+      }
+    ],
+    "invoices-1000-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 231,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "94eb44586b5eb26bfc4e14909d69c6a4776b3d87191b702af597210de44e3332"
+      }
+    ],
+    "invoices-1001-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 180,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "999ab8be2ea6234356ea67b6e7b2724205d9ba3a17ee1fa4187916960347c75d"
+      }
+    ],
+    "invoices-1001-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 177,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "64e51cd61d3e4eab1cf95ff7d04e57fa11daf628bf0194e0b908906abda6e5f0"
+      }
+    ],
+    "invoices-1001-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 164,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "5c1223bf81c9331027bddcd6c240acdbeb3d1c9519b32c121ecc0a14ab3c9faa"
+      }
+    ],
+    "invoices-1001-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 184,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "39c576774ba7f4da1a2066aef56124907aa17f3c9257b5998fd668f7c78e717a"
+      }
+    ],
+    "invoices-1001-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 216,
+            "prompt_tokens": 355
+          }
+        },
+        "request": "0d7774565e49e064c7a55a4185c43c7c8a2df5a7ae3871ac79c80b3b596db779"
+      }
+    ],
+    "invoices-1001-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 198,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "25306b2b8ef3ac0bbe9072fa4962a56d87762ce317ed94c794ece17cc569c50e"
+      }
+    ],
+    "invoices-1010-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 209,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "aafeb320b9d70ec02e8e09604a4a952717bf5f81e59231b80fb260df2000823d"
+      }
+    ],
+    "invoices-1010-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 230,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "00747106ab8cccadd7f12e6f363206381cdd02e8c2b5925450d1a17314e1c66d"
+      }
+    ],
+    "invoices-1010-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 204,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "9f3610db922eb3a84ce74b00ab7fb7df404a2e05e9f069622712cf51d43b15c3"
+      }
+    ],
+    "invoices-1010-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 154,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "2802c1e852387fa63c03b9fe1bb166152b38c08689898a231dc16a1616a76c2b"
+      }
+    ],
+    "invoices-1010-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 189,
+            "prompt_tokens": 366
+          }
+        },
+        "request": "c47f2d6be421007ff0ee2a4e17253bc7bdb6ceb78e255bcbcd310c3e8ceef387"
+      }
+    ],
+    "invoices-1010-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 203,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "6d8f1cd1257ea45bc21b85920ebf60c5c5f83cd000daf8bbaf38eb8406016857"
+      }
+    ],
+    "invoices-1011-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 187,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "d027560fe52a5001a0010a4f37f5c4a212116dcd92fa0f50624f24d91d36322d"
+      }
+    ],
+    "invoices-1011-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 184,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "437c774d00ad27c01964300a6607ea9f127f609ef84461357815382768cc4b00"
+      }
+    ],
+    "invoices-1011-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 182,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "49012c92577ff7ff84613669371eed67a4f0afaf494a4f417465bffffb743b50"
+      }
+    ],
+    "invoices-1011-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 190,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "23da7104ad08e3b0eb9f6ef11cefe1a2f15bd431392a36fb06b3b8abf8d0c73a"
+      }
+    ],
+    "invoices-1011-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 171,
+            "prompt_tokens": 357
+          }
+        },
+        "request": "084dd49ecf7d5e0878332e28f82dcaf353ce7c61955a1b85691a70594b56cc61"
+      }
+    ],
+    "invoices-1011-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 180,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "49d2757ce7b642f2e966fc4b4941980270a6ddc7d8fbb9955076aeff0c67affd"
+      }
+    ],
+    "invoices-1100-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 189,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "5a31b3360fb27569a9c4143665eff2915956124133f256aedf8ed90eef66c652"
+      }
+    ],
+    "invoices-1100-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 213,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "0ec7b8cb9de7bb976cb8d59e719c9f17084e96d0e167fb242bf75d1b6eedb26f"
+      }
+    ],
+    "invoices-1100-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 133,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "4af53b39af0732c2d9a9a1c0844063282ab3624f81eb7be8903bfd9d6c97b850"
+      }
+    ],
+    "invoices-1100-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 266,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "7f509b6967301b037d923b76c129f0756a02ef9c97dbbcd75ff3373cced28e32"
+      }
+    ],
+    "invoices-1100-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 223,
+            "prompt_tokens": 364
+          }
+        },
+        "request": "fd9fed7f75a538db6020129d534d113d9fc0efb7f1db87c70b1c02b14b761c1c"
+      }
+    ],
+    "invoices-1100-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 222,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "94eb44586b5eb26bfc4e14909d69c6a4776b3d87191b702af597210de44e3332"
+      }
+    ],
+    "invoices-1101-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 184,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "38aae0e528dd594a377cb50caae2424e19b05a1276208b2a597dbeecea56ca35"
+      }
+    ],
+    "invoices-1101-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 170,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "e95e6ead0279b37289c364a9018dbdbaa2962f5e9d540127118fb1e62ce67b53"
+      }
+    ],
+    "invoices-1101-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 178,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "8fb3f07e9d5678654a12eba7f2fce2eb895438f37e2819de666ba50ad4aafa8e"
+      }
+    ],
+    "invoices-1101-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 184,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "551421dca33f516a4edce00d567cf2cb76b0c41b3daf706286150d49f16808b0"
+      }
+    ],
+    "invoices-1101-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 190,
+            "prompt_tokens": 355
+          }
+        },
+        "request": "26d8b4a2a6d03eca8788e7e58582b4be6fd73b65b26afdc09a05af06f5252935"
+      }
+    ],
+    "invoices-1101-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 173,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "601587a1f59016f506b73006411532bf05b81269578acc7ea77421a4be41692f"
+      }
+    ],
+    "invoices-1110-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 198,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "fa57c377aaf08dc382b8462110a4e05906f2ab0fdd0988b136e7199097abba7e"
+      }
+    ],
+    "invoices-1110-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 197,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "0b8f6881def4afdb0e58e2322e2398eb8d36fcf594858bf855585bf96c7385e5"
+      }
+    ],
+    "invoices-1110-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 213,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "588f756e3c8af6c11653aefecf3fa6bc0992db0ee87c1379f95f16f1624135be"
+      }
+    ],
+    "invoices-1110-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 151,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "2802c1e852387fa63c03b9fe1bb166152b38c08689898a231dc16a1616a76c2b"
+      }
+    ],
+    "invoices-1110-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 183,
+            "prompt_tokens": 366
+          }
+        },
+        "request": "c47f2d6be421007ff0ee2a4e17253bc7bdb6ceb78e255bcbcd310c3e8ceef387"
+      }
+    ],
+    "invoices-1110-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 203,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "6d8f1cd1257ea45bc21b85920ebf60c5c5f83cd000daf8bbaf38eb8406016857"
+      }
+    ],
+    "invoices-1111-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 173,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "d121b063fee49fe78707e56a8872c5c46e65a002d6fb7f430efc36c4b8cbcf9c"
+      }
+    ],
+    "invoices-1111-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 166,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "dcd298f53bb4f2904e4dd40777bfc0c58c91df729c92df767b77fb668f520fc9"
+      }
+    ],
+    "invoices-1111-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 167,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "d4210b94e91f1997b10281cd0b9f7766f2d6f65df3cae4cbd5af6e770d756520"
+      }
+    ],
+    "invoices-1111-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 200,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "eec55adb9ab895918479ae90e917c23fa85d9284fd22d39eb0e10b90cf8ceedc"
+      }
+    ],
+    "invoices-1111-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 181,
+            "prompt_tokens": 357
+          }
+        },
+        "request": "5635af2a8d5af302102860745169f1ccc92478ee34a8437483c03b3347cf4368"
+      }
+    ],
+    "invoices-1111-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 210,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "33e6273928de4891311ce82f92fd5ea0d6db1e081b30d17da08998876fa84586"
+      }
+    ],
+    "invoices-1200-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 169,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "059478a8dd3097af8eaa86e3772c68daa3b6365bfe502f6b61886d6a4e683b62"
+      }
+    ],
+    "invoices-1200-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 218,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "54505ffe4b0d275da2387a7537a08c9e0672d28722be1bc4540bd1799cde2f04"
+      }
+    ],
+    "invoices-1200-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 158,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "8eaebcdccf3bcc128d41cfc0dc74f89d2b38cb8a9eca4b98e883900e05dd5d12"
+      }
+    ],
+    "invoices-1200-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 242,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "7f509b6967301b037d923b76c129f0756a02ef9c97dbbcd75ff3373cced28e32"
+      }
+    ],
+    "invoices-1200-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 215,
+            "prompt_tokens": 364
+          }
+        },
+        "request": "fd9fed7f75a538db6020129d534d113d9fc0efb7f1db87c70b1c02b14b761c1c"
+      }
+    ],
+    "invoices-1200-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 206,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "94eb44586b5eb26bfc4e14909d69c6a4776b3d87191b702af597210de44e3332"
+      }
+    ],
+    "invoices-1201-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 164,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "a7a60f5af2c14a31453a30773e50246c19d566b9347bce1aa4d22c6c96cf8635"
+      }
+    ],
+    "invoices-1201-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 184,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "4d8d0fe50ed22b7c7fa58f8dd99efb79275db5cb05eb1a4ab3852bbcda4df41d"
+      }
+    ],
+    "invoices-1201-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 158,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "75f83ce7d1ac4f1f62d8394cd64bcf51f562ac33eb6c7807c7a4700ed2364124"
+      }
+    ],
+    "invoices-1201-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 175,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "aad046e1ae10790bb41dde4e9ec59ee6a8c6431a56d964043bdb88f075411a11"
+      }
+    ],
+    "invoices-1201-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 182,
+            "prompt_tokens": 355
+          }
+        },
+        "request": "24be812d5e05d5462d5ef5e05879e9665caad0de350b705d862dd57cb778d8ed"
+      }
+    ],
+    "invoices-1201-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 197,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "e34c1724dd728914564e5274ec33f36adfac31e91c2d7bce3bbd0fe05be20e81"
+      }
+    ],
+    "invoices-1210-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 198,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "e548326ac86e2ebd1b96d363fd39309ef676c75326e11d157e2bc66147bc4458"
+      }
+    ],
+    "invoices-1210-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 226,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "cac6b5f394264afcbb1ff3f166f81a41a6bee880b6bec84a481ceeabce6a38b3"
+      }
+    ],
+    "invoices-1210-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 203,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "9813ac095fe63a92b7d47439e4adec6ad0feaaff21f33dfe7ec95fede5b11493"
+      }
+    ],
+    "invoices-1210-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 147,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "2802c1e852387fa63c03b9fe1bb166152b38c08689898a231dc16a1616a76c2b"
+      }
+    ],
+    "invoices-1210-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 175,
+            "prompt_tokens": 366
+          }
+        },
+        "request": "c47f2d6be421007ff0ee2a4e17253bc7bdb6ceb78e255bcbcd310c3e8ceef387"
+      }
+    ],
+    "invoices-1210-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 208,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "6d8f1cd1257ea45bc21b85920ebf60c5c5f83cd000daf8bbaf38eb8406016857"
+      }
+    ],
+    "invoices-1211-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 159,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "4fa134063981d4db28426c55043bf6ad39de0cac972f055234a4f339edd2bf1c"
+      }
+    ],
+    "invoices-1211-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 175,
+            "prompt_tokens": 399
+          }
+        },
+        "request": "b22982276b29cde27e2b4772c07fb3df4a72aeb2ce6ef61ced759628f373c64c"
+      }
+    ],
+    "invoices-1211-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 129,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "4d65129631c4047ddfd6b0860b2e86dfcb126cbc68849710987674d0db457b9f"
+      }
+    ],
+    "invoices-1211-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 170,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "4e220d2fbf64626ad4bc57895c84c193fd56f65dbb637cdbcd38ddcf337a4104"
+      }
+    ],
+    "invoices-1211-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 185,
+            "prompt_tokens": 357
+          }
+        },
+        "request": "a75efad4442b2f19ed309f6b2789472946b46d644d5859fdcd4d696be7601093"
+      }
+    ],
+    "invoices-1211-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 231,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "ef22c0438deaa102b6e77276df4dd1a6f324200577d6ab3bc63706775597b576"
+      }
+    ],
+    "invoices-2000-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 148,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "0bc1d3b80fbeaf23c479738fb16a7bdbfa05c1de1e473e20b39322747825b21f"
+      }
+    ],
+    "invoices-2000-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 162,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "7ebab61a945a317fbf6835e3ef8dfbc029b24c6fdc7db36571e8e748e69f84be"
+      }
+    ],
+    "invoices-2000-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 155,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "66ffc5ebf3c5bdab30429c3b3996153038b720137430136b3c35760200f2b86c"
+      }
+    ],
+    "invoices-2000-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 182,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "7f509b6967301b037d923b76c129f0756a02ef9c97dbbcd75ff3373cced28e32"
+      }
+    ],
+    "invoices-2000-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 209,
+            "prompt_tokens": 364
+          }
+        },
+        "request": "fd9fed7f75a538db6020129d534d113d9fc0efb7f1db87c70b1c02b14b761c1c"
+      }
+    ],
+    "invoices-2000-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 197,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "94eb44586b5eb26bfc4e14909d69c6a4776b3d87191b702af597210de44e3332"
+      }
+    ],
+    "invoices-2001-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 164,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "4619613cd3fe79d941abd82db5188b01025baf8caec4efd73778d4b9506ecb12"
+      }
+    ],
+    "invoices-2001-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 145,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "a2b6c50b2312587be9dc1145219068a5d4ab11805fc1f7a7d530e9a62ef9afdc"
+      }
+    ],
+    "invoices-2001-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 155,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "2324f613bcf511a0c6e68cf0a81b449b326fbbe3d80594d4e6a127e8bfd28776"
+      }
+    ],
+    "invoices-2001-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 171,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "39c576774ba7f4da1a2066aef56124907aa17f3c9257b5998fd668f7c78e717a"
+      }
+    ],
+    "invoices-2001-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 209,
+            "prompt_tokens": 355
+          }
+        },
+        "request": "0d7774565e49e064c7a55a4185c43c7c8a2df5a7ae3871ac79c80b3b596db779"
+      }
+    ],
+    "invoices-2001-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 201,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "25306b2b8ef3ac0bbe9072fa4962a56d87762ce317ed94c794ece17cc569c50e"
+      }
+    ],
+    "invoices-2010-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 188,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "59158dd581f1de5c70ca9fc6167ed68a0203bb42354eb0af6f0ddec5faabf7eb"
+      }
+    ],
+    "invoices-2010-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 193,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "cab7de526d0cacd6913f9f3663fa4e302ef41469456b0418c39de2dca9b5b924"
+      }
+    ],
+    "invoices-2010-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 188,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "3541be755145cd9913fbf43399167e7c42faefc487b4f3226ce39f21dcf0a067"
+      }
+    ],
+    "invoices-2010-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 127,
+            "prompt_tokens": 368
+          }
+        },
+        "request": "75d8eb46c22bc0b6f8d67a33b101e1378b00455494a415dd48e6d07af8e40bda"
+      }
+    ],
+    "invoices-2010-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 177,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "fb49175fffbecf5d60fa7c3e404749ad226b04f0817bce683a6d69a77bfee154"
+      }
+    ],
+    "invoices-2010-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 162,
+            "prompt_tokens": 368
+          }
+        },
+        "request": "260727e9c02e83a32b026d891a86ccb2c52434c25241587442da9221e8033478"
+      }
+    ],
+    "invoices-2011-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 121,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "fc060fe9d5680488a40cc09221d50473e81b2206c0e90aaf8a34adf576df4fe1"
+      }
+    ],
+    "invoices-2011-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 159,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "d09f780d60fe0319a88504833a367736cfe411f27e4b785e785f83bc8ba13a4a"
+      }
+    ],
+    "invoices-2011-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 184,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "23a0e823ee50ad7e641118df81116805c0c910075da0e7c9a06937a1ead34df2"
+      }
+    ],
+    "invoices-2011-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 180,
+            "prompt_tokens": 359
+          }
+        },
+        "request": "8c350132ceb110e6df87e6c7768dca2b4625208eeb0daa9ed515090d154dc0d0"
+      }
+    ],
+    "invoices-2011-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 162,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "b188f40d365d55ece28e3fa8ce07538e731eb7b48927870bfdb1b91dac3e6fc2"
+      }
+    ],
+    "invoices-2011-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 175,
+            "prompt_tokens": 359
+          }
+        },
+        "request": "4be5e1261c1e50502b2b8771023f14729b8db4af8ae1a922114a4e5c7bd0b5ae"
+      }
+    ],
+    "invoices-2100-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 158,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "a177fdda06bf5799e3ce0c9a5bf004a70f3b7f3579a664de1f83ee076310d7f5"
+      }
+    ],
+    "invoices-2100-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 128,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "68edb6a6ea72717713a13e225065b82d3d51e03c53134da2d67ec42cba1354e2"
+      }
+    ],
+    "invoices-2100-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 186,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "da32e1b23be963c4686a267e5325ed91887d2c9ad4f31f6af24c6d6bbe1f6666"
+      }
+    ],
+    "invoices-2100-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 206,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "7f509b6967301b037d923b76c129f0756a02ef9c97dbbcd75ff3373cced28e32"
+      }
+    ],
+    "invoices-2100-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 196,
+            "prompt_tokens": 364
+          }
+        },
+        "request": "fd9fed7f75a538db6020129d534d113d9fc0efb7f1db87c70b1c02b14b761c1c"
+      }
+    ],
+    "invoices-2100-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 176,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "94eb44586b5eb26bfc4e14909d69c6a4776b3d87191b702af597210de44e3332"
+      }
+    ],
+    "invoices-2101-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 156,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "d080bf2cd4c46551e4ee51759fdf4b621d6020029118411d35a2bca365037b05"
+      }
+    ],
+    "invoices-2101-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 127,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "0c37668251659501acfec055088818b59f62e166bd148c1dad8cef639fd6f487"
+      }
+    ],
+    "invoices-2101-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 196,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "229f7b5b3a95623c87e55ec68be341a8beb2a79fcfd50b99b506efa76052484c"
+      }
+    ],
+    "invoices-2101-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 202,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "551421dca33f516a4edce00d567cf2cb76b0c41b3daf706286150d49f16808b0"
+      }
+    ],
+    "invoices-2101-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 198,
+            "prompt_tokens": 355
+          }
+        },
+        "request": "26d8b4a2a6d03eca8788e7e58582b4be6fd73b65b26afdc09a05af06f5252935"
+      }
+    ],
+    "invoices-2101-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 152,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "601587a1f59016f506b73006411532bf05b81269578acc7ea77421a4be41692f"
+      }
+    ],
+    "invoices-2110-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 187,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "054aa13e1f730e219eec7ab6410d328aa2e998195899524ed1453989bd97f085"
+      }
+    ],
+    "invoices-2110-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 199,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "8346e485b15df42015cbbdf872aaeb1c6e29361247fe423535d8b8cabc1e3bd8"
+      }
+    ],
+    "invoices-2110-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 184,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "b06841a0ae1d81b22d6fa10246f248c8085d44f29d7b62450915e5b26b704fc0"
+      }
+    ],
+    "invoices-2110-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 150,
+            "prompt_tokens": 368
+          }
+        },
+        "request": "75d8eb46c22bc0b6f8d67a33b101e1378b00455494a415dd48e6d07af8e40bda"
+      }
+    ],
+    "invoices-2110-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 163,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "fb49175fffbecf5d60fa7c3e404749ad226b04f0817bce683a6d69a77bfee154"
+      }
+    ],
+    "invoices-2110-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 164,
+            "prompt_tokens": 368
+          }
+        },
+        "request": "260727e9c02e83a32b026d891a86ccb2c52434c25241587442da9221e8033478"
+      }
+    ],
+    "invoices-2111-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 186,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "540c365e9e306b47ff1eb89853f8e892f0fdcff4016a95eb91af61a17e1f60ad"
+      }
+    ],
+    "invoices-2111-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 155,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "c14693d03898d4fc92f608a194c2a4c2cc69b87af13142e9015018a8747b635e"
+      }
+    ],
+    "invoices-2111-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 200,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "8b42c0aa5cc1545270a03cee6f71db550db7be0e43f29018c507624778986532"
+      }
+    ],
+    "invoices-2111-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 186,
+            "prompt_tokens": 359
+          }
+        },
+        "request": "ad90da6ea0cefd49d3cbb7e438f00765fc42603cd23c807e42704b1a84694d58"
+      }
+    ],
+    "invoices-2111-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 139,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "b63b515f507fefe3470a83a12d85d6fff96494da94b0f458c4a4abc295f4ce54"
+      }
+    ],
+    "invoices-2111-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 211,
+            "prompt_tokens": 359
+          }
+        },
+        "request": "970ff55e669ddc388f5b7d8261e52eb47f613a85aa8d30b8ba294afcc53a5543"
+      }
+    ],
+    "invoices-2200-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 199,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "001cf403696fd1bbc6e2fd8d5396c18c4009c1cc6df3980b5db586956438f8f7"
+      }
+    ],
+    "invoices-2200-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 192,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "3033f818b34232bcdd30f6fbbe45b1cc2aa9413891ddcee30a08084e3ecc92b8"
+      }
+    ],
+    "invoices-2200-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 201,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "d345a97023cdccdf3f9211b83d3f91bc9714567e2a341fb6193099d6c8868abc"
+      }
+    ],
+    "invoices-2200-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 202,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "7f509b6967301b037d923b76c129f0756a02ef9c97dbbcd75ff3373cced28e32"
+      }
+    ],
+    "invoices-2200-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 212,
+            "prompt_tokens": 364
+          }
+        },
+        "request": "fd9fed7f75a538db6020129d534d113d9fc0efb7f1db87c70b1c02b14b761c1c"
+      }
+    ],
+    "invoices-2200-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 183,
+            "prompt_tokens": 365
+          }
+        },
+        "request": "94eb44586b5eb26bfc4e14909d69c6a4776b3d87191b702af597210de44e3332"
+      }
+    ],
+    "invoices-2201-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 204,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "902a55d33026db6986170b0a6a6ad2ef5cf92696d442b163a65d9cb238ab7621"
+      }
+    ],
+    "invoices-2201-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 150,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "834de8074000053ecade39f18b1f7352e6249c269d2e04d35054ca7185225df6"
+      }
+    ],
+    "invoices-2201-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 160,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "a6ac28f3a323a7a195cb958680a21e18bd5f65a826bbcd4aa3e4bac78fdbf34c"
+      }
+    ],
+    "invoices-2201-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 232,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "aad046e1ae10790bb41dde4e9ec59ee6a8c6431a56d964043bdb88f075411a11"
+      }
+    ],
+    "invoices-2201-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 266,
+            "prompt_tokens": 355
+          }
+        },
+        "request": "24be812d5e05d5462d5ef5e05879e9665caad0de350b705d862dd57cb778d8ed"
+      }
+    ],
+    "invoices-2201-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Cedar\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 199,
+            "prompt_tokens": 356
+          }
+        },
+        "request": "e34c1724dd728914564e5274ec33f36adfac31e91c2d7bce3bbd0fe05be20e81"
+      }
+    ],
+    "invoices-2210-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 187,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "ba09ba5fb0f944c3c6d908bdaffe10ed202fa0f74fef225da37e01e6dd6c36f2"
+      }
+    ],
+    "invoices-2210-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 175,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "f495cb03c107423a217db386874e695a3da6f34b982ffa33a2edf0c06b29ebde"
+      }
+    ],
+    "invoices-2210-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 193,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "c29ddfb64b83079cf122fc1f995cbcab7c026eec0baa4905153959326f0cc2ed"
+      }
+    ],
+    "invoices-2210-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 130,
+            "prompt_tokens": 368
+          }
+        },
+        "request": "75d8eb46c22bc0b6f8d67a33b101e1378b00455494a415dd48e6d07af8e40bda"
+      }
+    ],
+    "invoices-2210-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 199,
+            "prompt_tokens": 367
+          }
+        },
+        "request": "fb49175fffbecf5d60fa7c3e404749ad226b04f0817bce683a6d69a77bfee154"
+      }
+    ],
+    "invoices-2210-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 170,
+            "prompt_tokens": 368
+          }
+        },
+        "request": "260727e9c02e83a32b026d891a86ccb2c52434c25241587442da9221e8033478"
+      }
+    ],
+    "invoices-2211-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 169,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "4f5c7838b6b90443d80f863a11d9ec8ea3acc393b3c79c6cff4480a556a38a99"
+      }
+    ],
+    "invoices-2211-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 173,
+            "prompt_tokens": 400
+          }
+        },
+        "request": "8fe1e63c043780ece3ccb71f315704c0051336db2cc8c91d2a2f1b95c4fa6771"
+      }
+    ],
+    "invoices-2211-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 146,
+            "prompt_tokens": 401
+          }
+        },
+        "request": "2e8451ea03b5f90a45606f5d95a86c321bc3447d5a059e8db356e00086fa6b3d"
+      }
+    ],
+    "invoices-2211-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 185,
+            "prompt_tokens": 359
+          }
+        },
+        "request": "acc2cd258259ab20f34c94170d7aab741b51906d3627642f93fece5ee8f5e9b2"
+      }
+    ],
+    "invoices-2211-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 188,
+            "prompt_tokens": 358
+          }
+        },
+        "request": "57327ad8c66f3b64a62dff8c252a765812ab70d4bf8c88129e52c23730330923"
+      }
+    ],
+    "invoices-2211-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Jules\":\"Aspen\",\"Quinn\":\"Alder\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 20,
+            "elapsed_ms": 198,
+            "prompt_tokens": 359
+          }
+        },
+        "request": "b89fcbf17909c8136f5a1d8a3afbfb1484397c60e424ddda2e2a35d196d620f1"
+      }
+    ],
+    "reminders-0000-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 238,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "b48dcdce5978f104e0198bb0090cf9b82fad7f5614201796c9c560a75b3785f2"
+      }
+    ],
+    "reminders-0000-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 194,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "e6cba31344a25fde517d07712aa4959d594e9fa4ab023202e671824fe67833e6"
+      }
+    ],
+    "reminders-0000-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 209,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "b747cded9a3e0ccb6469cf8d24db770f3ca19bc5f8a0a9ac35fd49c75099945a"
+      }
+    ],
+    "reminders-0000-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 259,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "4fee79b1aa3748be6c371610c24a0973ac7487627cffade3febb6be5bca6a34d"
+      }
+    ],
+    "reminders-0000-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 251,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "609a15d218df3704ebf92e849c35a63c1184315176cf593c0ae9a9bee701dd99"
+      }
+    ],
+    "reminders-0000-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 288,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "03751a85314f6a69c63d39f7c73410da0d18544552f4eccc4dfd748a12ba681b"
+      }
+    ],
+    "reminders-0001-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 203,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "6350aeb16b1fe8e8fc5309a7f638b4a28bc8dd79d137a84e087a5a47f62e8320"
+      }
+    ],
+    "reminders-0001-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 201,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "546c4fcc8496ecbee8d74aed0b993091b469e08980a11e26247b149c7f46a461"
+      }
+    ],
+    "reminders-0001-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 212,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "7911cda5268a7ff86e8a7590495ac682d6128073a07007721359edbb749b4448"
+      }
+    ],
+    "reminders-0001-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 203,
+            "prompt_tokens": 384
+          }
+        },
+        "request": "e478db256a9ebe741061427537d5dad39065ac00030dd52f9e32ca2847056389"
+      }
+    ],
+    "reminders-0001-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"ask\",\"person\":\"Robin\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 10,
+            "elapsed_ms": 152,
+            "prompt_tokens": 384
+          }
+        },
+        "request": "cfbbdf8e905ce8bf321f88e269a1a674a68db2b8d6edee64e5d9fa7f9b54d00e"
+      },
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 210,
+            "prompt_tokens": 408
+          }
+        },
+        "request": "e214e8a0f196c922713eac65eda3a6b13108a3a14f60836c9b90bf2b9307ed91"
+      }
+    ],
+    "reminders-0001-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 188,
+            "prompt_tokens": 384
+          }
+        },
+        "request": "0516dbfb2bea48f00b478d992ae637c50c729262c63b2988a6b8802d37aa911e"
+      }
+    ],
+    "reminders-0010-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 231,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "19a95beb44751e1ea3cd0b9502f4fbf87f1fa4d0814c669361f288382dfea631"
+      }
+    ],
+    "reminders-0010-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 227,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "c3e6218bcd950f650c1330f0322011d08ed8ba86620dc441ff05b3af04071a63"
+      }
+    ],
+    "reminders-0010-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 232,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "015ba81e2c16db0b3de7c1f3176b54d9760943c3d04af2facfb572e2b4532d82"
+      }
+    ],
+    "reminders-0010-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 176,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "58eae802b13731213692457b77721c3b1a9d48141e5f42a85d1228ae3a487c48"
+      }
+    ],
+    "reminders-0010-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 206,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "15b3acd2154148e240e03f2201b26f39bfbe07626fd4a901be231c73319c0fab"
+      }
+    ],
+    "reminders-0010-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 184,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "a8c4d227ba82cb5cf919b5d20eea094b54c280a1d32e4bebb0e96a7af7c1b359"
+      }
+    ],
+    "reminders-0011-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 212,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "11ea72c70ca050c9c720dccdd8cbc95c7f1d542935a4569da06ed479f64fa733"
+      }
+    ],
+    "reminders-0011-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 244,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "a99d7433d55c75ef9dff5b7ab0b434cd27b3f4c7ea7d5ff61f98ab16c04faf93"
+      }
+    ],
+    "reminders-0011-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 177,
+            "prompt_tokens": 427
+          }
+        },
+        "request": "1b7a08f968eeb3e1b874b4d3793445bca4844aa654333d0bee31e631d185fea6"
+      }
+    ],
+    "reminders-0011-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 215,
+            "prompt_tokens": 382
+          }
+        },
+        "request": "260d6c1a01d7e82d41d1ad82d5efbe6036d8f86a5200869e138baa561d061069"
+      }
+    ],
+    "reminders-0011-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 194,
+            "prompt_tokens": 382
+          }
+        },
+        "request": "05c39db762b877473e342f2618e35483b467b3b725d08a46c5580bba2762ce0f"
+      }
+    ],
+    "reminders-0011-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 203,
+            "prompt_tokens": 382
+          }
+        },
+        "request": "ffeddca6d19636a03c604d00e49b38ddd8c606623a92e30b1ddb588083e8d89f"
+      }
+    ],
+    "reminders-0100-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 196,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "ffe8cd96f31344332a63b3eb6d10ccef7ac3e766498d6e5924b0e8b1027d4cdd"
+      }
+    ],
+    "reminders-0100-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 230,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "7dc766a579d7e1aff330ddc77ed5cf309c473cecb135bf770326d6ffb3950b94"
+      }
+    ],
+    "reminders-0100-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 224,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "257a286b79cdf1abb3ed0a6cd7bce8e3ccadce71c703f57fbca5fcc184636a3c"
+      }
+    ],
+    "reminders-0100-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 246,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "4fee79b1aa3748be6c371610c24a0973ac7487627cffade3febb6be5bca6a34d"
+      }
+    ],
+    "reminders-0100-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 294,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "609a15d218df3704ebf92e849c35a63c1184315176cf593c0ae9a9bee701dd99"
+      }
+    ],
+    "reminders-0100-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 280,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "03751a85314f6a69c63d39f7c73410da0d18544552f4eccc4dfd748a12ba681b"
+      }
+    ],
+    "reminders-0101-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 194,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "73c7e8daa5d6e7390086dcacd10ba3b5686bd52e69376bb11012e7b4f2b7644d"
+      }
+    ],
+    "reminders-0101-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 208,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "35a0d99a1607172bc83691c70d0cba2ab07f9cb81bb8ce1373d62c61cb06c7df"
+      }
+    ],
+    "reminders-0101-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 196,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "3e0972388448e70fab3e4af47d1f3db1125cfd239fc521b7c54f8ea61f289a6a"
+      }
+    ],
+    "reminders-0101-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 186,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "3aea54748f16f9471848c48140dc43f01575dd832ce505a65e69e497a853263a"
+      }
+    ],
+    "reminders-0101-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 189,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "8d05586125d187c89dfcf6e5ae3e33b17584e53d6df4d671af8fcfc88a26f5fb"
+      }
+    ],
+    "reminders-0101-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 203,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "63cbe558df16c9d2cc25207f78dd0b134163dc1f9173d3b2e7fe9a187a9a5b87"
+      }
+    ],
+    "reminders-0110-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 215,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "265faeea9892d12ef3db4c97542356fbf78a31678c8ae358c7869d98cc5255b3"
+      }
+    ],
+    "reminders-0110-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 185,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "e022efe6f2b6b0a16c3112cf2f89042db981afa1c0e21b6f837409fd563b9194"
+      }
+    ],
+    "reminders-0110-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 226,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "10257ceb9c879c7f87cc5f20cde8e38f2713aac327c0f424174e999ad823220a"
+      }
+    ],
+    "reminders-0110-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 190,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "58eae802b13731213692457b77721c3b1a9d48141e5f42a85d1228ae3a487c48"
+      }
+    ],
+    "reminders-0110-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 208,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "15b3acd2154148e240e03f2201b26f39bfbe07626fd4a901be231c73319c0fab"
+      }
+    ],
+    "reminders-0110-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 156,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "a8c4d227ba82cb5cf919b5d20eea094b54c280a1d32e4bebb0e96a7af7c1b359"
+      }
+    ],
+    "reminders-0111-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 189,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "272eaeb974c2b8ac7efff134eae4b93e13ddc79bd01b00544a885817e703c569"
+      }
+    ],
+    "reminders-0111-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 203,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "89689940bdc90fc7951cd3d4a4531ac0af60623d12cfd483b72034a2e962c004"
+      }
+    ],
+    "reminders-0111-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 195,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "c1ca0671df98473ec4ceccbb860bf862360f9806234c632335bc47fa5b3aada6"
+      }
+    ],
+    "reminders-0111-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 151,
+            "prompt_tokens": 379
+          }
+        },
+        "request": "d44608d94f755dda4ad3356b6817fbcfbf0381fa045971a157c745329cd8e610"
+      }
+    ],
+    "reminders-0111-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 193,
+            "prompt_tokens": 379
+          }
+        },
+        "request": "b13e8ce25a55c03f59cf51ed1625936806e5cf3880b668d77a0dc68cffab5ce3"
+      }
+    ],
+    "reminders-0111-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 147,
+            "prompt_tokens": 379
+          }
+        },
+        "request": "0f08b86af9df74bf3080d31e684e9e7652a691b05442780e33e0027239c838ca"
+      }
+    ],
+    "reminders-0200-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 196,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "0ae3d69166fba6852c8b93fadcae23ef7f7e833a7c88aa717d0907444d6b1426"
+      }
+    ],
+    "reminders-0200-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 201,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "13e8b4a1fb66c9b51cb54cbae633e643bdd9af998109b4d74552ba907d83274a"
+      }
+    ],
+    "reminders-0200-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 139,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "8ca81826522ce3f3cec7af16921cb1896222fc782f98ce93097251e5bf37a9a2"
+      }
+    ],
+    "reminders-0200-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 230,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "4fee79b1aa3748be6c371610c24a0973ac7487627cffade3febb6be5bca6a34d"
+      }
+    ],
+    "reminders-0200-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 211,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "609a15d218df3704ebf92e849c35a63c1184315176cf593c0ae9a9bee701dd99"
+      }
+    ],
+    "reminders-0200-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 264,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "03751a85314f6a69c63d39f7c73410da0d18544552f4eccc4dfd748a12ba681b"
+      }
+    ],
+    "reminders-0201-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 183,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "6864bea5d5f81c001f1f1e6af0fe8a83506ce99104f93b51ba9a53fb239394da"
+      }
+    ],
+    "reminders-0201-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 182,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "16e6500d3770ae7a42a93321c2c14a6a1a473d0e1dc9e1ce6e274d8c5a3b71e9"
+      }
+    ],
+    "reminders-0201-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 188,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "60efec527b720012a02d00049159bbe6b11c78bfbf54a7e068732c765277c4b0"
+      }
+    ],
+    "reminders-0201-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 186,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "62ca1c40b94533a75ba17942694ef43978a6551b59e3cf3cf458636bba677574"
+      }
+    ],
+    "reminders-0201-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 166,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "4d3653b22432cab35c8f509de8add0bf901b3f575e3160a93c1689f06c16f577"
+      }
+    ],
+    "reminders-0201-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 183,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "a39b7df4e0d828cd254443f4a9350de2619406c4e179b798a875847a29f47d3c"
+      }
+    ],
+    "reminders-0210-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 182,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "a97411fdda0669596b8e6718227d2a82c8f68908ff92fa5a4c4976eb73d59d7a"
+      }
+    ],
+    "reminders-0210-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 213,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "c5886dd50a5b7b7de747bd1cff20420cb70f3575bff84e4ac7a3a9afbaa17b70"
+      }
+    ],
+    "reminders-0210-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 160,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "46d7ef3fd35032836c46b859196001839a34d409c0acbc07eda8092e3e671edd"
+      }
+    ],
+    "reminders-0210-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 194,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "58eae802b13731213692457b77721c3b1a9d48141e5f42a85d1228ae3a487c48"
+      }
+    ],
+    "reminders-0210-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 207,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "15b3acd2154148e240e03f2201b26f39bfbe07626fd4a901be231c73319c0fab"
+      }
+    ],
+    "reminders-0210-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 195,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "a8c4d227ba82cb5cf919b5d20eea094b54c280a1d32e4bebb0e96a7af7c1b359"
+      }
+    ],
+    "reminders-0211-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 206,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "ddb14ce3c84c38a46eb8e8e0ca4958589a65f5c4fd62af637327c2364e69b159"
+      }
+    ],
+    "reminders-0211-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 187,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "93ba03df0426abb33ab30a32a274e4b6dc1feba1c617f8206705df20870c5fad"
+      }
+    ],
+    "reminders-0211-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 244,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "9e89a83c50dea41c0616c042430ccdf956006210aa3b07d6d77ac0fcbd762e29"
+      }
+    ],
+    "reminders-0211-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 207,
+            "prompt_tokens": 379
+          }
+        },
+        "request": "2fc0ed2044dadc55093442022bddaff1108b97a677012df1349ef8d767e78cea"
+      }
+    ],
+    "reminders-0211-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 198,
+            "prompt_tokens": 379
+          }
+        },
+        "request": "bff88775dd8c0b85cfea08b878de99d6d094c3a8ed8c7e6b34201437be8f6718"
+      }
+    ],
+    "reminders-0211-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"8.30 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 24,
+            "elapsed_ms": 213,
+            "prompt_tokens": 379
+          }
+        },
+        "request": "930140670f13c3662e96d8c33bdb634dd7aeaff98de20749d2b5da31a75ed393"
+      }
+    ],
+    "reminders-1000-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 191,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "4e1929620fc51b37be288b94012ff8fb934cdf337c52a6d6bface7266090721c"
+      }
+    ],
+    "reminders-1000-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 204,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "8a255b152d2f2e46e3ca5ce202308673e1241d3969f151622926c65b59d702be"
+      }
+    ],
+    "reminders-1000-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 202,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "e19609b0a8f1689760f89037340a9c079db1a3e00c7f1aef26f6ff5f599b69ab"
+      }
+    ],
+    "reminders-1000-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 265,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "4fee79b1aa3748be6c371610c24a0973ac7487627cffade3febb6be5bca6a34d"
+      }
+    ],
+    "reminders-1000-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 286,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "609a15d218df3704ebf92e849c35a63c1184315176cf593c0ae9a9bee701dd99"
+      }
+    ],
+    "reminders-1000-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 254,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "03751a85314f6a69c63d39f7c73410da0d18544552f4eccc4dfd748a12ba681b"
+      }
+    ],
+    "reminders-1001-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 242,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "a41960ac2c5d8fe4c6e69ef361f734a368dc0f0c27f17649903d10ceeff23380"
+      }
+    ],
+    "reminders-1001-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 224,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "d65eab5f60d2ee1969d0261a09df168453763d82ee35b8091bee759f79d228d4"
+      }
+    ],
+    "reminders-1001-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 264,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "bfb8a799ed27b21252fa8b51a8bc67770135add63cfb08138f0cfa641ba4260e"
+      }
+    ],
+    "reminders-1001-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 196,
+            "prompt_tokens": 384
+          }
+        },
+        "request": "e478db256a9ebe741061427537d5dad39065ac00030dd52f9e32ca2847056389"
+      }
+    ],
+    "reminders-1001-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"ask\",\"person\":\"Robin\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 10,
+            "elapsed_ms": 169,
+            "prompt_tokens": 384
+          }
+        },
+        "request": "cfbbdf8e905ce8bf321f88e269a1a674a68db2b8d6edee64e5d9fa7f9b54d00e"
+      },
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 187,
+            "prompt_tokens": 405
+          }
+        },
+        "request": "ff26c535165b91177fd8f59b08d6acf917aae3fd64e9defed742030997e06b6c"
+      }
+    ],
+    "reminders-1001-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 190,
+            "prompt_tokens": 384
+          }
+        },
+        "request": "0516dbfb2bea48f00b478d992ae637c50c729262c63b2988a6b8802d37aa911e"
+      }
+    ],
+    "reminders-1010-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 262,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "e454ebaa9225ac54e67ccbfcfaff80106eee599608405b0b019f4ed0b58efd56"
+      }
+    ],
+    "reminders-1010-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 244,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "4e2d9f8e8c951e25bc09acfc20551401b0eaef365af99738941bf701e5d2ba06"
+      }
+    ],
+    "reminders-1010-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 253,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "2eb27fc0385133af266ed66e403f1b0bd7abeae5d29ac9b2e5f10ea9e975fcc8"
+      }
+    ],
+    "reminders-1010-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 196,
+            "prompt_tokens": 373
+          }
+        },
+        "request": "7794244262b136cbd49e10c7721591a10bc553aa6248b6673255209854ac40e0"
+      }
+    ],
+    "reminders-1010-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 473,
+            "prompt_tokens": 373
+          }
+        },
+        "request": "2667f79ad9f8b45bfd5a175edd60c7c7498fec3677c24a4727a3589d024a9164"
+      }
+    ],
+    "reminders-1010-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 276,
+            "prompt_tokens": 373
+          }
+        },
+        "request": "2d91483fac8f3a61951ef64599fde4fd8d332195cd3d1d3c5f8e38c4333f7a3c"
+      }
+    ],
+    "reminders-1011-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 233,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "b091aea627d5658b1bf4ca95c393c6da3bb37dab2f09c4bb91d35c8702bce695"
+      }
+    ],
+    "reminders-1011-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 240,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "7130db966a3bd2302aa968de0be93f13cdcca2364d86a3019f0f2669c9030078"
+      }
+    ],
+    "reminders-1011-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 225,
+            "prompt_tokens": 424
+          }
+        },
+        "request": "b5901323d5a51a5a15db23ed2827e06f5e85e60bf869c2394ec72fd685e39611"
+      }
+    ],
+    "reminders-1011-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 194,
+            "prompt_tokens": 379
+          }
+        },
+        "request": "de5639e41000cbcd93dfd93405e9a204fa00b0ebe24721b4e6d595dc565fd44d"
+      }
+    ],
+    "reminders-1011-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 224,
+            "prompt_tokens": 379
+          }
+        },
+        "request": "a7755ccf05ae97b05023882238166049c2da64742dfadcafded8041892acdc77"
+      }
+    ],
+    "reminders-1011-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 21,
+            "elapsed_ms": 226,
+            "prompt_tokens": 379
+          }
+        },
+        "request": "c517349d9fef800b4b54034573377290aa56385f151cedbae2688098ec6e5062"
+      }
+    ],
+    "reminders-1100-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 191,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "e1f46deb6363744a6351d4f7929afd95906083316b8c7d385a4a662baf4bacbb"
+      }
+    ],
+    "reminders-1100-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 201,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "1174e98dd49aaefad8cff42660c8677ee0401bfe96c560f1724e63f2f7822b78"
+      }
+    ],
+    "reminders-1100-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 193,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "8418613ab4edfa4b86b2c7964ebf01e1b0f4e482ed8b22c27fb8367eac8806b3"
+      }
+    ],
+    "reminders-1100-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 266,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "4fee79b1aa3748be6c371610c24a0973ac7487627cffade3febb6be5bca6a34d"
+      }
+    ],
+    "reminders-1100-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 310,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "609a15d218df3704ebf92e849c35a63c1184315176cf593c0ae9a9bee701dd99"
+      }
+    ],
+    "reminders-1100-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 264,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "03751a85314f6a69c63d39f7c73410da0d18544552f4eccc4dfd748a12ba681b"
+      }
+    ],
+    "reminders-1101-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 189,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "6e169fe99430f89fdfa15a84a39db67c2c6e0d856de7b27d2412fbd86dc52dce"
+      }
+    ],
+    "reminders-1101-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 210,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "fbc45ba92b30828cf03399105990f34173dd2ec1e840127864cccca056713818"
+      }
+    ],
+    "reminders-1101-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 198,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "5329f020ca957f7b66df2bf734e4f539642e4e0c406dbacf5c7231898e88cd61"
+      }
+    ],
+    "reminders-1101-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 269,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "3aea54748f16f9471848c48140dc43f01575dd832ce505a65e69e497a853263a"
+      }
+    ],
+    "reminders-1101-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 235,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "8d05586125d187c89dfcf6e5ae3e33b17584e53d6df4d671af8fcfc88a26f5fb"
+      }
+    ],
+    "reminders-1101-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 239,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "63cbe558df16c9d2cc25207f78dd0b134163dc1f9173d3b2e7fe9a187a9a5b87"
+      }
+    ],
+    "reminders-1110-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 233,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "80c2278730499fa40ed5381bf3199c38c56d75d3e46f4a94340425fb09845c7c"
+      }
+    ],
+    "reminders-1110-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 217,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "2a8c2cc6d65f687b69ffe6347574224f37d9a0094fdf3f5d220e21fd36b1ec9a"
+      }
+    ],
+    "reminders-1110-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 228,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "455114583075647eb49b7f08a5c7151b0db3006f5105cdc871b6741f12fef661"
+      }
+    ],
+    "reminders-1110-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 187,
+            "prompt_tokens": 373
+          }
+        },
+        "request": "7794244262b136cbd49e10c7721591a10bc553aa6248b6673255209854ac40e0"
+      }
+    ],
+    "reminders-1110-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 197,
+            "prompt_tokens": 373
+          }
+        },
+        "request": "2667f79ad9f8b45bfd5a175edd60c7c7498fec3677c24a4727a3589d024a9164"
+      }
+    ],
+    "reminders-1110-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 207,
+            "prompt_tokens": 373
+          }
+        },
+        "request": "2d91483fac8f3a61951ef64599fde4fd8d332195cd3d1d3c5f8e38c4333f7a3c"
+      }
+    ],
+    "reminders-1111-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 193,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "9db35d8c865d6d4ed420ae7c339ac618cdaf569b17ee372aa4e1781eb4df8aa5"
+      }
+    ],
+    "reminders-1111-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 247,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "6c72d01cfe587dfbdeeb8724f42bcd2909918390e59a8123b68b80b4a03f3c82"
+      }
+    ],
+    "reminders-1111-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 247,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "b20baab06f2f02799cbeeaafbfb2d59c6db0e45b896ce2dcaae53a4cf5340175"
+      }
+    ],
+    "reminders-1111-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 193,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "9a06b238a4bb169e3f028ba969ba78721ab987590828ae74ba6cd0bcad4deda3"
+      }
+    ],
+    "reminders-1111-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 206,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "02ee94efe65578a10e0fe8244aa3366643eee92b234686580c04209580aef423"
+      }
+    ],
+    "reminders-1111-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 170,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "7ae697365d1d0227889f2188143427bf0358590e7fc3a6e55d4fd8bce93dabc7"
+      }
+    ],
+    "reminders-1200-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 247,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "b2b98cace8b16e484116992ea6a87f1d26583142b4486da6c89f8fc396fca34b"
+      }
+    ],
+    "reminders-1200-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 195,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "b827dbc9878560acec9115aaa16425a48ce2b254d5050ab53fc3488727f21f8d"
+      }
+    ],
+    "reminders-1200-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 245,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "945d24f68c9f2e33194a34054f8e11262e1f7cbd16af635d73125680e0d56ae2"
+      }
+    ],
+    "reminders-1200-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 261,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "4fee79b1aa3748be6c371610c24a0973ac7487627cffade3febb6be5bca6a34d"
+      }
+    ],
+    "reminders-1200-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 317,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "609a15d218df3704ebf92e849c35a63c1184315176cf593c0ae9a9bee701dd99"
+      }
+    ],
+    "reminders-1200-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 263,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "03751a85314f6a69c63d39f7c73410da0d18544552f4eccc4dfd748a12ba681b"
+      }
+    ],
+    "reminders-1201-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 192,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "a4265fe8a5d332de813fc364290311ef1e49e0a87a617ebdc3032a5e73ae862e"
+      }
+    ],
+    "reminders-1201-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 236,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "c3fdb3c53d81148ff5abc7a0b89efbb9c70babdbce08662fe3846d7ca2c94eb9"
+      }
+    ],
+    "reminders-1201-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 199,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "8e40e0193a0720a60bdd8b150b61d2bd829a268a882bfb8f0309a86b2d843ebe"
+      }
+    ],
+    "reminders-1201-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 198,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "62ca1c40b94533a75ba17942694ef43978a6551b59e3cf3cf458636bba677574"
+      }
+    ],
+    "reminders-1201-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 195,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "4d3653b22432cab35c8f509de8add0bf901b3f575e3160a93c1689f06c16f577"
+      }
+    ],
+    "reminders-1201-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 188,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "a39b7df4e0d828cd254443f4a9350de2619406c4e179b798a875847a29f47d3c"
+      }
+    ],
+    "reminders-1210-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 207,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "e7d6c196305eead5220608f5cbfce8b35613dcccacd4f501f680515f907f2f80"
+      }
+    ],
+    "reminders-1210-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 207,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "464ba7105ce7a126b147c5265cede55c42a098b3d1b6a84b16fd020d39fbd9d1"
+      }
+    ],
+    "reminders-1210-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 202,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "2096fa3048538c7c29986a73104fa53268f9bbc84768aea3cd0871232a4e501e"
+      }
+    ],
+    "reminders-1210-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 177,
+            "prompt_tokens": 373
+          }
+        },
+        "request": "7794244262b136cbd49e10c7721591a10bc553aa6248b6673255209854ac40e0"
+      }
+    ],
+    "reminders-1210-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 171,
+            "prompt_tokens": 373
+          }
+        },
+        "request": "2667f79ad9f8b45bfd5a175edd60c7c7498fec3677c24a4727a3589d024a9164"
+      }
+    ],
+    "reminders-1210-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 205,
+            "prompt_tokens": 373
+          }
+        },
+        "request": "2d91483fac8f3a61951ef64599fde4fd8d332195cd3d1d3c5f8e38c4333f7a3c"
+      }
+    ],
+    "reminders-1211-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 210,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "46e6021aa219896c8652d1b7b2d1d09e79df062af0201b5527dedef55ad746a7"
+      }
+    ],
+    "reminders-1211-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 202,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "8c304f258a871b7fbe100a4fe813a7d0b9ae109d5f7674c73437773870870b81"
+      }
+    ],
+    "reminders-1211-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 220,
+            "prompt_tokens": 421
+          }
+        },
+        "request": "6e02ba9030e24bb26f78487f0779a15582efcbdcdbbbbc5857064cae0f893764"
+      }
+    ],
+    "reminders-1211-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 184,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "1a5eb2c0d861de2f54cf654a140d558fe4bee204bcc8fe8b8de9003ded6257a8"
+      }
+    ],
+    "reminders-1211-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 183,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "27b8f14c8096e230b43a249b491bba17f44b303257698a74b51b56fc38e90188"
+      }
+    ],
+    "reminders-1211-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"1 pm\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 18,
+            "elapsed_ms": 190,
+            "prompt_tokens": 376
+          }
+        },
+        "request": "eadd8d4472bec0a605ff559675b354a4e25ce53a35e246325d4093b8d1469e7c"
+      }
+    ],
+    "reminders-2000-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 235,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "e141b14ae0b8f1d732c0067b916f7ce008e7d8e28774bebb27558cdfce911a42"
+      }
+    ],
+    "reminders-2000-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 278,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "b50da3bd6d04df2f9f09464d3888ee33df05967ab329a9db7eaca77d6d5046b6"
+      }
+    ],
+    "reminders-2000-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 164,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "cabb004b6e8c4b4ac320cd405205a9c07ed8a0b74345db6301f07cfb968fd208"
+      }
+    ],
+    "reminders-2000-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 258,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "4fee79b1aa3748be6c371610c24a0973ac7487627cffade3febb6be5bca6a34d"
+      }
+    ],
+    "reminders-2000-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 239,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "609a15d218df3704ebf92e849c35a63c1184315176cf593c0ae9a9bee701dd99"
+      }
+    ],
+    "reminders-2000-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 267,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "03751a85314f6a69c63d39f7c73410da0d18544552f4eccc4dfd748a12ba681b"
+      }
+    ],
+    "reminders-2001-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 235,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "ae1d48baceacadee338f6a5c0066b94c876ad30ee207f3bcbc2942187ebe25f7"
+      }
+    ],
+    "reminders-2001-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 201,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "e4a2dfe2e343bd54696f47de20457424b002db46c3732010f6cd46e31ef9751a"
+      }
+    ],
+    "reminders-2001-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 228,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "97ff3b5e6d92a2aed8e738718edd244bb5e89cb780507b2534fbbb8e78ea0f0b"
+      }
+    ],
+    "reminders-2001-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 200,
+            "prompt_tokens": 384
+          }
+        },
+        "request": "e478db256a9ebe741061427537d5dad39065ac00030dd52f9e32ca2847056389"
+      }
+    ],
+    "reminders-2001-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"ask\",\"person\":\"Robin\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 10,
+            "elapsed_ms": 161,
+            "prompt_tokens": 384
+          }
+        },
+        "request": "cfbbdf8e905ce8bf321f88e269a1a674a68db2b8d6edee64e5d9fa7f9b54d00e"
+      },
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 181,
+            "prompt_tokens": 409
+          }
+        },
+        "request": "7c34a83004454ccd47945d50bb9c6dfc5b72a535a55e518e5b99d23273066e4d"
+      }
+    ],
+    "reminders-2001-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 172,
+            "prompt_tokens": 384
+          }
+        },
+        "request": "0516dbfb2bea48f00b478d992ae637c50c729262c63b2988a6b8802d37aa911e"
+      }
+    ],
+    "reminders-2010-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 246,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "1e27fa1577bd2ceb5650c2af51642d235172c0241fe1cc7a8e40f310e01fd419"
+      }
+    ],
+    "reminders-2010-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 221,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "ea0b8c1928d8d000af1301c905cc252b9e6f796a20c06127abe2ac9745fe4da4"
+      }
+    ],
+    "reminders-2010-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 249,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "719e747d333906a747a8a328e5e0db0e1009f6e9d808b53c4818fcf5aa842625"
+      }
+    ],
+    "reminders-2010-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 196,
+            "prompt_tokens": 377
+          }
+        },
+        "request": "095207b603447294a094f70e13580325740cbd1f5e0e3392d3b7b0dd1b2f3a81"
+      }
+    ],
+    "reminders-2010-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 224,
+            "prompt_tokens": 377
+          }
+        },
+        "request": "ee484c908fcbbce6eeb70259475c507a158b65d101685cec8337c97c3708ef71"
+      }
+    ],
+    "reminders-2010-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 213,
+            "prompt_tokens": 377
+          }
+        },
+        "request": "17164f8fed63e12e5c5278c2cbd133b7c1d4518ff3d58b52de3a8927d24c6c26"
+      }
+    ],
+    "reminders-2011-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 254,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "632b0b665ee9d750cbd19d11075736584b3458ee27028989449bd0dc1b1f0581"
+      }
+    ],
+    "reminders-2011-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 246,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "f8b0af2046a1c82f93f1d91b13a8c8907c03787fe07e695baca5919e1d2931ed"
+      }
+    ],
+    "reminders-2011-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 210,
+            "prompt_tokens": 428
+          }
+        },
+        "request": "5bf2127a8cdd4d51d613374b61d5215d3f23e39544f0d8779f04e344a9ba1cbb"
+      }
+    ],
+    "reminders-2011-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 180,
+            "prompt_tokens": 383
+          }
+        },
+        "request": "ef75b195b9e4fc50c5211a284ea152e53f857bb0ed93f020cb774029cd11e731"
+      }
+    ],
+    "reminders-2011-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 184,
+            "prompt_tokens": 383
+          }
+        },
+        "request": "8de23bd7774993967164ec85bdfedca4bbac281536972b7698715ff65e07fb5e"
+      }
+    ],
+    "reminders-2011-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 205,
+            "prompt_tokens": 383
+          }
+        },
+        "request": "330b121fa9456c6e6e535c6131ebe9d7a7abfc3ea47a9e87fd14526345fad784"
+      }
+    ],
+    "reminders-2100-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 252,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "56bd01ca32201f04fc74b243692eee1e4ae3653160026823583d18652ede33ec"
+      }
+    ],
+    "reminders-2100-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 240,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "7ac7b0ff575375422dd4d5fe7c92484f0f7665fa9bac358ad12614f55d072eaf"
+      }
+    ],
+    "reminders-2100-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 210,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "b1eac45fcc1cf68d766e69c075e691afc88ae6f4cdb226cb49f56ce07a92cb24"
+      }
+    ],
+    "reminders-2100-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 280,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "4fee79b1aa3748be6c371610c24a0973ac7487627cffade3febb6be5bca6a34d"
+      }
+    ],
+    "reminders-2100-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 280,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "609a15d218df3704ebf92e849c35a63c1184315176cf593c0ae9a9bee701dd99"
+      }
+    ],
+    "reminders-2100-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 343,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "03751a85314f6a69c63d39f7c73410da0d18544552f4eccc4dfd748a12ba681b"
+      }
+    ],
+    "reminders-2101-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 252,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "7cde62ab575d61e7211d22636bd8166883191ee1b06b4f3d1e822e8fc731c2c5"
+      }
+    ],
+    "reminders-2101-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 214,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "c9c2cf3a6d4018300dd17d56b92203c72114543f05123333f47c925e5b68e1cc"
+      }
+    ],
+    "reminders-2101-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 227,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "b6e243e83b0e016188cc0039a88ebb951522af669873845e02c8fd45edfa6bde"
+      }
+    ],
+    "reminders-2101-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 176,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "3aea54748f16f9471848c48140dc43f01575dd832ce505a65e69e497a853263a"
+      }
+    ],
+    "reminders-2101-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 183,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "8d05586125d187c89dfcf6e5ae3e33b17584e53d6df4d671af8fcfc88a26f5fb"
+      }
+    ],
+    "reminders-2101-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 198,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "63cbe558df16c9d2cc25207f78dd0b134163dc1f9173d3b2e7fe9a187a9a5b87"
+      }
+    ],
+    "reminders-2110-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 237,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "ddf01c8a9d6f0f6e2b5893ab5285e1698d532470a156cc6126f78d22075f634b"
+      }
+    ],
+    "reminders-2110-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 250,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "cd5f6553184c77a8064d6fbbdfa81c5b4ab2ce3c1a129cb408d361a08f2c86ba"
+      }
+    ],
+    "reminders-2110-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 254,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "2721e2900b12f89159d3e38adfd4e110776f694cd5544e773cb29c2dc51982f1"
+      }
+    ],
+    "reminders-2110-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 228,
+            "prompt_tokens": 377
+          }
+        },
+        "request": "095207b603447294a094f70e13580325740cbd1f5e0e3392d3b7b0dd1b2f3a81"
+      }
+    ],
+    "reminders-2110-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 255,
+            "prompt_tokens": 377
+          }
+        },
+        "request": "ee484c908fcbbce6eeb70259475c507a158b65d101685cec8337c97c3708ef71"
+      }
+    ],
+    "reminders-2110-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 212,
+            "prompt_tokens": 377
+          }
+        },
+        "request": "17164f8fed63e12e5c5278c2cbd133b7c1d4518ff3d58b52de3a8927d24c6c26"
+      }
+    ],
+    "reminders-2111-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 207,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "20b42daeeae68dc431edf8a51aa9f295fcf8473d98e9e1fc97223af367b21f45"
+      }
+    ],
+    "reminders-2111-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 186,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "7ecb23f15498ca12f094eaa6e5c70c3d4c3237085c715a4bf9a127e67e2d2e02"
+      }
+    ],
+    "reminders-2111-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 221,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "5b2981019d93203279f6d4d9cd595d154b906a4115c078270da2893e0f2d01e8"
+      }
+    ],
+    "reminders-2111-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 181,
+            "prompt_tokens": 380
+          }
+        },
+        "request": "81832c2a62f3ca958cb410b44141cfd6c1dfbfe697ee005b7cbb37174f4c404e"
+      }
+    ],
+    "reminders-2111-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 205,
+            "prompt_tokens": 380
+          }
+        },
+        "request": "4d2f4fff47a06fd81d428e0f7c245abe419fa6ebd67db90f0cc7b0aa466d018f"
+      }
+    ],
+    "reminders-2111-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 194,
+            "prompt_tokens": 380
+          }
+        },
+        "request": "3bdf67193f7e35cbf78446ca8621fe0eb5a0090c82801d6ab95ae80bcbb24302"
+      }
+    ],
+    "reminders-2200-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 177,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "5a70fcd239db11b44f1fef1d7e05910d48931fca8dc16209d781da3b94e79af1"
+      }
+    ],
+    "reminders-2200-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 215,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "3043dfe4e3381be26a033378ccdfd0fcbfdba743dee0a3a0dd0107ebd50cb175"
+      }
+    ],
+    "reminders-2200-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 218,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "79253e43bfca0f83b9d7e1df17a72bf149528bac111ec385cdae6630bf83eb4a"
+      }
+    ],
+    "reminders-2200-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 274,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "4fee79b1aa3748be6c371610c24a0973ac7487627cffade3febb6be5bca6a34d"
+      }
+    ],
+    "reminders-2200-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 261,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "609a15d218df3704ebf92e849c35a63c1184315176cf593c0ae9a9bee701dd99"
+      }
+    ],
+    "reminders-2200-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"2.30 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 25,
+            "elapsed_ms": 244,
+            "prompt_tokens": 378
+          }
+        },
+        "request": "03751a85314f6a69c63d39f7c73410da0d18544552f4eccc4dfd748a12ba681b"
+      }
+    ],
+    "reminders-2201-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 229,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "e5bf8af9e7024c34ccc15eccc65e0cfd666ca37487cf5f54109706e536f36e24"
+      }
+    ],
+    "reminders-2201-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 246,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "f9672db6b8f20187e54d0ec28d2d8e955652e50fde7ddc61400c12a7cdd8d5f2"
+      }
+    ],
+    "reminders-2201-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 226,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "d5a0be615e5023853d3803e47e17dca89a3aec068bf31b5a205ffe6e96c6bf41"
+      }
+    ],
+    "reminders-2201-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 178,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "62ca1c40b94533a75ba17942694ef43978a6551b59e3cf3cf458636bba677574"
+      }
+    ],
+    "reminders-2201-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 201,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "4d3653b22432cab35c8f509de8add0bf901b3f575e3160a93c1689f06c16f577"
+      }
+    ],
+    "reminders-2201-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 184,
+            "prompt_tokens": 381
+          }
+        },
+        "request": "a39b7df4e0d828cd254443f4a9350de2619406c4e179b798a875847a29f47d3c"
+      }
+    ],
+    "reminders-2210-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 204,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "acd209d52c9d30be84da90f618c555b3b72ab6ca61d5fb0ea1c568cfc06e8a3d"
+      }
+    ],
+    "reminders-2210-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 217,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "f61dde31d6674eb180e759a103a26b50c5dd45621274893e94cfd0957cd228d3"
+      }
+    ],
+    "reminders-2210-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 203,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "1cdcc0a0d0f6ada3a36eb7a136f0446af67aa25505c2c72d63740724b0d78f96"
+      }
+    ],
+    "reminders-2210-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 213,
+            "prompt_tokens": 377
+          }
+        },
+        "request": "095207b603447294a094f70e13580325740cbd1f5e0e3392d3b7b0dd1b2f3a81"
+      }
+    ],
+    "reminders-2210-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"9 am\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 204,
+            "prompt_tokens": 377
+          }
+        },
+        "request": "ee484c908fcbbce6eeb70259475c507a158b65d101685cec8337c97c3708ef71"
+      }
+    ],
+    "reminders-2210-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 213,
+            "prompt_tokens": 377
+          }
+        },
+        "request": "17164f8fed63e12e5c5278c2cbd133b7c1d4518ff3d58b52de3a8927d24c6c26"
+      }
+    ],
+    "reminders-2211-after-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 200,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "c229ea30ec7ee5f6fadffefb0b27c2e8cdaeb413bf81b212353828c26c70d816"
+      }
+    ],
+    "reminders-2211-after-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 182,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "8d0d8e8494761c04e83d3d6cdfe1aca512b59be99e024e2fdb92bfe517dfa03c"
+      }
+    ],
+    "reminders-2211-after-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 186,
+            "prompt_tokens": 425
+          }
+        },
+        "request": "b98802d3d5c8bacbc9ef9566895f28753b7b6a13b3e8c56d207f5f184ef0568f"
+      }
+    ],
+    "reminders-2211-before-first": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 184,
+            "prompt_tokens": 380
+          }
+        },
+        "request": "819a1b70576bfdda3d894e8a94b6708f40b281bd272edda960acb9ede6527dce"
+      }
+    ],
+    "reminders-2211-before-none": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 180,
+            "prompt_tokens": 380
+          }
+        },
+        "request": "2e1819d52372dbb4df08fd70344d73471122744e67577e9987bc1d85728d9975"
+      }
+    ],
+    "reminders-2211-before-second": [
+      {
+        "record": {
+          "content": "{\"action\":\"release\",\"defaults\":{\"Kit\":\"4 pm\",\"Robin\":\"10.15 am\"}}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 22,
+            "elapsed_ms": 183,
+            "prompt_tokens": 380
+          }
+        },
+        "request": "73fb44faeafbaed1e382c7414bf981fcac35624d5a200a65f0b3b9bd855cdfe2"
+      }
+    ]
+  }
+}

@@ -38,6 +38,12 @@ One scripted controller saved the old value and checked the history on return. W
 
 The [memory study](studies/memory-v0.12/README.md) includes six transparent policies, two small local models and a separate test of indiscriminate rollback. These are synthetic service requests backed by a real storage component. The report separates what was available, what the controller read and what it later saved.
 
+## Who should the agent ask?
+
+One question is allowed for a batch shared by two people. If Quinn's instruction is already on its way, the agent can wait for it and ask Jules. Without that copy, asking either person still leaves the other setting unknown.
+
+On the earlier store, two strategies each asked **108 questions**. One could justify **162** releases, the other **198**. Both left the same 18 impossible batches untouched. [Inspect the paired decisions](studies/memory-v0.12/clarify/README.md) or run `python -m upkeepbench.memory.clarify demo`.
+
 ## Run your own controller
 
 ```sh

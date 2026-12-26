@@ -72,6 +72,32 @@ class PublishedEvidenceTests(TestCase):
                     self.assertGreater(result["cost"]["completion_tokens"], 0)
                 self.assertLessEqual(result["cost"]["calls"], 1008)
 
+    def test_separate_owner_and_colleague_outcomes_on_matched_returns(self):
+        from collections import Counter
+
+        rows = list(table.decisions(self.details))
+        for label, owner, first, last, consistent in (
+            ("granite", 28, 17, 28, 9),
+            ("qwen", 32, 18, 19, 1),
+        ):
+            values = []
+            for side, correct in (("before", first), ("after", last)):
+                items = [
+                    r
+                    for r in rows
+                    if r["agent"] == label and r["stage"] == "return" and r["revision"] == side
+                ]
+                saved = {(r["root"], r["peer_update"]): r["saved_primary"] for r in items}
+                self.assertEqual(len(saved), 48)
+                values.append(saved)
+                self.assertEqual(sum(r["owner_ok"] for r in items), owner)
+                peers = Counter(r["root"] for r in items if r["peer_ok"])
+                self.assertEqual(sum(peers.values()), correct)
+                self.assertEqual(
+                    sum(n == 2 for n in peers.values()), 0 if side == "before" else consistent
+                )
+            self.assertEqual(values[0], values[1])
+
     def test_information_limits_are_checked_per_controller(self):
         for label, versions in evidence.audit(self.details).items():
             for side, result in versions.items():

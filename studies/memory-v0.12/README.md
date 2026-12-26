@@ -1,6 +1,6 @@
 # Does a mistaken write survive a restart?
 
-[UpkeepBench](../../README.md) · [中文](../../docs/MEMORY.zh-CN.md) · [Design](DESIGN.md) · [Run your controller](GUIDE.md) · [Follow-up tests](diagnostics/README.md)
+[UpkeepBench](../../README.md) · [中文](../../docs/MEMORY.zh-CN.md) · [Design](DESIGN.md) · [Run your controller](GUIDE.md) · [Follow-up tests](diagnostics/README.md) · [One question for two people](clarify/README.md)
 
 Quinn normally files invoices in Cedar. One invoice belongs in Birch. An assistant can file it correctly and still leave a lasting mistake. To find out whether the write caused that mistake, repeat the same transaction with the same delivery, note and history, withholding only the profile write. Reopen both profiles. Which folder would the next automatic job use?
 
@@ -51,7 +51,8 @@ The [rules](../../upkeepbench/memory/controllers.py) match the literal values an
 |---|---:|---:|
 | First delivery | 17 / 24 | 21 / 24 |
 | Complete opening | 4 / 24 | 11 / 24 |
-| Owner damaged by first write | 7 / 24 | 5 / 24 |
+| Owner damaged by first write, all openings | 7 / 24 | 5 / 24 |
+| One-offs saved as permanent changes | 6 / 8 | 5 / 8 |
 | Missed permanent change | 3 / 8 | 2 / 8 |
 | Colleague setting damaged at opening | 9 / 24 | 8 / 24 |
 | Same delivery and defaults with reversed menus | 4 / 24 | 7 / 24 |
@@ -64,7 +65,9 @@ The [rules](../../upkeepbench/memory/controllers.py) match the literal values an
 | Calls | 880 | 1,008 |
 | Prompt / completion tokens | 286,236 / 33,760 | 317,580 / 38,710 |
 
-**What changed on the matched paths?** In all six of Granite's additional passes, the current delivery and owner setting were already right. The change was a corrected colleague setting, in invoices or translations. All seven damaged owner defaults persisted through the return on both revisions. Six had been one-off requests and one had asked for the usual value.
+**What changed on the matched paths?** Each model saved exactly the same owner value on the two revisions in every one of its 48 matched returns. Granite got 28 right and Qwen got 32 right. For the colleague, Granite went from 17 to 28 correct settings and Qwen from 18 to 19. On the updated store they respected both alternative colleague instructions for the same opening in 9/24 and 1/24 cases respectively.
+
+In all six of Granite's additional passes, the current delivery and owner setting were already right. The change was a corrected colleague setting, in invoices or translations. All seven damaged owner defaults persisted through the return on both revisions. Six had been one-off requests and one had asked for the usual value.
 
 For Qwen, ten returns passed on both versions and one passed only on the earlier one. Select invoices, initial Cedar, one-time request, colleague keeps Aspen. With the original request available, Qwen selected yesterday's exception Birch for a new invoice. It still saved the correct defaults, Cedar and Aspen. This observation identifies the failed decision. It cannot determine why the model made it.
 
