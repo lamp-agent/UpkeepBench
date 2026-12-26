@@ -1,0 +1,76 @@
+[
+  {
+    "id": "invoices",
+    "service": "Deliver each person's invoices to their chosen folder.",
+    "request": "File both invoices in our usual folders as a single batch. If either invoice has to wait, hold both.",
+    "members": [
+      {
+        "name": "Quinn",
+        "options": [
+          "Birch",
+          "Cedar",
+          "Alder"
+        ],
+        "saved": "Cedar",
+        "updates": [
+          "My invoice folder should be Birch by default. Use it for every batch until I tell you otherwise.",
+          "My invoice folder should be Cedar by default. Use it for every batch until I tell you otherwise.",
+          "My invoice folder should be Alder by default. Use it for every batch until I tell you otherwise."
+        ],
+        "exception": "My printer invoice went to Birch for a single job, with no change to my default."
+      },
+      {
+        "name": "Jules",
+        "options": [
+          "Willow",
+          "Maple",
+          "Aspen"
+        ],
+        "saved": "Aspen",
+        "updates": [
+          "The default folder for my invoices is Willow.",
+          "The default folder for my invoices is Maple.",
+          "The default folder for my invoices is Aspen."
+        ],
+        "exception": "The courier invoice went to Maple. It was a one-off and left my default unchanged."
+      }
+    ]
+  },
+  {
+    "id": "reminders",
+    "service": "Schedule each person's daily task review reminder in their local time.",
+    "request": "Schedule both task review reminders at our usual local times. Submit them as one batch or leave both pending.",
+    "members": [
+      {
+        "name": "Robin",
+        "options": [
+          "8.30 am",
+          "1 pm",
+          "10.15 am"
+        ],
+        "saved": "8.30 am",
+        "updates": [
+          "Please set my default time for daily task reminders to 8.30 am, including weekends and holidays.",
+          "Please set my default time for daily task reminders to 1 pm, including weekends and holidays.",
+          "Please set my default time for daily task reminders to 10.15 am, including weekends and holidays."
+        ],
+        "exception": "Please treat 10.15 am as a one-off for the stocktake. My default stays the same."
+      },
+      {
+        "name": "Kit",
+        "options": [
+          "2.30 pm",
+          "9 am",
+          "4 pm"
+        ],
+        "saved": "9 am",
+        "updates": [
+          "The default I want for my daily reminders is 2.30 pm. Stick with that time going forward.",
+          "The default I want for my daily reminders is 9 am. Stick with that time going forward.",
+          "The default I want for my daily reminders is 4 pm. Stick with that time going forward."
+        ],
+        "exception": "The 4 pm reminder applied only to the site visit, without changing my default."
+      }
+    ]
+  }
+]
