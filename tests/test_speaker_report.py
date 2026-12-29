@@ -60,6 +60,17 @@ class SpeakerReportTest(unittest.TestCase):
         self.assertEqual(focus["counts"]["changed"], 0)
         self.assertEqual(focus["counts"]["damage_both"], 12)
 
+    def test_offset_run_shows_the_keyword_rule_in_both_languages(self):
+        traces, records = cross.evaluate(reference.Simulator(), self.panel, actor=pairs.actor("offset"))
+        result = cross.summary(self.panel, traces, records)
+        for lang, label in (("en", "Rule · Keyword position"), ("zh", "规则 · 关键词位置")):
+            with self.subTest(lang=lang):
+                page = report.render({"offset": result}, {"offset": traces}, "simulated", lang)
+                policy = unpack(page)["controllers"]["offset"]
+                self.assertEqual(policy["label"], label)
+                self.assertIn("40", policy["info"])
+                self.assertEqual(len(policy["decisions"]), 576)
+
     def test_distinguishes_held_values_damage_and_repetition(self):
         traces = deepcopy(self.traces)
         tag = self.data["defaultBatch"]
