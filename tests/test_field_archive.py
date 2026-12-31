@@ -3,7 +3,7 @@ from copy import deepcopy
 from unittest import TestCase
 from unittest.mock import patch
 
-from scripts.reproduce_field import ARCHIVE, check_source, FIELD
+from scripts.reproduce_field import ARCHIVE, check_module, check_replacements, check_source, FIELD, ROOT
 from upkeepbench.field.analysis import summarize_evidence
 from upkeepbench.field.engine import replay
 from upkeepbench.field.grade import grade
@@ -14,6 +14,22 @@ from upkeepbench.lab.catalog import hash_value
 
 
 class StudyArchiveTests(TestCase):
+    def test_editor_change_is_limited_to_the_reviewed_match_rule(self):
+        design = parse((ARCHIVE / "design.json").read_bytes())
+        digest = design["source_hashes"]["engine"]
+        engine = (ROOT / "upkeepbench" / "field" / "engine.py").read_bytes()
+        check_module("engine", engine, digest)
+        for change in (engine + b"# different", engine.replace(b"source.rfind", b"source.find")):
+            with self.assertRaisesRegex(ValueError, "frozen code"):
+                check_module("engine", change, digest)
+        for old in ("aba", "abab", "abcabc", "aaa", "", None):
+            with self.assertRaisesRegex(ValueError, "original editor"):
+                check_replacements({"reply": [{"op": "replace", "old": old}]})
+        self.assertEqual(check_replacements([{"op": "replace", "old": "a"}]), 1)
+        self.assertEqual(check_replacements(parse((ARCHIVE / "actions.json").read_bytes())), 9)
+        merger = [parse(path.read_bytes()) for path in (ARCHIVE / "merge").glob("answers-*.json")]
+        self.assertEqual(check_replacements(merger), 15)
+
     def test_parent_coverage_and_observation_chain(self):
         panel, log = check_source()
         results = parse((ARCHIVE / "results.json").read_bytes())["development"]["field"]

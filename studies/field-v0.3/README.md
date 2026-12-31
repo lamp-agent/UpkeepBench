@@ -4,6 +4,8 @@ This directory contains **development answers**. Keep it separate from solver ob
 
 ## Reproduction
 
+The current editor rejects overlapping matches. For example, `aba` occurs twice in `ababa`. The original editor counted one occurrence. [The replay script](../../scripts/reproduce_field.py) checks the exact change against the original engine digest and rejects any archived search string with a nonempty proper prefix equal to its suffix. None of the 9 Field or 15 Merge search strings can overlap themselves. Both match rules therefore agree on these actions for any file contents. The counterfactuals add only restores, writes or empty action lists. The original design, observations and results remain fixed.
+
 Run from the repository root. The [Field guide](../../docs/FIELD.md) describes the pinned Docker image, trusted adapter boundary and hosted execution limits. Each command below expects a new output path.
 
 ```sh

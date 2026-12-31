@@ -22,6 +22,43 @@ ARCHIVE = ROOT / "studies" / "field-v0.3"
 FIELD = ("pilot", "hold", "first", "latest")
 MERGE = ("pilot", "latest", "reference")
 
+# The corrected editor rejects a repeated match even when the occurrences
+# overlap. Check the exact edit against the original pre-trial digest. Never
+# execute reconstructed source or substitute an updated hash in design.json.
+_OVERLAP_FIX = b'''                source = draft[key]
+                if not old or old not in source or source.find(old) != source.rfind(old):
+                    raise ValueError("replacement must match once")
+                text = source.replace(old, action["new"], 1)'''
+_ORIGINAL = b'''                if not old or draft[key].count(old) != 1:
+                    raise ValueError("replacement must match once")
+                text = draft[key].replace(old, action["new"], 1)'''
+
+
+def check_module(module, content, digest):
+    if module == "engine" and content.count(_OVERLAP_FIX) == 1:
+        content = content.replace(_OVERLAP_FIX, _ORIGINAL, 1)
+    if sha256(content).hexdigest() != digest:
+        raise ValueError(f"frozen code changed in {module}")
+
+
+def check_replacements(value):
+    """Check for possible self-overlap in every archived edit, regardless of target."""
+    if isinstance(value, list):
+        return sum(map(check_replacements, value))
+    if not isinstance(value, dict):
+        return 0
+    found = 0
+    if value.get("op") == "replace":
+        old = value.get("old")
+        # Overlapping matches require a proper nonempty prefix that is also
+        # a suffix. This condition covers non-periodic patterns such as "aba".
+        if not isinstance(old, str) or not old or any(
+            old.endswith(old[:n]) for n in range(1, len(old))
+        ):
+            raise ValueError("cannot certify replacement against the original editor")
+        found = 1
+    return found + sum(map(check_replacements, value.values()))
+
 
 def check_source():
     design = parse((ARCHIVE / "design.json").read_bytes())
@@ -29,13 +66,13 @@ def check_source():
         raise ValueError("study design changed")
     for module, digest in design["source_hashes"].items():
         file = ROOT / "upkeepbench" / "field" / (module + ".py")
-        if sha256(file.read_bytes()).hexdigest() != digest:
-            raise ValueError(f"frozen code changed in {module}")
+        check_module(module, file.read_bytes(), digest)
     scenarios = load(42)
     info = manifest(scenarios)
     if info["cases"] != design["manifest"]["cases"][:4]:
         raise ValueError("scenarios changed")
     data = parse((ARCHIVE / "actions.json").read_bytes())
+    check_replacements(data)
     if data["manifest"] != info:
         raise ValueError("wrong action panel")
     return scenarios, data
@@ -77,6 +114,7 @@ def verify(args):
         for i in range(4):
             packet = experiment(panel, log, i)
             reply = parse((ARCHIVE / "merge" / f"answers-{i}.json").read_bytes())
+            check_replacements(reply)
             if packet.keys() != reply.keys():
                 raise ValueError(f"wrong merge form {i}")
             answers.update(reply)
