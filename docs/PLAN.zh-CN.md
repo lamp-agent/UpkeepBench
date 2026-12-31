@@ -1,6 +1,6 @@
 # UpkeepBench 项目与开源计划
 
-公开开发预览版 0.18.0.dev1 · [开源项目历史故障](INCIDENTS.zh-CN.md) · [双服务交接实测](RELAY.zh-CN.md) · [多服务维护与时间分配](ATTENTION.zh-CN.md) · [日常订单与长期维护](ROUNDS.zh-CN.md) · [选信与恢复](DISPATCH.zh-CN.md) · [交接与恢复](CONTINUITY.zh-CN.md) · [方法对照](METHODS.zh-CN.md) · [长期维护实测](WATCH.zh-CN.md) · [接入说明](BRIDGE.md)
+公开开发预览版 0.19.0.dev1 · [开源项目历史故障](INCIDENTS.zh-CN.md) · [双服务交接实测](RELAY.zh-CN.md) · [多服务维护与时间分配](ATTENTION.zh-CN.md) · [日常订单与长期维护](ROUNDS.zh-CN.md) · [选信与恢复](DISPATCH.zh-CN.md) · [交接与恢复](CONTINUITY.zh-CN.md) · [方法对照](METHODS.zh-CN.md) · [长期维护实测](WATCH.zh-CN.md) · [接入说明](BRIDGE.md)
 
 项目主页为 [lamp-agent/UpkeepBench](https://github.com/lamp-agent/UpkeepBench)。当前开放开发题、评分器、历史实验与复现工具。先解决误写的归因、真实存储的复验和不同人独立授权的判分，再考虑正式盲测。
 
@@ -21,6 +21,8 @@
 [本地配对实验](PILOT.zh-CN.md)固定 12 项服务、调用预算与三组扰动对照。[OpenAI Agents SDK](AGENTS-SDK.zh-CN.md)使用独立会话和磁盘文件核对同一批归档决定。
 
 [技能生命周期](SKILLS.zh-CN.md)让同一份技能处理新旧格式，检查更新被中断、用户主动移除和其他人的合法修改。
+
+[工作环境维护](ENVIRONMENT.zh-CN.md)核对重启时的计时器、索引、挂载、队列和独立收件箱，将重复投递、错发、延迟与丢失分开统计。
 
 [原生 Nanobot 归档](NANOBOT.zh-CN.md)实际启动 AgentLoop，核对内置文件工具、新旧会话和磁盘结果。脚本控制可以区分首单成功、后续任务和覆盖他人更新的整份回退。
 
