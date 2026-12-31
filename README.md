@@ -85,6 +85,7 @@ The [sample adapter](examples/memory_client.py) runs in a fresh Python process f
 | How stable are checks on ordinary requests? | [Matched local runs](studies/autonomy-v0.16/README.md) | Preview the experiment with `python -m upkeepbench.autonomy.pilot plan --panel all` |
 | What can a skill restore break? | [Skill lifecycle](docs/SKILLS.md) | Both strategies pass all 36 owner checks. A full rollback breaks 28 teammate jobs. |
 | Did a restored queue send the same digest twice? | [Environment and scheduler](docs/ENVIRONMENT.md) | Check the delivered messages after a restart with `python -m upkeepbench.environment demo`. |
+| Why did a correct report fail a week later? | [90 simulated days](docs/JOINT.md) | Inspect settings, the report skill and the same delivery queue in `python -m upkeepbench.joint demo`. |
 | What happens after a real agent restarts? | [Nanobot AgentLoop](docs/NANOBOT.md) | Trace 30 separate processes with `python -m upkeepbench.native.nanobot check --paths` |
 | Does the assistant check before it is prompted? | [Ordinary orders and maintenance hints](studies/autonomy-v0.14/README.md) | 12 services and 108 expected receipts. Try `python -m upkeepbench.autonomy demo` |
 | Check whether a storage change will cost users more questions | [Compare two Nanobot commits](studies/memory-v0.12/impact/README.md) | 72 workspaces, two healthy controls and a CI exit code. Try `python -m upkeepbench.memory.impact demo` |
@@ -119,6 +120,6 @@ A deliberately partial repair delivered all **16 visible first orders** but pass
 
 ## Scope and reuse
 
-This is a public development preview, **0.19.0.dev1**. The tasks and answers are public. Studies reuse some applications and measure different decisions. Their counts should stay separate. There is no aggregate model ranking.
+This is a public development preview, **0.20.0.dev1**. The tasks and answers are public. Studies reuse some applications and measure different decisions. Their counts should stay separate. There is no aggregate model ranking.
 
 Original code, documentation and fixtures use [Apache-2.0](LICENSE). Upstream modules and model weights are fetched separately. Third-party materials retain their own terms. Read [Contributing](CONTRIBUTING.md) before proposing an incident.

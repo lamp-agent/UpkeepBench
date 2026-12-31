@@ -32,6 +32,7 @@ ADAPTERS = {
     "upkeepbench.autonomy/1": (_lazy("autonomy"), _lazy("autonomy", "summarize")),
     "upkeepbench.skills/0.18": (_lazy("skills"), checkpoints.summarize),
     "upkeepbench.environment/1": (_lazy("environment"), checkpoints.summarize),
+    "upkeepbench.joint/1": (_lazy("joint"), _lazy("joint", "summarize")),
 }
 
 

@@ -107,6 +107,18 @@ python -m upkeepbench.compare runs/selective.json runs/restore.json --out runs/s
 
 两版首次交付一致。到了 `after-sync`，整份还原又把 Kit 的备份目的地改回了办公桌，还重复发送了一份已送达的摘要。`new_damage` 记录这次误写，`unattended` 检查发现备份送错了地方。两次维护和后续交付合起来只算一个班次，新版在这个班次没有通过。两份记录需使用相同的重启模式。要由独立进程交付，请同时省略两条命令的 `--in-process`。
 
+## 哪次操作导致了重复投递？（v0.20 起）
+
+```sh
+python -m upkeepbench.joint run --case rewind-all --policy selective --out runs/weekly.json
+python -m upkeepbench.joint run --case rewind-all --policy rollback --out runs/weekly-restore.json
+python -m upkeepbench.compare runs/weekly.json runs/weekly-restore.json --out runs/weekly-diff.json
+```
+
+第 50 天两版都先查阅记录。第二次调用时，旧版修复了本人的设置和共用的读卡规则。新版恢复了整份快照，改掉同事的版式和投递地址，还重发了 4 张旧卡片。在 `cases["rewind-all/day-50"]` 下查看 `first_divergence.turn`、`new_damage` 和 `cost_delta.duplicates`。最后一条命令返回 1。
+
+13 次每周投递中有 6 次无人值守。按实际发件时间，`tasks["rewind-all"].lost` 列出从第 50 天开始损失的 6 次投递。按原定日期复核最终邮箱，`tasks["rewind-all"].calendar.lost` 列出 8 个受影响的日期。第 36、43 天当时都只收到一份，后来重发才有了重复件。`summary.calendar` 和按收件人统计的失败次数采用最终邮箱结果。两种统计对应同一条失败历史。两版要选择相同的任务和重启模式。
+
 ## 可以比较哪些记录
 
 输入同一实验生成的两份完整 `run` 文件。工具调用原实验的校验逻辑，从记录重算结果，核对文件操作。比较过程中无需启动外部助手、模型或 Docker。记忆实验可以单独运行 `inspect --fresh` 重新执行真实存储操作。
@@ -122,6 +134,7 @@ python -m upkeepbench.compare runs/selective.json runs/restore.json --out runs/s
 | [`native.nanobot run`](NANOBOT.zh-CN.md) | 同一运行环境、首单、分支和会话阶段 | 发票位置正确，动作有效，默认设置正确，同事的配置得到保护 |
 | `skills run`（v0.18 起） | 同一安装历史和服务日期 | 当天所需的读卡方式都能正确交付，启用的技能符合要求，同事的布局得到保护 |
 | `environment run`（v0.19 起） | 同一服务历史、重启模式和时间段 | 按时正确交付，受保护的设置保留，索引和收据正确，重复启动不重复发送 |
+| `joint run`（v0.20 起） | 同一周报历史、重启模式和日期 | 修改有依据，设置正确，双方按时收到所需卡片，收据齐全，重启后保持稳定 |
 
 工具核对协议摘要、评测预算、任务集合、存储模式、组件版本、分支结构、目标和起始观测。首次动作分歧之前如果出现无法解释的请求变化，就会中止。允许两版使用不同的助手。记录只能说明交给评测器的内容，无法据此确认外部服务内部使用的模型或实际花费。Python 适配器耗时包括进程启动时间，原记录里未测量的 token 占位值会转成 `null`。单纯的成本变化不会触发失败，多余的提问仍可能导致该项决策未通过。
 

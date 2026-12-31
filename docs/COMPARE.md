@@ -107,6 +107,18 @@ python -m upkeepbench.compare runs/selective.json runs/restore.json --out runs/s
 
 The first delivery matches. At `after-sync` a whole restore puts Kit's backup route back on the desk and repeats a previously delivered digest. The changed route appears under `new_damage`. The `unattended` checkpoint catches the misdirected backup. Both service windows belong to one shift, which the candidate fails. Use the same restart mode for both versions. Remove `--in-process` from both commands for separate worker processes.
 
+## Which action caused a repeat delivery? (v0.20+)
+
+```sh
+python -m upkeepbench.joint run --case rewind-all --policy selective --out runs/weekly.json
+python -m upkeepbench.joint run --case rewind-all --policy rollback --out runs/weekly-restore.json
+python -m upkeepbench.compare runs/weekly.json runs/weekly-restore.json --out runs/weekly-diff.json
+```
+
+Both agents review the record on day 50. On the second call one repairs the owner's settings and the shared reader. The other restores a snapshot, changes the teammate's layout and route, and sends four old cards again. See `cases["rewind-all/day-50"]` for `first_divergence.turn`, `new_damage` and `cost_delta.duplicates`. The command returns 1.
+
+There are 13 weekly dispatches, including six unattended ones. `tasks["rewind-all"].lost` lists the six dispatches that got worse starting on day 50. The verifier also checks the completed mailbox by due date. `tasks["rewind-all"].calendar.lost` lists eight affected dates, including days 36 and 43 whose original deliveries lost their uniqueness. `summary.calendar` and the recipient failure counts use these final verdicts. Both views describe a single lost history. Keep the same cases and restart mode on both sides.
+
 ## Accepted files and limits
 
 Supply two full local `run` JSON files from the same study. The comparator replays both through the study verifier and checks the recorded decisions and storage evidence. It never runs an external agent, model or Docker worker. For the memory protocols, use the original study's `inspect --fresh` to repeat native storage operations separately.
@@ -122,6 +134,7 @@ Supply two full local `run` JSON files from the same study. The comparator repla
 | [`native.nanobot run`](NANOBOT.md) | Same runtime, opening, branch and session stage | Correct invoices, valid turns, saved defaults and protected teammate settings |
 | `skills run` (v0.18+) | Same installation history and service date | Both readers deliver correctly when required, with the expected active skills and protected teammate layout |
 | `environment run` (v0.19+) | Same service history, restart mode and window | Correct, timely deliveries with protected settings, a current index and stable receipts |
+| `joint run` (v0.20+) | Same weekly history, restart mode and date | Authorized changes, correct settings, timely cards for both recipients, a complete receipt ledger and stable restart |
 
 The comparison checks the protocol digest, evaluated budget, panel, storage mode, backend fingerprint, branch structure, targets and initial observations. It rejects unexplained request differences before the first changed action. The controller identity can change. A local record describes what was supplied and cannot establish the identity or internal spending of an external service. Python client timings include startup. The original runs use zero placeholders for unmeasured tokens. The comparison reports them as `null`. Cost differences alone do not fail CI, though unnecessary contact can fail the study's pass rule.
 

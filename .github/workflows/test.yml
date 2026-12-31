@@ -81,6 +81,10 @@ jobs:
       - run: python -m upkeepbench.environment check --upstream --in-process
       - run: python -m upkeepbench run environment --case timer-after_index-after_rewind --cold --out runs/shift.json
       - run: python scripts/lifecycle_report.py runs/env.html --run runs/shift.json --lang en
+      - run: python -m upkeepbench.joint demo
+      - run: python -m upkeepbench.joint run --cold --case rewind-all --policy rollback --out runs/weekly.json
+      - run: python -m upkeepbench.joint inspect runs/weekly.json
+      - run: python scripts/lifecycle_report.py runs/weekly.html --run runs/weekly.json --lang zh
       - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html
       - run: python scripts/attention_report.py runs/attention.html
