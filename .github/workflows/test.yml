@@ -76,6 +76,8 @@ jobs:
       - run: python -m upkeepbench.native.agents_sdk check --paths
       - run: python -m upkeepbench.native.openclaw check --paths
       - run: python -m upkeepbench.autonomy.pilot plan --panel all
+      - run: python -m upkeepbench.skills check --upstream
+      - run: python scripts/lifecycle_report.py runs/skills.html --study skills --lang en
       - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html
       - run: python scripts/attention_report.py runs/attention.html
