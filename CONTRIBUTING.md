@@ -12,6 +12,19 @@ The archived model responses provide evidence for reproducing the studies.
 The repository does not bundle third-party packages or model weights.
 For adapted material, identify its source and explain your right to share it.
 
+## Decide which evidence can be public
+
+Start with the [source inventory](docs/CASEBOOK.md) to check whether a proposed
+change already appears in a study. Identify the upstream event and affected
+workflow. A different prompt, runner or software version can add evidence about
+an existing case without creating a new independent incident.
+
+Run the [case intake checks](docs/INTAKE.md) locally before considering a
+held-out evaluation. The public [sample inventory](examples/contributions/manifest.json)
+contains only development cases. Keep materials, identifying records, reviewer
+notes, local plans and commitment openings with the authorized custodian.
+Only propose a public example when the material and its reuse terms permit it.
+
 ## A memory maintenance case
 
 Use the [adapter guide](studies/memory-v0.12/GUIDE.md) and the

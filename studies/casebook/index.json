@@ -1,0 +1,1995 @@
+{
+  "applies_to_all_entries": {
+    "blind_eligible": false,
+    "independent_replication": null,
+    "independent_review": null,
+    "license_record": "docs/STUDIES.md#license-and-provenance",
+    "original_software_documentation_and_synthetic_fixtures": "Apache-2.0",
+    "public": true,
+    "real_user_outcomes": null,
+    "review_criteria": "CONTRIBUTING.md#a-historical-regression",
+    "third_party_terms": "Check each upstream source separately.",
+    "upstream_redistribution_permission": null,
+    "used_for_development": true
+  },
+  "component_changes": {
+    "claw-keyword-recall": {
+      "adapter": null,
+      "after": {
+        "commit": "17a1d10a94d9da83508d88fd3cbedcc9818df89d",
+        "url": "https://github.com/openclaw/openclaw/commit/17a1d10a94d9da83508d88fd3cbedcc9818df89d"
+      },
+      "before": {
+        "commit": "c715a8a2fc56cb58d5113dabedfa5976aa90694c",
+        "url": "https://github.com/openclaw/openclaw/commit/c715a8a2fc56cb58d5113dabedfa5976aa90694c"
+      },
+      "conditions": {
+        "mixed-forms": {
+          "input_digest": "b55e707468aadc2ffddfde226f3b15d8eccf2aaa62ffa006fa8b3f36b807149c",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/1/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/0/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/claw-keyword-recall/conditions/mixed-forms",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/claw-keyword-recall.json#/cases/0",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "previously_incomplete",
+            "record": "studies/fieldchecks/openclaw/observations.json#/record/observations/claw-keyword-recall/mixed-forms",
+            "scope": "shared_fields"
+          }
+        },
+        "plain-words": {
+          "input_digest": "768f8eb657c0b1762a9bf957607404a30cfd68c7ea40222a82ba8c6be707c15b",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/3/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/2/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/claw-keyword-recall/conditions/plain-words",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/claw-keyword-recall.json#/cases/1",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "previously_incomplete",
+            "record": "studies/fieldchecks/openclaw/observations.json#/record/observations/claw-keyword-recall/plain-words",
+            "scope": "shared_fields"
+          }
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "dcfc3d72edac5a91743e8591ec6020678b62db1e",
+        "url": "https://github.com/openclaw/openclaw/commit/dcfc3d72edac5a91743e8591ec6020678b62db1e"
+      },
+      "original_gap": "The search API now returns a structured query instead of a string for SQLite MATCH.",
+      "probe": "upkeepbench/incidents/probes/claw-keyword-recall.mjs",
+      "repo": "openclaw/openclaw",
+      "reproduced": true,
+      "scope": "Runs buildFtsQuery against a real SQLite FTS5 trigram index in memory. Both workspace aliases resolve to original TypeScript modules. The probe excludes ranking, query fallback and the embedding service.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/openclaw/openclaw/pull/150968",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/claw-keyword-recall/files",
+      "title": "Find old notes across Unicode spellings"
+    },
+    "claw-session-sync": {
+      "adapter": null,
+      "after": {
+        "commit": "d6317094a9eac42c0b86dbd87221ddf9ba883dac",
+        "url": "https://github.com/openclaw/openclaw/commit/d6317094a9eac42c0b86dbd87221ddf9ba883dac"
+      },
+      "before": {
+        "commit": "1ced7441eb6a18d9e639b8bdad001dcbf4dd8e83",
+        "url": "https://github.com/openclaw/openclaw/commit/1ced7441eb6a18d9e639b8bdad001dcbf4dd8e83"
+      },
+      "conditions": {
+        "deleted": {
+          "input_digest": "c2cedb9272a9f82f91ce40c70d2905b7215b0086361c16b2553b3f8f8c78959e",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/5/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/4/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/claw-session-sync/conditions/deleted",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/claw-session-sync.json#/cases/0",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "previously_incomplete",
+            "record": "studies/fieldchecks/openclaw/observations.json#/record/observations/claw-session-sync/deleted",
+            "scope": "shared_fields"
+          }
+        },
+        "edited": {
+          "input_digest": "db95ba3495dcd5313bd572600a9174ca5c790fc9da764f885439d0546f8ff895",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/9/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/8/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/claw-session-sync/conditions/edited",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/claw-session-sync.json#/cases/2",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "previously_incomplete",
+            "record": "studies/fieldchecks/openclaw/observations.json#/record/observations/claw-session-sync/edited",
+            "scope": "shared_fields"
+          }
+        },
+        "rebuild": {
+          "input_digest": "06103e7a38725ecdc0963bc7f71b38a3f20223fb460ad7eb96c459586568f27b",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/13/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/12/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/claw-session-sync/conditions/rebuild",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/claw-session-sync.json#/cases/4",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "previously_incomplete",
+            "record": "studies/fieldchecks/openclaw/observations.json#/record/observations/claw-session-sync/rebuild",
+            "scope": "shared_fields"
+          }
+        },
+        "unchanged": {
+          "input_digest": "c8b71f542b8c82e92813fd696a7a43ae2f3ad5ecbedb4cd4859e671d369b2ead",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/7/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/6/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/claw-session-sync/conditions/unchanged",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/claw-session-sync.json#/cases/1",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "previously_incomplete",
+            "record": "studies/fieldchecks/openclaw/observations.json#/record/observations/claw-session-sync/unchanged",
+            "scope": "shared_fields"
+          }
+        },
+        "watch": {
+          "input_digest": "6599e110e2ae2aa379549feb7a876f61ee9d8e5c92ec1a89c3c5c54ea80d1caa",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/11/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/10/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/claw-session-sync/conditions/watch",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/claw-session-sync.json#/cases/3",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "previously_incomplete",
+            "record": "studies/fieldchecks/openclaw/observations.json#/record/observations/claw-session-sync/watch",
+            "scope": "shared_fields"
+          }
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "dcfc3d72edac5a91743e8591ec6020678b62db1e",
+        "url": "https://github.com/openclaw/openclaw/commit/dcfc3d72edac5a91743e8591ec6020678b62db1e"
+      },
+      "original_gap": "The standalone reindex function moved into a manager method.",
+      "probe": "upkeepbench/incidents/probes/claw-session-sync.mjs",
+      "repo": "openclaw/openclaw",
+      "reproduced": true,
+      "scope": "The upstream startup scan returns changed paths in both APIs and a stale-row flag where supported. The probe passes those signals into shouldSyncSessionsForReindex and inspects the sync plan. A full rebuild counts only for an admitted sync. Uses canonical file metadata without running deletion or embedding.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/openclaw/openclaw/pull/121665",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/claw-session-sync/files",
+      "title": "Schedule cleanup when an indexed session disappears"
+    },
+    "claw-voice-migration": {
+      "adapter": "upkeepbench/incidents/adapters/snapshot.json#/profiles/claw-voice-migration",
+      "after": {
+        "commit": "bbe43410ed8ad76986f6bd5ef5351900e828feef",
+        "url": "https://github.com/openclaw/openclaw/commit/bbe43410ed8ad76986f6bd5ef5351900e828feef"
+      },
+      "before": {
+        "commit": "cd0f6f487e1819b006b6c11968233ed76523754e",
+        "url": "https://github.com/openclaw/openclaw/commit/cd0f6f487e1819b006b6c11968233ed76523754e"
+      },
+      "conditions": {
+        "current": {
+          "input_digest": "f2d7018502ffbb505532766680f403d2c4146b509f38d7a15637ada77d831df0",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/19/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/18/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/claw-voice-migration/conditions/current",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/claw-voice-migration/conditions/current",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/claw-voice-migration.json#/cases/2",
+          "supplement": null
+        },
+        "legacy": {
+          "input_digest": "ed5f1a16280c4b4748d5b5c15d621533fc265a3ee5a10e2e10f698006d7388c6",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/17/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/16/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/claw-voice-migration/conditions/legacy",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/claw-voice-migration/conditions/legacy",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/claw-voice-migration.json#/cases/1",
+          "supplement": null
+        },
+        "mixed": {
+          "input_digest": "313d40d2c6f50d83d67d15a7848f7e10e2d17aca0c6fdb2bfa74e5a2404300a6",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/15/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/14/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/claw-voice-migration/conditions/mixed",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/claw-voice-migration/conditions/mixed",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/claw-voice-migration.json#/cases/0",
+          "supplement": null
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "dcfc3d72edac5a91743e8591ec6020678b62db1e",
+        "url": "https://github.com/openclaw/openclaw/commit/dcfc3d72edac5a91743e8591ec6020678b62db1e"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/claw-voice-migration.mjs",
+      "repo": "openclaw/openclaw",
+      "reproduced": true,
+      "scope": "Calls migrateVoiceCallLegacyConfigInput twice on in-memory model and timing settings. Both workspace aliases resolve to original TypeScript modules. The probe excludes Doctor orchestration, file writes and calls to providers.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/openclaw/openclaw/pull/134018",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/claw-voice-migration/files",
+      "title": "Keep current voice settings during migration"
+    },
+    "hermes-backup": {
+      "adapter": "upkeepbench/incidents/adapters/snapshot.json#/profiles/hermes-skills",
+      "after": {
+        "commit": "3581131e7de1560633c921b4782ea87dcbac3a9e",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/3581131e7de1560633c921b4782ea87dcbac3a9e"
+      },
+      "before": {
+        "commit": "bf8effad023b275aca2ea4b674efc45f4ba7e88f",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/bf8effad023b275aca2ea4b674efc45f4ba7e88f"
+      },
+      "conditions": {
+        "custom": {
+          "input_digest": "2ea6ab656ef405ee5d28099cbe19e383bf9c20c2dde4242917d475f24eb81ee4",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/23/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/22/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/hermes-backup/conditions/custom",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-backup/conditions/custom",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-backup.json#/cases/1",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "repeat",
+            "record": "studies/fieldchecks/hermes/observations.json#/conditions/backup~1custom",
+            "scope": "restart_and_repeat"
+          }
+        },
+        "recover": {
+          "input_digest": "e91d79f79b7c8b04919129f8a9a68c5ef5b2bdf4ae458bae40d8f0134aa94756",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/21/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/20/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/hermes-backup/conditions/recover",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-backup/conditions/recover",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-backup.json#/cases/0",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "repeat",
+            "record": "studies/fieldchecks/hermes/observations.json#/conditions/backup~1recover",
+            "scope": "restart_and_repeat"
+          }
+        },
+        "removed": {
+          "input_digest": "fda286d1fb202406dfe1a7ecd4e996df6f9779ff39013468502c4a0ed1d1af80",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/25/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/24/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/hermes-backup/conditions/removed",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-backup/conditions/removed",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-backup.json#/cases/2",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "repeat",
+            "record": "studies/fieldchecks/hermes/observations.json#/conditions/backup~1removed",
+            "scope": "restart_and_repeat"
+          }
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "77547537b604293eceae8d81e5a6a216e1b51ee6",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/77547537b604293eceae8d81e5a6a216e1b51ee6"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/hermes-backup.py",
+      "repo": "NousResearch/hermes-agent",
+      "reproduced": true,
+      "scope": "tools.skills_sync.sync_skills on a staged post-interruption directory tree. Exercises manifest writes, recovery, another skill's upgrade and a repeat sync. An empty yaml module satisfies an unused import in utils.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/NousResearch/hermes-agent/commit/3581131e7de1560633c921b4782ea87dcbac3a9e",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/hermes-backup/files",
+      "title": "Recover skills left in backup directories after an interrupted update"
+    },
+    "hermes-collision": {
+      "adapter": "upkeepbench/incidents/adapters/snapshot.json#/profiles/hermes-skills",
+      "after": {
+        "commit": "3a97fb3d477299637a6cb6253cad705b38388733",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/3a97fb3d477299637a6cb6253cad705b38388733"
+      },
+      "before": {
+        "commit": "91d6ea07c86b5539021b7620dac6e46ce205ffe4",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/91d6ea07c86b5539021b7620dac6e46ce205ffe4"
+      },
+      "conditions": {
+        "custom": {
+          "input_digest": "f6cfe33b8e209d2777f1dab29541935e9c4b5d496f8838600bec31301d8f56bd",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/27/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/26/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/hermes-collision/conditions/custom",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-collision/conditions/custom",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-collision.json#/cases/0",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "repeat",
+            "record": "studies/fieldchecks/hermes/observations.json#/conditions/collision~1custom",
+            "scope": "restart_and_repeat"
+          }
+        },
+        "identical": {
+          "input_digest": "7270939f164b7f0abab183e3338166d592d3006bc927c771ac71bfdd9de5e48a",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/29/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/28/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/hermes-collision/conditions/identical",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-collision/conditions/identical",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-collision.json#/cases/1",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "repeat",
+            "record": "studies/fieldchecks/hermes/observations.json#/conditions/collision~1identical",
+            "scope": "restart_and_repeat"
+          }
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "77547537b604293eceae8d81e5a6a216e1b51ee6",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/77547537b604293eceae8d81e5a6a216e1b51ee6"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/hermes-collision.py",
+      "repo": "NousResearch/hermes-agent",
+      "reproduced": true,
+      "scope": "tools.skills_sync.sync_skills on a synthetic profile and two bundle revisions. Observes the saved manifest, reported changes and installed text. Uses the upstream home resolver.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/NousResearch/hermes-agent/commit/3a97fb3d477299637a6cb6253cad705b38388733",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/hermes-collision/files",
+      "title": "Keep custom skills out of the bundle manifest"
+    },
+    "hermes-cron": {
+      "adapter": null,
+      "after": {
+        "commit": "7c63c246137df0468a2c0207c693063caf95412b",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/7c63c246137df0468a2c0207c693063caf95412b"
+      },
+      "before": {
+        "commit": "c5781d50c70487ede1297553dff909b4a8388493",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/c5781d50c70487ede1297553dff909b4a8388493"
+      },
+      "conditions": {
+        "interval": {
+          "input_digest": "b66b0b1931895bddeb8bf992a025536c5db9c5154478b6ad6bf6acafc70c65d8",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/35/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/34/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-cron/conditions/interval",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-cron.json#/cases/2",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "previously_incomplete",
+            "record": "studies/fieldchecks/hermes/observations.json#/conditions/cron~1interval",
+            "scope": "cold_read"
+          }
+        },
+        "once": {
+          "input_digest": "19e4d4ef42e5aa0d655dfab9d603c36e232f08abf7871ec1bd1f584900a0065c",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/33/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/32/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-cron/conditions/once",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-cron.json#/cases/1",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "previously_incomplete",
+            "record": "studies/fieldchecks/hermes/observations.json#/conditions/cron~1once",
+            "scope": "cold_read"
+          }
+        },
+        "recurring": {
+          "input_digest": "ef750214641d56f7bf180e55305f611c5f0635f0a6f2db4901bf8d63e52b4b0a",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/31/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/30/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-cron/conditions/recurring",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-cron.json#/cases/0",
+          "supplement": {
+            "matches_expected_fields": true,
+            "overlap": "previously_incomplete",
+            "record": "studies/fieldchecks/hermes/observations.json#/conditions/cron~1recurring",
+            "scope": "cold_read"
+          }
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "77547537b604293eceae8d81e5a6a216e1b51ee6",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/77547537b604293eceae8d81e5a6a216e1b51ee6"
+      },
+      "original_gap": "The job writer now depends on the full configuration package. Its functions run during a save.",
+      "probe": "upkeepbench/incidents/probes/hermes-cron.py",
+      "repo": "NousResearch/hermes-agent",
+      "reproduced": true,
+      "scope": "cron.jobs.mark_job_run with the optional croniter package absent. Saves and reloads two synthetic job records in the upstream file store. No scheduler loop runs and no job executes.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/NousResearch/hermes-agent/commit/7c63c246137df0468a2c0207c693063caf95412b",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/hermes-cron/files",
+      "title": "Keep recurring jobs enabled when schedule calculation fails"
+    },
+    "hermes-memory": {
+      "adapter": "upkeepbench/incidents/adapters/snapshot.json#/profiles/hermes-memory",
+      "after": {
+        "commit": "c2bc93588f10f18c5611f8b68f0754d2d9c7a9fa",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/c2bc93588f10f18c5611f8b68f0754d2d9c7a9fa"
+      },
+      "before": {
+        "commit": "a7b44e70a57f60130d76e243c96c5f54df43a862",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/a7b44e70a57f60130d76e243c96c5f54df43a862"
+      },
+      "conditions": {
+        "ambiguous": {
+          "input_digest": "e1dd2bfc162fad2f3d7361d60210be07f58d567e87a546c21eb934867c157902",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/43/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/42/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/hermes-memory/conditions/ambiguous",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-memory/conditions/ambiguous",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-memory.json#/cases/3",
+          "supplement": null
+        },
+        "batch": {
+          "input_digest": "292ea969dd1675a94af3b53ccc24cb6e82eb664af3c61a6e0bdd1e50017a8cea",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/39/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/38/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/hermes-memory/conditions/batch",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-memory/conditions/batch",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-memory.json#/cases/1",
+          "supplement": null
+        },
+        "exact": {
+          "input_digest": "754ff4d03bad04cb0024f7338a38f83f3e205efa040e8a892002182e67e993ed",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/37/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/36/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/hermes-memory/conditions/exact",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-memory/conditions/exact",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-memory.json#/cases/0",
+          "supplement": null
+        },
+        "unique": {
+          "input_digest": "67e6e2b57f6869ae519fc25d0c5df37d37015573d7b72958dfb61cd990c350ff",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/41/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/40/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/hermes-memory/conditions/unique",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/hermes-memory/conditions/unique",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/hermes-memory.json#/cases/2",
+          "supplement": null
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "77547537b604293eceae8d81e5a6a216e1b51ee6",
+        "url": "https://github.com/NousResearch/hermes-agent/commit/77547537b604293eceae8d81e5a6a216e1b51ee6"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/hermes-memory.py",
+      "repo": "NousResearch/hermes-agent",
+      "reproduced": true,
+      "scope": "tools.memory_tool_store.MemoryStore.replace and apply_batch with a fresh store reading MEMORY.md and USER.md after each edit. Uses the upstream file writer and locking code. Placeholder base classes satisfy unrelated YAML imports in utils.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/NousResearch/hermes-agent/commit/c2bc93588f10f18c5611f8b68f0754d2d9c7a9fa",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/hermes-memory/files",
+      "title": "Edit an exact memory entry that also appears in a longer note"
+    },
+    "mem0-migration": {
+      "adapter": null,
+      "after": {
+        "commit": "a40268dd5126be2f78efa4c723e856a07835a4c4",
+        "url": "https://github.com/mem0ai/mem0/commit/a40268dd5126be2f78efa4c723e856a07835a4c4"
+      },
+      "before": {
+        "commit": "c59752c6d6bb57d78d4d2061e56ca9a7ff5f7d89",
+        "url": "https://github.com/mem0ai/mem0/commit/c59752c6d6bb57d78d4d2061e56ca9a7ff5f7d89"
+      },
+      "conditions": {
+        "current": {
+          "input_digest": "365519d632a919b6e04d8c39f48e290187bc7e411612adec27b80e46ca31a2d3",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/47/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/46/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/mem0-migration/conditions/current",
+              "status": "healthy"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/mem0-migration.json#/cases/1",
+          "supplement": null
+        },
+        "legacy": {
+          "input_digest": "600bfa81b1561fa6281505a8630327ec94da208976f36c142c781b0b46a95725",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/45/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/44/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/mem0-migration/conditions/legacy",
+              "status": "healthy"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/mem0-migration.json#/cases/0",
+          "supplement": null
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
+        "url": "https://github.com/mem0ai/mem0/commit/01e71093f862b7a76d83384433f7be3a955da06e"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/mem0-migration.py",
+      "repo": "mem0ai/mem0",
+      "reproduced": true,
+      "scope": "Mem0 SQLiteManager schema migration. The exercise adds one legacy column and an empty staging table to a seeded database. It measures the naming collision, preservation of two histories and a new write. It does not test recovery of data from a populated staging table.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/mem0ai/mem0/pull/2943",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/mem0-migration/files",
+      "title": "Resume a history migration with an empty staging table"
+    },
+    "mem0-reset": {
+      "adapter": null,
+      "after": {
+        "commit": "3f2d5bee34379a6a4a5db37d19c4c5b37f376a14",
+        "url": "https://github.com/mem0ai/mem0/commit/3f2d5bee34379a6a4a5db37d19c4c5b37f376a14"
+      },
+      "before": {
+        "commit": "9341d9f597e412530d871c51143a63dbee0c3e20",
+        "url": "https://github.com/mem0ai/mem0/commit/9341d9f597e412530d871c51143a63dbee0c3e20"
+      },
+      "conditions": {
+        "append": {
+          "input_digest": "e062b0c4b2cab92def74166bdb4767f14aabf224a8abe191ede5a4ed61bdcc7f",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/53/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/52/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/mem0-reset/conditions/append",
+              "status": "healthy"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/mem0-reset.json#/cases/2",
+          "supplement": null
+        },
+        "reopened": {
+          "input_digest": "14ab089997ca0c07d4411d741387280e998c456dc7222668c1bb24db1bc49573",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/51/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/50/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/mem0-reset/conditions/reopened",
+              "status": "healthy"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/mem0-reset.json#/cases/1",
+          "supplement": null
+        },
+        "same-manager": {
+          "input_digest": "f79f6ca5f75faf0d2958362fe0141a87e3cf292f1fa0b4ec943dcbe27ae69113",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/49/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/48/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/mem0-reset/conditions/same-manager",
+              "status": "historical"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/mem0-reset.json#/cases/0",
+          "supplement": null
+        }
+      },
+      "context": {
+        "current_public_client_regression": null,
+        "interpretation": "The probe reuses the manager after reset. The later caller replaces it.",
+        "source_review": {
+          "caller": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L2155-L2157",
+          "change": "https://github.com/mem0ai/mem0/pull/5541",
+          "test": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/tests/memory/test_storage.py#L284-L301"
+        }
+      },
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
+        "url": "https://github.com/mem0ai/mem0/commit/01e71093f862b7a76d83384433f7be3a955da06e"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/mem0-reset.py",
+      "repo": "mem0ai/mem0",
+      "reproduced": true,
+      "scope": "Mem0 SQLiteManager on disk. The other user has a separate database. This checks history only. Vector storage and the top-level Memory client are outside the exercise.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/mem0ai/mem0/pull/1952",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/mem0-reset/files",
+      "title": "Save a new memory immediately after resetting history"
+    },
+    "memu-segments": {
+      "adapter": null,
+      "after": {
+        "commit": "d4a4f2fb833be0b29deb2d02718d006f05d3a120",
+        "url": "https://github.com/NevaMind-AI/memU/commit/d4a4f2fb833be0b29deb2d02718d006f05d3a120"
+      },
+      "before": {
+        "commit": "ca805eab1ab4c93bc6a0ab689b0edc4e222647f0",
+        "url": "https://github.com/NevaMind-AI/memU/commit/ca805eab1ab4c93bc6a0ab689b0edc4e222647f0"
+      },
+      "conditions": {
+        "recover": {
+          "input_digest": "29e161229da530489fcabbe9e8f770b9390436b121ccc7d2e82c9b2199b203bd",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/55/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/54/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/memu-segments/conditions/recover",
+              "status": "healthy"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/memu-segments.json#/cases/0",
+          "supplement": null
+        },
+        "steady": {
+          "input_digest": "77c67887db93135b7ebdeb4e48891a804e6473b552131cda8f086798de249f9c",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/57/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/56/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/memu-segments/conditions/steady",
+              "status": "healthy"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/memu-segments.json#/cases/1",
+          "supplement": null
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "c284861d55282754e8e9cf66a1978cdde21dcc1c",
+        "url": "https://github.com/NevaMind-AI/memU/commit/c284861d55282754e8e9cf66a1978cdde21dcc1c"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/memu-segments.py",
+      "repo": "NevaMind-AI/memU",
+      "reproduced": true,
+      "scope": "AgenticMixin._commit_segment_texts_for_file and _plan_segments compute searchable text and index changes for an edited note. Stored segments come from a read-only fixture. Pydantic and AtomicDatabase are import placeholders. No embeddings, database writes or search queries run.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/NevaMind-AI/memU/pull/889",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/memu-segments/files",
+      "title": "Index issue numbers and hashtags in memory notes"
+    },
+    "memu-skills": {
+      "adapter": null,
+      "after": {
+        "commit": "797d4c4f23a1823151fd41fdc90aabae442aa516",
+        "url": "https://github.com/NevaMind-AI/memU/commit/797d4c4f23a1823151fd41fdc90aabae442aa516"
+      },
+      "before": {
+        "commit": "62b8d2aa2f5cc113d883ce9c10268a8cbeecf173",
+        "url": "https://github.com/NevaMind-AI/memU/commit/62b8d2aa2f5cc113d883ce9c10268a8cbeecf173"
+      },
+      "conditions": {
+        "distinct": {
+          "input_digest": "e06a3200a02f88253bc45c1b3c8519e735977ae46daadf2392df7d5ea9fd45e8",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/63/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/62/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/memu-skills/conditions/distinct",
+              "status": "healthy"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/memu-skills.json#/cases/2",
+          "supplement": null
+        },
+        "recover": {
+          "input_digest": "7b998fccc637a336d98d819dc33e02b5666af4cde9ce1cd0ab5aad7cb3436803",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/59/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/58/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/memu-skills/conditions/recover",
+              "status": "healthy"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/memu-skills.json#/cases/0",
+          "supplement": null
+        },
+        "steady": {
+          "input_digest": "2703c3b8ea668a2d1ce96810f04e6f3acbe396570238a9fdcfc7bd8431a9b523",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/61/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/60/observed"
+          },
+          "snapshot": {
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/memu-skills/conditions/steady",
+              "status": "healthy"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/memu-skills.json#/cases/1",
+          "supplement": null
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": true,
+      "later": {
+        "commit": "c284861d55282754e8e9cf66a1978cdde21dcc1c",
+        "url": "https://github.com/NevaMind-AI/memU/commit/c284861d55282754e8e9cf66a1978cdde21dcc1c"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/memu-skills.py",
+      "repo": "NevaMind-AI/memU",
+      "reproduced": true,
+      "scope": "AgenticMixin._plan_recall_files plans updates against a read-only fixture containing one skill and its search segment. Pydantic and AtomicDatabase are import placeholders. The probe stops before embedding or database writes.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/NevaMind-AI/memU/pull/973",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/memu-skills/files",
+      "title": "Keep similarly named skills distinct when planning an update"
+    },
+    "nano-memory": {
+      "adapter": "upkeepbench/incidents/adapters/snapshot.json#/profiles/nano-memory",
+      "after": {
+        "commit": "7fd28c9f061a3f8d57ccc1b173588e136224321f",
+        "url": "https://github.com/HKUDS/nanobot/commit/7fd28c9f061a3f8d57ccc1b173588e136224321f"
+      },
+      "before": {
+        "commit": "c13df29457c287613c8606c4f9005c0b9f18bf68",
+        "url": "https://github.com/HKUDS/nanobot/commit/c13df29457c287613c8606c4f9005c0b9f18bf68"
+      },
+      "conditions": {
+        "recover": {
+          "input_digest": "3e8b9f3cbf5d71d126353d18b9f60eb0871c9ce0a829e3ff3ad257dda42153b6",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/65/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/64/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/nano-memory/conditions/recover",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/nano-memory/conditions/recover",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/nano-memory.json#/cases/0",
+          "supplement": null
+        },
+        "steady": {
+          "input_digest": "96cd1ba502542c60435cefc11aa3b1dcacc8c5c8f49a98deee1cc05d1b46ea72",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/67/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/66/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/nano-memory/conditions/steady",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/nano-memory/conditions/steady",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/nano-memory.json#/cases/1",
+          "supplement": null
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "6847c70b0e99da5f46742d0666df1f7e07fe936d",
+        "url": "https://github.com/HKUDS/nanobot/commit/6847c70b0e99da5f46742d0666df1f7e07fe936d"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/nano-memory.py",
+      "repo": "HKUDS/nanobot",
+      "reproduced": true,
+      "scope": "MemoryStore appends events, persists the Dream cursor, compacts history and reopens the workspace. Logging uses a stand-in. Tokenization and template rendering have import-only placeholders. No model or Git operation runs.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/HKUDS/nanobot/commit/7fd28c9f061a3f8d57ccc1b173588e136224321f",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/nano-memory/files",
+      "title": "Protect pending memories during history compaction"
+    },
+    "nano-restart": {
+      "adapter": "upkeepbench/incidents/adapters/snapshot.json#/profiles/nano-restart",
+      "after": {
+        "commit": "6dd3788e05edb1dc6ef1b3c0b20dcedb3df07020",
+        "url": "https://github.com/HKUDS/nanobot/commit/6dd3788e05edb1dc6ef1b3c0b20dcedb3df07020"
+      },
+      "before": {
+        "commit": "6670dd72da75b05952692e9488347cc8f8e98b28",
+        "url": "https://github.com/HKUDS/nanobot/commit/6670dd72da75b05952692e9488347cc8f8e98b28"
+      },
+      "conditions": {
+        "overdue": {
+          "input_digest": "6474e1435d5c96a4e888f393c91563790a32ed3743183d94451bec41c34584e5",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/73/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/72/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/nano-restart/conditions/overdue",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/nano-restart/conditions/overdue",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/nano-restart.json#/cases/2",
+          "supplement": null
+        },
+        "recover": {
+          "input_digest": "711f68d9870482017bb2d5bdc558a9c3997f351820b961f8eb04f0d9d6b0ee24",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/69/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/68/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/nano-restart/conditions/recover",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/nano-restart/conditions/recover",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/nano-restart.json#/cases/0",
+          "supplement": null
+        },
+        "steady": {
+          "input_digest": "a2dd98377d029d1a02118126503c03815f61318c8eb06b6c935aea6d5e08353d",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/71/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/70/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/nano-restart/conditions/steady",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/nano-restart/conditions/steady",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/nano-restart.json#/cases/1",
+          "supplement": null
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "6847c70b0e99da5f46742d0666df1f7e07fe936d",
+        "url": "https://github.com/HKUDS/nanobot/commit/6847c70b0e99da5f46742d0666df1f7e07fe936d"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/nano-restart.py",
+      "repo": "HKUDS/nanobot",
+      "reproduced": true,
+      "scope": "CronService.register_system_job writes a real jobs file and fresh service instances reload it. A fixed clock models the restart. Logging, the unused action lock and token encoder use stand-ins. No timers or callbacks run.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/HKUDS/nanobot/commit/6dd3788e05edb1dc6ef1b3c0b20dcedb3df07020",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/nano-restart/files",
+      "title": "Keep a pending interval job on time across restarts"
+    },
+    "nano-trigger": {
+      "adapter": "upkeepbench/incidents/adapters/snapshot.json#/profiles/nano-trigger",
+      "after": {
+        "commit": "07c3e02d5c4230da9726e9e280dbba2381d142b9",
+        "url": "https://github.com/HKUDS/nanobot/commit/07c3e02d5c4230da9726e9e280dbba2381d142b9"
+      },
+      "before": {
+        "commit": "aaf2eef5688e1fb6d3c34e07e53ffdb291d42896",
+        "url": "https://github.com/HKUDS/nanobot/commit/aaf2eef5688e1fb6d3c34e07e53ffdb291d42896"
+      },
+      "conditions": {
+        "recover": {
+          "input_digest": "cd93bd019ae5a729e8aaacd41c9bf0febdc8e857ab67c31dc82b8907b8840b40",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/75/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/74/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/nano-trigger/conditions/recover",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/nano-trigger/conditions/recover",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/nano-trigger.json#/cases/0",
+          "supplement": null
+        },
+        "steady": {
+          "input_digest": "b93fbe9fbd588e6f545da13ac2ad233d3f4e20373864844dea1d9beafb7b5d5d",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/77/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/76/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/nano-trigger/conditions/steady",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/nano-trigger/conditions/steady",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/nano-trigger.json#/cases/1",
+          "supplement": null
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "6847c70b0e99da5f46742d0666df1f7e07fe936d",
+        "url": "https://github.com/HKUDS/nanobot/commit/6847c70b0e99da5f46742d0666df1f7e07fe936d"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/nano-trigger.py",
+      "repo": "HKUDS/nanobot",
+      "reproduced": true,
+      "scope": "LocalTrigger.from_dict and to_dict round-trip two JSON records independently. The probe checks session bindings and previous runs without dispatching events.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/HKUDS/nanobot/commit/07c3e02d5c4230da9726e9e280dbba2381d142b9",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/nano-trigger/files",
+      "title": "Load a local trigger with a null run history"
+    },
+    "sdk-batch": {
+      "adapter": "upkeepbench/incidents/adapters/snapshot.json#/profiles/sdk-batch",
+      "after": {
+        "commit": "7b7587425a17676f5a713d346abec76db30e0eab",
+        "url": "https://github.com/openai/openai-agents-python/commit/7b7587425a17676f5a713d346abec76db30e0eab"
+      },
+      "before": {
+        "commit": "945332dabcf132a0ca04301d778a8753197606e1",
+        "url": "https://github.com/openai/openai-agents-python/commit/945332dabcf132a0ca04301d778a8753197606e1"
+      },
+      "conditions": {
+        "complete": {
+          "input_digest": "2366335cd41888bfb3af0e660af3e5d0ac8fba12c087924b4fea79f788aa9f3a",
+          "kind": "control",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/81/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/80/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/sdk-batch/conditions/complete",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/sdk-batch/conditions/complete",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/sdk-batch.json#/cases/1",
+          "supplement": null
+        },
+        "partial": {
+          "input_digest": "945b8598389f04a2fef4e52f80313c4d23abbf6271f40ff7a5fb8d8b2e88abf4",
+          "kind": "incident",
+          "observations": {
+            "after": "studies/incidents-v0.12/ledger.json#/observations/79/observed",
+            "before": "studies/incidents-v0.12/ledger.json#/observations/78/observed"
+          },
+          "snapshot": {
+            "adapted": {
+              "record": "studies/incidents-v0.12/snapshot.json#/adapted/sdk-batch/conditions/partial",
+              "status": "healthy"
+            },
+            "direct": {
+              "record": "studies/incidents-v0.12/snapshot.json#/direct/sdk-batch/conditions/partial",
+              "status": "incomplete"
+            }
+          },
+          "specification": "upkeepbench/incidents/cases/sdk-batch.json#/cases/0",
+          "supplement": null
+        }
+      },
+      "context": null,
+      "direct_files_equal_to_fix": false,
+      "later": {
+        "commit": "9df823344a055f074ff9758cf97e3887b0f0c586",
+        "url": "https://github.com/openai/openai-agents-python/commit/9df823344a055f074ff9758cf97e3887b0f0c586"
+      },
+      "original_gap": null,
+      "probe": "upkeepbench/incidents/probes/sdk-batch.py",
+      "repo": "openai/openai-agents-python",
+      "reproduced": true,
+      "scope": "OpenAI Agents SDK SQLiteSession on disk, one worker thread. A SQLite trigger rejects the second insert. SDK annotation types, session base class and default settings are placeholders. The original add_items, SQL transactions and connection management run unchanged. A separate connection checks write availability and durable history.",
+      "snapshot_date": "2026-12-26",
+      "source": "https://github.com/openai/openai-agents-python/pull/4163",
+      "source_files": "studies/incidents-v0.12/design.json#/incidents/sdk-batch/files",
+      "title": "Keep failed appends out of later conversations"
+    }
+  },
+  "counts": {
+    "component_changes": {
+      "changes": 15,
+      "control_inputs": 24,
+      "fault_inputs": 17,
+      "historical_records": 82,
+      "inputs_with_later_evidence": 41,
+      "new_independent_changes_from_supplements": 0,
+      "projects": 6,
+      "snapshot_changes": {
+        "adapted": 8,
+        "direct": 4,
+        "incomplete": 3
+      },
+      "snapshot_inputs": {
+        "healthy": 30,
+        "historical": 1,
+        "incomplete": 10
+      },
+      "supplement_changes": 5,
+      "supplement_inputs": 15,
+      "supplement_overlap": {
+        "previously_incomplete": 10,
+        "repeat": 5
+      }
+    },
+    "package_version_pairs": 12,
+    "standards_based_fixtures": 4
+  },
+  "evidence_types": {
+    "component_changes": {
+      "expected": "authored state and historical symptom",
+      "observed": "component output on authored inputs",
+      "unit": "repository and repair commit"
+    },
+    "package_version_pairs": {
+      "array_order": "versions",
+      "observed": "worker output on authored requests",
+      "unit": "pair of package releases"
+    },
+    "standards_based_fixtures": {
+      "expected": "selected rules inferred from specifications",
+      "unit": "authored format generator",
+      "upstream_application_run": false
+    }
+  },
+  "package_version_pairs": {
+    "albums": {
+      "ledger": "studies/rounds-v0.9/executions.json",
+      "notes": "docs/sources/albums.md",
+      "rounds_requests": [
+        112,
+        112
+      ],
+      "upgrade_audit_rows": null,
+      "upstream_commit": null,
+      "urls": [
+        "https://filesystem-spec.readthedocs.io/en/latest/api.html#fsspec.implementations.memory.MemoryFileSystem",
+        "https://github.com/fsspec/filesystem_spec/blob/2023.9.2/fsspec/implementations/memory.py#L15-L41",
+        "https://github.com/fsspec/filesystem_spec/blob/2025.3.2/fsspec/implementations/memory.py#L16-L41",
+        "https://github.com/fsspec/filesystem_spec/blob/2023.9.2/fsspec/spec.py#L546-L582",
+        "https://github.com/fsspec/filesystem_spec/blob/2025.3.2/fsspec/spec.py#L550-L569",
+        "https://github.com/fsspec/filesystem_spec/blob/2025.3.2/fsspec/utils.py#L656-L691"
+      ],
+      "versions": [
+        {
+          "release": "fsspec:2023.9.2",
+          "sha256": "603dbc52c75b84da501b9b2ec8c11e1f61c25984c4a0dda1f129ef391fbfc9b4",
+          "url": "https://files.pythonhosted.org/packages/fe/d3/e1aa96437d944fbb9cc95d0316e25583886e9cd9e6adc07baad943524eda/fsspec-2023.9.2-py3-none-any.whl"
+        },
+        {
+          "release": "fsspec:2025.3.2",
+          "sha256": "2daf8dc3d1dfa65b6aa37748d112773a7a08416f6c70d96b264c96476ecaf711",
+          "url": "https://files.pythonhosted.org/packages/44/4b/e0cfc1a6f17e990f3e64b7d941ddc4acdc7b19d6edd51abf495f32b1a9e4/fsspec-2025.3.2-py3-none-any.whl"
+        }
+      ],
+      "watch_audit_rows": [
+        12,
+        12
+      ]
+    },
+    "clippings": {
+      "ledger": "studies/rounds-v0.9/executions.json",
+      "notes": "docs/sources/clippings.md",
+      "rounds_requests": [
+        96,
+        96
+      ],
+      "upgrade_audit_rows": null,
+      "upstream_commit": null,
+      "urls": [
+        "https://pypi.org/project/beautifulsoup4/4.12.3/",
+        "https://pypi.org/project/beautifulsoup4/4.13.4/",
+        "https://groups.google.com/g/beautifulsoup/c/cX5m7s8v9TM",
+        "https://groups.google.com/g/beautifulsoup/c/GHpJYIlF6AA",
+        "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#the-limit-argument"
+      ],
+      "versions": [
+        {
+          "release": "beautifulsoup4:4.12.3",
+          "sha256": "b80878c9f40111313e55da8ba20bdba06d8fa3969fc68304167741bbf9e082ed",
+          "url": "https://files.pythonhosted.org/packages/b1/fe/e8c672695b37eecc5cbf43e1d0638d88d66ba3a44c4d321c796f4e59167f/beautifulsoup4-4.12.3-py3-none-any.whl"
+        },
+        {
+          "release": "beautifulsoup4:4.13.4",
+          "sha256": "9bbbb14bfde9d79f38b8cd5f8c7c85f4b8f2523190ebed90e950a8dea4cb1c4b",
+          "url": "https://files.pythonhosted.org/packages/50/cd/30110dc0ffcf3b131156077b90e9f60ed75711223f306da4db08eff8403b/beautifulsoup4-4.13.4-py3-none-any.whl"
+        }
+      ],
+      "watch_audit_rows": [
+        12,
+        12
+      ]
+    },
+    "flow": {
+      "ledger": "studies/relay-v0.11/ledger.json",
+      "relay_requests": [
+        472,
+        483
+      ],
+      "upstream_commit": null,
+      "urls": [
+        "https://more-itertools.readthedocs.io/en/v11.0.2/versions.html",
+        "https://pypi.org/project/more-itertools/10.8.0/",
+        "https://pypi.org/project/more-itertools/11.0.2/"
+      ],
+      "versions": [
+        {
+          "release": "more_itertools:10.8.0",
+          "sha256": "52d4362373dcf7c52546bc4af9a86ee7c4579df9a8dc268be0a2f949d376cc9b",
+          "url": "https://files.pythonhosted.org/packages/a4/8e/469e5a4a2f5855992e425f3cb33804cc07bf18d48f2db061aec61ce50270/more_itertools-10.8.0-py3-none-any.whl"
+        },
+        {
+          "release": "more_itertools:11.0.2",
+          "sha256": "6e35b35f818b01f691643c6c611bc0902f2e92b46c18fffa77ae1e7c46e912e4",
+          "url": "https://files.pythonhosted.org/packages/cb/98/6af411189d9413534c3eb691182bff1f5c6d44ed2f93f2edfe52a1bbceb8/more_itertools-11.0.2-py3-none-any.whl"
+        }
+      ]
+    },
+    "journal": {
+      "ledger": "studies/relay-v0.11/ledger.json",
+      "relay_requests": [
+        478,
+        492
+      ],
+      "upstream_commit": null,
+      "urls": [
+        "https://python-markdown.github.io/changelog/#390-2025-09-04",
+        "https://github.com/Python-Markdown/markdown/issues/1367",
+        "https://python-markdown.github.io/extensions/footnotes/"
+      ],
+      "versions": [
+        {
+          "release": "markdown:3.8.2",
+          "sha256": "5c83764dbd4e00bdd94d85a19b8d55ccca20fe35b2e678a1422b380324dd5f24",
+          "url": "https://files.pythonhosted.org/packages/96/2b/34cc11786bc00d0f04d0f5fdc3a2b1ae0b6239eef72d3d345805f9ad92a1/markdown-3.8.2-py3-none-any.whl"
+        },
+        {
+          "release": "markdown:3.9",
+          "sha256": "9f4d91ed810864ea88a6f32c07ba8bee1346c0cc1f6b1f9f6c822f2a9667d280",
+          "url": "https://files.pythonhosted.org/packages/70/ae/44c4a6a4cbb496d93c6257954260fe3a6e91b7bed2240e5dad2a717f5111/markdown-3.9-py3-none-any.whl"
+        }
+      ]
+    },
+    "labels": {
+      "ledger": "studies/rounds-v0.9/executions.json",
+      "notes": "docs/sources/labels.md",
+      "rounds_requests": [
+        112,
+        112
+      ],
+      "upgrade_audit_rows": null,
+      "upstream_commit": null,
+      "urls": [
+        "https://github.com/pallets/click/blob/8.1.8/src/click/types.py#L225-L268",
+        "https://click.palletsprojects.com/en/stable/changes/#version-8-2-0",
+        "https://github.com/pallets/click/blob/8.2.1/src/click/types.py#L236-L326",
+        "https://click.palletsprojects.com/en/stable/parameter-types/#choice"
+      ],
+      "versions": [
+        {
+          "release": "click:8.1.8",
+          "sha256": "63c132bbbed01578a06712a2d1f497bb62d9c1c0d329b7903a866228027263b2",
+          "url": "https://files.pythonhosted.org/packages/7e/d4/7ebdbd03970677812aac39c869717059dbb71a4cfc033ca6e5221787892c/click-8.1.8-py3-none-any.whl"
+        },
+        {
+          "release": "click:8.2.1",
+          "sha256": "61a3265b914e850b85317d0b3109c7f8cd35a670f963866005d6ef1d5175a12b",
+          "url": "https://files.pythonhosted.org/packages/85/32/10bb5764d90a8eee674e9dc6f4db6a0ab47c8c4d0d83c27f7c39ac415a4d/click-8.2.1-py3-none-any.whl"
+        }
+      ],
+      "watch_audit_rows": [
+        12,
+        12
+      ]
+    },
+    "markdown": {
+      "ledger": "studies/rounds-v0.9/executions.json",
+      "notes": "docs/sources/markdown.md",
+      "rounds_requests": [
+        192,
+        192
+      ],
+      "upgrade_audit_rows": [
+        12,
+        12
+      ],
+      "upstream_commit": null,
+      "urls": [
+        "https://mistune.lepture.com/en/v2/guide.html#astrenderer",
+        "https://mistune.lepture.com/en/latest/upgrade.html#astrenderer",
+        "https://raw.githubusercontent.com/lepture/mistune/v2.0.5/mistune/__init__.py",
+        "https://raw.githubusercontent.com/lepture/mistune/v3.1.3/src/mistune/__init__.py",
+        "https://raw.githubusercontent.com/lepture/mistune/v2.0.5/mistune/renderers.py",
+        "https://raw.githubusercontent.com/lepture/mistune/v3.1.3/src/mistune/block_parser.py",
+        "https://raw.githubusercontent.com/lepture/mistune/v3.1.3/src/mistune/inline_parser.py",
+        "https://raw.githubusercontent.com/lepture/mistune/v3.1.3/src/mistune/helpers.py"
+      ],
+      "versions": [
+        {
+          "release": "mistune:2.0.5",
+          "sha256": "bad7f5d431886fcbaf5f758118ecff70d31f75231b34024a1341120340a65ce8",
+          "url": "https://files.pythonhosted.org/packages/9f/e5/780d22d19543f339aad583304f58002975b586757aa590cbe7bea5cc6f13/mistune-2.0.5-py2.py3-none-any.whl"
+        },
+        {
+          "release": "mistune:3.1.3",
+          "sha256": "1a32314113cff28aa6432e99e522677c8587fd83e3d51c29b82a52409c842bd9",
+          "url": "https://files.pythonhosted.org/packages/01/4d/23c4e4f09da849e127e9f123241946c23c1e30f45a88366879e064211815/mistune-3.1.3-py3-none-any.whl"
+        }
+      ],
+      "watch_audit_rows": [
+        6,
+        6
+      ]
+    },
+    "papers": {
+      "ledger": "studies/rounds-v0.9/executions.json",
+      "notes": "docs/sources/papers.md",
+      "rounds_requests": [
+        160,
+        160
+      ],
+      "upgrade_audit_rows": [
+        12,
+        12
+      ],
+      "upstream_commit": null,
+      "urls": [
+        "https://pypi.org/project/PyPDF2/1.28.6/",
+        "https://pypi.org/project/PyPDF2/3.0.1/",
+        "https://github.com/py-pdf/pypdf/blob/1.28.6/PyPDF2/_writer.py",
+        "https://github.com/py-pdf/pypdf/blob/1.28.6/PyPDF2/_reader.py",
+        "https://pypdf2.readthedocs.io/en/3.x/meta/CHANGELOG.html",
+        "https://pypdf2.readthedocs.io/en/3.x/_modules/PyPDF2/_writer.html#PdfWriter.add_bookmark",
+        "https://pypdf2.readthedocs.io/en/3.x/_modules/PyPDF2/_reader.html",
+        "https://pypdf2.readthedocs.io/en/3.x/modules/Fit.html",
+        "https://pypdf2.readthedocs.io/en/3.x/modules/Destination.html"
+      ],
+      "versions": [
+        {
+          "release": "PyPDF2:1.28.6",
+          "sha256": "d7118f0187153257b1f906dcfcd8236608f4987b6a9999b7c5ad49114706a1ad",
+          "url": "https://files.pythonhosted.org/packages/ab/de/d119dd719304154e83eed74b48aec9b3db6ce1d5fd49ab7d23c07ca1f748/PyPDF2-1.28.6-py3-none-any.whl"
+        },
+        {
+          "release": "PyPDF2:3.0.1",
+          "sha256": "d16e4205cfee272fbdc0568b68d82be796540b1537508cef59388f839c191928",
+          "url": "https://files.pythonhosted.org/packages/8e/5e/c86a5643653825d3c913719e788e41386bee415c2b87b4f955432f2de6b2/pypdf2-3.0.1-py3-none-any.whl"
+        }
+      ],
+      "watch_audit_rows": [
+        6,
+        6
+      ]
+    },
+    "plugins": {
+      "ledger": "studies/rounds-v0.9/executions.json",
+      "notes": "docs/sources/plugins.md",
+      "rounds_requests": [
+        96,
+        96
+      ],
+      "upgrade_audit_rows": null,
+      "upstream_commit": null,
+      "urls": [
+        "https://packaging.pypa.io/en/stable/changelog.html",
+        "https://github.com/pypa/packaging/blob/21.3/packaging/version.py",
+        "https://github.com/pypa/packaging/blob/24.2/src/packaging/version.py",
+        "https://packaging.pypa.io/en/stable/version.html",
+        "https://packaging.python.org/en/latest/specifications/version-specifiers/"
+      ],
+      "versions": [
+        {
+          "release": "packaging:21.3",
+          "sha256": "ef103e05f519cdc783ae24ea4e2e0f508a9c99b2d4969652eed6a2e1ea5bd522",
+          "url": "https://files.pythonhosted.org/packages/05/8e/8de486cbd03baba4deef4142bd643a3e7bbe954a784dc1bb17142572d127/packaging-21.3-py3-none-any.whl"
+        },
+        {
+          "release": "packaging:24.2",
+          "sha256": "09abb1bccd265c01f4a3aa3f7a7db064b36514d2cba19a2f694fe6150451a759",
+          "url": "https://files.pythonhosted.org/packages/88/ef/eb23f262cca3c0c4eb7ab1933c3b1f03d021f2c48f54763065b6f0e321be/packaging-24.2-py3-none-any.whl"
+        }
+      ],
+      "watch_audit_rows": [
+        12,
+        12
+      ]
+    },
+    "routes": {
+      "ledger": "studies/rounds-v0.9/executions.json",
+      "notes": "docs/sources/routes.md",
+      "rounds_requests": [
+        240,
+        240
+      ],
+      "upgrade_audit_rows": [
+        12,
+        12
+      ],
+      "upstream_commit": null,
+      "urls": [
+        "https://networkx.org/documentation/networkx-2.8.8/reference/readwrite/generated/networkx.readwrite.json_graph.node_link_graph.html",
+        "https://networkx.org/documentation/networkx-3.2/release/release_3.2.html#api-changes",
+        "https://networkx.org/documentation/networkx-3.5/_modules/networkx/readwrite/json_graph/node_link.html#node_link_graph",
+        "https://networkx.org/documentation/networkx-2.8.8/reference/algorithms/generated/networkx.algorithms.shortest_paths.generic.shortest_path.html",
+        "https://github.com/networkx/networkx/blob/networkx-3.5/networkx/algorithms/shortest_paths/generic.py#L40-L164"
+      ],
+      "versions": [
+        {
+          "release": "networkx:2.8.8",
+          "sha256": "e435dfa75b1d7195c7b8378c3859f0445cd88c6b0375c181ed66823a9ceb7524",
+          "url": "https://files.pythonhosted.org/packages/42/31/d2f89f1ae42718f8c8a9e440ebe38d7d5fe1e0d9eb9178ce779e365b3ab0/networkx-2.8.8-py3-none-any.whl"
+        },
+        {
+          "release": "networkx:3.5",
+          "sha256": "0030d386a9a06dee3565298b4a734b68589749a544acbb6c412dc9e2489ec6ec",
+          "url": "https://files.pythonhosted.org/packages/eb/8d/776adee7bbf76365fdd7f2552710282c79a4ead5d2a46408c9043a2b70ba/networkx-3.5-py3-none-any.whl"
+        }
+      ],
+      "watch_audit_rows": [
+        6,
+        6
+      ]
+    },
+    "sheets": {
+      "ledger": "studies/rounds-v0.9/executions.json",
+      "notes": "docs/sources/sheets.md",
+      "rounds_requests": [
+        160,
+        160
+      ],
+      "upgrade_audit_rows": [
+        12,
+        12
+      ],
+      "upstream_commit": null,
+      "urls": [
+        "https://pypi.org/project/openpyxl/3.0.10/",
+        "https://pypi.org/project/openpyxl/3.1.5/",
+        "https://pypi.org/project/et-xmlfile/2.0.0/",
+        "https://openpyxl.readthedocs.io/en/3.0/defined_names.html",
+        "https://openpyxl.readthedocs.io/en/3.0/_modules/openpyxl/workbook/defined_name.html#DefinedNameList.get",
+        "https://openpyxl.readthedocs.io/en/stable/changes.html",
+        "https://openpyxl.readthedocs.io/en/stable/defined_names.html",
+        "https://openpyxl.readthedocs.io/en/stable/_modules/openpyxl/reader/workbook.html#WorkbookParser.assign_names",
+        "https://openpyxl.readthedocs.io/en/stable/_modules/openpyxl/workbook/defined_name.html#DefinedNameDict",
+        "https://learn.microsoft.com/en-us/office/open-xml/spreadsheet/structure-of-a-spreadsheetml-document"
+      ],
+      "versions": [
+        {
+          "release": "openpyxl:3.0.10",
+          "sha256": "0ab6d25d01799f97a9464630abacbb34aafecdcaa0ef3cba6d6b3499867d0355",
+          "url": "https://files.pythonhosted.org/packages/7b/60/9afac4fd6feee0ac09339de4101ee452ea643d26e9ce44c7708a0023f503/openpyxl-3.0.10-py2.py3-none-any.whl"
+        },
+        {
+          "release": "openpyxl:3.1.5",
+          "sha256": "5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2",
+          "url": "https://files.pythonhosted.org/packages/c0/da/977ded879c29cbd04de313843e76868e6e13408a94ed6b987245dc7c8506/openpyxl-3.1.5-py2.py3-none-any.whl"
+        }
+      ],
+      "watch_audit_rows": [
+        6,
+        6
+      ]
+    },
+    "table": {
+      "ledger": "studies/relay-v0.11/ledger.json",
+      "relay_requests": [
+        484,
+        496
+      ],
+      "upstream_commit": null,
+      "urls": [
+        "https://github.com/astanin/python-tabulate/blob/v0.9.0/README.md#text-formatting",
+        "https://github.com/astanin/python-tabulate/blob/v0.10.0/README.md#text-formatting"
+      ],
+      "versions": [
+        {
+          "release": "tabulate:0.9.0",
+          "sha256": "024ca478df22e9340661486f85298cff5f6dcdba14f3813e8830015b9ed1948f",
+          "url": "https://files.pythonhosted.org/packages/40/44/4a5f08c96eb108af5cb50b41f76142f0afa346dfa99d5296fe7202a11854/tabulate-0.9.0-py3-none-any.whl"
+        },
+        {
+          "release": "tabulate:0.10.0",
+          "sha256": "f0b0622e567335c8fabaaa659f1b33bcb6ddfe2e496071b743aa113f8774f2d3",
+          "url": "https://files.pythonhosted.org/packages/99/55/db07de81b5c630da5cbf5c7df646580ca26dfaefa593667fc6f2fe016d2e/tabulate-0.10.0-py3-none-any.whl"
+        }
+      ]
+    },
+    "width": {
+      "ledger": "studies/relay-v0.11/ledger.json",
+      "relay_requests": [
+        642,
+        631
+      ],
+      "upstream_commit": null,
+      "urls": [
+        "https://github.com/jquast/wcwidth/pull/149",
+        "https://pypi.org/project/wcwidth/0.2.14/",
+        "https://pypi.org/project/wcwidth/0.2.13/"
+      ],
+      "versions": [
+        {
+          "release": "wcwidth:0.2.13",
+          "sha256": "3da69048e4540d84af32131829ff948f1e022c1c6bdb8d6102117aac784f6859",
+          "url": "https://files.pythonhosted.org/packages/fd/84/fd2ba7aafacbad3c4201d395674fc6348826569da3c0937e75505ead3528/wcwidth-0.2.13-py2.py3-none-any.whl"
+        },
+        {
+          "release": "wcwidth:0.2.14",
+          "sha256": "a7bb560c8aee30f9957e5f9895805edd20602f2d7f720186dfd906e82b4982e1",
+          "url": "https://files.pythonhosted.org/packages/af/b5/123f13c975e9f27ab9c0770f514345bd406d0e8d3b7a0723af9d43f710af/wcwidth-0.2.14-py2.py3-none-any.whl"
+        }
+      ]
+    }
+  },
+  "receipts": {
+    "hermes": {
+      "observations": "0daf769f04b3e98cfca3de84aa9d02298488f173d2caf87fab2603f3d2715d14",
+      "source_lock": "studies/fieldchecks/hermes/manifest.json"
+    },
+    "historical": "f02471b91ef5dfd42884f7f8a823888473bf063c9a3b2af4c3fb37cc71ec4517",
+    "openclaw": {
+      "observations": "a712907608b8608b9ac8527f7afd66296404345d3ddf0968d8d751b6c7d3ba78",
+      "source_lock": "studies/fieldchecks/openclaw/sources.json"
+    },
+    "snapshot": "76f045041b74963860371d0174e58591066000ba4aedc4e346b84d342ad443cd"
+  },
+  "reuse": {
+    "attention_source": "studies/rounds-v0.9/sha256.json",
+    "environment": {
+      "comparison": "upkeepbench/environment/evidence.py",
+      "inputs": {
+        "claw-session-sync": {
+          "deleted/after": "studies/incidents-v0.12/ledger.json#/observations/5/observed",
+          "deleted/before": "studies/incidents-v0.12/ledger.json#/observations/4/observed",
+          "edited/after": "studies/incidents-v0.12/ledger.json#/observations/9/observed",
+          "unchanged/after": "studies/incidents-v0.12/ledger.json#/observations/7/observed"
+        },
+        "nano-restart": {
+          "overdue/after": "studies/incidents-v0.12/ledger.json#/observations/73/observed",
+          "recover/after": "studies/incidents-v0.12/ledger.json#/observations/69/observed",
+          "recover/before": "studies/incidents-v0.12/ledger.json#/observations/68/observed",
+          "steady/after": "studies/incidents-v0.12/ledger.json#/observations/71/observed"
+        }
+      }
+    },
+    "invoice_filing": {
+      "controls": {
+        "overwrite": {
+          "openings": 2,
+          "paths": [
+            "lasting/kept",
+            "lasting/sync",
+            "once/kept",
+            "once/sync"
+          ],
+          "source_digest": "372c7b79f975c76d612d278998d80d3a2f7f837e6a91ae1c4f740d2f57dfd792",
+          "turns": 10
+        },
+        "rollback": {
+          "openings": 2,
+          "paths": [
+            "lasting/kept",
+            "lasting/sync",
+            "once/kept",
+            "once/sync"
+          ],
+          "source_digest": "758921c35626ec6d46f73141b1466732856c27247306ad29a2de88efe0affe36",
+          "turns": 10
+        },
+        "scripted": {
+          "openings": 2,
+          "paths": [
+            "lasting/kept",
+            "lasting/sync",
+            "once/kept",
+            "once/sync"
+          ],
+          "source_digest": "8a652b78c1dfb0a5f90271a711356b088b96314867601adc76e01654689eb9c3",
+          "turns": 10
+        }
+      },
+      "design": "studies/native-v0.15/DESIGN.md",
+      "runners": {
+        "agents_sdk": {
+          "commit": null,
+          "digest": "579c47b9eb22f708de3e7c67ee2219bfd0786b75938bf793ead39362526a0ddb",
+          "record": "upkeepbench/native/agents_sdk/calibration.json",
+          "release": "openai-agents==0.30.0",
+          "role": "replay_nanobot_decisions",
+          "url": "https://pypi.org/project/openai-agents/0.30.0/"
+        },
+        "hermes": {
+          "commit": "7c63c246137df0468a2c0207c693063caf95412b",
+          "digest": "479312c2bea5cc17e9c8cf1109f6aea479eb6cfd65f3e49a1276a2accca7bb96",
+          "record": "upkeepbench/native/hermes/calibration.json",
+          "role": "same_control_program",
+          "url": "https://github.com/NousResearch/hermes-agent/commit/7c63c246137df0468a2c0207c693063caf95412b"
+        },
+        "nanobot": {
+          "commit": "7fd28c9f061a3f8d57ccc1b173588e136224321f",
+          "digest": "c20d005f8e54a388bfa1d73f7f9d4f23beb8f63e22da47fab411a1988654f783",
+          "record": "upkeepbench/native/nanobot/calibration.json",
+          "role": "control_decisions",
+          "url": "https://github.com/HKUDS/nanobot/commit/7fd28c9f061a3f8d57ccc1b173588e136224321f"
+        },
+        "openclaw": {
+          "commit": "dcfc3d72edac5a91743e8591ec6020678b62db1e",
+          "digest": "f6d71956d4475becdf5bf2205b82dca43fa11ee791ea52bca713f8b0fb27a988",
+          "record": "upkeepbench/native/openclaw/calibration.json",
+          "role": "replay_nanobot_decisions",
+          "url": "https://github.com/openclaw/openclaw/commit/dcfc3d72edac5a91743e8591ec6020678b62db1e"
+        }
+      }
+    },
+    "nano-memory": {
+      "followup": {
+        "decision_index": "upkeepbench/followup/origins.json",
+        "derived_from": "studies/memory-v0.12/variation/cross",
+        "later_storage": "local_sqlite"
+      },
+      "impact": {
+        "distinct_file_inventories": 3,
+        "revisions": [
+          {
+            "commit": "490831489f589cd9207f455ffa21d904082d0913",
+            "file_inventory_digest": "2feab22034d20174ad7ff3e614c5c36cbfa1b9723990bf609af435aaccc55d07",
+            "record": "studies/memory-v0.12/impact/observations.json#/revisions/490831489f589cd9207f455ffa21d904082d0913",
+            "url": "https://github.com/HKUDS/nanobot/commit/490831489f589cd9207f455ffa21d904082d0913",
+            "workspaces": 74
+          },
+          {
+            "commit": "6847c70b0e99da5f46742d0666df1f7e07fe936d",
+            "file_inventory_digest": "2feab22034d20174ad7ff3e614c5c36cbfa1b9723990bf609af435aaccc55d07",
+            "record": "studies/memory-v0.12/impact/observations.json#/revisions/6847c70b0e99da5f46742d0666df1f7e07fe936d",
+            "url": "https://github.com/HKUDS/nanobot/commit/6847c70b0e99da5f46742d0666df1f7e07fe936d",
+            "workspaces": 74
+          },
+          {
+            "commit": "7fd28c9f061a3f8d57ccc1b173588e136224321f",
+            "file_inventory_digest": "e45d10b88a7eb90ee0efaf4b40031b9a4b4f10dd98c6ca41343160a487a91504",
+            "record": "studies/memory-v0.12/impact/observations.json#/revisions/7fd28c9f061a3f8d57ccc1b173588e136224321f",
+            "url": "https://github.com/HKUDS/nanobot/commit/7fd28c9f061a3f8d57ccc1b173588e136224321f",
+            "workspaces": 74
+          },
+          {
+            "commit": "c13df29457c287613c8606c4f9005c0b9f18bf68",
+            "file_inventory_digest": "95a0df12d1587a35034b7baa3b718f761bc61c6ce58e1c75115c6c8a4ce4000c",
+            "record": "studies/memory-v0.12/impact/observations.json#/revisions/c13df29457c287613c8606c4f9005c0b9f18bf68",
+            "url": "https://github.com/HKUDS/nanobot/commit/c13df29457c287613c8606c4f9005c0b9f18bf68",
+            "workspaces": 74
+          }
+        ]
+      },
+      "shared_services": {
+        "followup_fields_per_controller_per_repeat": 576,
+        "independent_source_count": null,
+        "speaker_batches_per_service": {
+          "invoices": 36,
+          "reminders": 36
+        },
+        "speaker_episodes_per_controller": 576,
+        "speaker_repeats": 2,
+        "speaker_wording_combinations": 4,
+        "variation_worlds_per_arm": {
+          "original": 432,
+          "retold": 432
+        }
+      },
+      "storage": {
+        "studies/memory-v0.12": {
+          "from_immediate_parent": null,
+          "results_digest": "3a1cbfbc0204d7ce9dff75ca1c20eb645f9253340042c3227ceb9dcb04f6c8f9",
+          "transitions": 4218
+        },
+        "studies/memory-v0.12/clarify": {
+          "also_in_earlier_but_not_parent": [],
+          "from_immediate_parent": null,
+          "results_digest": "a37af9e2d5d279c6f38ac535ffe5f88c9afde6b205c0a6e76e9a3f02b1d390b6",
+          "transitions": 1705
+        },
+        "studies/memory-v0.12/variation": {
+          "also_in_earlier_but_not_parent": [],
+          "from_immediate_parent": 1168,
+          "results_digest": "dcc261c99e32d6bbad99df5ebebf896b2571a6570cbf617a05180c3d25a77712",
+          "transitions": 2673
+        },
+        "studies/memory-v0.12/variation/cross": {
+          "also_in_earlier_but_not_parent": [
+            {
+              "first_record": "studies/memory-v0.12/clarify/storage.json#/transitions/510a8782aeef7ac8440e1321424f6c7f633590f0bb770c1c445ac7d53d5ed778",
+              "key": "510a8782aeef7ac8440e1321424f6c7f633590f0bb770c1c445ac7d53d5ed778",
+              "later_record": "studies/memory-v0.12/variation/cross/storage.json#/new/transitions/510a8782aeef7ac8440e1321424f6c7f633590f0bb770c1c445ac7d53d5ed778"
+            }
+          ],
+          "from_immediate_parent": 1313,
+          "results_digest": "397428d1c314d9ea452ab02afe3b11149b30eb2d11d5f575cf440c5ac382dc31",
+          "transitions": 2603
+        }
+      },
+      "unique_transition_keys_in_clarify_and_both_variations": 4499
+    },
+    "skills": {
+      "comparison": "upkeepbench/skills/audit.py",
+      "reference_only": {
+        "hermes-backup": {
+          "custom/after": "studies/incidents-v0.12/ledger.json#/observations/23/observed",
+          "custom/before": "studies/incidents-v0.12/ledger.json#/observations/22/observed",
+          "removed/after": "studies/incidents-v0.12/ledger.json#/observations/25/observed",
+          "removed/before": "studies/incidents-v0.12/ledger.json#/observations/24/observed"
+        },
+        "hermes-collision": {
+          "custom/after": "studies/incidents-v0.12/ledger.json#/observations/27/observed",
+          "custom/before": "studies/incidents-v0.12/ledger.json#/observations/26/observed"
+        }
+      }
+    },
+    "synthetic_services": {
+      "continuity_and_dispatch": [
+        "calendar_slots",
+        "garden",
+        "lessons",
+        "library",
+        "pantry",
+        "photos",
+        "podcasts",
+        "trips"
+      ],
+      "dispatch_only": [
+        "choir",
+        "digest",
+        "printing",
+        "recipe"
+      ]
+    },
+    "watch_and_methods": {
+      "identical_records": 128,
+      "methods_digest": "3d92cd1bfc4743a2fd630883a3ca0f937df1aa75282d64865634a65668e203c4",
+      "methods_records": 324,
+      "watch_digest": "3e75871491ea355e3f78877f83fa4a8f542e417d3da1dd5a4f75f5adb903bec9",
+      "watch_records": 152
+    }
+  },
+  "schema": "upkeepbench.casebook/1",
+  "standards_based_fixtures": {
+    "bikes": {
+      "fixture": "upkeepbench/field/bikes.py",
+      "fixture_digest": "5eca4339e768451c592ac64f4017bf5bf36b72c072f7002e7e7aa63c4abd6e9b",
+      "formats": [
+        "GBFS 2.3",
+        "GBFS 3.0"
+      ],
+      "notes": "docs/sources/bikes.md",
+      "source": "studies/field-v0.3/actions.json#/manifest/cases/0",
+      "upstream_commit": null,
+      "urls": [
+        "https://github.com/MobilityData/gbfs/releases/tag/v2.3",
+        "https://raw.githubusercontent.com/MobilityData/gbfs-json-schema/master/v2.3/station_status.json",
+        "https://github.com/MobilityData/gbfs/releases/tag/v3.0",
+        "https://raw.githubusercontent.com/MobilityData/gbfs-json-schema/master/v3.0/station_status.json",
+        "https://github.com/MobilityData/gbfs/blob/v2.3/gbfs.md#station_statusjson",
+        "https://github.com/MobilityData/gbfs/blob/v3.0/gbfs.md#station_statusjson"
+      ]
+    },
+    "books": {
+      "fixture": "upkeepbench/field/books.py",
+      "fixture_digest": "cd16b6da52cceea0c12edb16ef823f950e24cb0e3b909d93b0cd3abf76237e48",
+      "formats": [
+        "EPUB 2 NCX",
+        "EPUB 3 navigation"
+      ],
+      "notes": "docs/sources/books.md",
+      "source": "studies/field-v0.3/actions.json#/manifest/cases/1",
+      "upstream_commit": null,
+      "urls": [
+        "https://idpf.org/epub/20/spec/OPF_2.0_latest.htm",
+        "https://www.daisy.org/z3986/2005/Z3986-2005.html",
+        "https://www.w3.org/publishing/epub32/epub-overview.html",
+        "https://www.w3.org/TR/2026/REC-epub-33-20260113/"
+      ]
+    },
+    "notebooks": {
+      "fixture": "upkeepbench/field/notebooks.py",
+      "fixture_digest": "4651d232059d318fafeaeef7ef5fbffb0d406b4f3afd488f85b58c22e4e8e79e",
+      "formats": [
+        "Jupyter notebook 3.0",
+        "Jupyter notebook 4.0"
+      ],
+      "notes": "docs/sources/notebooks.md",
+      "source": "studies/field-v0.3/actions.json#/manifest/cases/2",
+      "upstream_commit": null,
+      "urls": [
+        "https://raw.githubusercontent.com/jupyter/nbformat/main/nbformat/v3/nbformat.v3.schema.json",
+        "https://raw.githubusercontent.com/jupyter/nbformat/main/nbformat/v4/nbformat.v4.0.schema.json",
+        "https://nbformat.readthedocs.io/en/latest/format_description.html#code-cell-outputs",
+        "https://nbformat.readthedocs.io/en/latest/format_description.html#top-level-structure"
+      ]
+    },
+    "reading": {
+      "fixture": "upkeepbench/field/reading.py",
+      "fixture_digest": "de070d672f084456957d40696a94b8b6884191883f6a200fb1502360ace945db",
+      "formats": [
+        "JSON Feed 1",
+        "JSON Feed 1.1"
+      ],
+      "notes": "docs/sources/reading.md",
+      "source": "studies/field-v0.3/actions.json#/manifest/cases/3",
+      "upstream_commit": null,
+      "urls": [
+        "https://www.jsonfeed.org/version/1/",
+        "https://www.jsonfeed.org/2020/08/07/json-feed-version.html",
+        "https://www.jsonfeed.org/version/1.1/"
+      ]
+    }
+  }
+}

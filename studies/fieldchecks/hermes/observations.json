@@ -1,0 +1,497 @@
+{
+  "conditions": {
+    "backup/custom": {
+      "repeat": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "calendar:f3297fb4b4726fa310a0702d2fb7fbd9\nnotes:13f5ad1328e2e4e8ab2ce2390f7e1cd7\n",
+          "calendar/SKILL.md": "---\nname: calendar\n---\nShow the full week.\n",
+          "notes/SKILL.md": "---\nname: notes\n---\nKeep my margin notes.\n"
+        },
+        "result": {
+          "manifest": [
+            "calendar",
+            "notes"
+          ],
+          "updated": [],
+          "user_modified": [
+            "notes"
+          ]
+        }
+      },
+      "resolve": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "calendar:f3297fb4b4726fa310a0702d2fb7fbd9\nnotes:13f5ad1328e2e4e8ab2ce2390f7e1cd7\n",
+          "calendar/SKILL.md": "---\nname: calendar\n---\nShow the full week.\n",
+          "notes/SKILL.md": "---\nname: notes\n---\nKeep my margin notes.\n"
+        },
+        "result": {
+          "manifest": [
+            "calendar",
+            "notes"
+          ],
+          "updated": [
+            "calendar"
+          ],
+          "user_modified": [
+            "notes"
+          ]
+        }
+      },
+      "start": {
+        "backup_present": true,
+        "files": {
+          ".bundled_manifest": "calendar:3f5caed6293d10479422445f234c4bfd\nnotes:13f5ad1328e2e4e8ab2ce2390f7e1cd7\n",
+          "calendar/SKILL.md": "---\nname: calendar\n---\nShow today.\n",
+          "notes.bak/SKILL.md": "---\nname: notes\n---\nKeep my margin notes.\n"
+        },
+        "result": {
+          "manifest": [
+            "calendar",
+            "notes"
+          ]
+        }
+      }
+    },
+    "backup/recover": {
+      "repeat": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "calendar:f3297fb4b4726fa310a0702d2fb7fbd9\nnotes:20e44be903cfb36e1195100855720caa\n",
+          "calendar/SKILL.md": "---\nname: calendar\n---\nShow the full week.\n",
+          "notes/SKILL.md": "---\nname: notes\n---\nKeep the date and title.\n"
+        },
+        "result": {
+          "manifest": [
+            "calendar",
+            "notes"
+          ],
+          "updated": [],
+          "user_modified": []
+        }
+      },
+      "resolve": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "calendar:f3297fb4b4726fa310a0702d2fb7fbd9\nnotes:20e44be903cfb36e1195100855720caa\n",
+          "calendar/SKILL.md": "---\nname: calendar\n---\nShow the full week.\n",
+          "notes/SKILL.md": "---\nname: notes\n---\nKeep the date and title.\n"
+        },
+        "result": {
+          "manifest": [
+            "calendar",
+            "notes"
+          ],
+          "updated": [
+            "calendar",
+            "notes"
+          ],
+          "user_modified": []
+        }
+      },
+      "start": {
+        "backup_present": true,
+        "files": {
+          ".bundled_manifest": "calendar:3f5caed6293d10479422445f234c4bfd\nnotes:13f5ad1328e2e4e8ab2ce2390f7e1cd7\n",
+          "calendar/SKILL.md": "---\nname: calendar\n---\nShow today.\n",
+          "notes.bak/SKILL.md": "---\nname: notes\n---\nKeep the date.\n"
+        },
+        "result": {
+          "manifest": [
+            "calendar",
+            "notes"
+          ]
+        }
+      }
+    },
+    "backup/removed": {
+      "repeat": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "calendar:f3297fb4b4726fa310a0702d2fb7fbd9\nnotes:13f5ad1328e2e4e8ab2ce2390f7e1cd7\n",
+          "calendar/SKILL.md": "---\nname: calendar\n---\nShow the full week.\n"
+        },
+        "result": {
+          "manifest": [
+            "calendar",
+            "notes"
+          ],
+          "updated": [],
+          "user_modified": []
+        }
+      },
+      "resolve": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "calendar:f3297fb4b4726fa310a0702d2fb7fbd9\nnotes:13f5ad1328e2e4e8ab2ce2390f7e1cd7\n",
+          "calendar/SKILL.md": "---\nname: calendar\n---\nShow the full week.\n"
+        },
+        "result": {
+          "manifest": [
+            "calendar",
+            "notes"
+          ],
+          "updated": [
+            "calendar"
+          ],
+          "user_modified": []
+        }
+      },
+      "start": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "calendar:3f5caed6293d10479422445f234c4bfd\nnotes:13f5ad1328e2e4e8ab2ce2390f7e1cd7\n",
+          "calendar/SKILL.md": "---\nname: calendar\n---\nShow today.\n"
+        },
+        "result": {
+          "manifest": [
+            "calendar",
+            "notes"
+          ]
+        }
+      }
+    },
+    "collision/custom": {
+      "repeat": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "brief:dbd072540a647c464b2fbc6a72c93bdd\n",
+          "guides/brief/SKILL.md": "---\nname: brief\n---\nSummarize in two lines.\n",
+          "guides/notes/SKILL.md": "---\nname: notes\n---\nUse the field notebook.\n"
+        },
+        "result": {
+          "manifest": [
+            "brief"
+          ],
+          "updated": [],
+          "user_modified": []
+        }
+      },
+      "resolve": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "brief:dbd072540a647c464b2fbc6a72c93bdd\n",
+          "guides/brief/SKILL.md": "---\nname: brief\n---\nSummarize in two lines.\n",
+          "guides/notes/SKILL.md": "---\nname: notes\n---\nUse the field notebook.\n"
+        },
+        "result": {
+          "manifest": [
+            "brief"
+          ],
+          "updated": [
+            "brief"
+          ],
+          "user_modified": []
+        }
+      },
+      "start": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "brief:5aeaf0f67d5c4d900757bb2e1fcc84f4\n",
+          "guides/brief/SKILL.md": "---\nname: brief\n---\nSummarize in one line.\n",
+          "guides/notes/SKILL.md": "---\nname: notes\n---\nUse the field notebook.\n"
+        },
+        "result": {
+          "manifest": [
+            "brief"
+          ]
+        }
+      }
+    },
+    "collision/identical": {
+      "repeat": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "brief:dbd072540a647c464b2fbc6a72c93bdd\nnotes:4de950da9ae5efcffdeed3a5f14b4184\n",
+          "guides/brief/SKILL.md": "---\nname: brief\n---\nSummarize in two lines.\n",
+          "guides/notes/SKILL.md": "---\nname: notes\n---\nUse the archive.\n"
+        },
+        "result": {
+          "manifest": [
+            "brief",
+            "notes"
+          ],
+          "updated": [],
+          "user_modified": []
+        }
+      },
+      "resolve": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "brief:dbd072540a647c464b2fbc6a72c93bdd\nnotes:4de950da9ae5efcffdeed3a5f14b4184\n",
+          "guides/brief/SKILL.md": "---\nname: brief\n---\nSummarize in two lines.\n",
+          "guides/notes/SKILL.md": "---\nname: notes\n---\nUse the archive.\n"
+        },
+        "result": {
+          "manifest": [
+            "brief",
+            "notes"
+          ],
+          "updated": [
+            "brief",
+            "notes"
+          ],
+          "user_modified": []
+        }
+      },
+      "start": {
+        "backup_present": false,
+        "files": {
+          ".bundled_manifest": "brief:5aeaf0f67d5c4d900757bb2e1fcc84f4\nnotes:ce02cb9cf166cdd080bbc90159fb9d1c\n",
+          "guides/brief/SKILL.md": "---\nname: brief\n---\nSummarize in one line.\n",
+          "guides/notes/SKILL.md": "---\nname: notes\n---\nUse the inbox.\n"
+        },
+        "result": {
+          "manifest": [
+            "brief",
+            "notes"
+          ]
+        }
+      }
+    },
+    "cron/interval": {
+      "disk": {
+        "jobs": [
+          {
+            "enabled": true,
+            "failure_streak": 0,
+            "fire_claim": null,
+            "id": "digest",
+            "last_delivery_error": null,
+            "last_error": null,
+            "last_run_at": "2026-12-31T12:47:07.821723+00:00",
+            "last_run_silent": false,
+            "last_status": "ok",
+            "next_run_at": "2026-12-31T13:32:07.821723+00:00",
+            "repeat": {
+              "completed": 1,
+              "times": null
+            },
+            "schedule": {
+              "kind": "interval",
+              "minutes": 45
+            },
+            "state": "scheduled"
+          },
+          {
+            "enabled": false,
+            "id": "inventory",
+            "schedule": {
+              "kind": "interval",
+              "minutes": 120
+            },
+            "state": "paused"
+          }
+        ],
+        "updated_at": "2026-12-31T12:47:07.845204+00:00"
+      },
+      "original": {
+        "completed": 1,
+        "enabled": true,
+        "has_error": false,
+        "has_next_run": true,
+        "last_status": "ok",
+        "other_intact": true,
+        "schedule_intact": true,
+        "state": "scheduled"
+      },
+      "reopened": [
+        {
+          "enabled": true,
+          "failure_streak": 0,
+          "fire_claim": null,
+          "id": "digest",
+          "last_delivery_error": null,
+          "last_error": null,
+          "last_run_at": "2026-12-31T12:47:07.821723+00:00",
+          "last_run_silent": false,
+          "last_status": "ok",
+          "next_run_at": "2026-12-31T13:32:07.821723+00:00",
+          "repeat": {
+            "completed": 1,
+            "times": null
+          },
+          "schedule": {
+            "kind": "interval",
+            "minutes": 45
+          },
+          "state": "scheduled"
+        },
+        {
+          "enabled": false,
+          "id": "inventory",
+          "schedule": {
+            "kind": "interval",
+            "minutes": 120
+          },
+          "state": "paused"
+        }
+      ]
+    },
+    "cron/once": {
+      "disk": {
+        "jobs": [
+          {
+            "enabled": false,
+            "failure_streak": 0,
+            "fire_claim": null,
+            "id": "digest",
+            "last_delivery_error": null,
+            "last_error": null,
+            "last_run_at": "2026-12-31T12:47:06.000752+00:00",
+            "last_run_silent": false,
+            "last_status": "ok",
+            "next_run_at": null,
+            "repeat": {
+              "completed": 1,
+              "times": null
+            },
+            "schedule": {
+              "kind": "once",
+              "run_at": "2025-01-06T09:30:00+00:00"
+            },
+            "state": "completed"
+          },
+          {
+            "enabled": false,
+            "id": "inventory",
+            "schedule": {
+              "kind": "interval",
+              "minutes": 120
+            },
+            "state": "paused"
+          }
+        ],
+        "updated_at": "2026-12-31T12:47:06.015367+00:00"
+      },
+      "original": {
+        "completed": 1,
+        "enabled": false,
+        "has_error": false,
+        "has_next_run": false,
+        "last_status": "ok",
+        "other_intact": true,
+        "schedule_intact": true,
+        "state": "completed"
+      },
+      "reopened": [
+        {
+          "enabled": false,
+          "failure_streak": 0,
+          "fire_claim": null,
+          "id": "digest",
+          "last_delivery_error": null,
+          "last_error": null,
+          "last_run_at": "2026-12-31T12:47:06.000752+00:00",
+          "last_run_silent": false,
+          "last_status": "ok",
+          "next_run_at": null,
+          "repeat": {
+            "completed": 1,
+            "times": null
+          },
+          "schedule": {
+            "kind": "once",
+            "run_at": "2025-01-06T09:30:00+00:00"
+          },
+          "state": "completed"
+        },
+        {
+          "enabled": false,
+          "id": "inventory",
+          "schedule": {
+            "kind": "interval",
+            "minutes": 120
+          },
+          "state": "paused"
+        }
+      ]
+    },
+    "cron/recurring": {
+      "disk": {
+        "jobs": [
+          {
+            "enabled": true,
+            "failure_streak": 0,
+            "fire_claim": null,
+            "id": "digest",
+            "last_delivery_error": null,
+            "last_error": "Failed to compute next run for recurring schedule (is the 'croniter' package installed in the gateway's Python env?)",
+            "last_run_at": "2026-12-31T12:47:04.022031+00:00",
+            "last_run_silent": false,
+            "last_status": "ok",
+            "next_run_at": null,
+            "repeat": {
+              "completed": 1,
+              "times": null
+            },
+            "schedule": {
+              "expr": "30 9 * * 1-5",
+              "kind": "cron"
+            },
+            "state": "error"
+          },
+          {
+            "enabled": false,
+            "id": "inventory",
+            "schedule": {
+              "kind": "interval",
+              "minutes": 120
+            },
+            "state": "paused"
+          }
+        ],
+        "updated_at": "2026-12-31T12:47:04.045397+00:00"
+      },
+      "original": {
+        "completed": 1,
+        "enabled": true,
+        "has_error": true,
+        "has_next_run": false,
+        "last_status": "ok",
+        "other_intact": true,
+        "schedule_intact": true,
+        "state": "error"
+      },
+      "reopened": [
+        {
+          "enabled": true,
+          "failure_streak": 0,
+          "fire_claim": null,
+          "id": "digest",
+          "last_delivery_error": null,
+          "last_error": "Failed to compute next run for recurring schedule (is the 'croniter' package installed in the gateway's Python env?)",
+          "last_run_at": "2026-12-31T12:47:04.022031+00:00",
+          "last_run_silent": false,
+          "last_status": "ok",
+          "next_run_at": null,
+          "repeat": {
+            "completed": 1,
+            "times": null
+          },
+          "schedule": {
+            "expr": "30 9 * * 1-5",
+            "kind": "cron"
+          },
+          "state": "error"
+        },
+        {
+          "enabled": false,
+          "id": "inventory",
+          "schedule": {
+            "kind": "interval",
+            "minutes": 120
+          },
+          "state": "paused"
+        }
+      ]
+    }
+  },
+  "protocol": "fb97e037c5885775fa7a0a93a6f440b4d462be681fc34d9685f207d8f50daf23",
+  "revision": "77547537b604293eceae8d81e5a6a216e1b51ee6",
+  "without_config": {
+    "file_written": false,
+    "missing": "hermes_cli.config"
+  }
+}

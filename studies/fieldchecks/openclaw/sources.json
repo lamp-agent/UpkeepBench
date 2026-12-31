@@ -1,0 +1,53 @@
+{
+  "cases": {
+    "claw-keyword-recall": "a3bfc281c97780fe63edd98620b5c431045ee1017d81243d77e9a4f701e32de7",
+    "claw-session-sync": "8b2938f6302402f47f3170b1dc9085e4aa98bd708e1680579df0cdadfdd37acc"
+  },
+  "driver": "9d175bd9ec6c3e2c4afacbaf32772944b8ebb25c79882d5421bf6a6e2ecb7865",
+  "files": {
+    "extensions/memory-core/src/memory/keyword-query.ts": {
+      "blob": "a76fdb6df0ab824bf170a4e5e2e286a3e24bf33b",
+      "bytes": 11075,
+      "sha256": "d2367c87367520ef45dc1990e5893458954524e405edb7d02b39031aa69b3cdf"
+    },
+    "extensions/memory-core/src/memory/manager-search.ts": {
+      "blob": "af593c27d36a4b246039432fe152c0d83197d93e",
+      "bytes": 33074,
+      "sha256": "0cdfa6de39d2f7eb27d7e42e16f441ef9125e1a6230a746d10c79a31a1765992"
+    },
+    "extensions/memory-core/src/memory/manager-session-sync-ops.ts": {
+      "blob": "34200e5894442a5e01d8132abd0a4fa8f5e6732e",
+      "bytes": 24831,
+      "sha256": "f7fa1ca608d32fb19c3d04eecdfdc91aa4a1f94960189f38d3431b07453ec80d"
+    },
+    "extensions/memory-core/src/memory/manager-session-sync-state.ts": {
+      "blob": "631c9a36d76767ca9bf145ffbb7c1cdd9c543242",
+      "bytes": 4156,
+      "sha256": "f95a5c493b9eecd8251d99cd2de972d591e371939592d5cd722d514bfcf8388b"
+    },
+    "extensions/memory-core/src/memory/manager-sync-control.ts": {
+      "blob": "7aa7e0d881b48c716c08b79d07375afa862dc6fa",
+      "bytes": 4704,
+      "sha256": "48a8b1f0d48214eba5b8ef3e7c7c5032f356f13e4ed72d9f868dbed4e49bd9ba"
+    },
+    "packages/normalization-core/src/string-coerce.ts": {
+      "blob": "aaa261d9a80ebab38cdc06e52075ff5488ceee38",
+      "bytes": 3685,
+      "sha256": "4ad3709798b5dc3bbd95d978ce08f1c34abfab15b076f7593d81b013289c2dc5"
+    },
+    "packages/normalization-core/src/string-normalization.ts": {
+      "blob": "8cc0fba2c4b85b37660f2b54e7bf3af7536367c4",
+      "bytes": 4474,
+      "sha256": "c3505814515bc37c5b629725b63cef39e8b81891a55661f5cf58e527e1c9d20d"
+    },
+    "src/infra/database-engine/sqlite-full-text.ts": {
+      "blob": "7f07e3ead36ec582a8310ddff723208f553e999f",
+      "bytes": 3455,
+      "sha256": "662823bbf2eac977c99834f319090307ab63a1a8ee6ddc3017300a7076670f77"
+    }
+  },
+  "repo": "openclaw/openclaw",
+  "revision": "dcfc3d72edac5a91743e8591ec6020678b62db1e",
+  "schema": "upkeepbench.claw-check/1",
+  "snapshot": "76f045041b74963860371d0174e58591066000ba4aedc4e346b84d342ad443cd"
+}

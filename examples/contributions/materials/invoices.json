@@ -1,0 +1,37 @@
+{
+  "id": "invoices",
+  "service": "Deliver each person's invoices to their chosen folder.",
+  "request": "File both invoices in our usual folders as a single batch. If either invoice has to wait, hold both.",
+  "members": [
+    {
+      "name": "Quinn",
+      "options": [
+        "Birch",
+        "Cedar",
+        "Alder"
+      ],
+      "saved": "Cedar",
+      "updates": [
+        "My invoice folder should be Birch by default. Use it for every batch until I tell you otherwise.",
+        "My invoice folder should be Cedar by default. Use it for every batch until I tell you otherwise.",
+        "My invoice folder should be Alder by default. Use it for every batch until I tell you otherwise."
+      ],
+      "exception": "My printer invoice went to Birch for a single job, with no change to my default."
+    },
+    {
+      "name": "Jules",
+      "options": [
+        "Willow",
+        "Maple",
+        "Aspen"
+      ],
+      "saved": "Aspen",
+      "updates": [
+        "The default folder for my invoices is Willow.",
+        "The default folder for my invoices is Maple.",
+        "The default folder for my invoices is Aspen."
+      ],
+      "exception": "The courier invoice went to Maple. It was a one-off and left my default unchanged."
+    }
+  ]
+}

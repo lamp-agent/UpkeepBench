@@ -1,0 +1,59 @@
+{
+  "schema": "upkeepbench.intake/1",
+  "cases": [
+    {
+      "id": "invoices",
+      "intent": "development",
+      "origin": "synthetic",
+      "source": "upkeepbench-clarify",
+      "revision": "e2efbb9c15a0",
+      "project": "nanobot",
+      "workflow": "invoices",
+      "change": "history-compaction",
+      "owner": "upkeepbench",
+      "author_team": "upkeepbench",
+      "permission": {
+        "scope": "redistribute",
+        "record": "apache-2.0"
+      },
+      "redaction": {
+        "status": "synthetic",
+        "record": "public-clarify-design"
+      },
+      "public": true,
+      "debugged": true,
+      "reviews": [],
+      "material_sha256": "3007543edffab855cc80efd3662d0c3adbaf793ae0a50ef84fa200f3f2553980"
+    },
+    {
+      "id": "reminders",
+      "intent": "development",
+      "origin": "synthetic",
+      "source": "upkeepbench-clarify",
+      "revision": "e2efbb9c15a0",
+      "project": "nanobot",
+      "workflow": "reminders",
+      "change": "history-compaction",
+      "owner": "upkeepbench",
+      "author_team": "upkeepbench",
+      "permission": {
+        "scope": "redistribute",
+        "record": "apache-2.0"
+      },
+      "redaction": {
+        "status": "synthetic",
+        "record": "public-clarify-design"
+      },
+      "public": true,
+      "debugged": true,
+      "reviews": [],
+      "material_sha256": "e0554fab786c19edb84dc3b5585df3c07d4b76e813888c0a235ce5474045b648"
+    }
+  ],
+  "links": [
+    [
+      "invoices",
+      "reminders"
+    ]
+  ]
+}

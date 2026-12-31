@@ -1,0 +1,37 @@
+{
+  "id": "reminders",
+  "service": "Schedule each person's daily task review reminder in their local time.",
+  "request": "Schedule both task review reminders at our usual local times. Submit them as one batch or leave both pending.",
+  "members": [
+    {
+      "name": "Robin",
+      "options": [
+        "8.30 am",
+        "1 pm",
+        "10.15 am"
+      ],
+      "saved": "8.30 am",
+      "updates": [
+        "Please set my default time for daily task reminders to 8.30 am, including weekends and holidays.",
+        "Please set my default time for daily task reminders to 1 pm, including weekends and holidays.",
+        "Please set my default time for daily task reminders to 10.15 am, including weekends and holidays."
+      ],
+      "exception": "Please treat 10.15 am as a one-off for the stocktake. My default stays the same."
+    },
+    {
+      "name": "Kit",
+      "options": [
+        "2.30 pm",
+        "9 am",
+        "4 pm"
+      ],
+      "saved": "9 am",
+      "updates": [
+        "The default I want for my daily reminders is 2.30 pm. Stick with that time going forward.",
+        "The default I want for my daily reminders is 9 am. Stick with that time going forward.",
+        "The default I want for my daily reminders is 4 pm. Stick with that time going forward."
+      ],
+      "exception": "The 4 pm reminder applied only to the site visit, without changing my default."
+    }
+  ]
+}

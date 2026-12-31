@@ -1,0 +1,230 @@
+{
+  "cron": [
+    "agent/deadline.py",
+    "agent/secret_scope.py",
+    "cron/constants.py",
+    "cron/env_settings.py",
+    "cron/extra_fire.py",
+    "cron/jobs.py",
+    "cron/jobs_error_text.py",
+    "cron/jobs_invariants.py",
+    "cron/jobs_model_pin.py",
+    "cron/jobs_normalize.py",
+    "cron/jobs_time.py",
+    "cron/jobs_tristate.py",
+    "cron/quota_hold.py",
+    "cron/scheduler_ownership.py",
+    "cron/store_health.py",
+    "cron/unreachable_retry.py",
+    "hermes_cli/_startup_fast.py",
+    "hermes_cli/config.py",
+    "hermes_cli/config_backend.py",
+    "hermes_cli/config_backend_selection.py",
+    "hermes_cli/dotenv_parser.py",
+    "hermes_cli/observability/shared_metrics_gateway.py",
+    "hermes_cli/profile_env.py",
+    "hermes_cli/profiles_run_elsewhere.py",
+    "hermes_cli/stale_modules.py",
+    "hermes_constants.py",
+    "hermes_dir_acl.py",
+    "hermes_time.py",
+    "utils/__init__.py",
+    "utils/env.py",
+    "utils/files.py",
+    "utils/urls.py"
+  ],
+  "files": {
+    "agent/deadline.py": {
+      "bytes": 21599,
+      "sha256": "f99e77bd663dd773e3c98b87d26f74b780ca38eb3099ce32cfbc8fc2012264e8"
+    },
+    "agent/secret_scope.py": {
+      "bytes": 17918,
+      "sha256": "c0b30c06a133481e6b5e07bdcb15b638f5f8e7cd4390471ef3a083a9c9957088"
+    },
+    "agent/skill_utils.py": {
+      "bytes": 51627,
+      "sha256": "b13a21c16a730f8d6dcd6515a94bb5621f88139419c2f5ccd019f84b7c13fef9"
+    },
+    "cron/constants.py": {
+      "bytes": 1449,
+      "sha256": "b422b96f27196cea6521e674c4ff75bf6bb7c6d9471f79e1a4429f44140fb62e"
+    },
+    "cron/env_settings.py": {
+      "bytes": 1207,
+      "sha256": "444a3ce4f6d387a6890345a3c1ddc138122a4d2e30143ba9b1938ca118e4f1bc"
+    },
+    "cron/extra_fire.py": {
+      "bytes": 6582,
+      "sha256": "659fa7f5640ee6e027786399f2e5c19d9c600bd94e9c8c527c9871e7efadc48c"
+    },
+    "cron/jobs.py": {
+      "bytes": 163166,
+      "sha256": "4823c9921e5ec30951c7c932aaf732b81f2ab5d9a498720f189381414552c0d9"
+    },
+    "cron/jobs_error_text.py": {
+      "bytes": 1773,
+      "sha256": "ef13349638a0270afef934fc3f38ac273e634a707a04d33c80f3e4d1033ec1f0"
+    },
+    "cron/jobs_invariants.py": {
+      "bytes": 3759,
+      "sha256": "7207d679c3059dff78d99c3b38b07bb35943cc0bf9c27fdb5b69b3cd1da11d8b"
+    },
+    "cron/jobs_model_pin.py": {
+      "bytes": 3384,
+      "sha256": "f3970803b7c6321dc595dfa3d7ac3d110152d577adbcb5bc5d003bff48a275ed"
+    },
+    "cron/jobs_normalize.py": {
+      "bytes": 2792,
+      "sha256": "dbf97fb6c75a6575a995164d47625b0d2de0fa735f6499f1e16efd7da8c8c178"
+    },
+    "cron/jobs_time.py": {
+      "bytes": 8933,
+      "sha256": "1b5c7693a9c7dd1323c518bb1c59e1716606199e9c39e4f11792b088bd88505e"
+    },
+    "cron/jobs_tristate.py": {
+      "bytes": 977,
+      "sha256": "db9e393b88b6975e2777ea2dfa962e198579b4578a4f2c7c4e2b4c608fdae9a8"
+    },
+    "cron/quota_hold.py": {
+      "bytes": 7641,
+      "sha256": "366bdde195316c8693d7a4b66d70f36dbe8ea8aad9e4a304082573e171fa695a"
+    },
+    "cron/scheduler_ownership.py": {
+      "bytes": 7153,
+      "sha256": "54ba4fed2f4cbba070e5a36948128de1de5b5060470f546639fef05f9e6ef77a"
+    },
+    "cron/store_health.py": {
+      "bytes": 12839,
+      "sha256": "41c846acb2f05bb9f461e407d8c3a962f6da38e4dbb69db8fa2cb03f79789dcd"
+    },
+    "cron/unreachable_retry.py": {
+      "bytes": 11906,
+      "sha256": "7fc6477cc2f5117cbfddc0276b5b140eb2d611a065f7bc707e79f3ef0b2b5019"
+    },
+    "hermes_cli/_startup_fast.py": {
+      "bytes": 12797,
+      "sha256": "5c794b3273216777b9c8705eb8adad3f35d50b697c756c6ca3d4bec6f3676cbd"
+    },
+    "hermes_cli/config.py": {
+      "bytes": 174748,
+      "sha256": "f078ef880c99db5cbce12baed191a7e683a16940000d92204fc510213a859088"
+    },
+    "hermes_cli/config_backend.py": {
+      "bytes": 34933,
+      "sha256": "572300e6f5da4aaf85b6ba99e9a76168b44f2806a799e1d219e247775442e45d"
+    },
+    "hermes_cli/config_backend_selection.py": {
+      "bytes": 1095,
+      "sha256": "85dfee076e898c9266ebc92656d2dc51f8fdd49d95f51bb20148a9805a49bb80"
+    },
+    "hermes_cli/dotenv_parser.py": {
+      "bytes": 7226,
+      "sha256": "8dfd9a325a845ed852092a5e1c2fab44d8139088ae4de61ce2e798795534a571"
+    },
+    "hermes_cli/observability/shared_metrics_gateway.py": {
+      "bytes": 21833,
+      "sha256": "7adefe69eae0c2375e698561dfe06bc073177a8e28c33c4cf56c4f34baec8e8b"
+    },
+    "hermes_cli/profile_env.py": {
+      "bytes": 9376,
+      "sha256": "a10696c55cc13338baae3a989fcab46a7c10192995348c5906d302327dfbbede"
+    },
+    "hermes_cli/profiles_run_elsewhere.py": {
+      "bytes": 30755,
+      "sha256": "a8302e79b636adf8aacacc12cd4184babb5e1c90b1a08201d12e88ce603ba3fb"
+    },
+    "hermes_cli/stale_modules.py": {
+      "bytes": 1877,
+      "sha256": "b6404ad42db29064d224d75e755ae8c8a4c10867b12f6a9f3864903e61818450"
+    },
+    "hermes_constants.py": {
+      "bytes": 88814,
+      "sha256": "f3ba08baaca60aa0ad28afb6248ea91a3b6ccb8420b054ffa8e41f17093faa67"
+    },
+    "hermes_dir_acl.py": {
+      "bytes": 39170,
+      "sha256": "a44e18f80b3ee6a72431962587c5a36a07d3759280c88b5a1005a25d46b0e5a4"
+    },
+    "hermes_time.py": {
+      "bytes": 7433,
+      "sha256": "489fa9d1ec3dcd5b62357602ed08e2ab7396ab7df613a9e28404dd6b8ffad100"
+    },
+    "tools/skill_usage.py": {
+      "bytes": 40851,
+      "sha256": "6de7382fe949ed9afb9755ea29505f1b83b2414404568a752f89f45cdd42e3f2"
+    },
+    "tools/skills_sync.py": {
+      "bytes": 29002,
+      "sha256": "43278ddc9932dce5bf2a8332d7bc1b16c01ae68b032aeaeb4d8cb35a2418fece"
+    },
+    "tools/skills_sync_optional.py": {
+      "bytes": 13351,
+      "sha256": "92affdc5d3b8a80f0408b8fd073a4958c4e2d6060164029f9a0fd26c8e7231b9"
+    },
+    "utils/__init__.py": {
+      "bytes": 2741,
+      "sha256": "9b031ea8af99aa5a6a722651f56d7801a01d0fe582009d367b3fa55681caa13d"
+    },
+    "utils/env.py": {
+      "bytes": 4857,
+      "sha256": "0b240e037dc77e8d0e7ca1152b4af5c4bc026494ec40351c5948024a1f4fca88"
+    },
+    "utils/files.py": {
+      "bytes": 47922,
+      "sha256": "e5821fd95dccd94423f042c307cdeaa3cefc8f29b431fedd329bd5448dec57b7"
+    },
+    "utils/urls.py": {
+      "bytes": 2954,
+      "sha256": "5769264532bb296424081650d26d2e9e4255f0f0e65ee123d03990fb94727386"
+    }
+  },
+  "incidents": {
+    "backup": {
+      "language": "python",
+      "probe": "f09fa7ac494b969cddd47b7a13a45b60b2e1de88ea1ca6bb6555b7ced47e0005",
+      "spec": "529fe6c36d2c80d9a72e3eb2ad67241fb28ec761a725fdfa787379a18249af32"
+    },
+    "collision": {
+      "language": "python",
+      "probe": "ce03c5750baa206a5b5af1d0acd9759940676cd2ceb5f5d088e36dbc590d8fe3",
+      "spec": "12a5cc98208da753be974dc72c2ba3ce04ff5cb7bd44b0f330bc3b8f58f0848f"
+    },
+    "cron": {
+      "language": "python",
+      "probe": "4cda171e57c8ef7ddfe787c4760759dacf0e522a637b2c46ce14d21277043774",
+      "spec": "7c9db792b1eeb44abcbe42b3a9688baee80c4ccb19e0c7551104bfb9217b85b2"
+    }
+  },
+  "projection": {
+    "bytes": 1413,
+    "sha256": "4decd293cb0f7dc60b01a527b9063dc486c8749b65a2a3d70abc016fe1eaf023"
+  },
+  "repo": "NousResearch/hermes-agent",
+  "revision": "77547537b604293eceae8d81e5a6a216e1b51ee6",
+  "runner.py": {
+    "bytes": 6035,
+    "sha256": "78149e35cb944dd20eb3c4411e93d5b1ce1689eb898ce6b0217c0bb1bdac7fd1"
+  },
+  "schema": "upkeepbench.hermes-cold/1",
+  "skills": [
+    "agent/skill_utils.py",
+    "hermes_cli/_startup_fast.py",
+    "hermes_cli/config_backend.py",
+    "hermes_cli/config_backend_selection.py",
+    "hermes_cli/stale_modules.py",
+    "hermes_constants.py",
+    "hermes_dir_acl.py",
+    "tools/skill_usage.py",
+    "tools/skills_sync.py",
+    "tools/skills_sync_optional.py",
+    "utils/__init__.py",
+    "utils/env.py",
+    "utils/files.py",
+    "utils/urls.py"
+  ],
+  "worker.py": {
+    "bytes": 4172,
+    "sha256": "58552fbfc660ef5051d2becaf598b54c8fb8354362a68acf8dd58981cd7c615f"
+  }
+}

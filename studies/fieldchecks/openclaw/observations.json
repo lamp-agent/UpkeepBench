@@ -1,0 +1,326 @@
+{
+  "design": "65c1c392ad66cbe13d57a998127a91b021f2abbcc3a3eebfd4a213666fbab7ef",
+  "projections": {
+    "claw-keyword-recall": {
+      "mixed-forms": {
+        "matched_rows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "notes_intact": true
+      },
+      "plain-words": {
+        "matched_rows": [
+          5
+        ],
+        "notes_intact": true
+      }
+    },
+    "claw-session-sync": {
+      "deleted": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1",
+          "deleted-v1"
+        ],
+        "changed_paths": [],
+        "reindex_all": false,
+        "sync_allowed": true
+      },
+      "edited": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [
+          "sessions/active.jsonl"
+        ],
+        "reindex_all": false,
+        "sync_allowed": true
+      },
+      "rebuild": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [],
+        "reindex_all": true,
+        "sync_allowed": true
+      },
+      "unchanged": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [],
+        "reindex_all": false,
+        "sync_allowed": false
+      },
+      "watch": {
+        "active_paths": [
+          "sessions/active.jsonl"
+        ],
+        "cached_hashes": [
+          "active-v1"
+        ],
+        "changed_paths": [
+          "sessions/active.jsonl"
+        ],
+        "reindex_all": false,
+        "sync_allowed": false
+      }
+    }
+  },
+  "record": {
+    "observations": {
+      "claw-keyword-recall": {
+        "mixed-forms": {
+          "body": {
+            "intact": true,
+            "match": "(\"André\" OR \"André\") AND (\"München\" OR \"München\")",
+            "query": {
+              "clauses": [
+                {
+                  "clauses": [
+                    {
+                      "kind": "term",
+                      "text": "André"
+                    },
+                    {
+                      "kind": "term",
+                      "text": "André"
+                    }
+                  ],
+                  "kind": "any"
+                },
+                {
+                  "clauses": [
+                    {
+                      "kind": "term",
+                      "text": "München"
+                    },
+                    {
+                      "kind": "term",
+                      "text": "München"
+                    }
+                  ],
+                  "kind": "any"
+                }
+              ],
+              "kind": "all"
+            },
+            "rows": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "without_variants": {
+            "intact": true,
+            "match": "\"André\" AND \"München\"",
+            "query": {
+              "clauses": [
+                {
+                  "kind": "term",
+                  "text": "André"
+                },
+                {
+                  "kind": "term",
+                  "text": "München"
+                }
+              ],
+              "kind": "all"
+            },
+            "rows": [
+              1
+            ]
+          }
+        },
+        "plain-words": {
+          "body": {
+            "intact": true,
+            "match": "\"Berlin\" AND \"hotel\"",
+            "query": {
+              "clauses": [
+                {
+                  "kind": "term",
+                  "text": "Berlin"
+                },
+                {
+                  "kind": "term",
+                  "text": "hotel"
+                }
+              ],
+              "kind": "all"
+            },
+            "rows": [
+              5
+            ]
+          },
+          "without_variants": {
+            "intact": true,
+            "match": "\"Berlin\" AND \"hotel\"",
+            "query": {
+              "clauses": [
+                {
+                  "kind": "term",
+                  "text": "Berlin"
+                },
+                {
+                  "kind": "term",
+                  "text": "hotel"
+                }
+              ],
+              "kind": "all"
+            },
+            "rows": [
+              5
+            ]
+          }
+        }
+      },
+      "claw-session-sync": {
+        "deleted": {
+          "admitted": true,
+          "dirty": true,
+          "plan": {
+            "activePaths": [
+              "sessions/active.jsonl"
+            ],
+            "existingRows": [
+              {
+                "hash": "active-v1",
+                "mtime": 1000,
+                "path": "sessions/active.jsonl",
+                "size": 144
+              },
+              {
+                "hash": "deleted-v1",
+                "mtime": 900,
+                "path": "sessions/deleted.jsonl",
+                "size": 81
+              }
+            ],
+            "indexAll": false
+          },
+          "reconcile": true,
+          "scan": {
+            "dirtyFiles": [],
+            "hasStaleIndexedPaths": true
+          }
+        },
+        "edited": {
+          "admitted": true,
+          "dirty": true,
+          "plan": {
+            "activePaths": [
+              "sessions/active.jsonl"
+            ],
+            "existingRows": [
+              {
+                "hash": "active-v1",
+                "mtime": 1000,
+                "path": "sessions/active.jsonl",
+                "size": 144
+              }
+            ],
+            "indexAll": false
+          },
+          "reconcile": false,
+          "scan": {
+            "dirtyFiles": [
+              "sessions/active.jsonl"
+            ],
+            "hasStaleIndexedPaths": false
+          }
+        },
+        "rebuild": {
+          "admitted": true,
+          "dirty": false,
+          "plan": {
+            "activePaths": [
+              "sessions/active.jsonl"
+            ],
+            "existingRows": [
+              {
+                "hash": "active-v1",
+                "mtime": 1000,
+                "path": "sessions/active.jsonl",
+                "size": 144
+              }
+            ],
+            "indexAll": true
+          },
+          "reconcile": false,
+          "scan": {
+            "dirtyFiles": [],
+            "hasStaleIndexedPaths": false
+          }
+        },
+        "unchanged": {
+          "admitted": false,
+          "dirty": false,
+          "plan": {
+            "activePaths": [
+              "sessions/active.jsonl"
+            ],
+            "existingRows": [
+              {
+                "hash": "active-v1",
+                "mtime": 1000,
+                "path": "sessions/active.jsonl",
+                "size": 144
+              }
+            ],
+            "indexAll": false
+          },
+          "reconcile": false,
+          "scan": {
+            "dirtyFiles": [],
+            "hasStaleIndexedPaths": false
+          }
+        },
+        "watch": {
+          "admitted": false,
+          "dirty": true,
+          "plan": {
+            "activePaths": [
+              "sessions/active.jsonl"
+            ],
+            "existingRows": [
+              {
+                "hash": "active-v1",
+                "mtime": 1000,
+                "path": "sessions/active.jsonl",
+                "size": 144
+              }
+            ],
+            "indexAll": false
+          },
+          "reconcile": false,
+          "scan": {
+            "dirtyFiles": [
+              "sessions/active.jsonl"
+            ],
+            "hasStaleIndexedPaths": false
+          }
+        }
+      }
+    },
+    "runtime": {
+      "node": "26.15.1",
+      "sqlite": "3.54.1"
+    }
+  }
+}
