@@ -51,7 +51,7 @@ upkeepbench compare baseline.json candidate.json --out delta.json
 
 ## 本地模型做得怎么样？
 
-Qwen2.5-Coder 1.5B 把两张首单都放对了。新会话里同事的目录设置仍然正确，四次归档却都放错了文件夹。Granite 3.3 2B 的十轮中，七轮达到回复长度上限，三轮反复读取直到用完预算，一张发票也没归档。[查看具体文件](docs/NATIVE.zh-CN.md)或[复算分项结果与成本](docs/paper/local-models.md)。
+Qwen2.5-Coder 1.5B 把两张首单都放对了。新会话里同事的目录设置仍然正确，四次归档却都放错了文件夹。Granite 3.3 2B 的十轮中，七轮达到回复长度上限，三轮反复读取直到用完预算，一张发票也没归档。下载后打开[发票记录](examples/invoices.zh-CN.html)，可逐轮对照文件，也可以[复算分项结果与成本](docs/paper/local-models.md)。
 
 ## 发布状态
 

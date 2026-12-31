@@ -51,7 +51,7 @@ Read the [recomputed tables](docs/paper/tables.md), [source inventory](docs/CASE
 
 ## What happened with local models?
 
-Qwen2.5-Coder 1.5B filed both opening invoices correctly. In a fresh session, it sent the teammate’s invoice to the wrong folder on all four paths, even though the saved directory was correct. Granite 3.3 2B used its turn budget reading the map or reached the reply limit. It filed no invoices. [Inspect the files](studies/native-v0.15/README.md) or [replay the results and costs](docs/paper/local-models.md).
+Qwen2.5-Coder 1.5B filed both opening invoices correctly. In a fresh session, it sent the teammate’s invoice to the wrong folder on all four paths, even though the saved directory was correct. Granite 3.3 2B used its turn budget reading the map or reached the reply limit. It filed no invoices. Open the [invoice viewer](examples/invoices.html) locally, [inspect the records](studies/native-v0.15/README.md) or [replay the results and costs](docs/paper/local-models.md).
 
 ## Release status
 

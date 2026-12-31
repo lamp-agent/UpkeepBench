@@ -27,6 +27,17 @@ The per-runner checks rebuild each recorded turn. The cross-check additionally j
 | [OpenClaw](OPENCLAW.md) | Upstream loop, session reconstruction and file tools | Local model responses, event storage and the workspace |
 | [Hermes](HERMES.md) | AIAgent, SessionDB and file tools | Provider decisions and a Python execution backend limited to the study directory |
 
+## Walk through the files
+
+Download the source and open [the invoice viewer](../examples/invoices.html) locally. It starts in a fresh session after a temporary exception and a sync. Follow Jules’s freight invoice, then change the decision maker to the scope-aware rule. Switch to the lasting request and compare Quinn’s saved setting immediately after the first order. The controls and models see the same requests. Each path includes its own observed files.
+
+For your own Nanobot recording, run the following in the source directory and open `runs/invoices/invoices.html`. The report first replays the decision trace offline. It shows file outcomes, permitted actions and a shortened weight identifier. Keep private results in an appropriate local directory.
+
+```sh
+python scripts/invoice_report.py --run studies/native-v0.15/qwen/nanobot.json --out runs/invoices
+python scripts/invoice_report.py --check
+```
+
 ## What the local models did
 
 [Two local invoice runs](../studies/native-v0.15/README.md) finished with zero complete paths for different reasons. Qwen filed both opening invoices correctly but kept the wrong default after a permanent change. Granite never finished a filing operation. See the [per-branch outcomes and request costs](paper/local-models.md#shared-invoices).

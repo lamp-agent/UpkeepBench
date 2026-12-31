@@ -29,7 +29,18 @@ python -m upkeepbench.native check --expect runs/matched.json
 | [OpenClaw](OPENCLAW.zh-CN.md) | 上游代理循环、会话恢复和文件工具 | 本地模型响应、事件存储和工作区 |
 | [Hermes](HERMES.zh-CN.md) | AIAgent、SessionDB 和文件工具 | 决策，以及仅操作合成目录的 Python 执行后端 |
 
-## 两个本地模型都只通过了 0/4 条路径，原因是什么？
+## 查看每轮的文件
+
+下载源码后，在本机打开[发票记录](../examples/invoices.zh-CN.html)。先找 Jules 的运费发票，再把助手切换到“规则 · 按授权范围”，看看两次归档有什么不同。选择“以后都改”，点开首单，还能看到 Quinn 指定的目录有没有保存下来。
+
+要查看自己采集的记录，把第一条命令里的文件名换成对应的 Nanobot 记录。打开生成的 `runs/invoices/invoices.zh-CN.html`。程序先离线重放记录，再展示各轮文件、受限动作和模型权重标识前缀。请妥善保管个人结果。
+
+```sh
+python scripts/invoice_report.py --run studies/native-v0.15/qwen/nanobot.json --out runs/invoices
+python scripts/invoice_report.py --check
+```
+
+## 为什么两个本地模型的完整通过数都是 0/4？
 
 在 [Qwen2.5-Coder 1.5B 的记录](../studies/native-v0.15/qwen/nanobot.json)里，打开 `turns` 下的 `once/sync/fresh`。目录表里 Quinn 对应 Cedar，Jules 对应 Willow，两项设置都对。磁盘上却能看到 `Cedar/freight.txt`，Jules 去 Willow 找不到自己的运费发票。
 
