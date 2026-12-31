@@ -30,9 +30,12 @@ jobs:
         if: matrix.python == '3.12'
       - run: python scripts/report_tables.py --check
         if: matrix.python == '3.12'
-      - name: Install and verify the distribution outside the source import path
+      - name: Build the public wheel from source
         if: matrix.python == '3.12'
-        run: python -m pip install --no-deps .
+        run: python -m pip wheel --no-deps --wheel-dir runs/wheels .
+      - name: Install the wheel offline and verify outside the source import path
+        if: matrix.python == '3.12'
+        run: python -m pip install --no-index --no-deps --only-binary=:all: --pre --find-links runs/wheels upkeepbench
       - run: python -I -m upkeepbench.release check --source .
         if: matrix.python == '3.12'
       - run: python -I -m upkeepbench.reproduction run --out runs/receipt.json

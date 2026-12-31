@@ -57,9 +57,10 @@ bench.report("saved.json", output="saved.html", lang="zh")
 ## 用标准输入输出接入
 
 ```sh
-upkeepbench run autonomy --panel mail-digest --cue ordinary --timeout 15 --out stdio.json --command python -u agent.py
+upkeepbench run autonomy --panel mail-digest --cue ordinary --timeout 15 --out stdio.json --command python -X utf8 -u agent.py
 ```
 
+- 从源码直接导入 `upkeepbench.autonomy.choices` 时，把 `agent.py` 放在仓库根目录，使用上面的 `--command` 写法。改用 `--client` 时，先在同一个虚拟环境安装这个包。隔离模式下 Python 不会把脚本所在目录加入导入路径。
 - 把 `--command` 放在最后。程序直接传递参数，不经 shell 展开。Windows 下请指定可执行文件，或使用 `--client`。后者以隔离模式启动当前 Python 并使用 UTF-8 编码，建议写成独立脚本，或事先把依赖安装到该环境。
 - 一次运行只启动一个可信子进程，多个场景也会沿用它。每从标准输入读到一行 UTF-8 JSON，就向标准输出写一个 JSON 对象，换行并立即刷新缓冲区。读到文件末尾后以状态 0 退出。标准错误输出会被丢弃。切换场景时不会额外发送控制消息。
 - 每条回复扣除换行符后最多 65,536 字节。键不能重复，数值必须有限。各实验可以有更严格的动作限制。格式正确的对象如果包含非法动作，交由对应实验判分。协议错误、超时、额外输出或异常退出都会终止本次运行，不写结果 JSON。

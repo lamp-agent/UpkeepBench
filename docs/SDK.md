@@ -53,9 +53,10 @@ Omitting all four uses the study's default rule. `bench.policies` lists its cont
 One call receives a fresh JSON object containing the current public observation. It returns one JSON action object. The runner supplies each study's native fields. Case identifiers, future targets, grading receipts and scores stay in the evaluator. Current confirmations and the results of requested lookups are valid evidence. For `autonomy`, inspect `order`, `lookups`, `remaining` and `costs`. `upkeepbench.autonomy.choices(packet)` lists legal actions. For instance, `{"action":"read"}` requests the standing record, and `{"action":"serve","today":"saved","save":"keep"}` uses the file and leaves it untouched.
 
 ```sh
-upkeepbench run autonomy --panel mail-digest --cue ordinary --timeout 15 --out stdio.json --command python -u agent.py
+upkeepbench run autonomy --panel mail-digest --cue ordinary --timeout 15 --out stdio.json --command python -X utf8 -u agent.py
 ```
 
+- To import `upkeepbench.autonomy.choices` from a source checkout, put `agent.py` in its root and use the `--command` example above. With `--client`, install the package in the same virtual environment first. Isolated Python does not add the script directory to the import path.
 - Put `--command` last. The runner passes arguments directly with shell expansion disabled. Use a real executable or `--client` on Windows. The latter invokes the current Python in isolated UTF-8 mode, so keep the script standalone or install its imports.
 - One trusted child runs for the entire trial, including multiple cases. For each UTF-8 JSON line on stdin, write exactly one JSON object on stdout, terminate it with a newline and flush. On end of input, exit with status 0. Stderr is discarded. The client receives no control messages between cases.
 - Each reply may contain up to 65,536 bytes before its line ending. Keys must be unique and numbers finite. The study may impose smaller action limits. A well-formed object with an illegal action is scored by the study. Protocol errors, timeouts, extra output and nonzero exit codes stop the run before the JSON is saved.

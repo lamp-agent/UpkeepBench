@@ -4,6 +4,25 @@
 
 Can a one-time exception improve today's delivery without changing the next one? In the bundled mail exercise the example client passes **13 of 14 histories**. Correcting one action raises that to **14 of 14**. The checks below also exercise skill files, restarted delivery workers and a shared service. Budget one to two minutes on a desktop.
 
+## Start from source or build a wheel
+
+From a checkout or the full extracted source ZIP, run the following in its root. Keep the dotfiles and the `.github` directory. A standard Python 3.10+ installation including SQLite is enough. Git and network access are optional for these commands.
+
+```sh
+python -m upkeepbench.release check --source .
+python -m upkeepbench.reproduction plan
+python -m upkeepbench.reproduction run --out runs/local.json
+python -m upkeepbench.reproduction verify runs/local.json
+```
+
+For a separate machine, build a wheel from this same directory. Use a new destination and keep a copy of the corresponding source. The build needs `pip` and a build environment with `setuptools>=77.0.3`. By default pip may download build tools. Once you have the wheel, installation and the five checks can run offline.
+
+```sh
+python -m pip wheel --no-deps --wheel-dir ../upkeep-wheels .
+```
+
+Move the single wheel to an empty working directory. Keep the source tree separate. To check the installed files against the public archive after installation, run `python -I -m upkeepbench.release check --source SOURCE` with the virtual environment's Python and the path to the extracted source. Isolated mode (`-I`) requires the installed package. Use `runs/` for local outputs when working in the source tree.
+
 ## Start from the wheel
 
 Use Python 3.10 or later with `venv` and `pip`. Put one wheel containing the reproduction module (v0.23 or later) in an empty directory outside the source checkout. Open a terminal there. The following steps work offline and require no model, account, API key or Docker.
@@ -39,7 +58,7 @@ All four fresh comparisons use the public Python SDK and the original study veri
 | Mail | The bundled [starter](../upkeepbench/sdk/starter.py) runs as a JSON-lines client. A [callback](../upkeepbench/reproduction/evidence.py) uses the same decisions with one exception. | One action changes. All other 13 histories remain identical. |
 | Skills | Rebuild `interrupted` from files with `rollback` and `merge`. | Teammate errors fall from 14 to 0. On day 60 the second column changes from a date to 9 minutes. |
 | Environment | Run `timer-after_index-after_rewind` with `rollback` and `selective`, restarting real worker processes. | Seven messages become six, with one fewer duplicate. The backup reaches `field` instead of `desk`. |
-| Joint service | Run `rewind-all` with both policies and cold restarts. Also test `scanner-only`. | The day 50 repair avoids four repeats. Six dispatches and eight final calendar slots improve. A separate change on day 78 passes all 13 dispatches yet fails the classic reader check on day 90. |
+| Joint service | Run `rewind-all` with both policies and cold restarts. Also test `scanner-only`. | The day 50 repair avoids four repeats. Six checkpoints and eight final calendar dates improve. A separate change on day 78 passes all 13 weekly calendar checks yet fails the classic reader check on day 90. |
 | Nanobot | Replay the [recorded controls](NANOBOT.md) offline. | Recompute 30 turns and 81 tool calls. Of four paths per control, `scripted` passes 4, `overwrite` passes 1 and `rollback` passes 0. This check reads the recorded turns and reconstructs their effects. It does not launch a fresh Nanobot installation. |
 
 The mail panel uses `mail-digest` with ordinary requests, rotation 0 and the standard menu. A history includes days 1, 8 and 30. The one changed request reads
