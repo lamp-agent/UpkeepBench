@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import tempfile
 import unittest
+from copy import deepcopy
 from pathlib import Path
 from unittest.mock import patch
 
@@ -134,6 +135,41 @@ class PrefixTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "damaged"):
             self.collect(provider)
         self.assertEqual(provider.sent, 4)
+
+    def test_missing_final_record_is_not_a_shorter_replay(self):
+        provider = Replies("qwen")
+        log = record.Journal(self.work, provider, "cpu")
+        log(V)
+        log(V)
+        (self.work / "000001.json").unlink()
+        with self.assertRaisesRegex(ValueError, "invoice progress"):
+            record.Journal(self.work, provider, "cpu")
+        self.assertEqual(provider.sent, 2)
+
+    def test_concurrent_or_stale_writer_stops_before_inference(self):
+        provider = Replies("qwen")
+        current = record.Journal(self.work, provider, "cpu")
+        stale = record.Journal(self.work, provider, "cpu")
+        with current._writer(), self.assertRaisesRegex(ValueError, "writer"):
+            stale(V)
+        self.assertEqual(provider.sent, 0)
+        current(V)
+        with self.assertRaisesRegex(ValueError, "writer"):
+            stale(V)
+        self.assertEqual(provider.sent, 1)
+
+    def test_final_report_must_match_exactly_even_when_actions_are_unchanged(self):
+        provider = Replies("qwen")
+        doc = deepcopy(self.collect(provider))
+        item = doc["turns"]["once"]["calls"][0]["record"]
+        item["content"] += " "
+        item["usage"]["prompt_tokens"] += 1
+        doc["counts"]["prompt_tokens"] += 1
+        record.study.inspect(doc)
+        ledger = record.Journal(self.work, provider, "cpu")
+        ledger.index = len(ledger.rows)
+        with self.assertRaisesRegex(ValueError, "differ from the journal"):
+            ledger.verify(doc)
 
     def test_final_recheck_and_output_separation(self):
         provider = Replies("qwen")
