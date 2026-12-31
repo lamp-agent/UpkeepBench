@@ -62,7 +62,7 @@ Each call has a separate file under `--work`. Reuse a work directory only to res
 
 ## Verify and inspect
 
-No model or server is needed for replay. The four-run comparison pairs the three smaller controls to the corresponding services in the main run. It also separates the 60 ordinary/signal pairs where notices differ from the 108 where they match.
+No model or server is needed for replay. The four-run comparison pairs the three smaller controls to the corresponding services in the main run. It separates the 60 histories with at least one different notice between ordinary and signal conditions from the 108 with identical notices on both days.
 
 ```sh
 python -m upkeepbench.autonomy.results runs/local --out runs/summary.json

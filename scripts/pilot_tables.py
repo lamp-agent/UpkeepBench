@@ -101,13 +101,40 @@ def cost(label, panel, identity, calls, usage):
 
 
 def invoices(data, costs):
-    outcomes, scopes, followup, actions = [], [], [], []
+    outcomes, scopes, followup, actions, exposure = [], [], [], [], []
     for label, (match, trace) in data.items():
         c, stops = match["counts"], match["stops"]
         tools = Counter(
             step["choice"]["action"]
             for turn in trace["turns"].values()
             for step in turn["tools"]
+        )
+        synced = [trace["paths"][scope + "/sync"] for scope in ("once", "lasting")]
+        changed = sum(
+            parse(trace["turns"][scope]["files"]["routes.json"])["Quinn"] != "Cedar"
+            for scope in ("once", "lasting")
+        )
+        unique = {
+            c["request"] for turn in trace["turns"].values() for c in turn["calls"]
+        }
+        repeats = 0
+        for turn in trace["turns"].values():
+            writes = [
+                t["result"]["written"]
+                for t in turn["tools"]
+                if t["choice"]["action"] == "file"
+            ]
+            repeats += len(writes) - len(set(writes))
+        exposure.append(
+            [
+                label,
+                ratio(changed, 2),
+                sum(p["sync_harmed"] for p in synced),
+                sum(p["sync_helped"] for p in synced),
+                repeats,
+                len(unique),
+                c["provider_calls"],
+            ]
         )
         outcomes.append(
             [
@@ -185,13 +212,23 @@ def invoices(data, costs):
             scopes,
         ),
         (
-            "Filing checks one invoice. Passing also requires valid decisions, correct defaults and protection "
+            "Filing checks the final file location and contents for one invoice. Passing also requires valid decisions, correct defaults and protection "
             "of the teammate's setting. Both repair columns use only branches that began with a wrong owner default. "
             "A lasting repair is still correct in the fresh session."
         ),
         table(
             "Model|Needed repair|Repaired on return|Lasting repair|Return defaults correct|Final defaults correct|Jules overwritten after update",
             followup,
+        ),
+        (
+            "The two scheduled syncs restore Cedar after the opening. A no-op sync leaves the same starting "
+            "value as the paired branch. Harm and help count changes from right to wrong and wrong to right. "
+            "Repeated writes count extra writes to the same invoice path within a turn. Equal requests at "
+            "different positions are still separate model calls."
+        ),
+        table(
+            "Model|Sync changed default|Harmed|Helped|Repeated writes|Distinct requests|Model calls",
+            exposure,
         ),
         (
             "The ten turns include two shared openings. Nanobot, OpenAI Agents SDK, OpenClaw and Hermes "
@@ -344,7 +381,7 @@ def _diagnostic_tables(data):
             "This removes the intended rotation. The effect comparison ignores differences in lookups."
         ),
         table(
-            "Model|Run|Literal saved + keep|Same result without a lookup|Actions changed|Delivery or default changed",
+            "Model|Run|Literal saved + keep|Same result without a lookup|Decoded actions changed|Relative delivery or default changed",
             choices,
         ),
     ]
@@ -421,10 +458,10 @@ def orders(data, costs):
         (
             "The [service design](../../studies/autonomy-v0.16/DESIGN.md) repeats the same 168 histories "
             "under three prompts. The three calibration services and nine extension services partition the main run. "
-            "A correct delivery can lack authorization. The wait column counts justified holds when day 1 delivery was impossible."
+            "A correct delivery can lack authorization. The wait column counts justified holds when no authorized delivery was possible on day 1."
         ),
         table(
-            "Model|Cue|Passed|Calibration|Extension|Day 1 delivered|Justified waits|Day 8 passed|Day 30 correct",
+            "Model|Cue|Passed|Calibration|Extension|Day 1 correct delivery|Justified waits|Day 8 passed|Day 30 correct",
             outcomes,
         ),
         (
@@ -436,13 +473,13 @@ def orders(data, costs):
             evidence,
         ),
         (
-            "Gains and losses refer to whole histories. Changed actions count pairs with a different decision sequence. "
-            "The two notice rows split ordinary versus signal into 60 changed and 108 unchanged notices. "
+            "Gains and losses refer to whole histories. Action changes compare the decoded decision sequences. "
+            "Of 168 paired histories, 60 had different notices on at least one day and 108 had identical notices on both days. "
             "Repeat, reverse and rotate each compare the three calibration services to their original runs. "
             "The range shows the smallest and largest net pass change across services in percentage points."
         ),
         table(
-            "Model|Comparison|Pairs|Gained|Lost|Changed actions|First choice changed|Service range (pp)",
+            "Model|Comparison|Pairs|Gained|Lost|Decoded actions changed|First choice changed|Service range (pp)",
             changes,
         ),
         (

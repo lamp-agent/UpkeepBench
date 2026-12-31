@@ -35,11 +35,12 @@ python -m upkeepbench.grader_audit case clean-shift
 
 ```sh
 python scripts/audit_orders.py --check
-python scripts/audit_orders.py --run runs/stock.json
-python scripts/audit_orders.py --pilot runs/local/all.json
+python scripts/audit_orders.py --pilot studies/autonomy-v0.16/qwen/all.json
+python -m upkeepbench.autonomy.pilot inspect studies/autonomy-v0.16/qwen/all.json --export runs/qwen-audit.json
+python scripts/audit_orders.py --run runs/qwen-audit.json
 ```
 
-第一条命令核对[八种策略的归档](../studies/autonomy-v0.14/all.json)。后两条分别接收[单次服务报告](SDK.zh-CN.md)和[模型原始记录](../studies/autonomy-v0.16/README.md)。生成本地模型表格时，每个完整服务实验的主测和三组对照都会经过这项检查。两套程序共用题目定义和解码后的动作，判断范围不包括提示质量或模型来源。
+第一条命令核对[八种策略的归档](../studies/autonomy-v0.14/all.json)。其余命令先检查[模型原始记录](../studies/autonomy-v0.16/README.md)，再导出并检查[单次服务报告](SDK.zh-CN.md)。导出时请使用新文件名。生成本地模型表格时，每个完整服务实验的主测和三组对照都会经过这项检查。两套程序共用题目定义和解码后的动作，判断范围不包括提示质量或模型来源。
 
 ## 从收件箱重算 90 天周报
 

@@ -195,6 +195,19 @@ class TableTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "decisions changed"):
                 tables.load_panel(self.root, "qwen", "native", "digest")
 
+    def test_planned_sync_and_correct_final_files_can_hide_noops(self):
+        results = {}
+        for name in ("qwen", "granite"):
+            folder = tables.inventory.STUDIES / "native-v0.15" / name
+            match = parse((folder / "match.json").read_bytes())["local"]
+            trace = parse((folder / "nanobot.json").read_bytes())
+            results[name] = (match, trace)
+        text = "\n".join(tables.invoices(results, []))
+        self.assertIn("qwen | 0/2 | 0 | 0 | 2 | 12 | 26", text)
+        self.assertIn("granite | 0/2 | 0 | 0 | 0 | 13 | 22", text)
+        control = "\n".join(tables.invoices({"rule": _invoice_fixture()}, []))
+        self.assertIn("rule | 1/2 | 1 | 0 | 0", control)
+
     def test_native_device_is_a_declaration_for_one_recording(self):
         match, trace = _invoice_fixture()
         folder = self.root / "native-v0.15/qwen"

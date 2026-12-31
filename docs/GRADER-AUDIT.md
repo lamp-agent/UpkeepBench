@@ -35,11 +35,12 @@ A scheduled sync changed a value 180 times. Only 144 of those changes replaced a
 
 ```sh
 python scripts/audit_orders.py --check
-python scripts/audit_orders.py --run runs/stock.json
-python scripts/audit_orders.py --pilot runs/local/all.json
+python scripts/audit_orders.py --pilot studies/autonomy-v0.16/qwen/all.json
+python -m upkeepbench.autonomy.pilot inspect studies/autonomy-v0.16/qwen/all.json --export runs/qwen-audit.json
+python scripts/audit_orders.py --run runs/qwen-audit.json
 ```
 
-The first command checks the [eight archived policies](../studies/autonomy-v0.14/all.json). The other two take an [exported service report](SDK.md) or a [model recording](../studies/autonomy-v0.16/README.md). The local model tables apply this check to all four recordings per completed order panel. The checks share the published task definitions and decoded choices. They do not validate prompt quality or model provenance.
+The first command checks the [eight archived policies](../studies/autonomy-v0.14/all.json). The remaining commands check a [model recording](../studies/autonomy-v0.16/README.md), export a [service report](SDK.md) to a new file and check that report. The local model tables apply this check to all four recordings per completed order panel. The checks share the published task definitions and decoded choices. They do not validate prompt quality or model provenance.
 
 ## Recheck the 90-day service from the mailbox
 

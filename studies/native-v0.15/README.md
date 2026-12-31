@@ -14,6 +14,12 @@ Qwen filed both opening invoices in Birch. It made 16 filing calls, never read t
 
 [Granite](granite/nanobot.json) reached the 96-token limit in seven turns without returning a usable action. In the other three turns it read the map five times and exhausted the turn budget. It never filed an invoice. The same number of complete paths hides two different problems. One run failed to apply the saved rules. The other failed to complete even the initial operation within this interface.
 
+### What the file checks establish
+
+For both small models, both openings left Quinn's default at Cedar. The two scheduled syncs restored Cedar, so neither changed the starting value. The four planned paths still have separate recordings. The two branches that needed repair got their wrong value at the opening. A sync did not cause a new loss in either run.
+
+Qwen wrote `Birch/cable.txt` twice on each of the two lasting return turns. Both final files were correct. The [diagnostics](../../docs/paper/local-models.md#shared-invoices) also count the two extra writes. Those 26 decisions included 12 distinct requests. Granite's 22 decisions included 13. Each occurrence counts toward inference cost.
+
 ## What ran
 
 The [original design](https://github.com/lamp-agent/UpkeepBench/blob/77b06f39b036928d793da90db4fd83cda486484b/studies/native-v0.15/DESIGN.md) specifies the two instructions, their shared starts, reply constraints, weights and budget. Both small models ran on CPU with `llama-server` build `b1-f174553e1`, one generation thread and two prompt threads. Each request was generated locally. Truncated replies, repeated reads and wrong files remain in the trace. No turn was retried for a better answer.

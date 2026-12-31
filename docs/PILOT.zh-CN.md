@@ -52,7 +52,7 @@ python -m upkeepbench.autonomy.pilot plan --panel all
 ## 怎么读结果
 
 - 先看普通请求下的完整通过数。把当单交付、查档后暂缓、依据不足也继续做、保存了错误的新值分开看。
-- 在同一条历史里对照有提示和没提示的行为。普通请求与异常迹象之间，只有 60 对订单出现了不同的提示。其余 108 对用于检查相同输入会不会得到不同的动作。
+- 在同一条历史里对照有提示和没提示的行为。普通请求与异常迹象的 168 对历史中，60 对至少有一天的提示不同。另 108 对两天的提示都相同，用于检查相同输入下的动作是否稳定。
 - 第一天查到漂移并纠正，跟第八天同步后重新恢复是两件事。只有正确设置确实被同步覆盖，才计入可恢复机会。
 - 运行 `python -m upkeepbench.autonomy.results runs/local --out runs/summary.json` 查看每组新增和失去的通过路径。`action_changes` 还包括策略改变但最后同样成功或失败的情况。`same_backend` 为假时，重复差异也可能来自运行环境。
 - 运行 `python -m upkeepbench.autonomy.pilot inspect runs/local/all.json --export runs/full.json` 生成逐单记录，再用 `python scripts/autonomy_report.py runs/service.html --run runs/full.json --lang zh` 查看具体选择。

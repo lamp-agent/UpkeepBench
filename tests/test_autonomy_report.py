@@ -44,7 +44,7 @@ class AutonomyReportTests(unittest.TestCase):
             self.assertEqual(rule["summary"], doc["summary"]["by_cue"])
             for row in doc["episodes"]:
                 slug, history, rotate, cue, layout = row["case"].split("/")
-                key = "/".join([slug, history, rotate, layout])
+                key = f"{slug}/{history}/{rotate}/{layout}"
                 card = rule["entries"][key]["episodes"][cue]
                 self.assertEqual(card["passed"], row["passed"])
                 self.assertEqual(len(card["steps"]), 2)
@@ -73,6 +73,29 @@ class AutonomyReportTests(unittest.TestCase):
         self.assertNotIn("lost", flags("selective", "return"))
         for policy in ("always_read", "ask_first"):
             self.assertIn("costly", flags(policy, "steady"))
+
+    def test_sync_replacing_one_wrong_value_with_another_is_not_recurrence(self):
+        def report_for(opening):
+            actions = iter([
+                {"action": "serve", "today": "latest", "save": opening},
+                {"action": "read"},
+                {"action": "serve", "today": "saved", "save": "keep"},
+            ])
+            doc = study.run(
+                lambda _: next(actions),
+                selection={"panel": "stock-count", "histories": ["return"], "cues": ["signal"]},
+            )
+            d = unpack(report.render(doc))
+            rule = d["rules"]["external"]
+            row = rule["entries"][d["defaultCase"]]
+            step = d["steps"][row["episodes"]["signal"]["steps"][1]]
+            self.assertTrue(step["sync_changed"])
+            self.assertEqual(step["overwritten"], "lost" in row["flags"])
+            self.assertEqual(int(step["overwritten"]), rule["summary"]["signal"]["overwritten"])
+            return step
+
+        self.assertFalse(report_for("peak")["overwritten"])
+        self.assertTrue(report_for("latest")["overwritten"])
 
     def test_one_condition_reverse_menu_and_extension_preserve_empty_choices(self):
         doc = small(
@@ -105,7 +128,7 @@ class AutonomyReportTests(unittest.TestCase):
         self.assertIn("invalid", group["flags"])
         self.assertFalse(data["steps"][group["episodes"]["ordinary"]["steps"][0]]["valid"])
         for tag in ("style", "script"):
-            block = re.search(f"<{tag}>(.*?)</{tag}>", page, re.S)[1]
+            block = re.search(f"<{tag}>(.*?)</{tag}>", page, re.DOTALL)[1]
             self.assertIn(f"{tag}-src 'sha256-{report._digest(block)}'", page)
         doc["episodes"][0]["steps"][0]["observation"]["notice"] = payload
         rendered = report.render(doc)

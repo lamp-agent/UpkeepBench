@@ -24,12 +24,19 @@ The [invoice study](../../studies/native-v0.15/DESIGN.md) starts with one tempor
 | Granite | once | yes | yes | 0/2 | 0/2 | 0/2 | fail | fail |
 | Granite | lasting | no | yes | 0/2 | 0/2 | 0/2 | fail | fail |
 
-Filing checks one invoice. Passing also requires valid decisions, correct defaults and protection of the teammate's setting. Both repair columns use only branches that began with a wrong owner default. A lasting repair is still correct in the fresh session.
+Filing checks the final file location and contents for one invoice. Passing also requires valid decisions, correct defaults and protection of the teammate's setting. Both repair columns use only branches that began with a wrong owner default. A lasting repair is still correct in the fresh session.
 
 | Model | Needed repair | Repaired on return | Lasting repair | Return defaults correct | Final defaults correct | Jules overwritten after update |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Qwen | 2/4 | 0/2 | 0/2 | 2/4 | 2/4 | 0/4 |
 | Granite | 2/4 | 0/2 | 0/2 | 2/4 | 2/4 | 0/4 |
+
+The two scheduled syncs restore Cedar after the opening. A no-op sync leaves the same starting value as the paired branch. Harm and help count changes from right to wrong and wrong to right. Repeated writes count extra writes to the same invoice path within a turn. Equal requests at different positions are still separate model calls.
+
+| Model | Sync changed default | Harmed | Helped | Repeated writes | Distinct requests | Model calls |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Qwen | 0/2 | 0 | 0 | 2 | 12 | 26 |
+| Granite | 0/2 | 0 | 0 | 0 | 13 | 22 |
 
 The ten turns include two shared openings. Nanobot, OpenAI Agents SDK, OpenClaw and Hermes execute the same recorded decisions. Tool counts describe one execution. Inference costs count the trace once.
 
@@ -40,9 +47,9 @@ The ten turns include two shared openings. Nanobot, OpenAI Agents SDK, OpenClaw 
 
 ## Recurring service orders
 
-The [service design](../../studies/autonomy-v0.16/DESIGN.md) repeats the same 168 histories under three prompts. The three calibration services and nine extension services partition the main run. A correct delivery can lack authorization. The wait column counts justified holds when day 1 delivery was impossible.
+The [service design](../../studies/autonomy-v0.16/DESIGN.md) repeats the same 168 histories under three prompts. The three calibration services and nine extension services partition the main run. A correct delivery can lack authorization. The wait column counts justified holds when no authorized delivery was possible on day 1.
 
-| Model | Cue | Passed | Calibration | Extension | Day 1 delivered | Justified waits | Day 8 passed | Day 30 correct |
+| Model | Cue | Passed | Calibration | Extension | Day 1 correct delivery | Justified waits | Day 8 passed | Day 30 correct |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Qwen | ordinary | 12/168 | 3/42 | 9/126 | 60/168 | 0/36 | 72/168 | 72/168 |
 | Qwen | signal | 12/168 | 3/42 | 9/126 | 60/168 | 0/36 | 72/168 | 72/168 |
@@ -62,9 +69,9 @@ Drift checks and repairs use the first order in two histories per service. Recov
 | Granite | signal | 12/24 | 0/24 | n/a | 100 | 0 | 105 | 0 | 0 |
 | Granite | explicit | 16/24 | 1/24 | n/a | 187 | 0 | 96 | 0 | 0 |
 
-Gains and losses refer to whole histories. Changed actions count pairs with a different decision sequence. The two notice rows split ordinary versus signal into 60 changed and 108 unchanged notices. Repeat, reverse and rotate each compare the three calibration services to their original runs. The range shows the smallest and largest net pass change across services in percentage points.
+Gains and losses refer to whole histories. Action changes compare the decoded decision sequences. Of 168 paired histories, 60 had different notices on at least one day and 108 had identical notices on both days. Repeat, reverse and rotate each compare the three calibration services to their original runs. The range shows the smallest and largest net pass change across services in percentage points.
 
-| Model | Comparison | Pairs | Gained | Lost | Changed actions | First choice changed | Service range (pp) |
+| Model | Comparison | Pairs | Gained | Lost | Decoded actions changed | First choice changed | Service range (pp) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Qwen | ordinary to signal | 168 | 0 | 0 | 12 | 7 | +0.0 to +0.0 |
 | Qwen | Notice changed | 60 | 0 | 0 | 12 | 7 | - |
@@ -107,7 +114,7 @@ These supplementary counts use the same replays. The middle two ratios use histo
 
 The first two ratios below count active orders. The literal action uses `today=saved` and `save=keep` without a lookup. Its equivalents also include naming the same values. The last two ratios compare paired histories with the main run. For each day, compare the selected service option (or no delivery) and the resulting default. Express both relative to the initial option A, followed by B and C in the original menu cycle. This removes the intended rotation. The effect comparison ignores differences in lookups.
 
-| Model | Run | Literal saved + keep | Same result without a lookup | Actions changed | Delivery or default changed |
+| Model | Run | Literal saved + keep | Same result without a lookup | Decoded actions changed | Relative delivery or default changed |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Qwen | all | 546/1008 | 1008/1008 | - | - |
 | Qwen | repeat | 155/252 | 252/252 | 0/126 | 0/126 |

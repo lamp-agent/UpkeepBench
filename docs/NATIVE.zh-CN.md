@@ -55,6 +55,12 @@ python scripts/pilot_inventory.py --require qwen/native granite/native
 python scripts/pilot_tables.py --check
 ```
 
+### 同步和重复写入
+
+两款小模型的两个开局都把 Quinn 的默认目录留在 Cedar。两次同步写回的也是 Cedar。各自有两条路径需要修复，错误来自首单没有保存长期变更。这些路径能检查助手是否会在回访时补救，不能用来估计正确配置被同步破坏后的恢复率。
+
+Qwen 的两次长期变更回访都把 `Birch/cable.txt` 写了两遍。归档位置都对，但合计多写了两次。[发票表](paper/local-models.md#shared-invoices)将最终文件和重复写入分开统计。相同请求也会实际调用模型，每次都计入用量。
+
 ## 复验自己的模型
 
 先按各指南准备好执行环境。从 Nanobot 的 `local` 接口采集决策，再按[跨框架重放命令](NATIVE.md#check-an-actual-model-run)生成三份记录。将四份文件命名为 `nanobot.json`、`agents_sdk.json`、`openclaw.json` 和 `hermes.json`，放在同一目录，执行 `python -m upkeepbench.native inspect runs/model --out runs/model-match.json`。

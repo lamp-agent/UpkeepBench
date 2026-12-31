@@ -42,6 +42,8 @@ python scripts/invoice_report.py --check
 
 [Two local invoice runs](../studies/native-v0.15/README.md) finished with zero complete paths for different reasons. Qwen filed both opening invoices correctly but kept the wrong default after a permanent change. Granite never finished a filing operation. See the [per-branch outcomes and request costs](paper/local-models.md#shared-invoices).
 
+Neither small model saved a new owner default at the opening. Restoring Cedar therefore changed nothing on the two scheduled syncs. Both models needed a repair on the two lasting branches because of the original omission. Qwen also wrote the cable file twice on each of those return turns. Both files ended up in the right location. The [invoice diagnostics](paper/local-models.md#shared-invoices) count the extra writes separately.
+
 ## Check an actual model run
 
 Set up each runner using the linked instructions. Collect a **local** Nanobot run first. Put the four reports under a new directory as shown, using the appropriate Python interpreters in place of `SDK_PYTHON` and `HERMES_PYTHON`. All three transfers consume the recorded decisions. They require no new model calls.

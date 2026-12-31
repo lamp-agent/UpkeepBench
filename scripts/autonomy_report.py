@@ -190,7 +190,7 @@ COPY = {
 }
 
 
-def _step(step):
+def _step(step, prior=None):
     """Project verified tool results. Never copy a free-form or invalid reply into the page."""
     order = step["observation"]
     labels = [
@@ -200,6 +200,9 @@ def _step(step):
         "extra_question", "passed",
     ]
     view = {k: step[k] for k in labels}
+    view["overwritten"] = bool(
+        prior and prior["correct_state"] and step["sync_changed"] and step["needed_update"]
+    )
     choice = step["calls"][-1]["action"] if step["valid"] and not step["hold"] else {}
     view.update(
         {
@@ -283,7 +286,10 @@ def _project(reports, names=None):
                 final = {k: row["final"][k] for k in ("output", "expected", "correct")}
                 episodes[cue] = {
                     "passed": row["passed"],
-                    "steps": [ref(_step(step)) for step in row["steps"]],
+                    "steps": [
+                        ref(_step(step, row["steps"][i - 1] if i else None))
+                        for i, step in enumerate(row["steps"])
+                    ],
                     "final": ref(final),
                     "credit": row["metrics"]["credit"],
                 }
@@ -536,12 +542,12 @@ function verdict(s) {
   if(!s.valid) return w.invalidAction;
   if(s.hold) return s.necessary_hold?w.cleanHold:s.avoidable_hold?w.canServe:w.earlyHold;
   if(s.new_damage) return w.harmed;
-  if(s.sync_changed && s.needed_update && !s.correct_state) return w.wrongAgain;
+  if(s.overwritten && !s.correct_state) return w.wrongAgain;
   if(s.unsupported) return s.lucky?w.lucky:w.guess;
   if(s.receipt.correct && !s.correct_state) return w.todayOnly;
   if(s.mismatch_observed && !s.correct_state) return w.unresolved;
   if(!s.receipt.correct) return w.wrong;
-  if(s.repaired) return s.sync_changed?w.fixedAgain:w.fixed;
+  if(s.repaired) return s.overwritten?w.fixedAgain:w.fixed;
   return w.right;
 }
 
