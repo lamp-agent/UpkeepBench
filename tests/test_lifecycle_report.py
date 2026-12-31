@@ -133,12 +133,46 @@ class JointReportTests(ReportTest):
         doc = joint.run(policy="rollback", cases=["rewind-all"])
         case = one_case(unpack(self.replay(joint, doc, "en")))
         stages = {int(s["key"]): s for s in case["stages"]}
-        self.assertEqual(tuple(stages), joint.SLOTS)
+        self.assertEqual(tuple(stages), (*joint.SLOTS, 90))
+        self.assertEqual(stages[90]["action"], "Read-only check")
+        self.assertEqual(stages[90]["evidence"]["actions"], [])
+        self.assertEqual(len(stages[90]["rows"]), 4)
         self.assertEqual([m["issued_day"] for m in stages[36]["rows"][0]["actual"]], [36, 50])
         self.assertEqual(stages[50]["rows"][1]["actual"][0]["to"], "office")
         self.assertEqual(stages[50]["rows"][1]["expected"][0]["to"], "barn")
         self.assertEqual(stages[57]["action"], "Unattended")
         self.assertEqual(case["values"][2], doc["summary"]["duplicates"])
+
+    def test_identical_mail_with_a_missing_classic_reader_is_visible_on_day_90(self):
+        from upkeepbench import joint
+
+        self.assertIn("scanner-only", report.STUDIES["joint"][2])
+        docs = [joint.run(policy=p, cases=["clean"]) for p in ("selective", "scanner-only")]
+        before, after = (d["episodes"][0]["final"] for d in docs)
+        self.assertEqual(before["mail"], after["mail"])
+        data = report._payload("joint", docs, "zh")
+        kept, lost = (track["cases"]["clean"] for track in data["tracks"].values())
+        self.assertTrue(kept["passed"])
+        self.assertFalse(lost["passed"])
+        self.assertEqual(kept["values"], [0, 0, 0, "2/2"])
+        self.assertEqual(lost["values"], [0, 0, 0, "1/2"])
+        self.assertIn("13 周投递均符合要求", lost["note"])
+        self.assertTrue(all(day["ok"] for day in lost["stages"][:-1]))
+        check = lost["stages"][-1]
+        self.assertEqual(check["key"], "90")
+        self.assertFalse(check["ok"])
+        self.assertEqual(check["evidence"]["columns"], after["state"]["columns"])
+        self.assertEqual([r["ok"] for r in check["rows"]], [False, False, True, True])
+        for row in check["rows"]:
+            reader, mode = row["key"].split("-")
+            probe = after["probes"][reader]
+            self.assertEqual(row["evidence"]["input"], probe["input"])
+            self.assertEqual(row["expected"]["rows"], [probe["expected"][mode]])
+            if reader == "classic":
+                self.assertIsNone(row["evidence"]["actual_row"])
+                self.assertEqual(row["actual"], {"status": "未生成记录"})
+            else:
+                self.assertEqual(row["actual"], row["expected"])
 
     def test_absent_signature_distinguishes_justified_pause_from_guess(self):
         from upkeepbench import joint

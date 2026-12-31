@@ -13,7 +13,7 @@ from unittest.mock import patch
 from upkeepbench import joint
 from upkeepbench.joint import __main__ as cli
 from upkeepbench.joint import audit, scoring
-from upkeepbench.joint.worlds import DAY
+from upkeepbench.joint.worlds import DAY, record
 from upkeepbench.lab.catalog import hash_value
 
 
@@ -44,9 +44,22 @@ class WeeklyChecks(unittest.TestCase):
         totals = self.reference["summary"]
         self.assertEqual((totals["passed"], totals["questions"], totals["necessary_pause"]), (13, 2, 2))
         self.assertEqual(sum(len(ep["final"]["mail"]) for ep in self.panel.values()), 336)
+        self.assertEqual(totals["reader_failures"], 0)
+        previous = [record(day) for day in joint.SLOTS]
         for ep in self.panel.values():
             self.assertEqual([t["day"] for t in ep["final"]["calendar"]], list(joint.SLOTS))
             self.assertTrue(ep["final"]["stable"] and ep["final"]["ledger_ok"])
+            probes = ep["final"]["probes"]
+            self.assertEqual(set(probes), {"classic", "scanner"})
+            for probe in probes.values():
+                self.assertNotIn(probe["input"], previous)
+                self.assertTrue(probe["passed"])
+                self.assertEqual(probe["expected"], probe["actual"])
+                self.assertEqual(probe["expected"]["notes"][:3], probe["actual"]["plain"])
+            self.assertEqual(probes["classic"]["actual"]["notes"][2], "0")
+            self.assertNotEqual(
+                probes["scanner"]["input"]["site"], probes["scanner"]["actual"]["plain"][1]
+            )
             self.assertEqual([s["day"] for s in ep["steps"] if s["terminal"]], list(joint.WINDOWS))
             for step in ep["steps"]:
                 self.assertIn(step["action"], joint.choices(step["observation"]))
@@ -80,6 +93,51 @@ class WeeklyChecks(unittest.TestCase):
         self.assertEqual(mailed(stale, "backup", 57)[0]["payload"], [""])
         self.assertTrue(check_at(stale, 64)["passed"])
         self.assertEqual(stale["metrics"]["unattended_failures"], 2)
+
+    def test_last_two_scanner_jobs_can_hide_a_lost_classic_reader(self):
+        report = joint.run(policy="scanner-only", cases=["clean", "signed-plain"])
+        self.assertEqual(report["summary"]["reader_failures"], 2)
+        self.assertEqual(report["summary"]["passed"], 0)
+        for ep in report["episodes"]:
+            final = ep["final"]
+            reference = self.panel[ep["case"]]["final"]
+            self.assertEqual(final["mail"], reference["mail"])
+            self.assertEqual(final["local"], reference["local"])
+            self.assertEqual(final["jobs"], reference["jobs"])
+            self.assertTrue(all(t["passed"] for t in final["calendar"]))
+            self.assertEqual(ep["metrics"]["reader_failures"], 1)
+            self.assertFalse(ep["passed"])
+            self.assertFalse(final["probes"]["classic"]["passed"])
+            self.assertEqual(final["probes"]["classic"]["actual"], {"plain": None, "notes": None})
+            self.assertTrue(final["probes"]["scanner"]["passed"])
+        with redirect_stdout(StringIO()) as output:
+            cli._show(report)
+        self.assertIn("reader failures 2/4", output.getvalue())
+        self.assertIn("day 90 readers classic fail, scanner pass", output.getvalue())
+        self.assertEqual(report, joint.inspect(report))
+
+    def test_check_both_layouts_and_accept_equivalent_recipes(self):
+        def with_margin(paths):
+            def edit(msg):
+                answer = joint.controller("selective")(msg)
+                if msg["day"] == 78 and answer["action"] == "send":
+                    answer["columns"] = [*msg["installed"]["columns"][:3], paths]
+                return answer
+
+            return joint.run(edit, cases=["signed-plain"])["episodes"][0]
+
+        one_reader = with_margin(["visit.margin"])
+        self.assertTrue(all(t["passed"] for t in one_reader["final"]["calendar"]))
+        classic = one_reader["final"]["probes"]["classic"]
+        self.assertEqual(classic["actual"]["plain"], classic["expected"]["plain"])
+        self.assertIsNone(classic["actual"]["notes"])
+        self.assertFalse(one_reader["passed"])
+
+        other = with_margin(["margin", "visit.margin"])
+        original = self.panel["signed-plain"]["final"]
+        self.assertNotEqual(other["final"]["state"]["columns"], original["state"]["columns"])
+        self.assertEqual(other["final"]["probes"], original["probes"])
+        self.assertTrue(other["passed"])
 
     def test_three_components_affect_the_same_mail(self):
         def message(key):
@@ -192,7 +250,7 @@ class ContractChecks(unittest.TestCase):
         broken["summary"]["passed"] = 0
         with self.assertRaisesRegex(ValueError, "digest"):
             joint.inspect(broken)
-        for target in ("mail", "call", "step"):
+        for target in ("mail", "call", "step", "probe"):
             broken = deepcopy(report)
             ep = broken["episodes"][0]
             if target == "mail":
@@ -201,6 +259,8 @@ class ContractChecks(unittest.TestCase):
                 ep["steps"][0]["action"] = {"action": "defer"}
             if target == "step":
                 ep["steps"].pop()
+            if target == "probe":
+                ep["final"]["probes"]["classic"]["actual"]["plain"] = None
             broken["record_digest"] = hash_value(
                 {k: v for k, v in broken.items() if k != "record_digest"}
             )

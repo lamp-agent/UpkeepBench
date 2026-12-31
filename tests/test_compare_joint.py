@@ -22,7 +22,7 @@ class JointComparisonTests(TestCase):
         result = compare_runs(self.base, other)
         totals = result["summary"]
         self.assertEqual(result["status"], "regression")
-        self.assertEqual((totals["cases"], totals["passive"]), (13, 6))
+        self.assertEqual((totals["cases"], totals["passive"]), (14, 7))
         self.assertEqual(totals["paths"]["lost"], 1)
         self.assertEqual(totals["lost"], 6)
         self.assertEqual(totals["calendar"]["lost"], 8)
@@ -48,6 +48,39 @@ class JointComparisonTests(TestCase):
         self.assertEqual(later["new_damage"], [])
         self.assertEqual(later["candidate"]["steps"], [])
         self.assertEqual(later["first_divergence"], restore["first_divergence"])
+
+    def test_scanner_only_change_surfaces_at_final_probe_without_an_extra_dispatch(self):
+        other = joint.run(policy="scanner-only", cases=["rewind-all"])
+        result = compare_runs(self.base, other)
+        self.assertEqual(result["status"], "regression")
+        self.assertEqual(result["summary"]["paths"]["lost"], 1)
+        self.assertEqual(
+            result["summary"]["calendar"], {"both": 13, "lost": 0, "gained": 0, "neither": 0}
+        )
+        self.assertEqual(result["summary"]["costs"]["delta"]["reader_failures"], 1)
+        self.assertEqual(result["summary"]["costs"]["delta"]["sent"], 0)
+        task = result["tasks"]["rewind-all"]
+        self.assertEqual(task["first_divergence"], "day-78")
+        self.assertEqual(task["first_result_change"], "day-90")
+        self.assertEqual(task["first_failure"]["candidate"], "day-90")
+        self.assertEqual(task["lost"], ["day-90"])
+        edit = result["cases"]["rewind-all/day-78"]
+        self.assertTrue(edit["same_start"])
+        self.assertEqual(edit["first_divergence"], {"key": "rewind-all/day-78", "turn": 2})
+        self.assertIsNone(edit["first_result_change"])
+        delivery = result["cases"]["rewind-all/day-85"]
+        self.assertTrue(delivery["candidate"]["checks"]["passed"])
+        self.assertIsNone(delivery["first_result_change"])
+        audit = result["cases"]["rewind-all/day-90"]
+        self.assertEqual(audit["first_divergence"], edit["first_divergence"])
+        self.assertEqual(audit["first_result_change"], "rewind-all/day-90")
+        self.assertTrue(audit["passive"])
+        self.assertFalse(audit["same_start"])
+        self.assertEqual(audit["candidate"]["steps"], [])
+        self.assertEqual(audit["candidate"]["costs"]["sent"], 0)
+        self.assertEqual(audit["candidate"]["costs"]["calls"], 0)
+        self.assertTrue(audit["candidate"]["checks"]["scanner"])
+        self.assertEqual(audit["lost_checks"], ["classic", "classic_notes", "classic_plain", "passed"])
 
     def test_shorter_first_action_changes_a_later_unattended_delivery(self):
         delayed = joint.run(policy="delay", cases=["rewind-all"])

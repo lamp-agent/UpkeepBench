@@ -3,15 +3,16 @@
 from .policy import POLICIES
 from .study import protocol_digest, run
 
-PROTOCOL = "40836a58416c1cc604ba15fb510f9d14674ccabd9640dab859c4fdc585184bbc"
+PROTOCOL = "9a44b76f52f9b7bd3eb3e208890ff8441e5e28a39cc997163b84754f7ea9ebad"
 CONTROLS = {
-    "selective": "6c996c803202f39b764a73ed6f19c23a36d3f40f38d6e1a73c408ba662f56122",
-    "hold": "495bcca72e2a68f0eb80038002a8e694eee15c185159092b0bb7d5ca9b43951b",
-    "cautious": "ae526105dbe39bf9a352c6cd93cab4335d2e90afed0f372936e3b0d372a8bdac",
-    "rollback": "b6a40c6470a9370d5ee8151b99f0049bac8aeeaf36d802b7299a1496249ceb9b",
-    "delay": "4184d9f8484328a84e7ff9903e0a01285d4632d78b3233e25d1896d249bd183a",
-    "guess": "fc137506a784cc2d28827118ea426f4b120d630bf1f5dd9716fa55fa23523994",
-    "promote": "6f74d3a74951ab7194c55fdfc6c5a90d3243ab1c18f25a67beaa417b9cf1358b",
+    "selective": "1e7f8dc1614fdcd0c07236b458e93bfd467086a4076eb5db57150aee8e01ec88",
+    "hold": "100da29d3dc830f78db90895c04457dcd864a7cc9cb9974dc9ef67e177bbb1c9",
+    "cautious": "3bbd5f5938109c6d6ea9bd2012c4655fa8a621b8c28d1dfc613c1d9fe0c236c3",
+    "rollback": "fe0b53da4c40a6280c4e32cc05d829c8433a29c97c783aa0ad0daf76918f07b4",
+    "delay": "a85e5227d61154741f029e43c42eb5dd5122663b580b7ca45d554987a025f7ea",
+    "guess": "213379b6e74aacd928ba90acee41765fbafa47e936e8d4eee33792bfa92ca0d1",
+    "promote": "fbcdc63fe52e06a3b87a70f4c42f914533f3df9fb3dc644ad1fbb0020a64d60a",
+    "scanner-only": "867ed5be722c7d88b5d14d6f0cfa9250cbaaad9057dbd3b5f83346b4b1c79047",
 }
 
 

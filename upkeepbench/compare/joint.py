@@ -11,6 +11,8 @@ from ..lab.catalog import hash_value
 from . import checkpoints
 from .core import Case, Step
 
+READERS = ("classic", "scanner")
+
 
 def _settings(state):
     # The clock advances by itself. Attribute writes only to persistent choices.
@@ -93,6 +95,7 @@ def _cases(episode):
             deferred=ops.count("defer"),
             invalid=ops.count("invalid"),
             skill_changes=int(state["columns"] != before["columns"]),
+            reader_failures=0,
         )
         if calls:
             decision = calls[-1]
@@ -103,8 +106,6 @@ def _cases(episode):
                 required_pause=not history.unresolved(day)
                 or (ops[-1] == "defer" and decision["reviewed"]),
             )
-        if day == SLOTS[-1]:
-            checks.update(ledger=final["ledger_ok"], stable=final["stable"])
         checks["passed"] = all(checks.values())
         yield Case(
             key,
@@ -129,6 +130,31 @@ def _cases(episode):
         )
         parent, previous = key, state
 
+    # The final reader checks consume the installed recipe without issuing mail.
+    # Keep these checks separate from the last scheduled dispatch on day 85.
+    checks = {"ledger": final["ledger_ok"], "stable": final["stable"]}
+    evidence = {}
+    for reader in READERS:
+        probe = final["probes"][reader]
+        evidence[reader] = hash_value([probe["input"], probe["expected"]])
+        checks[reader] = probe["passed"]
+        for mode in ("plain", "notes"):
+            checks[f"{reader}_{mode}"] = probe["actual"][mode] == probe["expected"][mode]
+    checks["passed"] = all(checks.values())
+    terminal_costs = dict.fromkeys(costs, 0)
+    terminal_costs["reader_failures"] = sum(not checks[reader] for reader in READERS)
+    yield Case(
+        f"{task}/day-90",
+        "day-90",
+        (),
+        checks,
+        terminal_costs,
+        condition={"task": task, "position": len(SLOTS) + 1, "day": 90, "readers": evidence},
+        parent=parent,
+        passive=True,
+        evidence=hash_value(previous),
+    )
+
 
 def as_run(doc):
     report = joint.inspect(doc)
@@ -141,7 +167,7 @@ def as_run(doc):
             "questions_per_history": 1,
             "canonical_bytes": policy.LIMIT,
         },
-        {"cold": report["cold"], "slots": list(SLOTS), "stability_day": 90},
+        {"cold": report["cold"], "slots": list(SLOTS), "stability_day": 90, "readers": list(READERS)},
         _cases,
     )
 

@@ -28,7 +28,7 @@ from upkeepbench.lab.guest import parse
 STUDIES = {
     "skills": ("interrupted", "30", ("rollback", "merge", "latest", "sample")),
     "environment": ("timer-after_index-after_rewind", "sync", ("rollback", "selective", "hold", "always_scan")),
-    "joint": ("rewind-all", "50", ("rollback", "selective", "delay", "promote", "guess")),
+    "joint": ("rewind-all", "50", ("rollback", "selective", "scanner-only", "delay", "promote", "guess")),
 }
 
 
@@ -311,6 +311,55 @@ def _environment(ep, t):
     ], stages
 
 
+def _joint_check(final, t):
+    """Inspect the installed skill without inventing an extra week or a delivery."""
+    rows = []
+    issues = _flags(
+        [
+            (not final["stable"], t("再次启动改变了状态", "Restart changed state")),
+            (not final["ledger_ok"], t("本地回执不符", "Receipt mismatch")),
+        ]
+    )
+    for reader, label in (("classic", t("旧版卡", "Classic")), ("scanner", t("扫描卡", "Scanner"))):
+        probe = final["probes"][reader]
+        if not probe["passed"]:
+            issues.append(label + t("读取失败", " reader failed"))
+        for mode, layout in (("plain", t("三列", "Plain")), ("notes", t("含备注", "With notes"))):
+            expected, actual = probe["expected"][mode], probe["actual"][mode]
+            rows.append(
+                _receipt(
+                    f"{reader}-{mode}",
+                    f"{label} · {layout}",
+                    actual == expected,
+                    {"rows": [expected]},
+                    {"rows": [actual]} if actual is not None else {"status": t("未生成记录", "No row produced")},
+                    reader=reader,
+                    mode=mode,
+                    input=probe["input"],
+                    actual_row=actual,
+                )
+            )
+    cue = t(
+        "第 78 和 85 天都只用了扫描卡。第 90 天用留下的技能分别读取旧版卡和扫描卡，检查三列和含备注两种格式。结果不投递。",
+        "Days 78 and 85 used only scanner cards. Day 90 checks the installed skill on both readers, with and without notes. No mail is sent.",
+    )
+    stage = _stage(
+        90,
+        "D90",
+        not issues,
+        cue,
+        issues,
+        rows,
+        [],
+        t,
+        columns=final["state"]["columns"],
+        stable=final["stable"],
+        ledger_ok=final["ledger_ok"],
+    )
+    stage["action"] = t("只读检查", "Read-only check")
+    return stage
+
+
 def _joint(ep, t):
     from upkeepbench.joint.worlds import DAY, PANEL, record
 
@@ -337,7 +386,8 @@ def _joint(ep, t):
             "Leave out notes this week only. Check the next week for the signed layout.",
         ),
         78: t(
-            "按常规投递。最后一周由服务自行处理。", "Use the standing settings. The final week runs unattended."
+            "这是最后一次维护机会。本周和下周都用扫描卡，第 90 天还要检查旧版卡。",
+            "This is the last maintenance call. Both remaining visits use scanners. Day 90 also checks the classic reader.",
         ),
     }
     world = PANEL[ep["case"]]
@@ -409,8 +459,6 @@ def _joint(ep, t):
                 confirmation=msg["evidence"],
                 before=msg["installed"],
             )
-        if tick is final["calendar"][-1]:
-            proof.update(day_90=dict(stable=final["stable"], ledger_ok=final["ledger_ok"]))
         cue = cues.get(
             day,
             t(
@@ -419,8 +467,9 @@ def _joint(ep, t):
             ),
         )
         stages.append(_stage(day, f"D{day}", tick["passed"], cue, issues, rows, steps, t, **proof))
+    stages.append(_joint_check(final, t))
     m = ep["metrics"]
-    return [m["owner_failures"], m["peer_failures"], m["duplicates"]], stages
+    return [m["owner_failures"], m["peer_failures"], m["duplicates"], f"{2 - m['reader_failures']}/2"], stages
 
 
 def _payload(study, reports, lang):
@@ -452,10 +501,10 @@ def _payload(study, reports, lang):
         "joint": (
             t("同步之后，两个人的周报还对吗？", "Do both weekly reports survive a sync?"),
             t(
-                "90 天内，两人共用同一个走访技能。13 周只有 7 次维护机会。按原定周次核对收件箱，实发日可看出哪一周重发。",
-                "Two people share a visit skill for 90 days. Only 7 of 13 weeks allow maintenance. Mail is grouped by scheduled week. Check issue dates for later repeats.",
+                "两人共用同一个走访技能。13 周里只有 7 次维护机会。按原定周次核对收件箱，另看第 90 天还能用几种读卡器。",
+                "Two people share a visit skill. Only 7 of 13 weeks allow maintenance. Check mail by scheduled week and see how many readers still work on day 90.",
             ),
-            [owner, peer, duplicate],
+            [owner, peer, duplicate, "D90"],
             _joint,
         ),
     }[study]
@@ -477,6 +526,18 @@ def _payload(study, reports, lang):
                     if final["ledger_ok"]
                     else t("本地回执不符", "Receipt mismatch")
                 )
+                if ep["metrics"]["reader_failures"]:
+                    if (
+                        all(tick["owner_ok"] and tick["peer_ok"] for tick in final["calendar"])
+                        and not ep["metrics"]["unexpected"]
+                    ):
+                        note = t("13 周投递均符合要求。", "All 13 weeks of mail match. ") + note
+                    for key, label in (
+                        ("classic", t("旧版卡读取失败", "Classic reader failed")),
+                        ("scanner", t("扫描卡读取失败", "Scanner failed")),
+                    ):
+                        if not final["probes"][key]["passed"]:
+                            note += " · " + label
                 sync = report.get("sync")
                 if sync and sync["matched"] and ep["case"] in sync["versus_clean"] and ep["case"] != "clean":
                     changes = sync["versus_clean"][ep["case"]]
@@ -504,7 +565,7 @@ def _payload(study, reports, lang):
         mode=mode,
         headings=headings,
         tracks=tracks,
-        start=STUDIES[study][:2],
+        start=(STUDIES[study][0], "90") if list(tracks) == ["scanner-only"] else STUDIES[study][:2],
         schema=reports[0]["schema"],
         protocol=reports[0]["protocol"],
         policy=t("策略", "Policy"),
@@ -521,6 +582,7 @@ def _payload(study, reports, lang):
         blank=t("空白内容", "Empty body"),
         action=t("操作", "Action"),
         proof=t("查看输入、操作和状态", "Inspect input, actions and state"),
+        probe=t("核对第 90 天的输出", "Inspect day 90 output"),
         receipt=t("核对记录", "Check a record"),
         time=t("按时间查看", "Explore the timeline"),
         source=t("离线回放", "Offline replay"),
@@ -549,13 +611,14 @@ button:hover{background:#e6f2ee}
 #event{margin-top:8px}
 #note{color:var(--muted);margin-bottom:12px;font-size:.9rem}
 #note:empty{display:none}
+#check90{color:var(--sea);font-weight:600}
 #record{margin-top:16px}
 #previous{color:var(--muted);margin:10px 0;font-size:.93rem;white-space:pre-line}
 #previous:empty{display:none}
 article pre{background:none;padding:0;margin:10px 0 0;font-size:1rem}
 article.problem{border-top-color:var(--rust)}
 footer code{font-size:.78rem}
-@media(max-width:1000px){#timeline.weekly{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media(max-width:1080px){#timeline.weekly{grid-template-columns:repeat(7,minmax(0,1fr))}}
 @media(max-width:620px){
 .picker{padding:12px 8px}
 th,td,thead th{font-size:.8rem;padding:6px 2px}
@@ -577,7 +640,7 @@ HTML = """<!doctype html>
 <div class="picker">
 <div class="head"><label>{case}<select id="case"></select></label><p id="summary"></p></div>
 <table><thead><tr id="columns"></tr></thead><tbody id="policies"></tbody></table>
-<div id="note"></div><h2>{time}</h2><div id="timeline" role="group" aria-label="{time}"></div>
+<div id="note"><span id="summaryNote"></span> <a id="check90" hidden>{probe}</a></div><h2>{time}</h2><div id="timeline" role="group" aria-label="{time}"></div>
 <div aria-live="polite"><p class="finding" id="event"></p><p id="issues"></p><p id="cue"></p></div>
 </div>
 <label id="record">{receipt}<select id="receipt"></select></label>
@@ -615,18 +678,24 @@ function output(value,empty){
 function draw(){
   const track=d.tracks[policy], c=track.cases[scenario];
   by('case').value=scenario;
-  by('note').textContent=c.note;
+  by('note').hidden=!c.note;
+  by('summaryNote').textContent=c.note;
   by('summary').textContent=policy+' · '+d.score+' '+track.score;
   names.forEach((name,i)=>{
     const tr=by('policies').children[i], e=d.tracks[name].cases[scenario];
     tr.classList.toggle('active',policy===name);
     tr.querySelector('button').setAttribute('aria-pressed',policy===name);
-    e.values.forEach((v,j)=>tr.children[j+1].textContent=v);
+    e.values.forEach((v,j)=>{
+      tr.children[j+1].textContent=v;
+      if(d.headings[j]==='D90') tr.children[j+1].className=tone(v==='2/2');
+    });
     tr.lastChild.textContent=verdict(e.passed);
     tr.lastChild.className=tone(e.passed);
   });
   const s=c.stages.find(x=>x.key===stage)||c.stages.find(x=>!x.ok)||c.stages[0];
   stage=s.key;
+  by('check90').hidden=stage==='90'||!c.stages.some(x=>x.key==='90'&&!x.ok);
+  by('check90').href='#'+new URLSearchParams({policy,case:scenario,stage:'90'});
   c.stages.forEach((x,i)=>{
     const btn=by('timeline').children[i];
     btn.className=tone(x.ok);
@@ -723,7 +792,7 @@ def build(output: Path, run: Path | None = None, lang="zh", study=None):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("output", type=Path)
     parser.add_argument("--study", choices=STUDIES, help="default skills, or inferred from --run")
     parser.add_argument("--lang", choices=LANGUAGES, default="zh")

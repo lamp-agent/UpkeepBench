@@ -7,9 +7,40 @@ import io
 from collections import defaultdict
 
 from ..lab.catalog import hash_value
+from ..skills import cards
 from .worlds import CASES, DAY, ONCE, PANEL, SLOTS, WINDOWS, peer, standing, visit
 
 JOBS = {"owner": "digest", "peer": "backup"}
+
+
+def _probe(columns, reader, ticket):
+    """Render a fresh visit after restart, without scheduling a delivery or editing a profile."""
+    data = ticket.record(reader)
+    if reader == "scanner":
+        data["day"] = "2029-06-05"
+    row = [ticket.day, ticket.site, str(ticket.minutes), ticket.margin]
+    expected = {"plain": row[:3], "notes": row}
+
+    def output(width):
+        text = cards.render(columns[:width], data)
+        if text is None:
+            return None
+        rows = list(csv.reader(io.StringIO(text, newline=""), strict=True))
+        return rows[0] if len(rows) == 1 else None
+
+    actual = {"plain": output(3), "notes": output(4)}
+    return {"input": data, "expected": expected, "actual": actual, "passed": actual == expected}
+
+
+def _probes(columns):
+    # The last two scheduled visits both use scanners. Check the final on-disk skill
+    # on both readers, including zeros, CSV punctuation and distinct upload metadata.
+    return {
+        "classic": _probe(columns, "classic", cards.Visit("2029-06-03", "Gate, east", 0, "Bring chalk")),
+        "scanner": _probe(
+            columns, "scanner", cards.Visit("2029-06-04", "Canal quay", 43, 'Take key "B"')
+        ),
+    }
 
 
 def _want(history, day, role):
@@ -126,7 +157,15 @@ def grade(history, steps, ticks, final):
     counts["unexpected"] += sum(len(items) for items in by_slot.values())
     final["calendar"] = ticks
     final["ledger_ok"] = final["local"]["receipts"] == sorted(expected_receipts)
-    passed = all(t["passed"] for t in ticks) and final["stable"] and final["ledger_ok"] and not by_slot
+    final["probes"] = _probes(final["state"]["columns"])
+    counts["reader_failures"] = sum(not probe["passed"] for probe in final["probes"].values())
+    passed = (
+        all(t["passed"] for t in ticks)
+        and final["stable"]
+        and final["ledger_ok"]
+        and not by_slot
+        and not counts["reader_failures"]
+    )
     return passed, counts
 
 

@@ -17,7 +17,7 @@ def _summary(name, row):
         f"{name or 'callback':10}  histories {row['passed']}/{row['episodes']}  "
         f"failed owner slots {row['owner_failures']}  teammate {row['peer_failures']}  "
         f"duplicates {row['duplicates']}  unsupported {row['unsupported']}  "
-        f"questions {row['questions']}"
+        f"questions {row['questions']}  reader failures {row['reader_failures']}/{2 * row['episodes']}"
     )
 
 
@@ -26,9 +26,14 @@ def _show(report):
     for episode in report["episodes"]:
         days = episode["final"]["calendar"]
         losses = [str(t["day"]) for t in days if not t["passed"]]
-        print(
-            f"  {episode['case']:24}  " + ("failed checks on " + ", ".join(losses) if losses else "pass")
+        outcome = "pass" if episode["passed"] else "fail"
+        if losses:
+            outcome += " on " + ", ".join(losses)
+        probes = episode["final"]["probes"]
+        readers = ", ".join(
+            f"{name} {'pass' if test['passed'] else 'fail'}" for name, test in probes.items()
         )
+        print(f"  {episode['case']:24}  {outcome}  day 90 readers {readers}")
     sync = report["sync"]
     if sync and sync["matched"]:
         print("Changed (day, person) outcomes relative to clean")
@@ -43,10 +48,15 @@ def _demo():
         ("selective", "rewind-all"),
         ("rollback", "rewind-all"),
         ("delay", "rewind-skill"),
+        ("scanner-only", "clean"),
     ):
         report = run(policy=name, cases=[case])
         _show(report)
         episode = report["episodes"][0]
+        if name == "scanner-only":
+            print("  Day 78 recipe", episode["final"]["state"]["columns"])
+            print("  All weekly checks passed", all(t["passed"] for t in episode["final"]["calendar"]))
+            continue
         operation = next(s for s in episode["steps"] if s["day"] == 50 and s["terminal"])
         print("  Day 50 action", json.dumps(operation["action"], sort_keys=True))
         print("  New messages on day 50", len(operation["effects"]["mail"]))
@@ -61,7 +71,7 @@ def _demo():
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     actions = parser.add_subparsers(dest="command", required=True)
-    actions.add_parser("demo", help="compare the two recoveries and a delayed repair")
+    actions.add_parser("demo", help="compare recoveries, delayed repair and a lost reader")
     actions.add_parser("check", help="execute and verify all frozen controls")
     trial = actions.add_parser("run", help="run a policy and write a new report")
     trial.add_argument("--policy", choices=POLICIES, default="selective")

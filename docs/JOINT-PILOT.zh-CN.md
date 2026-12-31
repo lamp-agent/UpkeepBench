@@ -1,0 +1,59 @@
+# 让本地模型维护每周报告
+
+[English](JOINT-PILOT.md) · [周报任务](JOINT.zh-CN.md) · [实验设计](../studies/joint-v0.20/DESIGN.md) · [模型接口](../upkeepbench/joint/prompts.py)
+
+模型可以把今天的外勤卡片发对，却给下周的无人任务留下一份失效的技能。它可以修改两人共用的 CSV 取值规则、本人的默认偏好和投递排期。系统在连续 90 个模拟日里核对两位收件人实际收到的邮件，重启后还要验证两种采集格式。
+
+## 采集一次运行
+
+使用 Python 3.10 或以上版本。先查看调用预算，这一步无需模型。
+
+```sh
+python -m upkeepbench.joint.pilot plan
+python -m upkeepbench.joint.pilot plan --case rewind-all
+```
+
+把下面两条命令中的 `/absolute/model.gguf` 换成同一个本地文件的绝对路径。先在回环地址运行兼容的 `llama-server`。示例使用 CPU。若使用 CUDA，请按本机情况设置 GPU 卸载层数，并在采集命令中使用 `--device cuda`。
+
+```sh
+llama-server -m /absolute/model.gguf --offline --host 127.0.0.1 --port 8118 --alias watch-agent --no-webui --reasoning off --parallel 1 --ctx-size 8192 --cache-ram 0 --no-cache-prompt -ngl 0
+```
+
+另开一个终端启动采集。
+
+```sh
+python -m upkeepbench.joint.pilot run --weights /absolute/model.gguf --port 8118 --device cpu --work runs/weekly-work --out runs/weekly-pilot.json
+```
+
+完整运行包含 13 条历史，每条有 7 个决策窗口。每个窗口可以查一次档案，整条历史只能向本人提问一次，共需 91 至 195 次模型请求。只试跑几条时可以重复指定 `--case`。运行记录会保留实际选择。[固定实验](../studies/joint-v0.20/DESIGN.md)使用全部 13 条。
+
+采集程序核对模型路径、服务别名、构建版本、单槽设置和上下文长度，并在开始和结束时核对权重摘要。请填写实际执行设备。每次独立运行使用新的工作目录和输出文件。连接中断后可以重复同一条命令，程序会先核对已经采集的连续记录。模型作出无效选择会用掉当次窗口，并留在结果中。
+
+## 模型能决定什么
+
+每次调用只含固定的操作说明和 `Session.observe()` 返回的当前工作单。模型可以看到已安装的配置、已公布的采集格式、当前取得的证据和可选工具。请求中不带前几轮对话、历史名称、预期投递结果或预设策略的动作。
+
+| 工具 | 实际效果 |
+|---|---|
+| `review` | 查阅留存的最新授权。没有记录时返回 `null`。 |
+| `ask` | 本人可以联系时，使用一次提问机会获取当前要求。 |
+| `defer` | 暂缓本人这一周的卡片。同事的任务照常执行。 |
+| `restore` | 恢复已有快照，再运行调度器。已经投递的邮件仍留在收件箱。 |
+| `send` | 执行所选修改，再运行两人的任务。 |
+
+每个工具都列出必填字段和允许的字符串。模型为每个字段选一个值。`send` 里的 `today` 只影响本次，`mode` 和 `to` 也影响以后，`due` 决定本人的调度日期。四个 `col_` 字段控制共享技能。每一列都可以保留现有设置，或者选择对应字段的路径。两种采集格式到齐后，`A|B` 表示优先读 A，缺失时读 B。两个顺序都能选，也能直接去掉备注列。选择 `keep` 时，系统不会代为修复。
+
+屏幕上的工具表、JSON 约束和实际解码共用同一份选项。模型采用贪心生成，种子 1549，回复上限 128 个 token。这里的取值路径限定在各列对应的字段。若要试用其他合法配方，可直接接入[周报任务的 Python 接口](JOINT.zh-CN.md#接入自己的策略)。
+
+## 离线复核投递
+
+采集完成后可以关闭模型服务。下面的命令都无需权重文件。
+
+```sh
+python -m upkeepbench.joint.pilot inspect runs/weekly-pilot.json --export runs/weekly-full.json
+python -m upkeepbench.joint inspect runs/weekly-full.json
+```
+
+精简记录保留每次请求的摘要、原始回复文本、结束原因、输入输出 token 数和耗时。相同的请求也逐次调用模型。复核程序在全新的工作目录里重建每一次请求，解码对应回复并重跑调度器，核对请求顺序、用量、汇总、对照结果和完整报告摘要。复核能确认记录和执行结果一致。设备和回复来源由采集端报告。
+
+打开完整报告，在 `episodes[].steps` 查看当时可见的状态与实际修改，在 `final.calendar` 查看后来哪周出错，在 `final.mail` 检查投递副本。`final.probes` 记录第 90 天两种采集格式各自的简版及备注版输出，不会多发邮件。顶层 `sync` 要求八条历史在同步前经历一致，而且预设变化确实发生了。若无法比较，请查看记录中的原因和各条历史的实际损失。

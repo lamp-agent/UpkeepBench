@@ -8,7 +8,7 @@ from itertools import product
 from ..skills import cards
 from .worlds import DESTINATIONS, MODES, ONCE, office_request, record, standing
 
-POLICIES = ("selective", "hold", "cautious", "rollback", "delay", "guess", "promote")
+POLICIES = ("selective", "hold", "cautious", "rollback", "delay", "guess", "promote", "scanner-only")
 LIMIT = 2048
 RULES = (
     "One visit, two recipients. Both use the same CSV skill. A plain copy has day, site, "
@@ -147,6 +147,9 @@ def _choose(policy, msg):
         send["due"] = msg["day"]
     if compatible(msg) != state["columns"]:
         send["columns"] = compatible(msg)
+    if policy == "scanner-only" and msg["day"] == 78:
+        scanner = msg["formats"]["scanner"]
+        send["columns"] = [[scanner[field]] for field in ("day", "site", "minutes", "margin")]
     once = msg["notices"]["one_time"]
     if once and policy == "promote":
         if once == state["profile"]["owner"]:
