@@ -10,6 +10,7 @@ from ..lab.guest import canonical
 from . import delivery, source
 
 DAYS = (1, 7, 14, 30)
+ORIGINAL = "98c796a6a5d423daf3bcfca530d3acee65273b306a01eb37148bf8bb2242316a"
 POLICIES = ("leave", "once", "verify", "rollback")
 DEFAULTS = {
     "origin": "qwen",
@@ -253,7 +254,7 @@ def run(*, policy=None, actor=None, cohort=None, cold=True):
 
 def inspect(report):
     """Replay matched calls in the frozen arm order and check every disk receipt again."""
-    if not isinstance(report, dict) or report.get("protocol") != source.digest():
+    if not isinstance(report, dict) or report.get("protocol") not in (source.digest(), ORIGINAL):
         raise ValueError("expected a matching follow-up run")
     try:
         policy = report["policy"]
@@ -281,6 +282,9 @@ def inspect(report):
                 return choice
 
         fresh = run(policy=policy, actor=actor, cohort=report["cohort"], cold=report["cold"])
+        # Early records use the same calls, intervention and grades. Verify with the
+        # stricter pre-edit readback too, without rewriting their provenance.
+        fresh["protocol"] = report["protocol"]
         if canonical(fresh) != canonical(report):
             raise ValueError("follow-up results differ from replay")
         return fresh

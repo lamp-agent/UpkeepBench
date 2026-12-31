@@ -21,6 +21,15 @@ def receipt(service, name, day, value):
     return [name, day, MINUTES[value]]
 
 
+def _readback(path, steps, phase):
+    with closing(sqlite3.connect(path)) as db:
+        profiles = [{} for _ in steps]
+        for i, name, value in db.execute("SELECT run,owner,value FROM defaults"):
+            profiles[i][name] = value
+        if profiles != [step[phase] for step in steps]:
+            raise ValueError(f"{phase} maintenance: worker readback differs from recorded settings")
+
+
 def verify(rows, days, *, cold):
     """One table partition per arm. Commit all writes before each worker starts."""
     with TemporaryDirectory() as temp:
@@ -30,6 +39,7 @@ def verify(rows, days, *, cold):
             steps = [row["steps"][index] for row in rows]
             # External events and the controller write are separate transactions.
             worker.install(path, [s["external"] for s in steps])
+            _readback(path, steps, "before")
             worker.install(path, [s["edit"] for s in steps])
             if cold:
                 subprocess.run(
@@ -48,12 +58,7 @@ def verify(rows, days, *, cold):
                 )
             else:
                 worker.run(path, day)
-            with closing(sqlite3.connect(path)) as db:
-                profiles = [{} for _ in rows]
-                for i, name, value in db.execute("SELECT run,owner,value FROM defaults"):
-                    profiles[i][name] = value
-                if profiles != [step["after"] for step in steps]:
-                    raise ValueError("worker readback differs from recorded settings")
+            _readback(path, steps, "after")
         expected = {"cabinet": [], "queue": []}
         for i, row in enumerate(rows):
             table = "cabinet" if row["service"] == "invoices" else "queue"

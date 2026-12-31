@@ -14,7 +14,7 @@ from . import source, study
 
 EXAMPLE = "first-11-invoices-1111-after-none/Quinn"
 RESULTS = source.ROOT / "results.json"
-AUDIT_DIGEST = "e5a313e6977471fd02bdbd84169282119cdbffe33534a57dac98ebf2a181ea23"
+AUDIT_DIGEST = "90fb3885b26c43d401483de5186f4a951307c30a29c8de04dfc307b575b48c04"
 
 
 def comparison(name, policy, *, cold=True):

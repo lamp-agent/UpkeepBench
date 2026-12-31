@@ -87,6 +87,20 @@ class FollowupTests(TestCase):
         with self.assertRaises(ValueError):
             study.run(policy="once", cohort={"case": "other"})
 
+    def test_controller_cannot_conceal_a_missing_synchronization(self):
+        real = worker.install
+
+        def skip_snapshot(path, updates):
+            if updates[0] != {"Quinn": "Birch"}:
+                real(path, updates)
+
+        with patch.object(worker, "install", side_effect=skip_snapshot):
+            with self.assertRaisesRegex(ValueError, "before maintenance"):
+                sample("verify")
+        report = study.run(policy="once", cohort={"case": EXAMPLE}, cold=False)
+        report["protocol"] = study.ORIGINAL
+        self.assertEqual(study.inspect(report), report)
+
     def test_wrong_queue_minute_fails_even_if_profile_is_correct(self):
         case = "first-11-reminders-1111-after-none/Kit"
         self.assertEqual(sample("verify", case=case)["applied"]["steps"][1]["deliveries"][0][-1], 540)
