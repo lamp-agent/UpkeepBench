@@ -23,7 +23,7 @@ python scripts/lifecycle_report.py runs/weekly.html --study joint --lang zh
 
 ## 测试自己的 Agent
 
-在虚拟环境中从仓库根目录执行 `python -m pip install .`，再到一个空目录运行下面的示例。也可以留在仓库根目录，用 `python -m upkeepbench` 代替 `upkeepbench`。
+有带 `sqlite3` 的标准 Python 环境，就能在仓库根目录把下文的 `upkeepbench` 换成 `python -m upkeepbench` 离线运行。需要独立命令时，在虚拟环境中执行 `python -m pip install .`，再到一个空目录运行示例。构建时可能需要联网，准备离线安装包可参照[复现指南](docs/REPRODUCTION.zh-CN.md)。
 
 ```sh
 upkeepbench doctor
@@ -48,6 +48,10 @@ upkeepbench compare baseline.json candidate.json --out delta.json
 | 评分器会放过错误修复吗？ | [评分器审计](docs/GRADER-AUDIT.zh-CN.md)将实测与单独写出的预期结果逐项比较，包括一项库存工作流的 83,810 条合法路径。 |
 
 参见[复算数据表](docs/paper/tables.md)、[来源清册](docs/CASEBOOK.zh-CN.md)和[实验索引](docs/STUDIES.md)。[配对分析](docs/ANALYSIS.zh-CN.md)将重试、题面变体和共享历史的分支放回同一来源下统计。
+
+## 本地模型做得怎么样？
+
+Qwen2.5-Coder 1.5B 把两张首单都放对了。新会话里同事的目录设置仍然正确，四次归档却都放错了文件夹。Granite 3.3 2B 的十轮中，七轮达到回复长度上限，三轮反复读取直到用完预算，一张发票也没归档。[查看具体文件](docs/NATIVE.zh-CN.md)或[复算分项结果与成本](docs/paper/local-models.md)。
 
 ## 发布状态
 

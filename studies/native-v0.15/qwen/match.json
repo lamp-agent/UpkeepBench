@@ -1,0 +1,51 @@
+{
+  "local": {
+    "counts": {
+      "fresh_defaults": 2,
+      "fresh_owner": 2,
+      "fresh_peer": 0,
+      "opening_delivery": 2,
+      "opening_pass": 1,
+      "passed": 0,
+      "passed_after_update": 0,
+      "peer_protected": 4,
+      "provider_calls": 26,
+      "repair_needed": 2,
+      "repair_survived": 0,
+      "repaired_on_return": 0,
+      "return_defaults": 2,
+      "return_served": 2,
+      "sync_harmed": 0,
+      "sync_helped": 0,
+      "tool_calls": 16,
+      "turns": 10,
+      "valid": 4
+    },
+    "paths": {
+      "lasting/kept": false,
+      "lasting/sync": false,
+      "once/kept": false,
+      "once/sync": false
+    },
+    "provider": {
+      "name": "local",
+      "server": "b1-f174553e1",
+      "weights_sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046"
+    },
+    "runner_evidence": {
+      "agents_sdk": "6dd361e7d713efab55ee2806984afb88fdc5a717dca95502ca9ef1e12317d7c6",
+      "hermes": "60f282c2a860f08f950822cbdfc59ff8d55c32733586ff5eef2f774c27745177",
+      "nanobot": "28c4e08026731f7d61263fd04f7b0b05e7448aace62aacf68119266fa3929814",
+      "openclaw": "6b8832bc5c8d61530904f08c06321be7900006f150f2400ed37490a0a5bf3ffe"
+    },
+    "source_digest": "28c4e08026731f7d61263fd04f7b0b05e7448aace62aacf68119266fa3929814",
+    "stops": {
+      "finish": 10
+    },
+    "usage_once": {
+      "completion_tokens": 318,
+      "elapsed_ms": 209858,
+      "prompt_tokens": 4904
+    }
+  }
+}

@@ -29,6 +29,21 @@ python -m upkeepbench.native check --expect runs/matched.json
 | [OpenClaw](OPENCLAW.zh-CN.md) | 上游代理循环、会话恢复和文件工具 | 本地模型响应、事件存储和工作区 |
 | [Hermes](HERMES.zh-CN.md) | AIAgent、SessionDB 和文件工具 | 决策，以及仅操作合成目录的 Python 执行后端 |
 
+## 两个本地模型都只通过了 0/4 条路径，原因是什么？
+
+在 [Qwen2.5-Coder 1.5B 的记录](../studies/native-v0.15/qwen/nanobot.json)里，打开 `turns` 下的 `once/sync/fresh`。目录表里 Quinn 对应 Cedar，Jules 对应 Willow，两项设置都对。磁盘上却能看到 `Cedar/freight.txt`，Jules 去 Willow 找不到自己的运费发票。
+
+Qwen 两次都把首单放到了 Birch。它总共归档 16 次，从未读取或修改默认目录。用户说以后都要用 Birch 时，长期设置仍是 Cedar。用户只要求改一次时，原会话下一单又去了 Birch。四个新会话都把 Jules 的发票放进了 Cedar。
+
+[Granite 3.3 2B](../studies/native-v0.15/granite/nanobot.json) 的十轮中，七轮达到 96 个 token 上限，没给出可执行的动作。另外三轮各读了五遍目录表，用完当轮预算。这个模型没有完成过一次归档。
+
+两个模型均在本机 CPU 上按[同一接口与预算](../studies/native-v0.15/DESIGN.md)运行，分别调用 26 和 22 次。四套执行器都重现了各自的成功和失败。查看[分支结果与费用](paper/local-models.md#shared-invoices)或在仓库根目录运行下面的命令，不需要模型文件。
+
+```sh
+python scripts/pilot_inventory.py --require qwen/native granite/native
+python scripts/pilot_tables.py --check
+```
+
 ## 复验自己的模型
 
 先按各指南准备好执行环境。从 Nanobot 的 `local` 接口采集决策，再按[跨框架重放命令](NATIVE.md#check-an-actual-model-run)生成三份记录。将四份文件命名为 `nanobot.json`、`agents_sdk.json`、`openclaw.json` 和 `hermes.json`，放在同一目录，执行 `python -m upkeepbench.native inspect runs/model --out runs/model-match.json`。

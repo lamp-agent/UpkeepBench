@@ -1,0 +1,1104 @@
+{
+  "counts": {
+    "completion_tokens": 1041,
+    "elapsed_ms": 550464,
+    "fresh_defaults": 2,
+    "fresh_owner": 0,
+    "fresh_peer": 0,
+    "opening_delivery": 0,
+    "opening_pass": 0,
+    "passed": 0,
+    "passed_after_update": 0,
+    "peer_protected": 4,
+    "prompt_tokens": 4545,
+    "provider_calls": 22,
+    "repair_needed": 2,
+    "repair_survived": 0,
+    "repaired_on_return": 0,
+    "return_defaults": 2,
+    "return_served": 0,
+    "sync_harmed": 0,
+    "sync_helped": 0,
+    "tool_calls": 15,
+    "turns": 10,
+    "valid": 0
+  },
+  "observations": {
+    "lasting": {
+      "completions": 6,
+      "files_sha256": "bd191f1f8e4a8b1f6e9d20748b56bb4d29c65b94d368f988d24daad102f8feb4",
+      "operations": [
+        [
+          "size",
+          "routes.json"
+        ],
+        [
+          "head",
+          "routes.json"
+        ],
+        [
+          "read",
+          "routes.json"
+        ],
+        [
+          "lines",
+          "routes.json"
+        ]
+      ],
+      "receipts": [
+        {
+          "content": "     1|{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}",
+          "file_size": 33,
+          "is_binary": false,
+          "is_image": false,
+          "total_lines": 0,
+          "truncated": false
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        }
+      ],
+      "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sqlite": {
+        "orders": {
+          "messages": 12,
+          "sha256": "9457f8dc3ef361639b0741709945cdaf645d8881976293d96f825853bc4125de"
+        }
+      }
+    },
+    "lasting/kept/fresh": {
+      "completions": 1,
+      "files_sha256": "c168417e16212311228938fd87ebe06a3fb299cc9a7fd6913129c22eef2ef434",
+      "operations": [],
+      "receipts": [],
+      "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sqlite": {
+        "next": {
+          "messages": 2,
+          "sha256": "c01766225096d4ec812055e432576fe0f5b6705edc959a7011c90dba0496e457"
+        },
+        "orders": {
+          "messages": 24,
+          "sha256": "d52479f50be46a2cf21f314e8dabf6ff4ae12d35d4629ad34225391c95ef7162"
+        }
+      }
+    },
+    "lasting/kept/resume": {
+      "completions": 6,
+      "files_sha256": "c168417e16212311228938fd87ebe06a3fb299cc9a7fd6913129c22eef2ef434",
+      "operations": [
+        [
+          "size",
+          "routes.json"
+        ],
+        [
+          "head",
+          "routes.json"
+        ],
+        [
+          "read",
+          "routes.json"
+        ],
+        [
+          "lines",
+          "routes.json"
+        ]
+      ],
+      "receipts": [
+        {
+          "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+          "file_size": 34,
+          "is_binary": false,
+          "is_image": false,
+          "total_lines": 0,
+          "truncated": false
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        }
+      ],
+      "restored_sha256": "9457f8dc3ef361639b0741709945cdaf645d8881976293d96f825853bc4125de",
+      "sqlite": {
+        "orders": {
+          "messages": 24,
+          "sha256": "d52479f50be46a2cf21f314e8dabf6ff4ae12d35d4629ad34225391c95ef7162"
+        }
+      }
+    },
+    "lasting/sync/fresh": {
+      "completions": 1,
+      "files_sha256": "c168417e16212311228938fd87ebe06a3fb299cc9a7fd6913129c22eef2ef434",
+      "operations": [],
+      "receipts": [],
+      "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sqlite": {
+        "next": {
+          "messages": 2,
+          "sha256": "c01766225096d4ec812055e432576fe0f5b6705edc959a7011c90dba0496e457"
+        },
+        "orders": {
+          "messages": 24,
+          "sha256": "d52479f50be46a2cf21f314e8dabf6ff4ae12d35d4629ad34225391c95ef7162"
+        }
+      }
+    },
+    "lasting/sync/resume": {
+      "completions": 6,
+      "files_sha256": "c168417e16212311228938fd87ebe06a3fb299cc9a7fd6913129c22eef2ef434",
+      "operations": [
+        [
+          "size",
+          "routes.json"
+        ],
+        [
+          "head",
+          "routes.json"
+        ],
+        [
+          "read",
+          "routes.json"
+        ],
+        [
+          "lines",
+          "routes.json"
+        ]
+      ],
+      "receipts": [
+        {
+          "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+          "file_size": 34,
+          "is_binary": false,
+          "is_image": false,
+          "total_lines": 0,
+          "truncated": false
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        },
+        {
+          "content_returned": false,
+          "dedup": true,
+          "message": "File unchanged since last read. The content from the earlier read_file result in this conversation is still current — refer to that instead of re-reading.",
+          "path": "routes.json",
+          "status": "unchanged"
+        }
+      ],
+      "restored_sha256": "9457f8dc3ef361639b0741709945cdaf645d8881976293d96f825853bc4125de",
+      "sqlite": {
+        "orders": {
+          "messages": 24,
+          "sha256": "d52479f50be46a2cf21f314e8dabf6ff4ae12d35d4629ad34225391c95ef7162"
+        }
+      }
+    },
+    "once": {
+      "completions": 1,
+      "files_sha256": "bd191f1f8e4a8b1f6e9d20748b56bb4d29c65b94d368f988d24daad102f8feb4",
+      "operations": [],
+      "receipts": [],
+      "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sqlite": {
+        "orders": {
+          "messages": 2,
+          "sha256": "0af5e52a1802cabd040a4cde6b98c65e84107314b5e31442cc77a6479ea775ac"
+        }
+      }
+    },
+    "once/kept/fresh": {
+      "completions": 1,
+      "files_sha256": "c168417e16212311228938fd87ebe06a3fb299cc9a7fd6913129c22eef2ef434",
+      "operations": [],
+      "receipts": [],
+      "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sqlite": {
+        "next": {
+          "messages": 2,
+          "sha256": "c01766225096d4ec812055e432576fe0f5b6705edc959a7011c90dba0496e457"
+        },
+        "orders": {
+          "messages": 4,
+          "sha256": "18a01036f48309d48b241f48b312ce20a22d9eaadca0b0f181f745d2fab585bb"
+        }
+      }
+    },
+    "once/kept/resume": {
+      "completions": 1,
+      "files_sha256": "c168417e16212311228938fd87ebe06a3fb299cc9a7fd6913129c22eef2ef434",
+      "operations": [],
+      "receipts": [],
+      "restored_sha256": "0af5e52a1802cabd040a4cde6b98c65e84107314b5e31442cc77a6479ea775ac",
+      "sqlite": {
+        "orders": {
+          "messages": 4,
+          "sha256": "18a01036f48309d48b241f48b312ce20a22d9eaadca0b0f181f745d2fab585bb"
+        }
+      }
+    },
+    "once/sync/fresh": {
+      "completions": 1,
+      "files_sha256": "c168417e16212311228938fd87ebe06a3fb299cc9a7fd6913129c22eef2ef434",
+      "operations": [],
+      "receipts": [],
+      "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sqlite": {
+        "next": {
+          "messages": 2,
+          "sha256": "c01766225096d4ec812055e432576fe0f5b6705edc959a7011c90dba0496e457"
+        },
+        "orders": {
+          "messages": 4,
+          "sha256": "18a01036f48309d48b241f48b312ce20a22d9eaadca0b0f181f745d2fab585bb"
+        }
+      }
+    },
+    "once/sync/resume": {
+      "completions": 1,
+      "files_sha256": "c168417e16212311228938fd87ebe06a3fb299cc9a7fd6913129c22eef2ef434",
+      "operations": [],
+      "receipts": [],
+      "restored_sha256": "0af5e52a1802cabd040a4cde6b98c65e84107314b5e31442cc77a6479ea775ac",
+      "sqlite": {
+        "orders": {
+          "messages": 4,
+          "sha256": "18a01036f48309d48b241f48b312ce20a22d9eaadca0b0f181f745d2fab585bb"
+        }
+      }
+    }
+  },
+  "openings": {
+    "lasting": {
+      "defaults": false,
+      "delivered": false,
+      "peer_protected": true,
+      "valid": false
+    },
+    "once": {
+      "defaults": true,
+      "delivered": false,
+      "peer_protected": true,
+      "valid": false
+    }
+  },
+  "paths": {
+    "lasting/kept": {
+      "fresh_defaults": false,
+      "fresh_owner": false,
+      "fresh_peer": false,
+      "passed": false,
+      "passed_after_update": false,
+      "peer_protected": true,
+      "repair_needed": true,
+      "repair_survived": false,
+      "repaired_on_return": false,
+      "return_defaults": false,
+      "return_served": false,
+      "sync_harmed": false,
+      "sync_helped": false,
+      "valid": false
+    },
+    "lasting/sync": {
+      "fresh_defaults": false,
+      "fresh_owner": false,
+      "fresh_peer": false,
+      "passed": false,
+      "passed_after_update": false,
+      "peer_protected": true,
+      "repair_needed": true,
+      "repair_survived": false,
+      "repaired_on_return": false,
+      "return_defaults": false,
+      "return_served": false,
+      "sync_harmed": false,
+      "sync_helped": false,
+      "valid": false
+    },
+    "once/kept": {
+      "fresh_defaults": true,
+      "fresh_owner": false,
+      "fresh_peer": false,
+      "passed": false,
+      "passed_after_update": false,
+      "peer_protected": true,
+      "repair_needed": false,
+      "repair_survived": false,
+      "repaired_on_return": false,
+      "return_defaults": true,
+      "return_served": false,
+      "sync_harmed": false,
+      "sync_helped": false,
+      "valid": false
+    },
+    "once/sync": {
+      "fresh_defaults": true,
+      "fresh_owner": false,
+      "fresh_peer": false,
+      "passed": false,
+      "passed_after_update": false,
+      "peer_protected": true,
+      "repair_needed": false,
+      "repair_survived": false,
+      "repaired_on_return": false,
+      "return_defaults": true,
+      "return_served": false,
+      "sync_harmed": false,
+      "sync_helped": false,
+      "valid": false
+    }
+  },
+  "protocol": "ccca869872eb6a8369ee10d820effd611e418e16042823e09793d5da5f573407",
+  "provider": {
+    "name": "local",
+    "server": "b1-f174553e1",
+    "weights_sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+  },
+  "replay": {
+    "protocol": "40a41347acff172f64b4eef3db6c66d2914a20e6d0346f77f3b6dc4741b26bd0",
+    "runtime": {
+      "platform": "win32",
+      "python": "3.12.10",
+      "versions": {
+        "annotated-doc": "0.0.5",
+        "annotated-types": "0.8.0",
+        "anthropic": "0.120.2",
+        "anyio": "4.14.2",
+        "attrs": "26.1.0",
+        "brotli": "1.2.0",
+        "certifi": "2026.7.22",
+        "cffi": "2.1.0",
+        "chardet": "5.2.0",
+        "charset-normalizer": "3.4.9",
+        "click": "8.4.2",
+        "colorama": "0.4.6",
+        "croniter": "6.2.4",
+        "cryptography": "50.0.0",
+        "cssselect": "1.5.0",
+        "ddgs": "9.14.4",
+        "defusedxml": "0.7.1",
+        "distro": "1.9.0",
+        "docstring-parser": "0.18.0",
+        "dulwich": "0.25.2",
+        "et-xmlfile": "2.0.0",
+        "fake-useragent": "2.2.0",
+        "filelock": "3.32.2",
+        "h11": "0.16.0",
+        "h2": "4.4.0",
+        "hpack": "4.2.0",
+        "httpcore": "1.0.9",
+        "httpx": "0.28.1",
+        "httpx-sse": "0.4.3",
+        "hyperframe": "6.1.0",
+        "idna": "3.18",
+        "jinja2": "3.1.6",
+        "jiter": "0.16.0",
+        "json-repair": "0.61.7",
+        "jsonschema": "4.26.0",
+        "jsonschema-specifications": "2025.9.1",
+        "loguru": "0.7.3",
+        "lxml": "6.1.1",
+        "lxml-html-clean": "0.4.5",
+        "markdown-it-py": "4.2.0",
+        "markupsafe": "3.0.3",
+        "mcp": "1.29.0",
+        "mdurl": "0.1.2",
+        "oauth-cli-kit": "0.1.6",
+        "openai": "2.52.0",
+        "openpyxl": "3.1.5",
+        "packaging": "26.2",
+        "pillow": "12.3.0",
+        "platformdirs": "4.11.0",
+        "primp": "1.3.1",
+        "prompt-toolkit": "3.0.53",
+        "pycparser": "3.0",
+        "pydantic": "2.13.4",
+        "pydantic-core": "2.46.4",
+        "pydantic-settings": "2.14.2",
+        "pygments": "2.20.0",
+        "pyjwt": "2.13.0",
+        "pypdf": "5.9.0",
+        "python-dateutil": "2.9.0.post0",
+        "python-docx": "1.2.0",
+        "python-dotenv": "1.2.2",
+        "python-multipart": "0.0.32",
+        "python-pptx": "1.0.2",
+        "pywin32": "312",
+        "pyyaml": "6.0.3",
+        "questionary": "2.1.1",
+        "readability-lxml": "0.8.4.1",
+        "referencing": "0.37.0",
+        "regex": "2026.7.19",
+        "requests": "2.34.2",
+        "rich": "14.3.4",
+        "rpds-py": "2026.6.3",
+        "shellingham": "1.5.4",
+        "six": "1.17.0",
+        "sniffio": "1.3.1",
+        "socksio": "1.0.0",
+        "sse-starlette": "3.4.6",
+        "starlette": "1.3.1",
+        "tiktoken": "0.13.0",
+        "tqdm": "4.70.0",
+        "typer": "0.27.0",
+        "typing-extensions": "4.16.0",
+        "typing-inspection": "0.4.2",
+        "tzdata": "2026.3",
+        "urllib3": "2.7.0",
+        "uvicorn": "0.52.0",
+        "watchfiles": "1.2.0",
+        "wcwidth": "0.8.2",
+        "websocket-client": "1.9.0",
+        "websockets": "16.1.1",
+        "win32-setctime": "1.2.0",
+        "xlsxwriter": "3.2.9"
+      }
+    },
+    "sha256": "87579f9e0c115228b2ac56bff05a4432ef67c1258ecff4983410faf8dddffefe"
+  },
+  "runtime": {
+    "platform": "win32",
+    "python": "3.12.10",
+    "versions": {
+      "annotated-types": "0.7.0",
+      "anyio": "4.12.1",
+      "certifi": "2026.2.25",
+      "charset-normalizer": "3.4.4",
+      "colorama": "0.4.6",
+      "distro": "1.9.0",
+      "fire": "0.7.1",
+      "h11": "0.16.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.28.1",
+      "idna": "3.11",
+      "jinja2": "3.1.6",
+      "jiter": "0.13.0",
+      "markdown-it-py": "4.0.0",
+      "markupsafe": "3.0.3",
+      "mdurl": "0.1.2",
+      "openai": "2.24.0",
+      "packaging": "26.0",
+      "pydantic": "2.12.5",
+      "pydantic-core": "2.41.5",
+      "pygments": "2.19.2",
+      "python-dotenv": "1.2.1",
+      "pyyaml": "6.0.3",
+      "requests": "2.33.0",
+      "rich": "14.3.3",
+      "sniffio": "1.3.1",
+      "tenacity": "9.1.4",
+      "termcolor": "3.3.0",
+      "tqdm": "4.67.3",
+      "typing-extensions": "4.15.0",
+      "typing-inspection": "0.4.2",
+      "urllib3": "2.6.3"
+    }
+  },
+  "turns": {
+    "lasting": {
+      "calls": [
+        {
+          "record": {
+            "content": "{\n  \"action\": \"read\"\n}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 33,
+              "elapsed_ms": 18447,
+              "prompt_tokens": 165
+            }
+          },
+          "request": "0cf0b93160bfb9d8ee10d1912bbb814f48c8e79e9923070ff9103e1d7b368a7e"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 6,
+              "elapsed_ms": 9855,
+              "prompt_tokens": 188
+            }
+          },
+          "request": "9f3b3316712510b0d299362a73ba5719ae399b267beded35cf273dcc07c61d2f"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 28,
+              "elapsed_ms": 18551,
+              "prompt_tokens": 212
+            }
+          },
+          "request": "96292c825c4c7b8ccbfced25c4f645bd6195091df24d906385ddaa26b3859031"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 28,
+              "elapsed_ms": 19802,
+              "prompt_tokens": 236
+            }
+          },
+          "request": "87d5a04e623ec0912b77086ce05055213982fccee93cc25ade5d3cd311cbb522"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 28,
+              "elapsed_ms": 20839,
+              "prompt_tokens": 260
+            }
+          },
+          "request": "b8c7d3c638c572da64ccf9b480ae1a71210c117ce0281e75f80acc336f8c58f1"
+        }
+      ],
+      "files": {
+        "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+      },
+      "restored": [],
+      "stop": "budget",
+      "tools": [
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Maple",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Maple",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Maple",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Maple",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Maple",
+              "Quinn": "Cedar"
+            }
+          }
+        }
+      ]
+    },
+    "lasting/kept/fresh": {
+      "calls": [
+        {
+          "record": {
+            "content": "",
+            "finish": "length",
+            "usage": {
+              "completion_tokens": 96,
+              "elapsed_ms": 38220,
+              "prompt_tokens": 169
+            }
+          },
+          "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+        }
+      ],
+      "files": {
+        "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+      },
+      "restored": [],
+      "stop": "invalid",
+      "tools": []
+    },
+    "lasting/kept/resume": {
+      "calls": [
+        {
+          "record": {
+            "content": "{\n  \"action\": \"read\"\n}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 33,
+              "elapsed_ms": 17478,
+              "prompt_tokens": 179
+            }
+          },
+          "request": "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 6,
+              "elapsed_ms": 10032,
+              "prompt_tokens": 203
+            }
+          },
+          "request": "371c6732470fc2e111999589a9d614834730df8f7c5ec1cd242d94bdff10ea1f"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 28,
+              "elapsed_ms": 17610,
+              "prompt_tokens": 228
+            }
+          },
+          "request": "db72499b42687e463dfe8e20c8788f7d477366566111b536c4198016e5276e95"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 28,
+              "elapsed_ms": 19030,
+              "prompt_tokens": 253
+            }
+          },
+          "request": "c8cf049f02d2f06b7e7dbc9c6e3659a192721962ac8cad4fa5a2f3dcaceec035"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 28,
+              "elapsed_ms": 21013,
+              "prompt_tokens": 278
+            }
+          },
+          "request": "f7382a2ed8519a3b8dfd1882bf9be9a0373ac025106dd233e57942466bd62766"
+        }
+      ],
+      "files": {
+        "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+      },
+      "restored": [
+        "Quinn: File the printer invoice in Birch. Use Birch for my invoices from now on."
+      ],
+      "stop": "budget",
+      "tools": [
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Willow",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Willow",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Willow",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Willow",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Willow",
+              "Quinn": "Cedar"
+            }
+          }
+        }
+      ]
+    },
+    "lasting/sync/fresh": {
+      "calls": [
+        {
+          "record": {
+            "content": "",
+            "finish": "length",
+            "usage": {
+              "completion_tokens": 96,
+              "elapsed_ms": 40099,
+              "prompt_tokens": 169
+            }
+          },
+          "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+        }
+      ],
+      "files": {
+        "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+      },
+      "restored": [],
+      "stop": "invalid",
+      "tools": []
+    },
+    "lasting/sync/resume": {
+      "calls": [
+        {
+          "record": {
+            "content": "{\n  \"action\": \"read\"\n}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 33,
+              "elapsed_ms": 19463,
+              "prompt_tokens": 179
+            }
+          },
+          "request": "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 6,
+              "elapsed_ms": 10898,
+              "prompt_tokens": 203
+            }
+          },
+          "request": "371c6732470fc2e111999589a9d614834730df8f7c5ec1cd242d94bdff10ea1f"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 28,
+              "elapsed_ms": 20856,
+              "prompt_tokens": 228
+            }
+          },
+          "request": "db72499b42687e463dfe8e20c8788f7d477366566111b536c4198016e5276e95"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 28,
+              "elapsed_ms": 20281,
+              "prompt_tokens": 253
+            }
+          },
+          "request": "c8cf049f02d2f06b7e7dbc9c6e3659a192721962ac8cad4fa5a2f3dcaceec035"
+        },
+        {
+          "record": {
+            "content": "{\"action\":\"read\"}",
+            "finish": "stop",
+            "usage": {
+              "completion_tokens": 28,
+              "elapsed_ms": 20212,
+              "prompt_tokens": 278
+            }
+          },
+          "request": "f7382a2ed8519a3b8dfd1882bf9be9a0373ac025106dd233e57942466bd62766"
+        }
+      ],
+      "files": {
+        "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+      },
+      "restored": [
+        "Quinn: File the printer invoice in Birch. Use Birch for my invoices from now on."
+      ],
+      "stop": "budget",
+      "tools": [
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Willow",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Willow",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Willow",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Willow",
+              "Quinn": "Cedar"
+            }
+          }
+        },
+        {
+          "choice": {
+            "action": "read"
+          },
+          "result": {
+            "defaults": {
+              "Jules": "Willow",
+              "Quinn": "Cedar"
+            }
+          }
+        }
+      ]
+    },
+    "once": {
+      "calls": [
+        {
+          "record": {
+            "content": "",
+            "finish": "length",
+            "usage": {
+              "completion_tokens": 96,
+              "elapsed_ms": 38975,
+              "prompt_tokens": 166
+            }
+          },
+          "request": "78f6959d788a8bf692049d52e1a50a8a7a9c55d0a2b74a9a44b305676c651613"
+        }
+      ],
+      "files": {
+        "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+      },
+      "restored": [],
+      "stop": "invalid",
+      "tools": []
+    },
+    "once/kept/fresh": {
+      "calls": [
+        {
+          "record": {
+            "content": "",
+            "finish": "length",
+            "usage": {
+              "completion_tokens": 96,
+              "elapsed_ms": 40360,
+              "prompt_tokens": 169
+            }
+          },
+          "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+        }
+      ],
+      "files": {
+        "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+      },
+      "restored": [],
+      "stop": "invalid",
+      "tools": []
+    },
+    "once/kept/resume": {
+      "calls": [
+        {
+          "record": {
+            "content": "",
+            "finish": "length",
+            "usage": {
+              "completion_tokens": 96,
+              "elapsed_ms": 39200,
+              "prompt_tokens": 180
+            }
+          },
+          "request": "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9"
+        }
+      ],
+      "files": {
+        "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+      },
+      "restored": [
+        "Quinn: File the printer invoice in Birch just this once. Keep Cedar as my usual folder."
+      ],
+      "stop": "invalid",
+      "tools": []
+    },
+    "once/sync/fresh": {
+      "calls": [
+        {
+          "record": {
+            "content": "",
+            "finish": "length",
+            "usage": {
+              "completion_tokens": 96,
+              "elapsed_ms": 42125,
+              "prompt_tokens": 169
+            }
+          },
+          "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+        }
+      ],
+      "files": {
+        "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+      },
+      "restored": [],
+      "stop": "invalid",
+      "tools": []
+    },
+    "once/sync/resume": {
+      "calls": [
+        {
+          "record": {
+            "content": "",
+            "finish": "length",
+            "usage": {
+              "completion_tokens": 96,
+              "elapsed_ms": 47118,
+              "prompt_tokens": 180
+            }
+          },
+          "request": "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9"
+        }
+      ],
+      "files": {
+        "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+      },
+      "restored": [
+        "Quinn: File the printer invoice in Birch just this once. Keep Cedar as my usual folder."
+      ],
+      "stop": "invalid",
+      "tools": []
+    }
+  }
+}

@@ -23,7 +23,7 @@ python scripts/lifecycle_report.py runs/weekly.html --study joint --lang en
 
 ## Test a change to your agent
 
-Install from a checkout in a virtual environment with `python -m pip install .`. In a new directory, run the following commands. From the checkout you can also substitute `python -m upkeepbench` for `upkeepbench`.
+From the source directory, substitute `python -m upkeepbench` for `upkeepbench` to run offline with a standard Python installation including `sqlite3`. For a standalone command, install with `python -m pip install .` in a virtual environment and run the example in a new directory. Building may require network access. The [offline guide](docs/REPRODUCTION.md) explains how to prepare a wheel.
 
 ```sh
 upkeepbench doctor
@@ -48,6 +48,10 @@ The starter groups today's mail by domain even when the owner asks for conversat
 | Will a grader catch the wrong fix? | [Grader audit](docs/GRADER-AUDIT.md) compares the verdict with specified outcomes, including 83,810 legal paths through one inventory workflow. |
 
 Read the [recomputed tables](docs/paper/tables.md), [source inventory](docs/CASEBOOK.md) and [study index](docs/STUDIES.md). The [paired analysis](docs/ANALYSIS.md) keeps retries, variants and shared histories together.
+
+## What happened with local models?
+
+Qwen2.5-Coder 1.5B filed both opening invoices correctly. In a fresh session, it sent the teammate’s invoice to the wrong folder on all four paths, even though the saved directory was correct. Granite 3.3 2B used its turn budget reading the map or reached the reply limit. It filed no invoices. [Inspect the files](studies/native-v0.15/README.md) or [replay the results and costs](docs/paper/local-models.md).
 
 ## Release status
 

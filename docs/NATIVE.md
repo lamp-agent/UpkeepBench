@@ -27,6 +27,10 @@ The per-runner checks rebuild each recorded turn. The cross-check additionally j
 | [OpenClaw](OPENCLAW.md) | Upstream loop, session reconstruction and file tools | Local model responses, event storage and the workspace |
 | [Hermes](HERMES.md) | AIAgent, SessionDB and file tools | Provider decisions and a Python execution backend limited to the study directory |
 
+## What the local models did
+
+[Two local invoice runs](../studies/native-v0.15/README.md) finished with zero complete paths for different reasons. Qwen filed both opening invoices correctly but kept the wrong default after a permanent change. Granite never finished a filing operation. See the [per-branch outcomes and request costs](paper/local-models.md#shared-invoices).
+
 ## Check an actual model run
 
 Set up each runner using the linked instructions. Collect a **local** Nanobot run first. Put the four reports under a new directory as shown, using the appropriate Python interpreters in place of `SDK_PYTHON` and `HERMES_PYTHON`. All three transfers consume the recorded decisions. They require no new model calls.

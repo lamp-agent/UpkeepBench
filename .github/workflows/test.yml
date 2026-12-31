@@ -25,7 +25,9 @@ jobs:
       - run: python -m upkeepbench.blind check runs/rehearsal/summary.json --plan runs/rehearsal/plan.json
       - run: python scripts/weekly_demo.py --check
       - run: python scripts/check_paper.py
-      - run: python scripts/pilot_inventory.py
+      - run: python scripts/pilot_inventory.py --require qwen/native granite/native
+      - run: python scripts/pilot_tables.py --check
+        if: matrix.python == '3.12'
       - run: python scripts/report_tables.py --check
         if: matrix.python == '3.12'
       - name: Install and verify the distribution outside the source import path
