@@ -444,7 +444,7 @@
   "protocol_id": "cff570c5b82c6e00f3dec7e1a1aff715ea2ce2407a115dfa14cdeb650d3845d8",
   "public": {
     ".gitattributes": "8df22cc43d34bc5cf0e2ae4d1cd11a28ad8073b0e53f3ad51d1d693516d12b32",
-    ".github/workflows/test.yml": "6f1baaf3b6d71eb3bece969d869d7aa8525922653f16b1ed35b4aad3c9cf8160",
+    ".github/workflows/test.yml": "dbc27a1df3716abcf1ad132d560a1890482626d51eccfb9de27d27f095ac2753",
     ".gitignore": "0b50743cdacd827d310d6d87d07907adba65175e63cb5de1c4530b4a9e62df61",
     "CITATION.cff": "aae36d8ee93b3158d51771dcc70586d39bfee9c4b4ec767fad4afd0c02bfb48b",
     "CONTRIBUTING.md": "21a37b358917fc7832b1fd425b85e20275fa99bae3f32d3cc1231f4c96611300",
@@ -924,6 +924,6 @@
     "upkeepbench/dispatch/AUTHOR_GUIDE.md": "6eb42bbdf338558f07b3f6561527c110848c910af58c899bab09573e6039fbc2",
     "upkeepbench/rounds/AUTHOR.md": "49a3f6b14caa841fa1905d534f2a19acd5b2a6cf0db88f4b8ad33ce123581a25"
   },
-  "release_id": "6fc301f90796cc70ca68a44ff61cf7f26e46e9a09b9b9fed7f7e23e4dc8405be",
+  "release_id": "222eefbe0c3b83d58e4691487e79fcca455d7c29238f7392be883f167f0b5e52",
   "schema": "upkeepbench.release.inventory/1"
 }
