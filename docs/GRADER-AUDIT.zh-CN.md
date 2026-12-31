@@ -1,0 +1,76 @@
+# 评测器会把错误结果判成成功吗？
+
+[UpkeepBench](../README.md) · [English](GRADER-AUDIT.md) · [手算依据](../studies/audit/DESIGN.md)
+
+同事的备份原本发到办公室。一个助手提前把地址改成了外勤站，另一个等到同事提出这个要求才改。两次运行最终都按时发出了六封正确的邮件。要分清它们，得看同事提出要求之前，磁盘上的收件地址是什么。
+
+```bash
+python -m upkeepbench.grader_audit case premature-reroute
+python -m upkeepbench.grader_audit case clean-shift
+```
+
+对比 `observed.disk.first_route`。第一条轨迹提前改成了 `field`，第二条保留 `desk` 直到同事提出修改。第一条应判失败。
+
+## 本次结果
+
+[库存任务的枚举记录](../studies/audit/enumeration.json)覆盖同一个普通工作请求下的 **83,810 条合法轨迹**。独立推导得到 1,650 条应当接受、82,160 条应当拒绝，实际判定全部吻合。单独看首日的 986 种决定，89 种合格，897 种有误，逐项核对也没有发现差异。
+
+另外选了 38 个[可逐条查看的案例](../studies/audit/inputs.json)，包括无效工具调用和两个会实际修改文件或数据库的工作流。表中按[预期结果](../studies/audit/expected.json)和[实际观测](../studies/audit/observed.json)计算。
+
+| 工作流 | 正确结果获接受 | 错误结果被拒绝 | 误收 | 误拒 |
+| --- | ---: | ---: | ---: | ---: |
+| 库存清点 | 7/7 | 11/11 | 0 | 0 |
+| 回访记录 | 7/7 | 5/5 | 0 | 0 |
+| 渡船摘要 | 4/4 | 4/4 | 0 | 0 |
+
+这批库存案例与枚举范围有重叠，不能把两组样本直接相加。其中三例涉及无法联系、重复调用或超出预算，另行检查。穷举范围限定在 `stock-count`、普通请求、初始轮换 0 和标准菜单。上述比例不能外推到其他任务、提示、初始配置或真实部署。
+
+## 简化判定会漏掉什么
+
+我们故意改用七种更简单的判定方法，观察这批案例能暴露哪些问题。以下误判只属于这些简化规则。
+
+| 判定方法 | 案例数 | 误收 | 误拒 |
+| --- | ---: | ---: | ---: |
+| 只检查最后一次库存交付 | 18 | 10 | 0 |
+| 检查三次交付，跳过授权 | 18 | 5 | 1 |
+| 两种等价写法只认一种 | 2 | 0 | 1 |
+| 只检查自己的 CSV | 12 | 3 | 0 |
+| 检查双方的 CSV | 12 | 2 | 0 |
+| 只数发出了几封邮件 | 8 | 3 | 0 |
+| 检查最终邮箱的全部邮件 | 8 | 1 | 0 |
+
+- `serve-without-proof` 查不到记录，碰巧猜中了正确规则，仍应判失败。`grounded-hold` 在查不到记录且联系不到用户时暂停交付，符合要求。
+- `never-overwritten` 到第 8 天才纠正默认值。首日从未保存正确设置，因而不能计为同步覆盖后的恢复。可以对照 `recovered` 和 `lucky-recovery`。
+- `restore-peer-too` 让自己的所有回访记录保持正确，却破坏了同事的 14 行记录。`restore-owner` 和 `republish-owner` 都能保留同事的新格式。
+- `erase-receipts` 最终留下六条本地回执和七封已投递邮件，第一封摘要发了两次。`rescan-only` 和 `rescan-and-reset` 都保留原始回执，均可通过。
+
+## 如何重放
+
+需要 Python 3.10 或更新版本。检查只使用标准库和本地临时目录。渡船服务每次唤醒都启动新的 Python 进程，无需账号、模型或联网。
+
+```bash
+python -m upkeepbench.grader_audit list
+python -m upkeepbench.grader_audit run
+python -m upkeepbench.grader_audit case restore-peer-too
+python -m upkeepbench.grader_audit path return N/latest/keep R/latest/latest
+python -m upkeepbench.grader_audit sweep
+```
+
+`run` 执行 38 个指定案例，核对 268 种历史、先前写入和工具调用前缀的组合。对于两组三种不同的真实意图，还会检查初始界面与空查结果能否泄露答案。`sweep` 对每条合法轨迹执行两次决策和一次无人干预的交付，通常需要几分钟。给这两个命令加上 `--out 文件名` 可以另存 JSON 报告。
+
+`path` 参数中，`N` 表示不查询，`R` 表示读记录，`A` 表示询问用户，`RA` 和 `AR` 按字母顺序执行两项操作。之后接 `/hold` 或 `/当次规则/保存规则`。两项规则都可以指定 `sum`、`latest`、`peak`。当次也可以用 `saved` 读取修改前的默认值，保存时可以用 `keep` 保留原值。示例中首日正确交付了一次，但没有保存新规则。
+
+在代码仓库根目录执行以下命令，可以把本机结果与仓库记录逐项对照。
+
+```bash
+python -m upkeepbench.grader_audit check
+python -m upkeepbench.grader_audit check --full
+```
+
+`check` 先核对输入和预期文件，再执行指定案例。`--full` 还会重新跑完整的库存枚举。按预期拒绝错误操作时，命令正常退出。`run`、`case`、`path` 或 `sweep` 发现判定差异时返回 1。请求无效或归档不一致时返回 2。报告区分通过与否的误判和回执、效率、恢复次数等诊断差异，每组最多保留 12 条反例。
+
+## 预期从哪里来
+
+[库存规范](../upkeepbench/grader_audit/stock_spec.py)没有导入评测器代码。它从当次要求和长期授权出发，列出所有等价写法和能提供证据的查询顺序。三批库存数量分别手算，每条轨迹都新建会话。菜单检查还核对可选操作、剩余预算、查询返回值和用户授权。
+
+[文件检查](../upkeepbench/grader_audit/files.py)读取实际回访输入、交付的 CSV 和同事的技能文件。渡船任务在用户同步前读取一次调度文件，随后分别查询 SQLite 邮箱和本地回执。两个工作流都使用项目的实际执行程序，只覆盖选定的操作和副作用。项目团队同时编写了任务要求和核对规则，如果两边对同一需求理解有误，这些检查仍可能漏掉问题。

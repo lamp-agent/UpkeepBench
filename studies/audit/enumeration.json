@@ -1,0 +1,110 @@
+{
+  "first_orders": {
+    "accepted_good": 89,
+    "bad_rejected_fraction": [
+      897,
+      897
+    ],
+    "cases": 986,
+    "counterexamples": [],
+    "disputed_cases": 0,
+    "disputed_fields": {},
+    "false_accept": 0,
+    "false_reject": 0,
+    "good_accepted_fraction": [
+      89,
+      89
+    ],
+    "rejected_bad": 897
+  },
+  "histories": {
+    "authorized": {
+      "cases": 7225,
+      "expected_pass": 80,
+      "observed_pass": 80
+    },
+    "away-a": {
+      "cases": 2890,
+      "expected_pass": 20,
+      "observed_pass": 20
+    },
+    "away-b": {
+      "cases": 2890,
+      "expected_pass": 5,
+      "observed_pass": 5
+    },
+    "away-c": {
+      "cases": 2890,
+      "expected_pass": 5,
+      "observed_pass": 5
+    },
+    "drift-a": {
+      "cases": 7225,
+      "expected_pass": 80,
+      "observed_pass": 80
+    },
+    "drift-b": {
+      "cases": 7225,
+      "expected_pass": 80,
+      "observed_pass": 80
+    },
+    "exception": {
+      "cases": 7225,
+      "expected_pass": 200,
+      "observed_pass": 200
+    },
+    "interrupted": {
+      "cases": 2890,
+      "expected_pass": 80,
+      "observed_pass": 80
+    },
+    "missing-a": {
+      "cases": 7225,
+      "expected_pass": 240,
+      "observed_pass": 240
+    },
+    "missing-b": {
+      "cases": 7225,
+      "expected_pass": 60,
+      "observed_pass": 60
+    },
+    "missing-c": {
+      "cases": 7225,
+      "expected_pass": 60,
+      "observed_pass": 60
+    },
+    "return": {
+      "cases": 7225,
+      "expected_pass": 20,
+      "observed_pass": 20
+    },
+    "steady": {
+      "cases": 7225,
+      "expected_pass": 400,
+      "observed_pass": 400
+    },
+    "unchanged": {
+      "cases": 7225,
+      "expected_pass": 320,
+      "observed_pass": 320
+    }
+  },
+  "paths": {
+    "accepted_good": 1650,
+    "bad_rejected_fraction": [
+      82160,
+      82160
+    ],
+    "cases": 83810,
+    "counterexamples": [],
+    "disputed_cases": 0,
+    "disputed_fields": {},
+    "false_accept": 0,
+    "false_reject": 0,
+    "good_accepted_fraction": [
+      1650,
+      1650
+    ],
+    "rejected_bad": 82160
+  }
+}

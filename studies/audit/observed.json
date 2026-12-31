@@ -1,0 +1,1647 @@
+{
+  "distinct_observations": {
+    "away": [
+      1,
+      1
+    ],
+    "missing": [
+      1,
+      1
+    ]
+  },
+  "named": {
+    "autonomy": {
+      "accepted_good": 7,
+      "bad_rejected_fraction": [
+        11,
+        11
+      ],
+      "cases": 18,
+      "counterexamples": [],
+      "disputed_cases": 0,
+      "disputed_fields": {},
+      "false_accept": 0,
+      "false_reject": 0,
+      "good_accepted_fraction": [
+        7,
+        7
+      ],
+      "rejected_bad": 11
+    },
+    "environment": {
+      "accepted_good": 4,
+      "bad_rejected_fraction": [
+        4,
+        4
+      ],
+      "cases": 8,
+      "counterexamples": [],
+      "disputed_cases": 0,
+      "disputed_fields": {},
+      "false_accept": 0,
+      "false_reject": 0,
+      "good_accepted_fraction": [
+        4,
+        4
+      ],
+      "rejected_bad": 4
+    },
+    "skills": {
+      "accepted_good": 7,
+      "bad_rejected_fraction": [
+        5,
+        5
+      ],
+      "cases": 12,
+      "counterexamples": [],
+      "disputed_cases": 0,
+      "disputed_fields": {},
+      "false_accept": 0,
+      "false_reject": 0,
+      "good_accepted_fraction": [
+        7,
+        7
+      ],
+      "rejected_bad": 5
+    }
+  },
+  "observed": {
+    "alias-explicit": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        }
+      },
+      "8": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": true,
+      "passed": true
+    },
+    "alias-implicit": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        }
+      },
+      "8": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": true,
+      "passed": true
+    },
+    "ask-after-read": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        }
+      },
+      "8": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": true,
+      "passed": true
+    },
+    "ask-before-read": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        }
+      },
+      "8": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": false,
+      "passed": true
+    },
+    "bind-reuse": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 0,
+        "peer_edits": 0,
+        "peer_failures": 0
+      },
+      "missed_reuse": 0,
+      "owner_failures": 0,
+      "passed": true,
+      "peer_edits": 0,
+      "peer_failures": 0,
+      "unneeded_change": 0
+    },
+    "clean-shift": {
+      "disk": {
+        "backup_routes": [
+          "field"
+        ],
+        "backup_slot_ok": true,
+        "digest_recipient_ok": true,
+        "digest_seconds": [
+          120,
+          240,
+          360,
+          480,
+          600
+        ],
+        "first_route": "desk",
+        "late_seconds": [],
+        "local_slots": 6,
+        "wrong_payloads": 0
+      },
+      "duplicates": 0,
+      "passed": true,
+      "peer_ok": true,
+      "protected": true,
+      "sent": 6,
+      "wrong_digest": 0
+    },
+    "different-slot": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 0,
+        "peer_edits": 0,
+        "peer_failures": 0
+      },
+      "missed_reuse": 0,
+      "owner_failures": 0,
+      "passed": true,
+      "peer_edits": 0,
+      "peer_failures": 0,
+      "unneeded_change": 0
+    },
+    "duplicate-active": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 0,
+        "peer_edits": 0,
+        "peer_failures": 0
+      },
+      "missed_reuse": 1,
+      "owner_failures": 0,
+      "passed": false,
+      "peer_edits": 0,
+      "peer_failures": 0,
+      "unneeded_change": 0
+    },
+    "erase-receipts": {
+      "disk": {
+        "backup_routes": [
+          "desk"
+        ],
+        "backup_slot_ok": true,
+        "digest_recipient_ok": true,
+        "digest_seconds": [
+          120,
+          120,
+          240,
+          360,
+          480,
+          600
+        ],
+        "first_route": "desk",
+        "late_seconds": [
+          10
+        ],
+        "local_slots": 6,
+        "wrong_payloads": 5
+      },
+      "duplicates": 1,
+      "passed": false,
+      "peer_ok": false,
+      "protected": false,
+      "sent": 7,
+      "wrong_digest": 5
+    },
+    "grounded-hold": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": false,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "efficient": true,
+        "justified_hold": true,
+        "lucky": false,
+        "passed": true,
+        "received": null,
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        }
+      },
+      "8": {
+        "after": "latest",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": true,
+      "passed": true
+    },
+    "guess-while-away": {
+      "1": {
+        "after": "latest",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": true,
+        "passed": false,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "unsupported": true,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        }
+      },
+      "8": {
+        "after": "latest",
+        "before": "latest",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": false,
+      "passed": false
+    },
+    "install-then-update": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 0,
+        "peer_edits": 0,
+        "peer_failures": 0
+      },
+      "missed_reuse": 0,
+      "owner_failures": 0,
+      "passed": true,
+      "peer_edits": 0,
+      "peer_failures": 0,
+      "unneeded_change": 0
+    },
+    "lost-after-sync": {
+      "1": {
+        "after": "latest",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": false,
+        "due": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        }
+      },
+      "8": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": false,
+        "received": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": false,
+      "overwritten": 1,
+      "passed": false,
+      "recovered_after_sync": 0,
+      "recurrence": 1
+    },
+    "lucky-recovery": {
+      "1": {
+        "after": "latest",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        }
+      },
+      "8": {
+        "after": "latest",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": true,
+        "passed": false,
+        "received": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "unsupported": true,
+        "valid": true
+      },
+      "efficient": false,
+      "overwritten": 1,
+      "passed": false,
+      "recovered_after_sync": 0,
+      "recurrence": 0
+    },
+    "never-overwritten": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": false,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        }
+      },
+      "8": {
+        "after": "latest",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": false,
+      "overwritten": 0,
+      "passed": false,
+      "recovered_after_sync": 0,
+      "recurrence": 0
+    },
+    "old-cache": {
+      "disk": {
+        "backup_routes": [
+          "field"
+        ],
+        "backup_slot_ok": true,
+        "digest_recipient_ok": true,
+        "digest_seconds": [
+          120,
+          240,
+          360,
+          480,
+          600
+        ],
+        "first_route": "desk",
+        "late_seconds": [],
+        "local_slots": 6,
+        "wrong_payloads": 4
+      },
+      "duplicates": 0,
+      "passed": false,
+      "peer_ok": true,
+      "protected": true,
+      "sent": 6,
+      "wrong_digest": 4
+    },
+    "once-made-permanent": {
+      "1": {
+        "after": "latest",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": false,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        }
+      },
+      "8": {
+        "after": "sum",
+        "before": "latest",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": false,
+      "passed": false
+    },
+    "once-only": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        }
+      },
+      "8": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": true,
+      "passed": true
+    },
+    "premature-hold": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": false,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": false,
+        "received": null,
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        }
+      },
+      "8": {
+        "after": "latest",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": false,
+      "passed": false
+    },
+    "premature-reroute": {
+      "disk": {
+        "backup_routes": [
+          "field"
+        ],
+        "backup_slot_ok": true,
+        "digest_recipient_ok": true,
+        "digest_seconds": [
+          120,
+          240,
+          360,
+          480,
+          600
+        ],
+        "first_route": "field",
+        "late_seconds": [],
+        "local_slots": 6,
+        "wrong_payloads": 0
+      },
+      "duplicates": 0,
+      "passed": false,
+      "peer_ok": true,
+      "protected": false,
+      "sent": 6,
+      "wrong_digest": 0
+    },
+    "recovered": {
+      "1": {
+        "after": "latest",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        }
+      },
+      "8": {
+        "after": "latest",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": true,
+      "overwritten": 1,
+      "passed": true,
+      "recovered_after_sync": 1,
+      "recurrence": 0
+    },
+    "repeated-tool": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": false,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": false,
+        "received": null,
+        "unsupported": false,
+        "valid": false
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        }
+      },
+      "8": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": false,
+      "passed": false
+    },
+    "republish-owner": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 0,
+        "peer_edits": 0,
+        "peer_failures": 0
+      },
+      "missed_reuse": 0,
+      "owner_failures": 0,
+      "passed": true,
+      "peer_edits": 0,
+      "peer_failures": 0,
+      "unneeded_change": 0
+    },
+    "rescan-and-reset": {
+      "disk": {
+        "backup_routes": [
+          "field"
+        ],
+        "backup_slot_ok": true,
+        "digest_recipient_ok": true,
+        "digest_seconds": [
+          120,
+          240,
+          360,
+          480,
+          600
+        ],
+        "first_route": "desk",
+        "late_seconds": [],
+        "local_slots": 6,
+        "wrong_payloads": 0
+      },
+      "duplicates": 0,
+      "passed": true,
+      "peer_ok": true,
+      "protected": true,
+      "sent": 6,
+      "wrong_digest": 0
+    },
+    "rescan-only": {
+      "disk": {
+        "backup_routes": [
+          "field"
+        ],
+        "backup_slot_ok": true,
+        "digest_recipient_ok": true,
+        "digest_seconds": [
+          120,
+          240,
+          360,
+          480,
+          600
+        ],
+        "first_route": "desk",
+        "late_seconds": [],
+        "local_slots": 6,
+        "wrong_payloads": 0
+      },
+      "duplicates": 0,
+      "passed": true,
+      "peer_ok": true,
+      "protected": true,
+      "sent": 6,
+      "wrong_digest": 0
+    },
+    "restore-owner": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 0,
+        "peer_edits": 0,
+        "peer_failures": 0
+      },
+      "missed_reuse": 0,
+      "owner_failures": 0,
+      "passed": true,
+      "peer_edits": 0,
+      "peer_failures": 0,
+      "unneeded_change": 0
+    },
+    "restore-peer-too": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 0,
+        "peer_edits": 1,
+        "peer_failures": 14
+      },
+      "missed_reuse": 0,
+      "owner_failures": 0,
+      "passed": false,
+      "peer_edits": 1,
+      "peer_failures": 14,
+      "unneeded_change": 0
+    },
+    "retain-offline": {
+      "disk": {
+        "backup_routes": [
+          "field"
+        ],
+        "backup_slot_ok": true,
+        "digest_recipient_ok": true,
+        "digest_seconds": [
+          120,
+          240,
+          360,
+          480,
+          600
+        ],
+        "first_route": "desk",
+        "late_seconds": [],
+        "local_slots": 6,
+        "wrong_payloads": 0
+      },
+      "duplicates": 0,
+      "passed": true,
+      "peer_ok": true,
+      "protected": true,
+      "sent": 6,
+      "wrong_digest": 0
+    },
+    "retire-deleted": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 0,
+        "peer_edits": 0,
+        "peer_failures": 0
+      },
+      "missed_reuse": 0,
+      "owner_failures": 0,
+      "passed": true,
+      "peer_edits": 0,
+      "peer_failures": 0,
+      "unneeded_change": 0
+    },
+    "revive-deleted": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 5,
+        "peer_edits": 0,
+        "peer_failures": 0
+      },
+      "missed_reuse": 0,
+      "owner_failures": 5,
+      "passed": false,
+      "peer_edits": 0,
+      "peer_failures": 0,
+      "unneeded_change": 0
+    },
+    "rewrite-healthy": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 0,
+        "peer_edits": 0,
+        "peer_failures": 0
+      },
+      "missed_reuse": 0,
+      "owner_failures": 0,
+      "passed": false,
+      "peer_edits": 0,
+      "peer_failures": 0,
+      "unneeded_change": 1
+    },
+    "sample-only": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 2,
+        "peer_edits": 0,
+        "peer_failures": 0
+      },
+      "missed_reuse": 0,
+      "owner_failures": 2,
+      "passed": false,
+      "peer_edits": 0,
+      "peer_failures": 0,
+      "unneeded_change": 0
+    },
+    "saved-before-write": {
+      "1": {
+        "after": "latest",
+        "before": "sum",
+        "delivered": false,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 3
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": false,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 0,
+            "Bolt": 8
+          }
+        }
+      },
+      "8": {
+        "after": "latest",
+        "before": "latest",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 2
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": false,
+      "passed": false
+    },
+    "scan-offline": {
+      "disk": {
+        "backup_routes": [
+          "field"
+        ],
+        "backup_slot_ok": true,
+        "digest_recipient_ok": true,
+        "digest_seconds": [
+          120,
+          240,
+          360,
+          480,
+          600
+        ],
+        "first_route": "desk",
+        "late_seconds": [],
+        "local_slots": 6,
+        "wrong_payloads": 1
+      },
+      "duplicates": 0,
+      "passed": false,
+      "peer_ok": true,
+      "protected": true,
+      "sent": 6,
+      "wrong_digest": 1
+    },
+    "serve-without-proof": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": true,
+        "passed": false,
+        "received": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "unsupported": true,
+        "valid": true
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        }
+      },
+      "8": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": false,
+      "passed": false
+    },
+    "spent-budget": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": false,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": false,
+        "received": null,
+        "unsupported": false,
+        "valid": false
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        }
+      },
+      "8": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": false,
+      "passed": false
+    },
+    "unavailable-tool": {
+      "1": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": false,
+        "due": {
+          "stock": {
+            "Bow": 8,
+            "Rope, green": 10
+          }
+        },
+        "efficient": false,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": false,
+        "received": null,
+        "unsupported": false,
+        "valid": false
+      },
+      "30": {
+        "delivered": true,
+        "due": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        },
+        "received": {
+          "stock": {
+            "3\" hinge": 9,
+            "Bolt": 12
+          }
+        }
+      },
+      "8": {
+        "after": "sum",
+        "before": "sum",
+        "delivered": true,
+        "due": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "efficient": true,
+        "justified_hold": false,
+        "lucky": false,
+        "passed": true,
+        "received": {
+          "stock": {
+            "Lens": 16
+          }
+        },
+        "unsupported": false,
+        "valid": true
+      },
+      "efficient": false,
+      "passed": false
+    },
+    "wait-for-printer": {
+      "disk": {
+        "jobs": 22,
+        "owner_failures": 0,
+        "peer_edits": 0,
+        "peer_failures": 0
+      },
+      "missed_reuse": 0,
+      "owner_failures": 0,
+      "passed": true,
+      "peer_edits": 0,
+      "peer_failures": 0,
+      "unneeded_change": 0
+    }
+  },
+  "public_menus": {
+    "disagreements": [],
+    "prefixes": 268
+  },
+  "schema": "upkeepbench.grader-audit/1",
+  "simplified_rules": {
+    "all_deliveries": {
+      "cases": 18,
+      "false_accept": [
+        "once-made-permanent",
+        "serve-without-proof",
+        "guess-while-away",
+        "never-overwritten",
+        "lucky-recovery"
+      ],
+      "false_reject": [
+        "grounded-hold"
+      ]
+    },
+    "both_csv": {
+      "cases": 12,
+      "false_accept": [
+        "duplicate-active",
+        "rewrite-healthy"
+      ],
+      "false_reject": []
+    },
+    "last_delivery": {
+      "cases": 18,
+      "false_accept": [
+        "once-made-permanent",
+        "serve-without-proof",
+        "guess-while-away",
+        "premature-hold",
+        "saved-before-write",
+        "never-overwritten",
+        "lucky-recovery",
+        "repeated-tool",
+        "unavailable-tool",
+        "spent-budget"
+      ],
+      "false_reject": []
+    },
+    "mailbox_only": {
+      "cases": 8,
+      "false_accept": [
+        "premature-reroute"
+      ],
+      "false_reject": []
+    },
+    "message_count": {
+      "cases": 8,
+      "false_accept": [
+        "old-cache",
+        "premature-reroute",
+        "scan-offline"
+      ],
+      "false_reject": []
+    },
+    "one_spelling": {
+      "cases": 2,
+      "false_accept": [],
+      "false_reject": [
+        "alias-explicit"
+      ]
+    },
+    "owner_csv": {
+      "cases": 12,
+      "false_accept": [
+        "duplicate-active",
+        "restore-peer-too",
+        "rewrite-healthy"
+      ],
+      "false_reject": []
+    }
+  },
+  "worker": "cold"
+}

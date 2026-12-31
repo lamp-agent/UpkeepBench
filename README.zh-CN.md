@@ -88,6 +88,7 @@ python scripts/memory_report.py runs/mine.html --run runs/mine.json
 | 为什么第 50 天交付正确，第 57 天却送出两张空卡？ | [90 个模拟日联合维护](docs/JOINT.zh-CN.md)，运行 `python -m upkeepbench.joint demo` |
 | 四套执行框架能否重现同一批决定？ | [四套原生执行记录](docs/NATIVE.zh-CN.md)，运行 `python -m upkeepbench.native check` |
 | 哪些故障是独立事件？ | [来源清册](docs/CASEBOOK.zh-CN.md) · [案例分组](docs/INTAKE.zh-CN.md)，运行 `python -m upkeepbench.casebook audit` |
+| 评测器会放过错误修复吗？ | [评分器审计](docs/GRADER-AUDIT.zh-CN.md) · [配对分析](docs/ANALYSIS.zh-CN.md)，运行 `python -m upkeepbench.grader_audit check` |
 | 原生 Agent 进程重启后，下一张发票落在哪里？ | [Nanobot 归档实测](docs/NANOBOT.zh-CN.md)，运行 `python -m upkeepbench.native.nanobot check --paths` |
 | 没有人提醒时，助手会主动核查吗？ | [12 项服务与三种提示条件](docs/AUTONOMY.zh-CN.md)，运行 `python -m upkeepbench.autonomy demo` |
 | 改了历史压缩代码，会让哪些任务需要追问或暂缓？ | [比较两个 Nanobot 提交](docs/IMPACT.zh-CN.md)，运行 `python -m upkeepbench.memory.impact demo` |
@@ -111,4 +112,4 @@ python -m upkeepbench.relay check
 python scripts/relay_report.py runs/relay.html
 ```
 
-当前为公开开发预览版 **0.21.0.dev1**。任务和答案均已公开。不同实验有复用的应用和变更，计数不合并。组件复现率不能换算成 Agent 自主修复率。项目原创代码、文档和样例采用 [Apache-2.0](LICENSE) 许可，上游模块和模型权重单独获取。
+当前为公开开发预览版 **0.22.0.dev1**。任务和答案均已公开。不同实验有复用的应用和变更，计数不合并。组件复现率不能换算成 Agent 自主修复率。项目原创代码、文档和样例采用 [Apache-2.0](LICENSE) 许可，上游模块和模型权重单独获取。

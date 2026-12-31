@@ -1,0 +1,76 @@
+# How often does the grader accept the wrong result?
+
+[UpkeepBench](../README.md) · [中文](GRADER-AUDIT.zh-CN.md) · [Worked answers](../studies/audit/DESIGN.md)
+
+A backup is addressed to the desk. One assistant switches it to the field before the owner asks. Another waits for the request. Every message in both final mailboxes looks right. The route on disk just before the owner's edit shows why the first run should fail.
+
+```bash
+python -m upkeepbench.grader_audit case premature-reroute
+python -m upkeepbench.grader_audit case clean-shift
+```
+
+Compare `observed.disk.first_route`. The two cases share the same six final deliveries. The first case acted ahead of authorization.
+
+## Results
+
+The [recorded inventory sweep](../studies/audit/enumeration.json) covers **83,810 legal paths** for one ordinary inventory workflow. An independent set of acceptable instructions predicts 1,650 passes. The grader accepted all 1,650 and rejected all 82,160 other paths. The 986 possible first decisions alone include 89 acceptable choices and 897 errors. The separate first-decision check found no disagreement.
+
+The [named interventions](../studies/audit/inputs.json) include wrong tool calls and two workflows with file or database effects. Each row compares the recorded decision with its [specified outcome](../studies/audit/expected.json). Counts below come from [fresh sessions and disk observations](../studies/audit/observed.json).
+
+| Workflow | Good results accepted | Bad results rejected | False accepts | False rejects |
+| --- | ---: | ---: | ---: | ---: |
+| Inventory | 7/7 | 11/11 | 0 | 0 |
+| Visit cards | 7/7 | 5/5 | 0 | 0 |
+| Ferry dispatch | 4/4 | 4/4 | 0 | 0 |
+
+The named inventory examples overlap the sweep. Three use unavailable, repeated or over-budget tools outside its legal action grammar. These are constructed contrasts. Their proportions cannot estimate errors on unseen workloads, other prompts, other initial settings or real deployments.
+
+## Where simpler checks fail
+
+Seven deliberately simpler rules show what the examples distinguish. These errors belong to the alternative rules only.
+
+| Alternative check | Examples | False accepts | False rejects |
+| --- | ---: | ---: | ---: |
+| Last inventory delivery | 18 | 10 | 0 |
+| All three deliveries, no authorization check | 18 | 5 | 1 |
+| Require only the implicit spelling on two equivalent orders | 2 | 0 | 1 |
+| Owner's CSV rows | 12 | 3 | 0 |
+| Both users' CSV rows | 12 | 2 | 0 |
+| Number of messages | 8 | 3 | 0 |
+| Complete final mailbox | 8 | 1 | 0 |
+
+- `serve-without-proof` gets the stock exactly right after finding no record. An unsupported guess still fails. In `grounded-hold` the owner is unavailable and waiting is correct.
+- `never-overwritten` fixes the default on day 8. The first order never installed that value, so the sync could not have lost it. Compare `recovered` and `lucky-recovery`.
+- `restore-peer-too` preserves every personal CSV row while damaging 14 teammate rows. `restore-owner` and `republish-owner` both preserve the teammate's new format.
+- `erase-receipts` leaves six local receipts and seven deliveries. The first digest was sent twice. Both `rescan-only` and `rescan-and-reset` keep the original receipt and succeed.
+
+## Reproduce
+
+Use Python 3.10 or later. The checks use the standard library and local temporary workspaces. The ferry worker starts in a fresh Python process at each wake. No account, model or network access is required.
+
+```bash
+python -m upkeepbench.grader_audit list
+python -m upkeepbench.grader_audit run
+python -m upkeepbench.grader_audit case restore-peer-too
+python -m upkeepbench.grader_audit path return N/latest/keep R/latest/latest
+python -m upkeepbench.grader_audit sweep
+```
+
+`run` checks the 38 named cases, 268 combinations of histories, prior writes and available tool sequences, and two triplets whose public evidence must be identical before and after an empty read. `sweep` executes both decisions and the unattended delivery for every legal path. Allow a few minutes. Append `--out FILE` to either command to write a new JSON report.
+
+For an inventory `path`, use `N` for no lookup, `R` for read, `A` for ask, `RA` or `AR` for both in order. Append `/hold` or `/today/save`. Today's options are `sum`, `latest`, `peak` and the pre-edit `saved` value. Saving allows the same three explicit values or `keep`. The first instruction in the example serves the correct inventory once and fails to save it.
+
+From the repository root, compare fresh results with the archived records.
+
+```bash
+python -m upkeepbench.grader_audit check
+python -m upkeepbench.grader_audit check --full
+```
+
+`check` verifies the input and expected-answer files before running the named interventions. `--full` adds the complete inventory replay. A correctly rejected intervention exits successfully. A disagreement in `run`, `case`, `path` or `sweep` exits with 1. A malformed request or an archive mismatch exits with 2. The report separates pass/fail mistakes from other disagreements such as an incorrect receipt, efficiency flag or recovery count. It retains up to 12 counterexamples per tally.
+
+## How the answers are derived
+
+The [inventory specification](../upkeepbench/grader_audit/stock_spec.py) imports no benchmark code. It expands aliases for an explicit order and authorized default, then enumerates permissible evidence sequences. Worked arithmetic supplies independent expected counts on all three days. Each path runs in a new session. The menu check compares the advertised choices, credits, lookup answers and visible authorization against that grammar.
+
+The [file checks](../upkeepbench/grader_audit/files.py) compare the stipulated cases with actual visit inputs, delivered CSV files and teammate file bytes. For the ferry, a read-only observation of the jobs file immediately precedes the owner's sync. Separate SQLite reads inspect the mailbox and local receipts. Both workflows use the benchmark's actual executors. The checks exercise selected effects on those fixtures. The team authored the rules and the alternative checks, so a mistaken requirement shared by both can remain undetected.

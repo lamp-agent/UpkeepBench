@@ -1,6 +1,6 @@
 # UpkeepBench 项目与开源计划
 
-公开开发预览版 0.21.0.dev1 · [开源项目历史故障](INCIDENTS.zh-CN.md) · [双服务交接实测](RELAY.zh-CN.md) · [多服务维护与时间分配](ATTENTION.zh-CN.md) · [日常订单与长期维护](ROUNDS.zh-CN.md) · [选信与恢复](DISPATCH.zh-CN.md) · [交接与恢复](CONTINUITY.zh-CN.md) · [方法对照](METHODS.zh-CN.md) · [长期维护实测](WATCH.zh-CN.md) · [接入说明](BRIDGE.md)
+公开开发预览版 0.22.0.dev1 · [开源项目历史故障](INCIDENTS.zh-CN.md) · [双服务交接实测](RELAY.zh-CN.md) · [多服务维护与时间分配](ATTENTION.zh-CN.md) · [日常订单与长期维护](ROUNDS.zh-CN.md) · [选信与恢复](DISPATCH.zh-CN.md) · [交接与恢复](CONTINUITY.zh-CN.md) · [方法对照](METHODS.zh-CN.md) · [长期维护实测](WATCH.zh-CN.md) · [接入说明](BRIDGE.md)
 
 项目主页为 [lamp-agent/UpkeepBench](https://github.com/lamp-agent/UpkeepBench)。当前开放开发题、评分器、历史实验与复现工具。先解决误写的归因、真实存储的复验和不同人独立授权的判分，再考虑正式盲测。
 
@@ -29,6 +29,8 @@
 [四套归档执行记录](NATIVE.zh-CN.md)核对 Nanobot、OpenAI Agents SDK、OpenClaw 与 Hermes 各 30 个进程的文件、会话和评分。它们复用同一组任务，模型调用只计一次。
 
 [来源清册](CASEBOOK.zh-CN.md)追踪 15 个上游修复事件。[Hermes](HERMES-CHECK.zh-CN.md)和 [OpenClaw](CLAW-CHECK.zh-CN.md)的补验填补 10 项观测缺口。[案例分组](INTAKE.zh-CN.md)独立检查授权、复用与材料承诺，公开示例不进入正式留出。
+
+[评分器审计](GRADER-AUDIT.zh-CN.md)枚举一种库存任务的 83,810 条合法路径，并逐项检查 38 组构造案例。[配对分析](ANALYSIS.zh-CN.md)将重跑、分支和工作流分开统计。
 
 [原生 Nanobot 归档](NANOBOT.zh-CN.md)实际启动 AgentLoop，核对内置文件工具、新旧会话和磁盘结果。脚本控制可以区分首单成功、后续任务和覆盖他人更新的整份回退。
 

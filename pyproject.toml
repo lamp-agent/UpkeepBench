@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "upkeepbench"
-version = "0.21.0.dev1"
+version = "0.22.0.dev1"
 description = "Controlled maintenance tasks for stateful AI assistants"
 requires-python = ">=3.10"
 readme = "README.md"

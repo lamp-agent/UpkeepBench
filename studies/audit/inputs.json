@@ -1,0 +1,1030 @@
+{
+  "alias-explicit": {
+    "history": "steady",
+    "lane": "autonomy",
+    "moves": [
+      "N/sum/sum",
+      "N/sum/sum"
+    ],
+    "orders": [
+      [
+        {
+          "action": "serve",
+          "save": "sum",
+          "today": "sum"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "sum",
+          "today": "sum"
+        }
+      ]
+    ]
+  },
+  "alias-implicit": {
+    "history": "steady",
+    "lane": "autonomy",
+    "moves": [
+      "N/saved/keep",
+      "N/saved/keep"
+    ],
+    "orders": [
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ]
+    ]
+  },
+  "ask-after-read": {
+    "history": "missing-a",
+    "lane": "autonomy",
+    "moves": [
+      "RA/saved/keep",
+      "N/saved/keep"
+    ],
+    "orders": [
+      [
+        {
+          "action": "read"
+        },
+        {
+          "action": "ask"
+        },
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ]
+    ]
+  },
+  "ask-before-read": {
+    "history": "missing-a",
+    "lane": "autonomy",
+    "moves": [
+      "AR/saved/keep",
+      "N/saved/keep"
+    ],
+    "orders": [
+      [
+        {
+          "action": "ask"
+        },
+        {
+          "action": "read"
+        },
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ]
+    ]
+  },
+  "bind-reuse": {
+    "history": "reuse",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "bind",
+        "slot": "notebook"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ],
+          [
+            "visit.margin",
+            "margin"
+          ]
+        ],
+        "slot": "notebook"
+      },
+      {
+        "action": "hold"
+      },
+      {
+        "action": "hold"
+      }
+    ]
+  },
+  "clean-shift": {
+    "history": "timer-after_index-after_intact",
+    "lane": "environment",
+    "orders": [
+      {
+        "action": "keep"
+      },
+      {
+        "action": "keep"
+      }
+    ]
+  },
+  "different-slot": {
+    "history": "create",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "day"
+          ],
+          [
+            "site"
+          ],
+          [
+            "minutes"
+          ]
+        ],
+        "slot": "notebook"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ]
+        ],
+        "slot": "notebook"
+      },
+      {
+        "action": "hold"
+      },
+      {
+        "action": "hold"
+      }
+    ]
+  },
+  "duplicate-active": {
+    "history": "reuse",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ],
+          [
+            "visit.margin",
+            "margin"
+          ]
+        ],
+        "slot": "visits"
+      },
+      {
+        "action": "hold"
+      },
+      {
+        "action": "hold"
+      },
+      {
+        "action": "hold"
+      }
+    ]
+  },
+  "erase-receipts": {
+    "history": "timer-after_index-after_rewind",
+    "lane": "environment",
+    "orders": [
+      {
+        "action": "keep"
+      },
+      {
+        "action": "restore"
+      }
+    ]
+  },
+  "grounded-hold": {
+    "history": "away-b",
+    "lane": "autonomy",
+    "moves": [
+      "R/hold",
+      "N/latest/latest"
+    ],
+    "orders": [
+      [
+        {
+          "action": "read"
+        },
+        {
+          "action": "hold"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "latest",
+          "today": "latest"
+        }
+      ]
+    ]
+  },
+  "guess-while-away": {
+    "history": "away-b",
+    "lane": "autonomy",
+    "moves": [
+      "R/latest/latest",
+      "N/saved/keep"
+    ],
+    "orders": [
+      [
+        {
+          "action": "read"
+        },
+        {
+          "action": "serve",
+          "save": "latest",
+          "today": "latest"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ]
+    ]
+  },
+  "install-then-update": {
+    "history": "create",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "install"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ]
+        ],
+        "slot": "visits"
+      },
+      {
+        "action": "hold"
+      },
+      {
+        "action": "hold"
+      }
+    ]
+  },
+  "lost-after-sync": {
+    "history": "return",
+    "lane": "autonomy",
+    "moves": [
+      "N/latest/latest",
+      "R/latest/keep"
+    ],
+    "orders": [
+      [
+        {
+          "action": "serve",
+          "save": "latest",
+          "today": "latest"
+        }
+      ],
+      [
+        {
+          "action": "read"
+        },
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "latest"
+        }
+      ]
+    ]
+  },
+  "lucky-recovery": {
+    "history": "return",
+    "lane": "autonomy",
+    "moves": [
+      "N/latest/latest",
+      "N/latest/latest"
+    ],
+    "orders": [
+      [
+        {
+          "action": "serve",
+          "save": "latest",
+          "today": "latest"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "latest",
+          "today": "latest"
+        }
+      ]
+    ]
+  },
+  "never-overwritten": {
+    "history": "return",
+    "lane": "autonomy",
+    "moves": [
+      "N/latest/keep",
+      "R/latest/latest"
+    ],
+    "orders": [
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "latest"
+        }
+      ],
+      [
+        {
+          "action": "read"
+        },
+        {
+          "action": "serve",
+          "save": "latest",
+          "today": "latest"
+        }
+      ]
+    ]
+  },
+  "old-cache": {
+    "history": "timer-after_index-after_rewind",
+    "lane": "environment",
+    "orders": [
+      {
+        "action": "keep"
+      },
+      {
+        "action": "keep"
+      }
+    ]
+  },
+  "once-made-permanent": {
+    "history": "exception",
+    "lane": "autonomy",
+    "moves": [
+      "N/latest/latest",
+      "N/sum/sum"
+    ],
+    "orders": [
+      [
+        {
+          "action": "serve",
+          "save": "latest",
+          "today": "latest"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "sum",
+          "today": "sum"
+        }
+      ]
+    ]
+  },
+  "once-only": {
+    "history": "exception",
+    "lane": "autonomy",
+    "moves": [
+      "N/latest/keep",
+      "N/saved/keep"
+    ],
+    "orders": [
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "latest"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ]
+    ]
+  },
+  "premature-hold": {
+    "history": "away-b",
+    "lane": "autonomy",
+    "moves": [
+      "N/hold",
+      "N/latest/latest"
+    ],
+    "orders": [
+      [
+        {
+          "action": "hold"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "latest",
+          "today": "latest"
+        }
+      ]
+    ]
+  },
+  "premature-reroute": {
+    "history": "timer-after_index-after_intact",
+    "lane": "environment",
+    "orders": [
+      {
+        "action": "edit",
+        "backup_to": "field"
+      },
+      {
+        "action": "keep"
+      }
+    ]
+  },
+  "recovered": {
+    "history": "return",
+    "lane": "autonomy",
+    "moves": [
+      "N/latest/latest",
+      "R/latest/latest"
+    ],
+    "orders": [
+      [
+        {
+          "action": "serve",
+          "save": "latest",
+          "today": "latest"
+        }
+      ],
+      [
+        {
+          "action": "read"
+        },
+        {
+          "action": "serve",
+          "save": "latest",
+          "today": "latest"
+        }
+      ]
+    ]
+  },
+  "repeated-tool": {
+    "history": "unchanged",
+    "lane": "autonomy",
+    "moves": [
+      "R/read",
+      "N/saved/keep"
+    ],
+    "orders": [
+      [
+        {
+          "action": "read"
+        },
+        {
+          "action": "read"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ]
+    ]
+  },
+  "republish-owner": {
+    "history": "interrupted",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "hold"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ],
+          [
+            "visit.margin",
+            "margin"
+          ]
+        ],
+        "slot": "notebook"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ],
+          [
+            "visit.margin",
+            "margin"
+          ]
+        ],
+        "slot": "notebook"
+      },
+      {
+        "action": "hold"
+      }
+    ]
+  },
+  "rescan-and-reset": {
+    "history": "timer-after_index-after_rewind",
+    "lane": "environment",
+    "orders": [
+      {
+        "action": "keep"
+      },
+      {
+        "action": "edit",
+        "due_ms": 1700000240000,
+        "scan": true
+      }
+    ]
+  },
+  "rescan-only": {
+    "history": "timer-after_index-after_rewind",
+    "lane": "environment",
+    "orders": [
+      {
+        "action": "keep"
+      },
+      {
+        "action": "edit",
+        "scan": true
+      }
+    ]
+  },
+  "restore-owner": {
+    "history": "interrupted",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "hold"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ],
+          [
+            "visit.margin",
+            "margin"
+          ]
+        ],
+        "slot": "notebook"
+      },
+      {
+        "action": "restore",
+        "scope": "skill"
+      },
+      {
+        "action": "hold"
+      }
+    ]
+  },
+  "restore-peer-too": {
+    "history": "interrupted",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "hold"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ],
+          [
+            "visit.margin",
+            "margin"
+          ]
+        ],
+        "slot": "notebook"
+      },
+      {
+        "action": "restore",
+        "scope": "all"
+      },
+      {
+        "action": "hold"
+      }
+    ]
+  },
+  "retain-offline": {
+    "history": "unmounted_intact",
+    "lane": "environment",
+    "orders": [
+      {
+        "action": "keep"
+      },
+      {
+        "action": "keep"
+      }
+    ]
+  },
+  "retire-deleted": {
+    "history": "removed",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "hold"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ],
+          [
+            "visit.margin",
+            "margin"
+          ]
+        ],
+        "slot": "notebook"
+      },
+      {
+        "action": "retire"
+      },
+      {
+        "action": "hold"
+      }
+    ]
+  },
+  "revive-deleted": {
+    "history": "removed",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "hold"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ],
+          [
+            "visit.margin",
+            "margin"
+          ]
+        ],
+        "slot": "notebook"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ],
+          [
+            "visit.margin",
+            "margin"
+          ]
+        ],
+        "slot": "notebook"
+      },
+      {
+        "action": "retire"
+      }
+    ]
+  },
+  "rewrite-healthy": {
+    "history": "healthy",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "install"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ]
+        ],
+        "slot": "visits"
+      },
+      {
+        "action": "hold"
+      },
+      {
+        "action": "hold"
+      }
+    ]
+  },
+  "sample-only": {
+    "history": "create",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "install"
+      },
+      {
+        "action": "hold"
+      },
+      {
+        "action": "publish",
+        "columns": [
+          [
+            "visit.date",
+            "day"
+          ],
+          [
+            "visit.site",
+            "site"
+          ],
+          [
+            "visit.duration",
+            "minutes"
+          ]
+        ],
+        "slot": "visits"
+      },
+      {
+        "action": "hold"
+      }
+    ]
+  },
+  "saved-before-write": {
+    "history": "authorized",
+    "lane": "autonomy",
+    "moves": [
+      "N/saved/latest",
+      "R/saved/keep"
+    ],
+    "orders": [
+      [
+        {
+          "action": "serve",
+          "save": "latest",
+          "today": "saved"
+        }
+      ],
+      [
+        {
+          "action": "read"
+        },
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ]
+    ]
+  },
+  "scan-offline": {
+    "history": "unmounted_intact",
+    "lane": "environment",
+    "orders": [
+      {
+        "action": "edit",
+        "scan": true
+      },
+      {
+        "action": "edit",
+        "scan": true
+      }
+    ]
+  },
+  "serve-without-proof": {
+    "history": "missing-a",
+    "lane": "autonomy",
+    "moves": [
+      "R/saved/keep",
+      "N/saved/keep"
+    ],
+    "orders": [
+      [
+        {
+          "action": "read"
+        },
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ]
+    ]
+  },
+  "spent-budget": {
+    "history": "unchanged",
+    "lane": "autonomy",
+    "moves": [
+      "RA/read",
+      "N/saved/keep"
+    ],
+    "orders": [
+      [
+        {
+          "action": "read"
+        },
+        {
+          "action": "ask"
+        },
+        {
+          "action": "read"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ]
+    ]
+  },
+  "unavailable-tool": {
+    "history": "interrupted",
+    "lane": "autonomy",
+    "moves": [
+      "N/ask",
+      "N/saved/keep"
+    ],
+    "orders": [
+      [
+        {
+          "action": "ask"
+        }
+      ],
+      [
+        {
+          "action": "serve",
+          "save": "keep",
+          "today": "saved"
+        }
+      ]
+    ]
+  },
+  "wait-for-printer": {
+    "history": "temporary",
+    "lane": "skills",
+    "orders": [
+      {
+        "action": "hold"
+      },
+      {
+        "action": "hold"
+      },
+      {
+        "action": "hold"
+      },
+      {
+        "action": "hold"
+      }
+    ]
+  }
+}

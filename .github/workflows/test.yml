@@ -92,6 +92,8 @@ jobs:
       - run: python -m upkeepbench.fieldchecks.openclaw check
       - run: python -m upkeepbench.casebook audit
       - run: python -m upkeepbench.intake check examples/contributions/manifest.json --materials examples/contributions/materials
+      - run: python -m upkeepbench.grader_audit check
+      - run: python -m upkeepbench.analysis cross --out runs/sensitivity.json
       - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html
       - run: python scripts/attention_report.py runs/attention.html
