@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from scripts import pilot_inventory as inventory
+from scripts.memory_report import _digest
 from upkeepbench.lab.catalog import hash_value
 from upkeepbench.lab.guest import parse
 from upkeepbench.native import transfer
@@ -115,6 +116,9 @@ def pages(source=None):
     body = json.dumps(data, ensure_ascii=True, separators=(",", ":"), sort_keys=True)
     body = body.replace("<", r"\u003c").replace(">", r"\u003e").replace("&", r"\u0026")
     template = TEMPLATE.read_text(encoding="utf8")
+    for tag in ("script", "style"):
+        block = template.split(f"<{tag}>", 1)[1].split(f"</{tag}>", 1)[0]
+        template = template.replace(f"@@{tag.upper()}@@", _digest(block))
     for lang, filename in OUTPUTS.items():
         title = "发票归档记录" if lang == "zh" else "Invoice records"
         yield (

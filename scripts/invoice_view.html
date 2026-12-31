@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@SCRIPT@@'; style-src 'sha256-@@STYLE@@'; base-uri 'none'; form-action 'none'">
 <title>@@TITLE@@ · UpkeepBench</title>
 <style>
 :root{--ink:#142e32;--muted:#4d6468;--green:#006957;--light:#e0f4ed;--red:#a62d16;--pink:#ffebe2;--line:#d4dfdc;--paper:#fff;--shade:#f3f7f5;--mono:ui-monospace,Consolas,monospace}
@@ -108,7 +108,6 @@ select{width:100%}
 .row b{grid-column:1/-1}
 .row .file{display:inline;margin-left:6px}
 .row.head span:first-child{display:none}
-.head .actual{padding:0}
 #message{font-size:15px}
 footer p:last-child{margin-top:12px}
 }
@@ -120,6 +119,17 @@ header span{max-width:105px;font-size:11px}
 .totals .stat b{font-size:20px}
 .row code{font-size:12px}
 .ops{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media print{
+body{background:white;font-size:12px}
+header,main,footer{width:100%}
+.params,.body,.compare,details{break-inside:avoid}
+button[aria-pressed=true]{background:white;color:var(--ink);border:2px solid var(--ink)}
+button[aria-pressed=false]{display:none}
+.step[aria-pressed=false]{display:grid}
+.step[aria-pressed=true]{box-shadow:none}
+.pair{grid-template-columns:1fr}
+#note{color:var(--ink)}
 }
 </style>
 </head>
