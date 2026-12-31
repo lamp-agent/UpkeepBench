@@ -1,0 +1,245 @@
+{
+  "commit": "dcfc3d72edac5a91743e8591ec6020678b62db1e",
+  "files": {
+    "packages/agent-core/src/agent-loop-repeat-batch.ts": {
+      "blob": "87f0329ed63045b181cb7e1e1d09192ba1a429d2",
+      "bytes": 3896,
+      "sha256": "09b9fce08cdc36f7bc8eb9141633939be440bdaeb88b7af9035227a10aa497d9"
+    },
+    "packages/agent-core/src/agent-loop-steering.ts": {
+      "blob": "47556ad77dbcb641a06f2526887e6a3d00eba7cb",
+      "bytes": 3267,
+      "sha256": "312c50919314fbc4cebb85637ecd42ded79f2750f08e0aba067d56b2952c81dd"
+    },
+    "packages/agent-core/src/agent-loop-tool-execution.ts": {
+      "blob": "07e395b23cb50229162f7b9ffd983c7152d886d1",
+      "bytes": 14760,
+      "sha256": "d5c583133ca05351060ba095a8776acf5316aa77f05e2183655395e489ab565b"
+    },
+    "packages/agent-core/src/agent-loop.ts": {
+      "blob": "8eba3d26ed9a31aa9eaa59dfe23f592e87364e38",
+      "bytes": 29002,
+      "sha256": "92b036cb86fb1b7719101464391e92b0000fe507e46063bcd913d8f3b0e1163e"
+    },
+    "packages/agent-core/src/agent-stream-response.ts": {
+      "blob": "68f83ccea1582621dfbb327f826007af8c7181a2",
+      "bytes": 22494,
+      "sha256": "715017ff2a8f7788342f0dcc93259e6ea153a8dbe268ecbc9a38b5bb77035402"
+    },
+    "packages/agent-core/src/assistant-repetition-guard.ts": {
+      "blob": "6e56cf5a140c4de24f6e7747a7fab033f62e44f2",
+      "bytes": 2550,
+      "sha256": "d69850ccf58b303a487a827ab814268e871331399f9f1b4f33628c1b81937efb"
+    },
+    "packages/agent-core/src/dispatch-call.ts": {
+      "blob": "9b7120728c05d7a4786e1567e3f8743387cd4eed",
+      "bytes": 3150,
+      "sha256": "45eb592ce74f743e746d63f29c497782c4be4c032fcd1fe53e2620cc53297893"
+    },
+    "packages/agent-core/src/errors.ts": {
+      "blob": "a0026c5836eb4506defee5f45bd554d219f96563",
+      "bytes": 1143,
+      "sha256": "b3e1d973bae4a5e011d4897025a717968628fae21c4c29b2f365b4d934dd60fc"
+    },
+    "packages/agent-core/src/harness/messages.ts": {
+      "blob": "cba2d55ebd04af1bab9c62e089183f3f207fddb5",
+      "bytes": 6656,
+      "sha256": "f3cfe383713b41fc30c2863459468dafbc149cdc2dfb9ad41321f809dfb85a13"
+    },
+    "packages/agent-core/src/harness/session/background-result-placement.ts": {
+      "blob": "e6511ec12d65e84962121286e44a1effd333560a",
+      "bytes": 2310,
+      "sha256": "f4509074acd8b52424d173b5e5da666d6bd5583ed44217c25e4f355ed7397f99"
+    },
+    "packages/agent-core/src/harness/session/session.ts": {
+      "blob": "54edabcc2c0fcaeaf544a388bc58fd7904808354",
+      "bytes": 11790,
+      "sha256": "73a76c9ac67881547b04fda1cb9c145c811079f717a0c6b42bb8ac3570bdd07c"
+    },
+    "packages/agent-core/src/harness/session/tool-pairing-facts.ts": {
+      "blob": "e86df03ce611891ca9d564e8c7f3840fa81ecb53",
+      "bytes": 6065,
+      "sha256": "93ac36d66ae778aca6c4550cd916b8779431439e2c42d47cd9b7e6b543890073"
+    },
+    "packages/agent-core/src/harness/session/tool-result-pairing.ts": {
+      "blob": "3b056010322531388160dd5cb8e4e4ae57673e4f",
+      "bytes": 9403,
+      "sha256": "0c1ac1ed83fb9a7205c14cd17c9ad66375309e05d9a3037801dcf64574dfa8c0"
+    },
+    "packages/agent-core/src/harness/session/transcript-model.ts": {
+      "blob": "f024cdf73e0ad3def63d03295201ddc415ef1ed3",
+      "bytes": 213,
+      "sha256": "04ca3bbceb9dac5e5066460d73fa5fd9101f02c3e94130c71b6a18d3c2602674"
+    },
+    "packages/agent-core/src/harness/session/uuid.ts": {
+      "blob": "37ea7d99201910511de437c6262f1afd5a17d141",
+      "bytes": 1487,
+      "sha256": "f078bb700d52d70dbf4cab13f971a8128f1ff53bdf9b49a309e0bc603e0714a8"
+    },
+    "packages/agent-core/src/harness/utils/truncate.ts": {
+      "blob": "859f33a766dddf2e806e36624c656b6ec36d29b6",
+      "bytes": 5052,
+      "sha256": "67e21b26cc1bdf967e9569356dc19e554e989093f9d732819174b3696d822137"
+    },
+    "packages/agent-core/src/internal-hooks.ts": {
+      "blob": "1de376d43949775a11254afcfc6b2b6c33e2b80d",
+      "bytes": 10076,
+      "sha256": "7ed0536f5c72e15e919ca2ab63b8c8106f119d818c86f5ec43d3ce27388c0221"
+    },
+    "packages/agent-core/src/operator-messages.ts": {
+      "blob": "3e8b33ea624cf0faa80dbb33381fb77dc54edf8a",
+      "bytes": 3127,
+      "sha256": "01713286afcc3be0f3ba54b6f9c677f83f35f0bc824e16ae9fd865264d8b1280"
+    },
+    "packages/agent-core/src/reasoning.ts": {
+      "blob": "5f81138881aeaa8ff4391e1fc7827a56944fb599",
+      "bytes": 1116,
+      "sha256": "692663035bbe1add584fc296e776640eb7a7945d53fe6865a68020a534ead900"
+    },
+    "packages/agent-core/src/repetition-guard.ts": {
+      "blob": "83d7d59c5301b9d8b3430fac909ed564ab382fd9",
+      "bytes": 5096,
+      "sha256": "dc812947d01b6b20d6df701e404597ce1ad99d82543792f506914cde7a27154a"
+    },
+    "packages/agent-core/src/runtime-deps.ts": {
+      "blob": "92d088197b0ebb50030178cde1c972c5bfde3358",
+      "bytes": 1974,
+      "sha256": "2871d89e5d2f3bc34cff365f56fb52dd72b1875f02e57180c51b66a0d7075478"
+    },
+    "packages/agent-core/src/stream-steering.ts": {
+      "blob": "d203a295bcd6b83afe5f562648bb6c66ab303da7",
+      "bytes": 4131,
+      "sha256": "fe27d298c5e51d2d982cd3012abc35212c92eaa25737321d4a58cee3c31159b2"
+    },
+    "packages/agent-core/src/tool-batch-completion.ts": {
+      "blob": "d7599f90e479314e8de88ee8760e74f2ec7b5836",
+      "bytes": 4197,
+      "sha256": "411c04ca3fc14fdf3bc5d6abe01b3810fa427e6b3f40f6ccad3dcf19647ac3c2"
+    },
+    "packages/agent-core/src/tool-call-outcome.ts": {
+      "blob": "96f2238027878d3886ee0480ac695c02fae84e89",
+      "bytes": 9391,
+      "sha256": "0ea806a27b83d989f794c2533390716e97776a96b8df23847be5937d956e2780"
+    },
+    "packages/agent-core/src/tool-execution-context.ts": {
+      "blob": "9b65bec77a7a7733da9a8dca34053fcc5d025608",
+      "bytes": 2190,
+      "sha256": "a5fd3c1eb1d8aa4ee313c599d68183a6706e769e24db3357e926db0604b08f90"
+    },
+    "packages/agent-core/src/tool-interruption.ts": {
+      "blob": "b9e360fd280eda2577b24a2757dcf8b7f3a6a42c",
+      "bytes": 4290,
+      "sha256": "d83e22285ce36a76dabbd9ce6e7b774450e06f08ccd289048c1bffcb3d5ed683"
+    },
+    "packages/agent-core/src/tool-repeat-guard.ts": {
+      "blob": "3ccc047ff43c3971fb2ef08a392989d21f239791",
+      "bytes": 4908,
+      "sha256": "eae4210a9c2f79e6606f50d3afba6d18042183a1a6c992944726e0c6a4f9a60d"
+    },
+    "packages/agent-core/src/turn-interruption.ts": {
+      "blob": "b87ed99bdda4b719ae0a79e65d31ef85ead73d48",
+      "bytes": 2111,
+      "sha256": "9b84a9a221bfc4c66610f590b3c068e348c956e7486232983f02c69e354b421a"
+    },
+    "packages/agent-core/src/turn-taint.ts": {
+      "blob": "4d699999289a0bf12792fc88dbf928afeea3893d",
+      "bytes": 5536,
+      "sha256": "0c58c211156eb28ce697e2b6c5b38383ea9176f9957f0aae0e578e7251804146"
+    },
+    "packages/agent-core/src/validation.ts": {
+      "blob": "9d674e3a5308c968ffb51596c7f4543c96205e8d",
+      "bytes": 89,
+      "sha256": "5b4f9e32e38963edebf87a4d669fb7054caff454e35b31b6ac15cd14b46b6973"
+    },
+    "packages/llm-core/src/types.ts": {
+      "blob": "495a6c66955991fac0b8905e2ce07beb810db4ee",
+      "bytes": 21543,
+      "sha256": "f926b0ab0108dadb1c2d33a4734baabc0ddcc9975b445573dcff3bac1e09a044"
+    },
+    "packages/normalization-core/src/error-coercion.ts": {
+      "blob": "18edc6faec358e98d48ee4f150eb99cf0abdb059",
+      "bytes": 11340,
+      "sha256": "d4876664cedf7f37adab103419b28b2d4e64b1a84c5d295f24d95302cb36e162"
+    },
+    "packages/normalization-core/src/number-coercion.ts": {
+      "blob": "47f038a1b50340df384bc4e6b8ca5a6132145e38",
+      "bytes": 11944,
+      "sha256": "37ba5e42e762976a6a6613d5275003d0431d6262ff56256f7a553980ac47f5eb"
+    },
+    "packages/normalization-core/src/record-coerce.ts": {
+      "blob": "592bf260f335415f0d4f2367c6ed98628cddfe2e",
+      "bytes": 2341,
+      "sha256": "6435f91a87c98f761538473c9d0f452cbc53425d8f1876fca15b5ec444ebb78b"
+    },
+    "packages/normalization-core/src/stable-stringify.ts": {
+      "blob": "f43bbecd7477b3efc9a705f72dc513292cea00e4",
+      "bytes": 4506,
+      "sha256": "2253d7a8d337ab8bdeaae955a65edf46ebdb82fbce76b2af00d91fac0c461f8a"
+    },
+    "packages/normalization-core/src/string-coerce.ts": {
+      "blob": "aaa261d9a80ebab38cdc06e52075ff5488ceee38",
+      "bytes": 3685,
+      "sha256": "4ad3709798b5dc3bbd95d978ce08f1c34abfab15b076f7593d81b013289c2dc5"
+    },
+    "packages/normalization-core/src/stringified-error.ts": {
+      "blob": "ee153509b6302346522c057036b899041b81ed59",
+      "bytes": 130,
+      "sha256": "614c6c6ff188c5e59292dae8a0a6e6b77a2c5de7acdfee7ca6a380f7af3e7420"
+    },
+    "src/agents/sessions/session-manager-codec.ts": {
+      "blob": "c28e5f22ea4d3a17b082fb4030c9ada53f95b9de",
+      "bytes": 17481,
+      "sha256": "29981b50bb545ad88cab127fb56377d627009bd62d77489fa656f9e32ede5c97"
+    },
+    "src/agents/sessions/session-manager-jsonl.ts": {
+      "blob": "406eea7bd4133ded7e7c2e0e60031390b155aa1c",
+      "bytes": 710,
+      "sha256": "3aa8e3d95e316a9d58527c77fc5d19a0bf0e2a1d0cf8dacc7d5218fa16520dff"
+    },
+    "src/agents/sessions/tools/file-tool-abort.ts": {
+      "blob": "94dcc8c19e9b1cdf4abade881fc163babc215519",
+      "bytes": 155,
+      "sha256": "7c4193daa81fb8adea8532baaed9cd7470970efe7f48452b5e3947b51884561c"
+    },
+    "src/agents/sessions/tools/file-write-verification.ts": {
+      "blob": "a53d2300c0815619aa0bc068c88396559cb0e601",
+      "bytes": 1558,
+      "sha256": "977401f79252d77058a3b0d1b67b358074ad8fa788c2e2e5ef8e8a6dcd8a1a1b"
+    },
+    "src/agents/sessions/tools/limits.ts": {
+      "blob": "04cc1bbae102ca15007124f7de69de6e2ccf4d01",
+      "bytes": 292,
+      "sha256": "6d55f8cc43c295fda7741f3463a5b6e1530a282d5ad04f9abe69f25fda713968"
+    },
+    "src/agents/sessions/tools/read-page.ts": {
+      "blob": "b03ef1dccf220cfaa7e2f5379de7c11014546348",
+      "bytes": 7872,
+      "sha256": "6c72b775a3bd591e54854acd1247f3a727c1dca0c9da7dfc84c592bb029c555f"
+    },
+    "src/agents/sessions/tools/read-text-capture.ts": {
+      "blob": "368a7cc92d21c9a4fae52dad111b61cc7fe0afd0",
+      "bytes": 5750,
+      "sha256": "8a16fd2ddc28cef72f9b8f0b77662e57cf3c8873a81917e22c990d77194ed5af"
+    },
+    "src/agents/sessions/tools/read.ts": {
+      "blob": "7db49059d98388954a10c5f43bfaec8e1aed2ac7",
+      "bytes": 34735,
+      "sha256": "cb7b94418b3d01cdb705ab8281174070b0a2d651fe4591867843f407332391c4"
+    },
+    "src/agents/sessions/tools/tool-definition-wrapper.ts": {
+      "blob": "ad0fc4750747a37f5fd7cd2a97023a382b25b161",
+      "bytes": 2599,
+      "sha256": "f5e2dd22ca6a9769bad1fd8277b96e6a8eeb4e5573a433b03e4e5b009cb415e6"
+    },
+    "src/agents/sessions/tools/truncate.ts": {
+      "blob": "4adc8f18d1533903c7079cedd088eee000fa5480",
+      "bytes": 178,
+      "sha256": "dd365e1520357ecd198377c8776e76ced415e28170348f1cba5926cb77549be8"
+    },
+    "src/agents/sessions/tools/write.ts": {
+      "blob": "15c5960c849db57d57ce5f3641f0d68f21820ed9",
+      "bytes": 8855,
+      "sha256": "3cfb399dfe01bedbf9ce97af9ca1f2ad370992c2bee18558b0dc8b55b44e4e78"
+    }
+  }
+}

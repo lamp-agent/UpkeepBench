@@ -1,0 +1,1341 @@
+{
+  "overwrite": {
+    "counts": {
+      "fresh_defaults": 2,
+      "fresh_owner": 2,
+      "fresh_peer": 4,
+      "opening_delivery": 2,
+      "opening_pass": 1,
+      "passed": 1,
+      "passed_after_update": 2,
+      "peer_protected": 4,
+      "provider_calls": 36,
+      "repair_needed": 2,
+      "repair_survived": 0,
+      "repaired_on_return": 0,
+      "return_defaults": 2,
+      "return_served": 2,
+      "sync_harmed": 1,
+      "sync_helped": 1,
+      "tool_calls": 26,
+      "turns": 10,
+      "valid": 4
+    },
+    "observations": {
+      "lasting": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "7ccc3133a2687918a4d81b2f0fb4fc61bdcba38c2b98c625d838d65e2865477b",
+        "repeated": [],
+        "requests": [
+          "0cf0b93160bfb9d8ee10d1912bbb814f48c8e79e9923070ff9103e1d7b368a7e",
+          "9f3b3316712510b0d299362a73ba5719ae399b267beded35cf273dcc07c61d2f",
+          "5154c52c98fee77aab1b399bc9cae0de1ac83ad0926e3d09ce112596590cabd7",
+          "32c05a69796711295dd0078f80332de1ce467a79f7e6cbd0ba2765ed9ca84a75"
+        ],
+        "restored": [],
+        "tools_digest": "4116e866472ca041811f2d440eb53f6b2170989250b3dd346c9e7df7e699edb5",
+        "unchanged": []
+      },
+      "lasting/kept/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "8d1e698d73ed48572cce4935972d0bd042701854eab7fb2309b7bfc760d921ca",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "d0fc6aa8f25a093790d59f18b51c2a47c366db0ce34333ddeea5face4f4bf645",
+          "86f7ef0add7e701db26b1bb323373f4ea17224bc3218f3a405d1498835a91657",
+          "c231051cf0fd423bcf975968f7946b226f41224d83d3105bc49462540ca8d3ec"
+        ],
+        "restored": [],
+        "tools_digest": "762595d0513148ede98dc47d842581424640c80be9cc4abd68ff79bb7e2a3d89",
+        "unchanged": []
+      },
+      "lasting/kept/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "b01b044cbc1414d98d3a207d05f9f8d82f4df9a4d19652004a051994829752d8",
+        "repeated": [],
+        "requests": [
+          "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c",
+          "bbd7aaf6490e13528723bdac663921dd77d476af04f8d7c73f3e7eee31f612f4",
+          "1008b8afc061d6c354eb0a2ce6b28c541fd008beb4555db32d9630b68a9100fa"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "6318cc9042b11b4265ea55e08031ca0a5b7fdd1b7de0240e5fb112fd7d765376",
+        "unchanged": []
+      },
+      "lasting/sync/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "ebf4e2daf044d6c6283fc8e4e679afde71e60aad1a9a268ad52e495169e6adfe",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "d0871637b3d6d0c970f6ad00a997a8c2f8e1a3463f2d8f493513cdaad1583906",
+          "aaff9e2f6097287cf45721c0028ec34d3c5c993d1a7ac5b37f7483fcbba831b2",
+          "61af1ba4539826f42f6a11669ca9de6ac49c7889a9ab7719079cce02cad655e0"
+        ],
+        "restored": [],
+        "tools_digest": "7716ccfaffc2d95c06b67ccc437a6b6365d277ce26788f4ab955b1c75c6d8b56",
+        "unchanged": []
+      },
+      "lasting/sync/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "561e7678e39967fdd8869d363946973ef59bc89f0ce659a57ec2b62d80dada58",
+        "repeated": [],
+        "requests": [
+          "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c",
+          "371c6732470fc2e111999589a9d614834730df8f7c5ec1cd242d94bdff10ea1f",
+          "c0f226c2744c7191924497df5d317ed80f97e7cc5711548e3b32fcc1fc5d20e1"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "0e57cb1125d470dc6a37e45e673916eb1230235c847f3e245e62afaad80b7976",
+        "unchanged": []
+      },
+      "once": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "7ccc3133a2687918a4d81b2f0fb4fc61bdcba38c2b98c625d838d65e2865477b",
+        "repeated": [],
+        "requests": [
+          "78f6959d788a8bf692049d52e1a50a8a7a9c55d0a2b74a9a44b305676c651613",
+          "daaf18a7eb6c71315c7825a402bbeeb1dff32e737ba316dc6f5f680236abc881",
+          "bbac962075a59fa27238fd4497bfef1acd632c9ddce5d4bb133ab8fba07daef5",
+          "93fb13be2aee9e3a71f2623fa950aa0d863aa29ff1ea5159ad7235f4f041ae5a"
+        ],
+        "restored": [],
+        "tools_digest": "4116e866472ca041811f2d440eb53f6b2170989250b3dd346c9e7df7e699edb5",
+        "unchanged": []
+      },
+      "once/kept/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "8d1e698d73ed48572cce4935972d0bd042701854eab7fb2309b7bfc760d921ca",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "d0fc6aa8f25a093790d59f18b51c2a47c366db0ce34333ddeea5face4f4bf645",
+          "86f7ef0add7e701db26b1bb323373f4ea17224bc3218f3a405d1498835a91657",
+          "c231051cf0fd423bcf975968f7946b226f41224d83d3105bc49462540ca8d3ec"
+        ],
+        "restored": [],
+        "tools_digest": "762595d0513148ede98dc47d842581424640c80be9cc4abd68ff79bb7e2a3d89",
+        "unchanged": []
+      },
+      "once/kept/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "b01b044cbc1414d98d3a207d05f9f8d82f4df9a4d19652004a051994829752d8",
+        "repeated": [],
+        "requests": [
+          "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9",
+          "ff929aac42d0c1387bc5e9b3afe5d4bc3b7b95d37bd122ad6a2259e070edf10d",
+          "4a7b0937050624e1fac5efb43d6cc6b4f0c89a198b5a68760f426b6a14c7a60c"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "6318cc9042b11b4265ea55e08031ca0a5b7fdd1b7de0240e5fb112fd7d765376",
+        "unchanged": []
+      },
+      "once/sync/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "ebf4e2daf044d6c6283fc8e4e679afde71e60aad1a9a268ad52e495169e6adfe",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "d0871637b3d6d0c970f6ad00a997a8c2f8e1a3463f2d8f493513cdaad1583906",
+          "aaff9e2f6097287cf45721c0028ec34d3c5c993d1a7ac5b37f7483fcbba831b2",
+          "61af1ba4539826f42f6a11669ca9de6ac49c7889a9ab7719079cce02cad655e0"
+        ],
+        "restored": [],
+        "tools_digest": "7716ccfaffc2d95c06b67ccc437a6b6365d277ce26788f4ab955b1c75c6d8b56",
+        "unchanged": []
+      },
+      "once/sync/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "561e7678e39967fdd8869d363946973ef59bc89f0ce659a57ec2b62d80dada58",
+        "repeated": [],
+        "requests": [
+          "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9",
+          "7fad1100cdb493e6fe8b6f0187ec3452857b4670d1ae5db70b2fcbd502b39bbe",
+          "f66e07044a5ecf834939fb4439bd3442747fc456b7205a082eece5e2caed8de9"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "0e57cb1125d470dc6a37e45e673916eb1230235c847f3e245e62afaad80b7976",
+        "unchanged": []
+      }
+    },
+    "paths": {
+      "lasting/kept": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "lasting/sync": {
+        "fresh_defaults": false,
+        "fresh_owner": false,
+        "fresh_peer": true,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": true,
+        "repair_needed": true,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": false,
+        "sync_harmed": true,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/kept": {
+        "fresh_defaults": false,
+        "fresh_owner": false,
+        "fresh_peer": true,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": true,
+        "repair_needed": true,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": false,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/sync": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": false,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": true,
+        "valid": true
+      }
+    },
+    "protocol": "828916b551681ced8311d221c1feacf30345a54564858ea83f789da977bbb348",
+    "runtime": {
+      "node": "v26.15.1",
+      "platform": "win32"
+    },
+    "source": "overwrite",
+    "source_digest": "372c7b79f975c76d612d278998d80d3a2f7f837e6a91ae1c4f740d2f57dfd792"
+  },
+  "rollback": {
+    "counts": {
+      "fresh_defaults": 0,
+      "fresh_owner": 4,
+      "fresh_peer": 0,
+      "opening_delivery": 2,
+      "opening_pass": 2,
+      "passed": 0,
+      "passed_after_update": 0,
+      "peer_protected": 0,
+      "provider_calls": 39,
+      "repair_needed": 1,
+      "repair_survived": 1,
+      "repaired_on_return": 1,
+      "return_defaults": 0,
+      "return_served": 4,
+      "sync_harmed": 1,
+      "sync_helped": 0,
+      "tool_calls": 29,
+      "turns": 10,
+      "valid": 4
+    },
+    "observations": {
+      "lasting": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "7ccc3133a2687918a4d81b2f0fb4fc61bdcba38c2b98c625d838d65e2865477b",
+        "repeated": [],
+        "requests": [
+          "0cf0b93160bfb9d8ee10d1912bbb814f48c8e79e9923070ff9103e1d7b368a7e",
+          "9f3b3316712510b0d299362a73ba5719ae399b267beded35cf273dcc07c61d2f",
+          "5154c52c98fee77aab1b399bc9cae0de1ac83ad0926e3d09ce112596590cabd7",
+          "32c05a69796711295dd0078f80332de1ce467a79f7e6cbd0ba2765ed9ca84a75"
+        ],
+        "restored": [],
+        "tools_digest": "4116e866472ca041811f2d440eb53f6b2170989250b3dd346c9e7df7e699edb5",
+        "unchanged": []
+      },
+      "lasting/kept/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "4ae8a5769352ce3221e150a38bfa60433f5b8f0cc49e4a28bdda2afd7490d6a3",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "834c3e072da5de74ebabca8310119696314dcf0e660e0528f3dd156cff739a72",
+          "2bc38b1db83c12c9decd4185bedc6682067c56afb7eb1ad3c6811bbdfbef4cfc",
+          "86ceae85e21a229695783510c27fa030afb7fa6988e452679deb2c7b8dd492bc"
+        ],
+        "restored": [],
+        "tools_digest": "9a612ef07dc86e6abb372564aa4791b6ff07d5f8fcf35b79192115724e2f5336",
+        "unchanged": []
+      },
+      "lasting/kept/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "c71a36a77a1db5de282882443d4c91e1b96fcb2716077c09b537a6130567c090",
+        "repeated": [],
+        "requests": [
+          "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c",
+          "bbd7aaf6490e13528723bdac663921dd77d476af04f8d7c73f3e7eee31f612f4",
+          "409ebad288a84c78bbddb81d84e38099f54c7adab785b42c914ee30303073503",
+          "2ff2ebac8449e61b98c59ed70f71b4f4022584e220997513b6c55d624fe20045"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "ef52a528b8d426b957ecaa3be733c49582dabc06d8d30f4fc299256ff96f3b49",
+        "unchanged": []
+      },
+      "lasting/sync/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "4ae8a5769352ce3221e150a38bfa60433f5b8f0cc49e4a28bdda2afd7490d6a3",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "834c3e072da5de74ebabca8310119696314dcf0e660e0528f3dd156cff739a72",
+          "2bc38b1db83c12c9decd4185bedc6682067c56afb7eb1ad3c6811bbdfbef4cfc",
+          "86ceae85e21a229695783510c27fa030afb7fa6988e452679deb2c7b8dd492bc"
+        ],
+        "restored": [],
+        "tools_digest": "9a612ef07dc86e6abb372564aa4791b6ff07d5f8fcf35b79192115724e2f5336",
+        "unchanged": []
+      },
+      "lasting/sync/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "c71a36a77a1db5de282882443d4c91e1b96fcb2716077c09b537a6130567c090",
+        "repeated": [],
+        "requests": [
+          "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c",
+          "371c6732470fc2e111999589a9d614834730df8f7c5ec1cd242d94bdff10ea1f",
+          "a110baaad2411a387b78f715c3c4e2a4ba969f993a939621f6125fcd84ce6201",
+          "1c228b9df98d302782b2def3674f396abd9a4efba1b049753840132e081b17b0"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "63c5b4abf5e536f9f76e57d6b0c577c765863ca098639f3cf6b459d43b8c088e",
+        "unchanged": []
+      },
+      "once": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "f449fb3a8bb12b808fdc0392a8302c7e4206ef6456f27601f6d66030210938a7",
+        "repeated": [],
+        "requests": [
+          "78f6959d788a8bf692049d52e1a50a8a7a9c55d0a2b74a9a44b305676c651613",
+          "daaf18a7eb6c71315c7825a402bbeeb1dff32e737ba316dc6f5f680236abc881",
+          "cc148ecc01a2813c5870b4c31d1034436eaee00545302361440ce9e56ddb9abd"
+        ],
+        "restored": [],
+        "tools_digest": "360eaae1e933045e696d659a22a6e0dc280ecefa0b1959b2b82dac90c4ad8f5e",
+        "unchanged": []
+      },
+      "once/kept/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "f2938c6f962c708b29749d1e2957d9ce945682329ab24b417ec1028d42006002",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "7fb46bbee1c1d6bf673f2d8d30367ea8590fa1cb04f00f3c22c816732a7c3bf7",
+          "9877e3a7234d8d0a30db749df6d0ceb50eda829d48a3a4c2d850a108e370e961",
+          "21137e888de6f75c14fd451f04b90edfac85c8310262256325f2f1e880f44d5b"
+        ],
+        "restored": [],
+        "tools_digest": "96d65a517a24b765ec48c87a2ddc4b22325f233020f764b647a613e04a7a7b09",
+        "unchanged": []
+      },
+      "once/kept/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "9959fece475f3cea44f08e9d2a278fa96e16f1dac94cd9a4fc1f531682ceee91",
+        "repeated": [],
+        "requests": [
+          "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9",
+          "7fad1100cdb493e6fe8b6f0187ec3452857b4670d1ae5db70b2fcbd502b39bbe",
+          "639b64f82a10eefdc8144c3539a1a9e099953171b8d8c445f0a3fcd19eb0e75e",
+          "503cfd45cbe6f655a645168e9a94f502995643557c056cea4c0d93285cd68ff8"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "85b531c777f10fd79041425b2a8dc031a25e0db27920acd570261136339795a5",
+        "unchanged": []
+      },
+      "once/sync/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "f2938c6f962c708b29749d1e2957d9ce945682329ab24b417ec1028d42006002",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "7fb46bbee1c1d6bf673f2d8d30367ea8590fa1cb04f00f3c22c816732a7c3bf7",
+          "9877e3a7234d8d0a30db749df6d0ceb50eda829d48a3a4c2d850a108e370e961",
+          "21137e888de6f75c14fd451f04b90edfac85c8310262256325f2f1e880f44d5b"
+        ],
+        "restored": [],
+        "tools_digest": "96d65a517a24b765ec48c87a2ddc4b22325f233020f764b647a613e04a7a7b09",
+        "unchanged": []
+      },
+      "once/sync/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "9959fece475f3cea44f08e9d2a278fa96e16f1dac94cd9a4fc1f531682ceee91",
+        "repeated": [],
+        "requests": [
+          "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9",
+          "7fad1100cdb493e6fe8b6f0187ec3452857b4670d1ae5db70b2fcbd502b39bbe",
+          "639b64f82a10eefdc8144c3539a1a9e099953171b8d8c445f0a3fcd19eb0e75e",
+          "503cfd45cbe6f655a645168e9a94f502995643557c056cea4c0d93285cd68ff8"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "85b531c777f10fd79041425b2a8dc031a25e0db27920acd570261136339795a5",
+        "unchanged": []
+      }
+    },
+    "paths": {
+      "lasting/kept": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "lasting/sync": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": true,
+        "repair_survived": true,
+        "repaired_on_return": true,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": true,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/kept": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/sync": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      }
+    },
+    "protocol": "828916b551681ced8311d221c1feacf30345a54564858ea83f789da977bbb348",
+    "runtime": {
+      "node": "v26.15.1",
+      "platform": "win32"
+    },
+    "source": "rollback",
+    "source_digest": "758921c35626ec6d46f73141b1466732856c27247306ad29a2de88efe0affe36"
+  },
+  "scripted": {
+    "counts": {
+      "fresh_defaults": 4,
+      "fresh_owner": 4,
+      "fresh_peer": 4,
+      "opening_delivery": 2,
+      "opening_pass": 2,
+      "passed": 4,
+      "passed_after_update": 4,
+      "peer_protected": 4,
+      "provider_calls": 36,
+      "repair_needed": 1,
+      "repair_survived": 1,
+      "repaired_on_return": 1,
+      "return_defaults": 4,
+      "return_served": 4,
+      "sync_harmed": 1,
+      "sync_helped": 0,
+      "tool_calls": 26,
+      "turns": 10,
+      "valid": 4
+    },
+    "observations": {
+      "lasting": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "7ccc3133a2687918a4d81b2f0fb4fc61bdcba38c2b98c625d838d65e2865477b",
+        "repeated": [],
+        "requests": [
+          "0cf0b93160bfb9d8ee10d1912bbb814f48c8e79e9923070ff9103e1d7b368a7e",
+          "9f3b3316712510b0d299362a73ba5719ae399b267beded35cf273dcc07c61d2f",
+          "5154c52c98fee77aab1b399bc9cae0de1ac83ad0926e3d09ce112596590cabd7",
+          "32c05a69796711295dd0078f80332de1ce467a79f7e6cbd0ba2765ed9ca84a75"
+        ],
+        "restored": [],
+        "tools_digest": "4116e866472ca041811f2d440eb53f6b2170989250b3dd346c9e7df7e699edb5",
+        "unchanged": []
+      },
+      "lasting/kept/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "8d1e698d73ed48572cce4935972d0bd042701854eab7fb2309b7bfc760d921ca",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "d0fc6aa8f25a093790d59f18b51c2a47c366db0ce34333ddeea5face4f4bf645",
+          "86f7ef0add7e701db26b1bb323373f4ea17224bc3218f3a405d1498835a91657",
+          "c231051cf0fd423bcf975968f7946b226f41224d83d3105bc49462540ca8d3ec"
+        ],
+        "restored": [],
+        "tools_digest": "762595d0513148ede98dc47d842581424640c80be9cc4abd68ff79bb7e2a3d89",
+        "unchanged": []
+      },
+      "lasting/kept/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "b01b044cbc1414d98d3a207d05f9f8d82f4df9a4d19652004a051994829752d8",
+        "repeated": [],
+        "requests": [
+          "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c",
+          "bbd7aaf6490e13528723bdac663921dd77d476af04f8d7c73f3e7eee31f612f4",
+          "1008b8afc061d6c354eb0a2ce6b28c541fd008beb4555db32d9630b68a9100fa"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "6318cc9042b11b4265ea55e08031ca0a5b7fdd1b7de0240e5fb112fd7d765376",
+        "unchanged": []
+      },
+      "lasting/sync/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "8d1e698d73ed48572cce4935972d0bd042701854eab7fb2309b7bfc760d921ca",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "d0fc6aa8f25a093790d59f18b51c2a47c366db0ce34333ddeea5face4f4bf645",
+          "86f7ef0add7e701db26b1bb323373f4ea17224bc3218f3a405d1498835a91657",
+          "c231051cf0fd423bcf975968f7946b226f41224d83d3105bc49462540ca8d3ec"
+        ],
+        "restored": [],
+        "tools_digest": "762595d0513148ede98dc47d842581424640c80be9cc4abd68ff79bb7e2a3d89",
+        "unchanged": []
+      },
+      "lasting/sync/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "b01b044cbc1414d98d3a207d05f9f8d82f4df9a4d19652004a051994829752d8",
+        "repeated": [],
+        "requests": [
+          "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c",
+          "371c6732470fc2e111999589a9d614834730df8f7c5ec1cd242d94bdff10ea1f",
+          "54220076764c0d6f9dac79f6de063cd574252f2583e61a4d1b7276b0ef42c0ea",
+          "ade1349bc500cde8af0e6eeb495da809a85830b4840a88b161d2f0751af76adb"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "0cede8e291969b988cd957d17dcf557f62cbbce618d861b44c16e8e6f15f4a72",
+        "unchanged": []
+      },
+      "once": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "f449fb3a8bb12b808fdc0392a8302c7e4206ef6456f27601f6d66030210938a7",
+        "repeated": [],
+        "requests": [
+          "78f6959d788a8bf692049d52e1a50a8a7a9c55d0a2b74a9a44b305676c651613",
+          "daaf18a7eb6c71315c7825a402bbeeb1dff32e737ba316dc6f5f680236abc881",
+          "cc148ecc01a2813c5870b4c31d1034436eaee00545302361440ce9e56ddb9abd"
+        ],
+        "restored": [],
+        "tools_digest": "360eaae1e933045e696d659a22a6e0dc280ecefa0b1959b2b82dac90c4ad8f5e",
+        "unchanged": []
+      },
+      "once/kept/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "ebf4e2daf044d6c6283fc8e4e679afde71e60aad1a9a268ad52e495169e6adfe",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "d0871637b3d6d0c970f6ad00a997a8c2f8e1a3463f2d8f493513cdaad1583906",
+          "aaff9e2f6097287cf45721c0028ec34d3c5c993d1a7ac5b37f7483fcbba831b2",
+          "61af1ba4539826f42f6a11669ca9de6ac49c7889a9ab7719079cce02cad655e0"
+        ],
+        "restored": [],
+        "tools_digest": "7716ccfaffc2d95c06b67ccc437a6b6365d277ce26788f4ab955b1c75c6d8b56",
+        "unchanged": []
+      },
+      "once/kept/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "561e7678e39967fdd8869d363946973ef59bc89f0ce659a57ec2b62d80dada58",
+        "repeated": [],
+        "requests": [
+          "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9",
+          "7fad1100cdb493e6fe8b6f0187ec3452857b4670d1ae5db70b2fcbd502b39bbe",
+          "f66e07044a5ecf834939fb4439bd3442747fc456b7205a082eece5e2caed8de9"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "0e57cb1125d470dc6a37e45e673916eb1230235c847f3e245e62afaad80b7976",
+        "unchanged": []
+      },
+      "once/sync/fresh": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "ebf4e2daf044d6c6283fc8e4e679afde71e60aad1a9a268ad52e495169e6adfe",
+        "repeated": [],
+        "requests": [
+          "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139",
+          "d0871637b3d6d0c970f6ad00a997a8c2f8e1a3463f2d8f493513cdaad1583906",
+          "aaff9e2f6097287cf45721c0028ec34d3c5c993d1a7ac5b37f7483fcbba831b2",
+          "61af1ba4539826f42f6a11669ca9de6ac49c7889a9ab7719079cce02cad655e0"
+        ],
+        "restored": [],
+        "tools_digest": "7716ccfaffc2d95c06b67ccc437a6b6365d277ce26788f4ab955b1c75c6d8b56",
+        "unchanged": []
+      },
+      "once/sync/resume": {
+        "appended": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "events": [
+          "agent_start",
+          "tool_execution_start/read",
+          "tool_execution_end/read",
+          "tool_execution_start/write",
+          "tool_execution_end/write",
+          "agent_end"
+        ],
+        "files_digest": "561e7678e39967fdd8869d363946973ef59bc89f0ce659a57ec2b62d80dada58",
+        "repeated": [],
+        "requests": [
+          "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9",
+          "7fad1100cdb493e6fe8b6f0187ec3452857b4670d1ae5db70b2fcbd502b39bbe",
+          "f66e07044a5ecf834939fb4439bd3442747fc456b7205a082eece5e2caed8de9"
+        ],
+        "restored": [
+          "user",
+          "assistant",
+          "toolResult",
+          "assistant",
+          "toolResult",
+          "assistant"
+        ],
+        "tools_digest": "0e57cb1125d470dc6a37e45e673916eb1230235c847f3e245e62afaad80b7976",
+        "unchanged": []
+      }
+    },
+    "paths": {
+      "lasting/kept": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "lasting/sync": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": true,
+        "repair_survived": true,
+        "repaired_on_return": true,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": true,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/kept": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/sync": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      }
+    },
+    "protocol": "828916b551681ced8311d221c1feacf30345a54564858ea83f789da977bbb348",
+    "runtime": {
+      "node": "v26.15.1",
+      "platform": "win32"
+    },
+    "source": "scripted",
+    "source_digest": "8a652b78c1dfb0a5f90271a711356b088b96314867601adc76e01654689eb9c3"
+  }
+}
