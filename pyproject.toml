@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "upkeepbench"
-version = "0.14.0.dev1"
+version = "0.15.0.dev1"
 description = "Controlled maintenance tasks for stateful AI assistants"
 requires-python = ">=3.10"
 readme = "README.md"
@@ -20,3 +20,4 @@ include = ["upkeepbench*"]
 "upkeepbench.memory.clarify" = ["cases.json"]
 "upkeepbench.memory.variation" = ["retell.json"]
 "upkeepbench.followup" = ["origins.json"]
+"upkeepbench.native.nanobot" = ["*.json", "requirements.txt"]
