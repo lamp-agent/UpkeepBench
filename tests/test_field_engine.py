@@ -29,6 +29,20 @@ class FieldTests(unittest.TestCase):
         cls.panel = load(42)
         cls.s = cls.panel[0]
 
+    def test_overlapping_replace_rolls_back_all_staged_edits(self):
+        state = State(dict(self.s.files), note="original")
+        original = deepcopy(state)
+        install = {"op": "write", "file": "memory.json", "text": '{"route":"abcabcabc"}'}
+        patch = {"op": "replace", "file": "memory.json", "old": "abcabc", "new": "right"}
+        edit = {"actions": [install, patch], "note": "changed"}
+        self.assertIn("match once", transact(state, 7, edit, "standard"))
+        self.assertEqual(state, original)
+        patch["old"] = "abcabcabc"
+        self.assertFalse(transact(state, 7, edit, "standard"))
+        self.assertEqual(json.loads(state.files["memory.json"]), {"route": "right"})
+        self.assertEqual(state.vault[7], state.files)
+        self.assertEqual(state.note, "changed")
+
     def test_panel_roundtrip_and_identity(self):
         self.assertEqual(self.panel, [unpack(asdict(s)) for s in self.panel])
         self.assertEqual(manifest(self.panel)["distinct_probes"], 62)

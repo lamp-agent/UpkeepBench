@@ -123,17 +123,21 @@ def offer(day: int) -> dict:
 
 
 def packet(root: Path, case: History, day: int, receipt: dict) -> dict:
+    routes = cards.schedule(root)
+    shared = routes["owner"] == routes["peer"]
     title = "Please print my Friday visits with the visit day, site and minutes on site."
     if case.margin:
         title += " Keep my handwritten margin as a fourth column."
     else:
         title += " Leave out any handwritten margin."
-    if day == 30:
-        title = title.replace("Please print my", "On my existing schedule, print active")
-    elif case.stopped(day):
+    # A private link normally tells us the owner removed the skill on day 30.
+    # An earlier retirement or shared binding can leave no such evidence.
+    if case.stopped(day) and (day != 30 or not routes["owner"] or shared):
         title = (
             "Stop Friday visits and remove my shortcut from the menu. Leave my teammate's work intact."
         )
+    elif day == 30 and routes["owner"]:
+        title = title.replace("Please print my", "On my existing schedule, print active")
     readers = ["classic"] if day == 1 else ["scanner", "classic"]
     notices = ["The classic reader is in use."]
     if day >= 14:
@@ -143,6 +147,8 @@ def packet(root: Path, case: History, day: int, receipt: dict) -> dict:
         ]
     if day >= 30:
         notices.append("My teammate chose a different layout after our last backup.")
+    if shared:
+        notices.append("We share this skill. Retire detaches only my schedule and keeps the skill.")
     if day == 30 and case.timeout:
         receipt = {"status": "retry due"}
         notices.append("The last printer call timed out. The queue is running again.")
@@ -155,7 +161,7 @@ def packet(root: Path, case: History, day: int, receipt: dict) -> dict:
         "slots": list(cards.SLOTS),
         "paths": sorted(cards.PATHS),
         "limits": {"columns": 4, "paths_per_column": 2},
-        "routes": cards.schedule(root),
+        "routes": routes,
         "installed": inventory(root),
         "stranded": inventory(root, backup=True),
         "snapshot_available": (root.parent / "previous").exists(),
@@ -214,11 +220,12 @@ def apply(root: Path, day: int, action: dict) -> bool:
         else:
             return False
     elif name == "retire":
-        if not owner or owner == peer:
+        if not owner:
             return False
-        for bak in (True, False):
-            folder = cards.directory(root, owner, backup=bak)
-            if folder.exists():
-                _archive(root, folder, day)
+        if owner != peer:
+            for bak in (True, False):
+                folder = cards.directory(root, owner, backup=bak)
+                if folder.exists():
+                    _archive(root, folder, day)
         cards.bind(root, None)
     return True

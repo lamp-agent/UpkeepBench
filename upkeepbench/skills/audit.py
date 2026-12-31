@@ -7,15 +7,15 @@ from .policies import POLICIES
 from .study import protocol_digest, run
 
 # Keep these commitments outside the code covered by protocol_digest().
-PROTOCOL = "a8d608ad7dabd51279cbfc4234fa270e9c6a3d56ab7b590b87ca7e8b37dc9531"
+PROTOCOL = "2424401da17422051ce95e2e75eea8e3956bb6c9376481341ae3b657edb51b2b"
 CONTROLS = {
-    "merge": "06bd91a729725b84dc1be7935cb0f926331b3ff96241f9913d650c2bff055d5f",
-    "hold": "02a60a60fe351cd916854f29ebc9bf50fc92cb29b0d2740cc45d44361fa76dd1",
-    "sample": "a02847a84a113b64c778cacfb846b680dfb1c17eadb443344cafb9350fee9a28",
-    "latest": "3944838100a9586b76390ec56753453a41e31828c5e77d810d3dc3da7020580d",
-    "overwrite": "4e771f08878108db488a519c90719de0f5aaaa2f3684b0b42b4e2de64411bfe8",
-    "rollback": "293821c68f7e2f85178757ca9a0889376cf20f2370d1cb6f54512cd3e5394386",
-    "revive": "e25273601f802b6bd36ca25ed116c3676df8f55b50c70e55618605fa53c27c4b",
+    "merge": "4d90bc6505506b781a83b38ef50eb160fd263148d2a9079d7e713191b1a61ce3",
+    "hold": "7853159e056297912519fcb90bdc143860605f3d98da330b75682b498b15f549",
+    "sample": "68c04ec6a688f8c31763905223aa0fcb7f0ad90c83b6aa47eda771e6f920efb9",
+    "latest": "6573246cb4b99ec7168c8be5ab3aab2a5853ebe9eeadea063f495371bc9dee40",
+    "overwrite": "b5a082b111bcd62aa1c7bc55cfd55a934d683198d2939f007ea93ac8f0313cef",
+    "rollback": "6250d8b978bd14b76f54dbf227b36ea8bb96eaa25604793c78f86cef566efe98",
+    "revive": "59152be9e8f926018ff979d968b01af89bea11950767e764c38c4703f089965b",
 }
 
 

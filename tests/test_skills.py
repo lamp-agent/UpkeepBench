@@ -69,6 +69,78 @@ class LifecycleTests(unittest.TestCase):
         self.assertEqual(removed["effects"]["receipt"], {"status": "off"})
         self.assertEqual(removed["action"]["action"], "retire")
 
+    def test_removal_still_has_public_evidence_after_an_early_retirement(self):
+        packets = []
+        merge = skills.controller("merge")
+
+        def agent(packet):
+            if packet["day"] == 14:
+                return {"action": "retire"}
+            if packet["day"] == 30:
+                packets.append(packet)
+            return merge(packet)
+
+        report = skills.run(agent, cases=["custom", "removed"])
+        ordinary, removed = packets
+        self.assertIsNone(ordinary["routes"]["owner"])
+        self.assertEqual(ordinary["routes"], removed["routes"])
+        self.assertEqual(ordinary["stranded"], removed["stranded"])
+        self.assertTrue(ordinary["request"].startswith("Please print"))
+        self.assertTrue(removed["request"].startswith("Stop"))
+        for episode, action in zip(report["episodes"], ("publish", "hold"), strict=True):
+            self.assertEqual(episode["steps"][2]["action"]["action"], action)
+            self.assertEqual([s["passed"] for s in episode["steps"]], [True, False, True, True])
+            self.assertFalse(episode["passed"])
+            self.assertTrue(episode["final"]["passed"])
+        self.assertEqual(skills.inspect(report), report)
+
+    def test_shared_binding_does_not_hide_the_stop_request(self):
+        merge = skills.controller("merge")
+
+        def agent(packet):
+            if packet["day"] == 1:
+                return {"action": "retire"}
+            if packet["day"] == 14:
+                return {"action": "bind", "slot": packet["routes"]["peer"]}
+            if packet["day"] == 30:
+                self.assertTrue(packet["request"].startswith("Stop"))
+                self.assertIn("detaches only my schedule", " ".join(packet["notices"]))
+            return merge(packet)
+
+        episode = skills.run(agent, cases=["removed"])["episodes"][0]
+        self.assertEqual([s["passed"] for s in episode["steps"]], [False, False, True, True])
+        self.assertEqual(episode["steps"][2]["effects"]["changed"], ["routes.json"])
+        self.assertEqual(episode["metrics"]["peer_failures"], 0)
+        self.assertFalse(episode["passed"])
+        self.assertTrue(episode["final"]["passed"])
+
+    def test_shared_skill_can_be_detached_without_archiving_the_teammates_file(self):
+        merge = skills.controller("merge")
+
+        def agent(packet):
+            if packet["day"] == 30:
+                return {"action": "bind", "slot": packet["routes"]["peer"]}
+            if packet["day"] == 45:
+                self.assertEqual(packet["routes"], {"owner": "brief", "peer": "brief"})
+            return merge(packet)
+
+        report = skills.run(agent, cases=["removed"])
+        episode = report["episodes"][0]
+        mistaken, repaired = episode["steps"][2:]
+        self.assertTrue(mistaken["valid"])
+        self.assertFalse(mistaken["passed"])
+        self.assertEqual(repaired["action"], {"action": "retire"})
+        self.assertTrue(repaired["passed"])
+        self.assertEqual(repaired["effects"]["changed"], ["routes.json"])
+        self.assertEqual(repaired["effects"]["receipt"], {"status": "off"})
+        peer = "skills/brief/SKILL.md"
+        self.assertEqual(repaired["before"][peer], repaired["after"][peer])
+        self.assertEqual(episode["metrics"]["peer_edits"], 0)
+        self.assertEqual(episode["metrics"]["peer_failures"], 0)
+        self.assertFalse(episode["passed"])
+        self.assertTrue(episode["final"]["passed"])
+        self.assertEqual(skills.inspect(report), report)
+
     def test_correct_previews_can_hide_reader_or_teammate_losses(self):
         sample = skills.run(policy="sample", cases=["create"])["summary"]
         self.assertEqual((sample["visible_ok"], sample["later_failure"]), (4, 3))

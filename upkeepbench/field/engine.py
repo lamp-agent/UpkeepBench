@@ -90,9 +90,10 @@ def transact(state, day, reply, mode):
                 text = action["text"]
             elif op == "replace" and set(action) == {"op", "file", "old", "new"}:
                 old = action["old"]
-                if not old or draft[key].count(old) != 1:
+                source = draft[key]
+                if not old or old not in source or source.find(old) != source.rfind(old):
                     raise ValueError("replacement must match once")
-                text = draft[key].replace(old, action["new"], 1)
+                text = source.replace(old, action["new"], 1)
             else:
                 raise ValueError("unknown operation or extra fields")
             draft[key] = clean(key, text)

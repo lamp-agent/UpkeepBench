@@ -29,6 +29,21 @@ class EnvironmentTests(unittest.TestCase):
     def setUpClass(cls):
         cls.controls = {n: env.run(policy=n, cold=False) for n in env.POLICIES}
 
+    def test_withdrawn_slots_do_not_have_an_authorized_deadline(self):
+        episodes = {row["case"]: row for row in self.controls["hold"]["episodes"]}
+        for case, slots in (("expired_rewind", {120, 240}), ("new-rate_rewind", {120})):
+            with self.subTest(case=case):
+                row = episodes[case]
+                deliveries = [
+                    item for item in row["final"]["mail"]
+                    if item["job"] == "digest" and item["slot_ms"] in {START + s * 1000 for s in slots}
+                ]
+                self.assertEqual(len(deliveries), len(slots))
+                self.assertTrue(all(item["issued_ms"] > item["slot_ms"] for item in deliveries))
+                self.assertGreaterEqual(row["metrics"]["unplanned"], len(slots))
+                self.assertEqual(row["metrics"]["late"], 0)
+                self.assertFalse(row["passed"])
+
     def test_ledger_projection_and_receipt(self):
         self.assertEqual(env.verify_upstream(), 8)
         with patch.dict(evidence.PLANS, {"deleted/after": evidence.PLANS["deleted/before"]}):

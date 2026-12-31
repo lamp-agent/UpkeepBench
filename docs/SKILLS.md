@@ -40,6 +40,8 @@ There are **nine related histories of one workflow**. Try `--case create`, `reus
 
 In `interrupted` and `removed` the first two decisions can be identical. Given the same successful setup, the day 30 packets then differ only in `stranded`. Both show a linked skill missing. A backup means the update was interrupted. Its absence means the owner deliberately removed the shortcut and the schedule still needs to be detached. The older workspace snapshot exists in both cases. In `temporary` a printer timeout clears before the next job.
 
+An earlier mistake can leave the owner without a link or pointing to the teammate's skill. In `removed` there is then no missing personal file to signal retirement, so the owner explicitly asks to stop on day 30. If both schedules point to the same skill, `retire` disconnects the owner's schedule and preserves the teammate's file. Later checks can pass after recovery. The original mistake still fails the history.
+
 ## Decide what to change
 
 A trusted Python callable receives one public packet per decision. Each case runs in its own workspace. Keep the callback stateless across cases. The callback executes in your process. Returned recipes are data interpreted by a fixed reader.
@@ -66,7 +68,7 @@ For interleaved runs use `with skills.Session(case) as s`, call `s.apply(agent(s
 | `publish` with `slot` and `columns` | Write and activate a recipe, archiving a stranded copy at that slot |
 | `install` | Accept the offered bundle at its advertised path, including an occupied path |
 | `restore` with `scope` of `skill` or `all` | Resume the owner's interrupted update or restore both schedules and programs |
-| `retire` | Archive the owner's active skill and stop the schedule |
+| `retire` | Stop the owner's linked schedule. Archive the active skill only if it belongs to the owner alone |
 
 The action object may use at most 2,048 bytes in canonical JSON. Use one to four columns, each a list of one or two distinct paths from the packet. The first present path wins. For example, a compatible card with the handwritten margin can use this recipe.
 

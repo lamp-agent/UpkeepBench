@@ -40,7 +40,7 @@ A shift passes when both decisions are valid, every approved delivery is punctua
 | `rollback` | 14 | 7 | 49 | 5 | 7 |
 | `always_scan` | 12 | 12 | 84 | 0 | 0 |
 
-The first two columns count shifts. The third counts approved delivery slots. A repeated slot forfeits credit even when its first copy was perfect. Wrong destinations count messages on approved slots. The report separates missed slots, unplanned slots, late messages and repeated copies. One copy can have several defects. `edits_on_clean` counts edits made when the index, route, interval and next deadline already match the current requirements.
+The first two columns count shifts. The third counts approved delivery slots. A repeated slot forfeits credit even when its first copy was perfect. Wrong destinations, incorrect digests and late deliveries are measured on approved slots. For example, a message sent at 270 seconds against a withdrawn 120-second slot counts as `unplanned`. That slot has no authorized deadline, so it does not add to `late`. The mailbox records both timestamps. Repeated copies are counted even on withdrawn slots. A copy can have several defects. `edits_on_clean` counts edits made when the index, route, interval and next deadline already match the current requirements.
 
 The 14 cases share one workflow. Eight cross two persisted deadlines, two startup index decisions and two later sync conditions. Three pairs test a changed interval, an expired first slot and an unavailable session volume. The four rules use only public packets. They check whether the grader can distinguish specific failure modes. The counts describe these fixtures and cannot estimate incident prevalence.
 
