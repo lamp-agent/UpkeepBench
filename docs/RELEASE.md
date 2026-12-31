@@ -57,4 +57,6 @@ python -I -m upkeepbench.release index --source SOURCE --packet PACKET --referen
 python -I -m upkeepbench.release status --source SOURCE --packet PACKET --require-evidence
 ```
 
+Both `status` and `index` compare the receipt contents before and after the replay. `index` also reads the four references again before writing. If any input changes, preserve the versions and repeat the check with one consistent set of records.
+
 `index` checks the six files and creates `review.json` once. The index binds both inventory identifiers, the six parsed document digests and the four references. It refuses to overwrite an existing index. A status of `human_review_required` with exit **0** means these records can be reviewed together. No command grants approval, publishes data or creates a release. A person with access to the original records must verify authorship, chronology, consent and adequacy before deciding whether to advance. If an effect is ambiguous or absent, report that outcome and narrow any claim accordingly.

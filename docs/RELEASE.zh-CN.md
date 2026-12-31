@@ -35,7 +35,7 @@ python -m upkeepbench.release status --source . --require-evidence
 | `reproduction.json` | 项目外操作者按[独立安装步骤](REPRODUCTION.zh-CN.md)生成的收据。工具会另跑五项检查，核对实测值、评测协议和包版本。 |
 | `inventory.json` | 提前留存的[案例清单承诺](INTAKE.zh-CN.md)，同时含有开发组和候选组，且没有待排除的组。 |
 | `plan.json` 和 `evaluation.json` | 事前留存的公开计划与[盲测对账汇总](BLIND.zh-CN.md)。两者须覆盖同一批候选组、同一评测协议、规则和预算。正式评估使用 `candidate` 模式。公开示例有单独的演练标识。 |
-| `forecast.json` 和 `followup.json` | 本协议、本版本下的[预测收据与回访汇总](VALIDATION.zh-CN.md)，须为 `followup`，并有实际观察到的复合终点配对。构造示例和全部失访都不达标。 |
+| `forecast.json` 和 `followup.json` | 本协议、本版本下的[预测收据与回访汇总](VALIDATION.zh-CN.md)，须为 `followup`，并有实际观察到的复合终点配对。构造示例或复合终点没有任何可配对的观察值时，该项保持待补。 |
 
 文件可以逐步到齐。每一类资料收全后再核对，未齐的类别标为待补。回访可以使用另一批获授权的事件。审阅者须交代队列重叠、失访、样本选择、相关性与结论范围。单个配对能验证文件之间的对应关系，判断分数能否预测实际故障还需要足够的来源和数据。
 
@@ -56,5 +56,7 @@ python -m upkeepbench.release status --source . --require-evidence
 python -I -m upkeepbench.release index --source SOURCE --packet PACKET --references references.json
 python -I -m upkeepbench.release status --source SOURCE --packet PACKET --require-evidence
 ```
+
+`status` 和 `index` 在重跑实验前后核对收据内容。生成索引前还要再次核对四项审阅记录的摘要。如果材料在复核期间有变化，保留对应版本，再对同一版本的整套资料重新执行核对。
 
 `index` 核对六份收据后新建 `review.json`。它绑定两种清单标识、六份解析后的文档摘要和四项外部记录摘要，拒绝覆盖旧索引。返回 **0** 且状态为 `human_review_required` 时，材料已可以一起审阅。所有命令均在本地运行，没有批准、上传或发布功能。能查看原始记录的负责人还需核实身份、先后次序、授权和证据充分性。若效果不明确或没有观察到优势，就公开该结果并相应收窄结论。

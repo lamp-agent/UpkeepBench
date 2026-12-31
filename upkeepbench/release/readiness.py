@@ -213,7 +213,27 @@ def _assess(records, *, source):
 
 def assess(*, source=None, packet=None):
     """An internally consistent packet can be submitted for human review, never auto-published."""
-    return _assess(_packet(packet), source=source)
+    records = _packet(packet)
+    result = _assess(records, source=source)
+    # Replaying an independent receipt starts fresh workers and can take minutes.
+    # Return only a result that still matches the supplied documents.
+    _require(
+        hash_value(records) == hash_value(_packet(packet)),
+        "review receipts changed during verification",
+    )
+    return result
+
+
+def _references(references):
+    path = Path(references)
+    _require(path.is_file() and not path.is_symlink(), "expected a reference file")
+    with path.open("rb") as stream:
+        raw = stream.read(LIMIT + 1)
+    _require(len(raw) <= LIMIT, "oversize reference file")
+    try:
+        return parse(raw)
+    except (ValueError, OverflowError, RecursionError):
+        raise ValueError("invalid review references") from None
 
 
 def index(*, source, packet, references):
@@ -225,15 +245,7 @@ def index(*, source, packet, references):
     _require(
         set(records) == expected, "expected exactly six receipts without a review index"
     )
-    path = Path(references)
-    _require(path.is_file() and not path.is_symlink(), "expected a reference file")
-    with path.open("rb") as stream:
-        raw = stream.read(LIMIT + 1)
-    _require(len(raw) <= LIMIT, "oversize reference file")
-    try:
-        refs = parse(raw)
-    except (ValueError, OverflowError, RecursionError):
-        raise ValueError("invalid review references") from None
+    refs = _references(references)
     inventory = check(source=source)
     doc = {
         "schema": SCHEMA,
@@ -246,6 +258,10 @@ def index(*, source, packet, references):
     _review(items, inventory)
     result = _assess(items, source=source)
     _require(result["packet_complete"], "evidence missing or demonstration only")
+    _require(
+        hash_value(refs) == hash_value(_references(references)),
+        "review references changed during verification",
+    )
     _require(
         hash_value(records) == hash_value(_packet(packet)),
         "review receipts changed during verification",

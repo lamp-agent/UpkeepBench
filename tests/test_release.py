@@ -200,6 +200,24 @@ class LockTests(unittest.TestCase):
                 readiness.index(packet=packet, source=self.root, references=refs)
             self.assertFalse((packet / "review.json").exists())
             paired["kind"] = "followup"
+            # The reviewer replaces their input while the slow checks run.
+            replacement = dict(index["references"], outcome_review=hash_value("new"))
+
+            verified = readiness.reproduction.verify.return_value
+
+            def replace_references(*args, **kwargs):
+                write(refs, replacement)
+                return verified
+
+            with (
+                patch.object(
+                    readiness.reproduction, "verify", side_effect=replace_references
+                ),
+                self.assertRaisesRegex(ValueError, "references changed"),
+            ):
+                readiness.index(packet=packet, source=self.root, references=refs)
+            self.assertFalse((packet / "review.json").exists())
+            write(refs, index["references"])
             with redirect_stdout(io.StringIO()):
                 self.assertEqual(
                     main(
@@ -221,6 +239,21 @@ class LockTests(unittest.TestCase):
             complete = readiness.assess(source=self.root, packet=packet)
             self.assertEqual(complete["state"], "human_review_required")
             self.assertNotIn("approved", complete)
+
+            def withdraw(*a, **kw):
+                (packet / "followup.json").unlink()
+                return verified
+
+            with (
+                patch.object(readiness.reproduction, "verify", side_effect=withdraw),
+                self.assertRaisesRegex(ValueError, "receipts changed"),
+            ):
+                readiness.assess(source=self.root, packet=packet)
+            self.assertIn(
+                "real_followup",
+                readiness.assess(source=self.root, packet=packet)["pending"],
+            )
+            write(packet / "followup.json", {})
             self.assertFalse(readiness.assess(packet=packet)["packet_complete"])
             reviewed["mode"] = "rehearsal"
             self.assertIn(
