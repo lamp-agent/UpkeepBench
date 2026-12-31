@@ -31,7 +31,8 @@ COPY = {
         key: COMMON[key]
         for key in (
             "policy offline invoices reminders local client target initial exception release ask stop invalid "
-            "original retold batch prev next empty all wait_first annotated wait_first_info annotated_info"
+            "original retold batch prev next empty all offset wait_first annotated "
+            "offset_info wait_first_info annotated_info"
         ).split()
     },
     "brand": ("单人措辞对照", "One-speaker comparison"),
