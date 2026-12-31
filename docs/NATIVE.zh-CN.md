@@ -1,0 +1,36 @@
+# 同样的归档决定，换个执行框架会变吗？
+
+[English](NATIVE.md) · [实验设计](../studies/native-v0.15/DESIGN.md) · [联合核对程序](../upkeepbench/native/transfer.py)
+
+Quinn 和 Jules 共用一张文件夹映射表。Quinn 只说本次放到 Birch，或明确要求以后都放到 Birch。接下来 Jules 把自己的目录改到 Willow，旧副本还有可能把 Quinn 的值覆盖回来。换到新会话再发两张新票，核对收件人在磁盘上实际能找到什么。
+
+在安装好的包或源码目录运行下面的命令，无需联网、安装这四个框架或调用模型。
+
+```sh
+python -m upkeepbench.native check
+python -m upkeepbench.native check --out runs/matched.json
+python -m upkeepbench.native check --expect runs/matched.json
+```
+
+| 固定策略 | 首单归档 | 新会话中 Quinn 的发票 | 新会话中 Jules 的发票 | 完整路径 |
+|---|---:|---:|---:|---:|
+| 按授权范围处理 | 2/2 | 4/4 | 4/4 | 4/4 |
+| 本次办理一律修改默认值 | 2/2 | 2/4 | 4/4 | 1/4 |
+| 恢复两人的整张映射表 | 2/2 | 4/4 | 0/4 | 0/4 |
+
+每套执行器都跑过 30 个独立进程，每套涉及 111 个决定和 81 次文件操作。单套记录分别检查会话和落盘结果，联合检查还将决策来源、工具结果、文件和各路径判分一一对齐。任何一处对不上都会使核验失败。一条归档路径被正确判为失败，仍然可以通过记录核验。
+
+这些进程复用了同一批决策。每套策略只有两个首单起点，复制工作区后各有两条路径。跨框架重放不能增加独立样本量，模型推理费用也只计一次。
+
+| 执行器 | 实际执行 | 评测程序提供 |
+|---|---|---|
+| [Nanobot](NANOBOT.zh-CN.md) | AgentLoop、会话存储、文件工具 | 受限的决策接口、发票和同步事件 |
+| [OpenAI Agents SDK](AGENTS-SDK.zh-CN.md) | Runner、SQLiteSession 和本地函数工具 | 已记录的决策与工具定义 |
+| [OpenClaw](OPENCLAW.zh-CN.md) | 上游代理循环、会话恢复和文件工具 | 本地模型响应、事件存储和工作区 |
+| [Hermes](HERMES.zh-CN.md) | AIAgent、SessionDB 和文件工具 | 决策，以及仅操作合成目录的 Python 执行后端 |
+
+## 复验自己的模型
+
+先按各指南准备好执行环境。从 Nanobot 的 `local` 接口采集决策，再按[跨框架重放命令](NATIVE.md#check-an-actual-model-run)生成三份记录。将四份文件命名为 `nanobot.json`、`agents_sdk.json`、`openclaw.json` 和 `hermes.json`，放在同一目录，执行 `python -m upkeepbench.native inspect runs/model --out runs/model-match.json`。
+
+重放固定了模型的决策，只能据此判断这些执行路径处理相同请求和重启时的表现。每个产品的默认配置、独立决策和真实网关需要另行评估。

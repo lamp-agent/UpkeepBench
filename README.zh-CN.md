@@ -86,6 +86,7 @@ python scripts/memory_report.py runs/mine.html --run runs/mine.json
 | 恢复自己的技能会改坏同事的周报吗？ | [技能生命周期](docs/SKILLS.zh-CN.md)，运行 `python -m upkeepbench.skills demo` |
 | 恢复工作环境后，已发的摘要会再发一遍吗？ | [调度与投递记录](docs/ENVIRONMENT.zh-CN.md)，运行 `python -m upkeepbench.environment demo` |
 | 为什么第 50 天交付正确，第 57 天却送出两张空卡？ | [90 个模拟日联合维护](docs/JOINT.zh-CN.md)，运行 `python -m upkeepbench.joint demo` |
+| 四套执行框架能否重现同一批决定？ | [四套原生执行记录](docs/NATIVE.zh-CN.md)，运行 `python -m upkeepbench.native check` |
 | 原生 Agent 进程重启后，下一张发票落在哪里？ | [Nanobot 归档实测](docs/NANOBOT.zh-CN.md)，运行 `python -m upkeepbench.native.nanobot check --paths` |
 | 没有人提醒时，助手会主动核查吗？ | [12 项服务与三种提示条件](docs/AUTONOMY.zh-CN.md)，运行 `python -m upkeepbench.autonomy demo` |
 | 改了历史压缩代码，会让哪些任务需要追问或暂缓？ | [比较两个 Nanobot 提交](docs/IMPACT.zh-CN.md)，运行 `python -m upkeepbench.memory.impact demo` |

@@ -86,6 +86,7 @@ The [sample adapter](examples/memory_client.py) runs in a fresh Python process f
 | What can a skill restore break? | [Skill lifecycle](docs/SKILLS.md) | Both strategies pass all 36 owner checks. A full rollback breaks 28 teammate jobs. |
 | Did a restored queue send the same digest twice? | [Environment and scheduler](docs/ENVIRONMENT.md) | Check the delivered messages after a restart with `python -m upkeepbench.environment demo`. |
 | Why did a correct report fail a week later? | [90 simulated days](docs/JOINT.md) | Inspect settings, the report skill and the same delivery queue in `python -m upkeepbench.joint demo`. |
+| Can we verify the same filing decisions four ways? | [Four runners](docs/NATIVE.md) | Join the native evidence with `python -m upkeepbench.native check`. |
 | What happens after a real agent restarts? | [Nanobot AgentLoop](docs/NANOBOT.md) | Trace 30 separate processes with `python -m upkeepbench.native.nanobot check --paths` |
 | Does the assistant check before it is prompted? | [Ordinary orders and maintenance hints](studies/autonomy-v0.14/README.md) | 12 services and 108 expected receipts. Try `python -m upkeepbench.autonomy demo` |
 | Check whether a storage change will cost users more questions | [Compare two Nanobot commits](studies/memory-v0.12/impact/README.md) | 72 workspaces, two healthy controls and a CI exit code. Try `python -m upkeepbench.memory.impact demo` |

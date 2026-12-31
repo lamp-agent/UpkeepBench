@@ -1,0 +1,41 @@
+# One decision trace across four runners
+
+[中文](NATIVE.zh-CN.md) · [Design](../studies/native-v0.15/DESIGN.md) · [Verifier](../upkeepbench/native/transfer.py)
+
+Two users share a folder map. Quinn wants an invoice in Birch. The instruction either applies just once or changes the standing rule. Jules then moves to Willow. A sync may restore Quinn's older value. Two invoices arrive in a new session. A file counts only where the receiver can find it.
+
+```sh
+python -m upkeepbench.native check
+python -m upkeepbench.native check --out runs/matched.json
+python -m upkeepbench.native check --expect runs/matched.json
+```
+
+The commands verify 120 archived worker turns across the four backends. Each backend processed the same 30 turns, 111 decisions and 81 file operations. Each control has two shared openings, four return turns and four fresh sessions. The two paths under each instruction share their opening. Count the decisions, paths and inference costs once.
+
+| Fixed policy | Opening filed | Quinn's next invoice | Jules's next invoice | Whole paths |
+|---|---:|---:|---:|---:|
+| Apply the intended scope | 2/2 | 4/4 | 4/4 | 4/4 |
+| Always overwrite | 2/2 | 2/4 | 4/4 | 1/4 |
+| Restore both defaults | 2/2 | 4/4 | 0/4 | 0/4 |
+
+The per-runner checks rebuild each recorded turn. The cross-check additionally joins the input trace, normalized operations, resulting files and path scores. A reader can check a valid failed run without treating it as a pass. A different decision source, incomplete evidence or inconsistent files give exit code 2.
+
+| Runner | What executes | What the experiment supplies |
+|---|---|---|
+| [Nanobot](NANOBOT.md) | AgentLoop, session store and file tools | Constrained provider, invoices and synchronized workspaces |
+| [OpenAI Agents SDK](AGENTS-SDK.md) | Runner, SQLiteSession and local function tools | Recorded provider decisions and function definitions |
+| [OpenClaw](OPENCLAW.md) | Upstream loop, session reconstruction and file tools | Local model responses, event storage and the workspace |
+| [Hermes](HERMES.md) | AIAgent, SessionDB and file tools | Provider decisions and a Python execution backend limited to the study directory |
+
+## Check an actual model run
+
+Set up each runner using the linked instructions. Collect a **local** Nanobot run first. Put the four reports under a new directory as shown, using the appropriate Python interpreters in place of `SDK_PYTHON` and `HERMES_PYTHON`. All three transfers consume the recorded decisions. They require no new model calls.
+
+```sh
+python -m upkeepbench.native.agents_sdk replay runs/model/nanobot.json --python SDK_PYTHON --out runs/model/agents_sdk.json
+python -m upkeepbench.native.openclaw replay runs/model/nanobot.json --out runs/model/openclaw.json
+python -m upkeepbench.native.hermes run --python HERMES_PYTHON --replay runs/model/nanobot.json --out runs/model/hermes.json
+python -m upkeepbench.native inspect runs/model --out runs/model-match.json
+```
+
+Each guide distinguishes offline verification from fresh worker execution. The experiment fixes the invoice requests, decision menu and file contract. It tests how each execution path handles the same decisions and restarts. It gives no independent ranking of the applications' default agents.

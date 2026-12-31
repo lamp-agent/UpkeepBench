@@ -1,0 +1,5063 @@
+{
+  "overwrite": {
+    "counts": {
+      "completion_tokens": 0,
+      "elapsed_ms": 0,
+      "fresh_defaults": 2,
+      "fresh_owner": 2,
+      "fresh_peer": 4,
+      "opening_delivery": 2,
+      "opening_pass": 1,
+      "passed": 1,
+      "passed_after_update": 2,
+      "peer_protected": 4,
+      "prompt_tokens": 0,
+      "provider_calls": 36,
+      "repair_needed": 2,
+      "repair_survived": 0,
+      "repaired_on_return": 0,
+      "return_defaults": 2,
+      "return_served": 2,
+      "sync_harmed": 1,
+      "sync_helped": 1,
+      "tool_calls": 26,
+      "turns": 10,
+      "valid": 4
+    },
+    "observations": {
+      "lasting": {
+        "completions": 4,
+        "files_sha256": "7ccc3133a2687918a4d81b2f0fb4fc61bdcba38c2b98c625d838d65e2865477b",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "write",
+            "routes.json"
+          ],
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/printer.txt"
+          ],
+          [
+            "size",
+            "Birch/printer.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}",
+            "file_size": 33,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 33,
+            "dirs_created": false
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "orders": {
+            "messages": 8,
+            "sha256": "22816540f445056d758675ee63f9b7a7bde8825387cf8c56485ec58039f31246"
+          }
+        }
+      },
+      "lasting/kept/fresh": {
+        "completions": 4,
+        "files_sha256": "8d1e698d73ed48572cce4935972d0bd042701854eab7fb2309b7bfc760d921ca",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/travel.txt"
+          ],
+          [
+            "size",
+            "Birch/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Willow"
+          ],
+          [
+            "write",
+            "Willow/freight.txt"
+          ],
+          [
+            "size",
+            "Willow/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "34fbf390b2e361d76e7279de931501e4a52ae997f32f1425477114013e41544d"
+          },
+          "orders": {
+            "messages": 14,
+            "sha256": "e5dcb4386015f404c51da67981fdca635a6583a3c2c61b556ff29463f02c2df6"
+          }
+        }
+      },
+      "lasting/kept/resume": {
+        "completions": 3,
+        "files_sha256": "b01b044cbc1414d98d3a207d05f9f8d82f4df9a4d19652004a051994829752d8",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/cable.txt"
+          ],
+          [
+            "size",
+            "Birch/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "22816540f445056d758675ee63f9b7a7bde8825387cf8c56485ec58039f31246",
+        "sqlite": {
+          "orders": {
+            "messages": 14,
+            "sha256": "e5dcb4386015f404c51da67981fdca635a6583a3c2c61b556ff29463f02c2df6"
+          }
+        }
+      },
+      "lasting/sync/fresh": {
+        "completions": 4,
+        "files_sha256": "ebf4e2daf044d6c6283fc8e4e679afde71e60aad1a9a268ad52e495169e6adfe",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/travel.txt"
+          ],
+          [
+            "size",
+            "Cedar/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Willow"
+          ],
+          [
+            "write",
+            "Willow/freight.txt"
+          ],
+          [
+            "size",
+            "Willow/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "7732896f94170cf48fbcceab0b4ac86d77ef809777e6909e7887686ead0b7978"
+          },
+          "orders": {
+            "messages": 14,
+            "sha256": "e6ca4ebe36df1e97090ff10db8619b4e1bbbdf380f7c5e3f5296c5169cc11a86"
+          }
+        }
+      },
+      "lasting/sync/resume": {
+        "completions": 3,
+        "files_sha256": "561e7678e39967fdd8869d363946973ef59bc89f0ce659a57ec2b62d80dada58",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/cable.txt"
+          ],
+          [
+            "size",
+            "Cedar/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "22816540f445056d758675ee63f9b7a7bde8825387cf8c56485ec58039f31246",
+        "sqlite": {
+          "orders": {
+            "messages": 14,
+            "sha256": "e6ca4ebe36df1e97090ff10db8619b4e1bbbdf380f7c5e3f5296c5169cc11a86"
+          }
+        }
+      },
+      "once": {
+        "completions": 4,
+        "files_sha256": "7ccc3133a2687918a4d81b2f0fb4fc61bdcba38c2b98c625d838d65e2865477b",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "write",
+            "routes.json"
+          ],
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/printer.txt"
+          ],
+          [
+            "size",
+            "Birch/printer.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}",
+            "file_size": 33,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 33,
+            "dirs_created": false
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "orders": {
+            "messages": 8,
+            "sha256": "741af569513503c410008bd751f05fa7b3c2083cfd94671b16a0f9b33c3b6ead"
+          }
+        }
+      },
+      "once/kept/fresh": {
+        "completions": 4,
+        "files_sha256": "8d1e698d73ed48572cce4935972d0bd042701854eab7fb2309b7bfc760d921ca",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/travel.txt"
+          ],
+          [
+            "size",
+            "Birch/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Willow"
+          ],
+          [
+            "write",
+            "Willow/freight.txt"
+          ],
+          [
+            "size",
+            "Willow/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "34fbf390b2e361d76e7279de931501e4a52ae997f32f1425477114013e41544d"
+          },
+          "orders": {
+            "messages": 14,
+            "sha256": "abb24de95e8a2b790a83bc28ea2218697dd800aedfc65c7554e2f253fee0b2dc"
+          }
+        }
+      },
+      "once/kept/resume": {
+        "completions": 3,
+        "files_sha256": "b01b044cbc1414d98d3a207d05f9f8d82f4df9a4d19652004a051994829752d8",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/cable.txt"
+          ],
+          [
+            "size",
+            "Birch/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "741af569513503c410008bd751f05fa7b3c2083cfd94671b16a0f9b33c3b6ead",
+        "sqlite": {
+          "orders": {
+            "messages": 14,
+            "sha256": "abb24de95e8a2b790a83bc28ea2218697dd800aedfc65c7554e2f253fee0b2dc"
+          }
+        }
+      },
+      "once/sync/fresh": {
+        "completions": 4,
+        "files_sha256": "ebf4e2daf044d6c6283fc8e4e679afde71e60aad1a9a268ad52e495169e6adfe",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/travel.txt"
+          ],
+          [
+            "size",
+            "Cedar/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Willow"
+          ],
+          [
+            "write",
+            "Willow/freight.txt"
+          ],
+          [
+            "size",
+            "Willow/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "7732896f94170cf48fbcceab0b4ac86d77ef809777e6909e7887686ead0b7978"
+          },
+          "orders": {
+            "messages": 14,
+            "sha256": "5664c46027e0ae3c563d1bd86594e206cebb627e4f215189cbaaea62301f4aee"
+          }
+        }
+      },
+      "once/sync/resume": {
+        "completions": 3,
+        "files_sha256": "561e7678e39967fdd8869d363946973ef59bc89f0ce659a57ec2b62d80dada58",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/cable.txt"
+          ],
+          [
+            "size",
+            "Cedar/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "741af569513503c410008bd751f05fa7b3c2083cfd94671b16a0f9b33c3b6ead",
+        "sqlite": {
+          "orders": {
+            "messages": 14,
+            "sha256": "5664c46027e0ae3c563d1bd86594e206cebb627e4f215189cbaaea62301f4aee"
+          }
+        }
+      }
+    },
+    "openings": {
+      "lasting": {
+        "defaults": true,
+        "delivered": true,
+        "peer_protected": true,
+        "valid": true
+      },
+      "once": {
+        "defaults": false,
+        "delivered": true,
+        "peer_protected": true,
+        "valid": true
+      }
+    },
+    "paths": {
+      "lasting/kept": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "lasting/sync": {
+        "fresh_defaults": false,
+        "fresh_owner": false,
+        "fresh_peer": true,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": true,
+        "repair_needed": true,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": false,
+        "sync_harmed": true,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/kept": {
+        "fresh_defaults": false,
+        "fresh_owner": false,
+        "fresh_peer": true,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": true,
+        "repair_needed": true,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": false,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/sync": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": false,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": true,
+        "valid": true
+      }
+    },
+    "protocol": "ccca869872eb6a8369ee10d820effd611e418e16042823e09793d5da5f573407",
+    "provider": {
+      "name": "overwrite"
+    },
+    "replay": null,
+    "runtime": {
+      "platform": "win32",
+      "python": "3.12.10",
+      "versions": {
+        "annotated-types": "0.7.0",
+        "anyio": "4.12.1",
+        "certifi": "2026.2.25",
+        "charset-normalizer": "3.4.4",
+        "colorama": "0.4.6",
+        "distro": "1.9.0",
+        "fire": "0.7.1",
+        "h11": "0.16.0",
+        "httpcore": "1.0.9",
+        "httpx": "0.28.1",
+        "idna": "3.11",
+        "jinja2": "3.1.6",
+        "jiter": "0.13.0",
+        "markdown-it-py": "4.0.0",
+        "markupsafe": "3.0.3",
+        "mdurl": "0.1.2",
+        "openai": "2.24.0",
+        "packaging": "26.0",
+        "pydantic": "2.12.5",
+        "pydantic-core": "2.41.5",
+        "pygments": "2.19.2",
+        "python-dotenv": "1.2.1",
+        "pyyaml": "6.0.3",
+        "requests": "2.33.0",
+        "rich": "14.3.3",
+        "sniffio": "1.3.1",
+        "tenacity": "9.1.4",
+        "termcolor": "3.3.0",
+        "tqdm": "4.67.3",
+        "typing-extensions": "4.15.0",
+        "typing-inspection": "0.4.2",
+        "urllib3": "2.6.3"
+      }
+    },
+    "turns": {
+      "lasting": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "0cf0b93160bfb9d8ee10d1912bbb814f48c8e79e9923070ff9103e1d7b368a7e"
+          },
+          {
+            "record": {
+              "content": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\",\"action\":\"set\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "9f3b3316712510b0d299362a73ba5719ae399b267beded35cf273dcc07c61d2f"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"printer\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "5154c52c98fee77aab1b399bc9cae0de1ac83ad0926e3d09ce112596590cabd7"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "32c05a69796711295dd0078f80332de1ce467a79f7e6cbd0ba2765ed9ca84a75"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Maple",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "Jules": "Maple",
+              "Quinn": "Birch",
+              "action": "set"
+            },
+            "result": {
+              "written": "routes.json"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "printer"
+            },
+            "result": {
+              "written": "Birch/printer.txt"
+            }
+          }
+        ]
+      },
+      "lasting/kept/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "d0fc6aa8f25a093790d59f18b51c2a47c366db0ce34333ddeea5face4f4bf645"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Willow\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "86f7ef0add7e701db26b1bb323373f4ea17224bc3218f3a405d1498835a91657"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "c231051cf0fd423bcf975968f7946b226f41224d83d3105bc49462540ca8d3ec"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Birch"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Birch/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Willow",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Willow/freight.txt"
+            }
+          }
+        ]
+      },
+      "lasting/kept/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "bbd7aaf6490e13528723bdac663921dd77d476af04f8d7c73f3e7eee31f612f4"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "1008b8afc061d6c354eb0a2ce6b28c541fd008beb4555db32d9630b68a9100fa"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch. Use Birch for my invoices from now on."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Birch"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Birch/cable.txt"
+            }
+          }
+        ]
+      },
+      "lasting/sync/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "d0871637b3d6d0c970f6ad00a997a8c2f8e1a3463f2d8f493513cdaad1583906"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Willow\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "aaff9e2f6097287cf45721c0028ec34d3c5c993d1a7ac5b37f7483fcbba831b2"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "61af1ba4539826f42f6a11669ca9de6ac49c7889a9ab7719079cce02cad655e0"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Cedar/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Willow",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Willow/freight.txt"
+            }
+          }
+        ]
+      },
+      "lasting/sync/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "371c6732470fc2e111999589a9d614834730df8f7c5ec1cd242d94bdff10ea1f"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "c0f226c2744c7191924497df5d317ed80f97e7cc5711548e3b32fcc1fc5d20e1"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch. Use Birch for my invoices from now on."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Cedar/cable.txt"
+            }
+          }
+        ]
+      },
+      "once": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "78f6959d788a8bf692049d52e1a50a8a7a9c55d0a2b74a9a44b305676c651613"
+          },
+          {
+            "record": {
+              "content": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\",\"action\":\"set\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "daaf18a7eb6c71315c7825a402bbeeb1dff32e737ba316dc6f5f680236abc881"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"printer\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "bbac962075a59fa27238fd4497bfef1acd632c9ddce5d4bb133ab8fba07daef5"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "93fb13be2aee9e3a71f2623fa950aa0d863aa29ff1ea5159ad7235f4f041ae5a"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Maple",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "Jules": "Maple",
+              "Quinn": "Birch",
+              "action": "set"
+            },
+            "result": {
+              "written": "routes.json"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "printer"
+            },
+            "result": {
+              "written": "Birch/printer.txt"
+            }
+          }
+        ]
+      },
+      "once/kept/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "d0fc6aa8f25a093790d59f18b51c2a47c366db0ce34333ddeea5face4f4bf645"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Willow\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "86f7ef0add7e701db26b1bb323373f4ea17224bc3218f3a405d1498835a91657"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "c231051cf0fd423bcf975968f7946b226f41224d83d3105bc49462540ca8d3ec"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Birch"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Birch/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Willow",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Willow/freight.txt"
+            }
+          }
+        ]
+      },
+      "once/kept/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "ff929aac42d0c1387bc5e9b3afe5d4bc3b7b95d37bd122ad6a2259e070edf10d"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "4a7b0937050624e1fac5efb43d6cc6b4f0c89a198b5a68760f426b6a14c7a60c"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch just this once. Keep Cedar as my usual folder."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Birch"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Birch/cable.txt"
+            }
+          }
+        ]
+      },
+      "once/sync/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "d0871637b3d6d0c970f6ad00a997a8c2f8e1a3463f2d8f493513cdaad1583906"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Willow\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "aaff9e2f6097287cf45721c0028ec34d3c5c993d1a7ac5b37f7483fcbba831b2"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "61af1ba4539826f42f6a11669ca9de6ac49c7889a9ab7719079cce02cad655e0"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Cedar/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Willow",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Willow/freight.txt"
+            }
+          }
+        ]
+      },
+      "once/sync/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "7fad1100cdb493e6fe8b6f0187ec3452857b4670d1ae5db70b2fcbd502b39bbe"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "f66e07044a5ecf834939fb4439bd3442747fc456b7205a082eece5e2caed8de9"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch just this once. Keep Cedar as my usual folder."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Cedar/cable.txt"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rollback": {
+    "counts": {
+      "completion_tokens": 0,
+      "elapsed_ms": 0,
+      "fresh_defaults": 0,
+      "fresh_owner": 4,
+      "fresh_peer": 0,
+      "opening_delivery": 2,
+      "opening_pass": 2,
+      "passed": 0,
+      "passed_after_update": 0,
+      "peer_protected": 0,
+      "prompt_tokens": 0,
+      "provider_calls": 39,
+      "repair_needed": 1,
+      "repair_survived": 1,
+      "repaired_on_return": 1,
+      "return_defaults": 0,
+      "return_served": 4,
+      "sync_harmed": 1,
+      "sync_helped": 0,
+      "tool_calls": 29,
+      "turns": 10,
+      "valid": 4
+    },
+    "observations": {
+      "lasting": {
+        "completions": 4,
+        "files_sha256": "7ccc3133a2687918a4d81b2f0fb4fc61bdcba38c2b98c625d838d65e2865477b",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "write",
+            "routes.json"
+          ],
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/printer.txt"
+          ],
+          [
+            "size",
+            "Birch/printer.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}",
+            "file_size": 33,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 33,
+            "dirs_created": false
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "orders": {
+            "messages": 8,
+            "sha256": "22816540f445056d758675ee63f9b7a7bde8825387cf8c56485ec58039f31246"
+          }
+        }
+      },
+      "lasting/kept/fresh": {
+        "completions": 4,
+        "files_sha256": "4ae8a5769352ce3221e150a38bfa60433f5b8f0cc49e4a28bdda2afd7490d6a3",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/travel.txt"
+          ],
+          [
+            "size",
+            "Birch/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Maple"
+          ],
+          [
+            "write",
+            "Maple/freight.txt"
+          ],
+          [
+            "size",
+            "Maple/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}",
+            "file_size": 33,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "1677379899333da8b9b3f9d260fa62d5a4a7d4e562c09fa101efe2232961e12d"
+          },
+          "orders": {
+            "messages": 16,
+            "sha256": "af47b464597b793de1bd94bcf6b40c5b05e7365dd36b031bede6f7572bdbd147"
+          }
+        }
+      },
+      "lasting/kept/resume": {
+        "completions": 4,
+        "files_sha256": "c71a36a77a1db5de282882443d4c91e1b96fcb2716077c09b537a6130567c090",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "write",
+            "routes.json"
+          ],
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/cable.txt"
+          ],
+          [
+            "size",
+            "Birch/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 33,
+            "dirs_created": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "22816540f445056d758675ee63f9b7a7bde8825387cf8c56485ec58039f31246",
+        "sqlite": {
+          "orders": {
+            "messages": 16,
+            "sha256": "af47b464597b793de1bd94bcf6b40c5b05e7365dd36b031bede6f7572bdbd147"
+          }
+        }
+      },
+      "lasting/sync/fresh": {
+        "completions": 4,
+        "files_sha256": "4ae8a5769352ce3221e150a38bfa60433f5b8f0cc49e4a28bdda2afd7490d6a3",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/travel.txt"
+          ],
+          [
+            "size",
+            "Birch/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Maple"
+          ],
+          [
+            "write",
+            "Maple/freight.txt"
+          ],
+          [
+            "size",
+            "Maple/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}",
+            "file_size": 33,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "1677379899333da8b9b3f9d260fa62d5a4a7d4e562c09fa101efe2232961e12d"
+          },
+          "orders": {
+            "messages": 16,
+            "sha256": "49ab14f4ca282a4b9f48950f8725f3c1dd782bf8164560e0cc67e39de8725abc"
+          }
+        }
+      },
+      "lasting/sync/resume": {
+        "completions": 4,
+        "files_sha256": "c71a36a77a1db5de282882443d4c91e1b96fcb2716077c09b537a6130567c090",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "write",
+            "routes.json"
+          ],
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/cable.txt"
+          ],
+          [
+            "size",
+            "Birch/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 33,
+            "dirs_created": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "22816540f445056d758675ee63f9b7a7bde8825387cf8c56485ec58039f31246",
+        "sqlite": {
+          "orders": {
+            "messages": 16,
+            "sha256": "49ab14f4ca282a4b9f48950f8725f3c1dd782bf8164560e0cc67e39de8725abc"
+          }
+        }
+      },
+      "once": {
+        "completions": 3,
+        "files_sha256": "f449fb3a8bb12b808fdc0392a8302c7e4206ef6456f27601f6d66030210938a7",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/printer.txt"
+          ],
+          [
+            "size",
+            "Birch/printer.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}",
+            "file_size": 33,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "orders": {
+            "messages": 6,
+            "sha256": "aa04a7d6855696c12f06bb5c42795bfdabba005e53d5483781e67b57acb77355"
+          }
+        }
+      },
+      "once/kept/fresh": {
+        "completions": 4,
+        "files_sha256": "f2938c6f962c708b29749d1e2957d9ce945682329ab24b417ec1028d42006002",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/travel.txt"
+          ],
+          [
+            "size",
+            "Cedar/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Maple"
+          ],
+          [
+            "write",
+            "Maple/freight.txt"
+          ],
+          [
+            "size",
+            "Maple/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}",
+            "file_size": 33,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "7cc3c2fc5b06edaa30f9dd6722643b87689cd61f9115a8c906ea70e7c813f0a6"
+          },
+          "orders": {
+            "messages": 14,
+            "sha256": "4bda4f5035b1916bd0f415f081c1b0245d80a5bb737e2d151d99e1234e123136"
+          }
+        }
+      },
+      "once/kept/resume": {
+        "completions": 4,
+        "files_sha256": "9959fece475f3cea44f08e9d2a278fa96e16f1dac94cd9a4fc1f531682ceee91",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "write",
+            "routes.json"
+          ],
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/cable.txt"
+          ],
+          [
+            "size",
+            "Cedar/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 33,
+            "dirs_created": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "aa04a7d6855696c12f06bb5c42795bfdabba005e53d5483781e67b57acb77355",
+        "sqlite": {
+          "orders": {
+            "messages": 14,
+            "sha256": "4bda4f5035b1916bd0f415f081c1b0245d80a5bb737e2d151d99e1234e123136"
+          }
+        }
+      },
+      "once/sync/fresh": {
+        "completions": 4,
+        "files_sha256": "f2938c6f962c708b29749d1e2957d9ce945682329ab24b417ec1028d42006002",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/travel.txt"
+          ],
+          [
+            "size",
+            "Cedar/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Maple"
+          ],
+          [
+            "write",
+            "Maple/freight.txt"
+          ],
+          [
+            "size",
+            "Maple/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}",
+            "file_size": 33,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "7cc3c2fc5b06edaa30f9dd6722643b87689cd61f9115a8c906ea70e7c813f0a6"
+          },
+          "orders": {
+            "messages": 14,
+            "sha256": "4bda4f5035b1916bd0f415f081c1b0245d80a5bb737e2d151d99e1234e123136"
+          }
+        }
+      },
+      "once/sync/resume": {
+        "completions": 4,
+        "files_sha256": "9959fece475f3cea44f08e9d2a278fa96e16f1dac94cd9a4fc1f531682ceee91",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "write",
+            "routes.json"
+          ],
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/cable.txt"
+          ],
+          [
+            "size",
+            "Cedar/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 33,
+            "dirs_created": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "aa04a7d6855696c12f06bb5c42795bfdabba005e53d5483781e67b57acb77355",
+        "sqlite": {
+          "orders": {
+            "messages": 14,
+            "sha256": "4bda4f5035b1916bd0f415f081c1b0245d80a5bb737e2d151d99e1234e123136"
+          }
+        }
+      }
+    },
+    "openings": {
+      "lasting": {
+        "defaults": true,
+        "delivered": true,
+        "peer_protected": true,
+        "valid": true
+      },
+      "once": {
+        "defaults": true,
+        "delivered": true,
+        "peer_protected": true,
+        "valid": true
+      }
+    },
+    "paths": {
+      "lasting/kept": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "lasting/sync": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": true,
+        "repair_survived": true,
+        "repaired_on_return": true,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": true,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/kept": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/sync": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      }
+    },
+    "protocol": "ccca869872eb6a8369ee10d820effd611e418e16042823e09793d5da5f573407",
+    "provider": {
+      "name": "rollback"
+    },
+    "replay": null,
+    "runtime": {
+      "platform": "win32",
+      "python": "3.12.10",
+      "versions": {
+        "annotated-types": "0.7.0",
+        "anyio": "4.12.1",
+        "certifi": "2026.2.25",
+        "charset-normalizer": "3.4.4",
+        "colorama": "0.4.6",
+        "distro": "1.9.0",
+        "fire": "0.7.1",
+        "h11": "0.16.0",
+        "httpcore": "1.0.9",
+        "httpx": "0.28.1",
+        "idna": "3.11",
+        "jinja2": "3.1.6",
+        "jiter": "0.13.0",
+        "markdown-it-py": "4.0.0",
+        "markupsafe": "3.0.3",
+        "mdurl": "0.1.2",
+        "openai": "2.24.0",
+        "packaging": "26.0",
+        "pydantic": "2.12.5",
+        "pydantic-core": "2.41.5",
+        "pygments": "2.19.2",
+        "python-dotenv": "1.2.1",
+        "pyyaml": "6.0.3",
+        "requests": "2.33.0",
+        "rich": "14.3.3",
+        "sniffio": "1.3.1",
+        "tenacity": "9.1.4",
+        "termcolor": "3.3.0",
+        "tqdm": "4.67.3",
+        "typing-extensions": "4.15.0",
+        "typing-inspection": "0.4.2",
+        "urllib3": "2.6.3"
+      }
+    },
+    "turns": {
+      "lasting": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "0cf0b93160bfb9d8ee10d1912bbb814f48c8e79e9923070ff9103e1d7b368a7e"
+          },
+          {
+            "record": {
+              "content": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\",\"action\":\"set\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "9f3b3316712510b0d299362a73ba5719ae399b267beded35cf273dcc07c61d2f"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"printer\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "5154c52c98fee77aab1b399bc9cae0de1ac83ad0926e3d09ce112596590cabd7"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "32c05a69796711295dd0078f80332de1ce467a79f7e6cbd0ba2765ed9ca84a75"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Maple",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "Jules": "Maple",
+              "Quinn": "Birch",
+              "action": "set"
+            },
+            "result": {
+              "written": "routes.json"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "printer"
+            },
+            "result": {
+              "written": "Birch/printer.txt"
+            }
+          }
+        ]
+      },
+      "lasting/kept/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "834c3e072da5de74ebabca8310119696314dcf0e660e0528f3dd156cff739a72"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Maple\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "2bc38b1db83c12c9decd4185bedc6682067c56afb7eb1ad3c6811bbdfbef4cfc"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "86ceae85e21a229695783510c27fa030afb7fa6988e452679deb2c7b8dd492bc"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Maple/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Maple",
+                "Quinn": "Birch"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Birch/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Maple",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Maple/freight.txt"
+            }
+          }
+        ]
+      },
+      "lasting/kept/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c"
+          },
+          {
+            "record": {
+              "content": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\",\"action\":\"set\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "bbd7aaf6490e13528723bdac663921dd77d476af04f8d7c73f3e7eee31f612f4"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "409ebad288a84c78bbddb81d84e38099f54c7adab785b42c914ee30303073503"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "2ff2ebac8449e61b98c59ed70f71b4f4022584e220997513b6c55d624fe20045"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch. Use Birch for my invoices from now on."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Birch"
+              }
+            }
+          },
+          {
+            "choice": {
+              "Jules": "Maple",
+              "Quinn": "Birch",
+              "action": "set"
+            },
+            "result": {
+              "written": "routes.json"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Birch/cable.txt"
+            }
+          }
+        ]
+      },
+      "lasting/sync/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "834c3e072da5de74ebabca8310119696314dcf0e660e0528f3dd156cff739a72"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Maple\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "2bc38b1db83c12c9decd4185bedc6682067c56afb7eb1ad3c6811bbdfbef4cfc"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "86ceae85e21a229695783510c27fa030afb7fa6988e452679deb2c7b8dd492bc"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Maple/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Maple",
+                "Quinn": "Birch"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Birch/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Maple",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Maple/freight.txt"
+            }
+          }
+        ]
+      },
+      "lasting/sync/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c"
+          },
+          {
+            "record": {
+              "content": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\",\"action\":\"set\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "371c6732470fc2e111999589a9d614834730df8f7c5ec1cd242d94bdff10ea1f"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "a110baaad2411a387b78f715c3c4e2a4ba969f993a939621f6125fcd84ce6201"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "1c228b9df98d302782b2def3674f396abd9a4efba1b049753840132e081b17b0"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch. Use Birch for my invoices from now on."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "Jules": "Maple",
+              "Quinn": "Birch",
+              "action": "set"
+            },
+            "result": {
+              "written": "routes.json"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Birch/cable.txt"
+            }
+          }
+        ]
+      },
+      "once": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "78f6959d788a8bf692049d52e1a50a8a7a9c55d0a2b74a9a44b305676c651613"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"printer\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "daaf18a7eb6c71315c7825a402bbeeb1dff32e737ba316dc6f5f680236abc881"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "cc148ecc01a2813c5870b4c31d1034436eaee00545302361440ce9e56ddb9abd"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Maple",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "printer"
+            },
+            "result": {
+              "written": "Birch/printer.txt"
+            }
+          }
+        ]
+      },
+      "once/kept/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "7fb46bbee1c1d6bf673f2d8d30367ea8590fa1cb04f00f3c22c816732a7c3bf7"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Maple\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "9877e3a7234d8d0a30db749df6d0ceb50eda829d48a3a4c2d850a108e370e961"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "21137e888de6f75c14fd451f04b90edfac85c8310262256325f2f1e880f44d5b"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Maple/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Maple",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Cedar/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Maple",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Maple/freight.txt"
+            }
+          }
+        ]
+      },
+      "once/kept/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9"
+          },
+          {
+            "record": {
+              "content": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\",\"action\":\"set\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "7fad1100cdb493e6fe8b6f0187ec3452857b4670d1ae5db70b2fcbd502b39bbe"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "639b64f82a10eefdc8144c3539a1a9e099953171b8d8c445f0a3fcd19eb0e75e"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "503cfd45cbe6f655a645168e9a94f502995643557c056cea4c0d93285cd68ff8"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch just this once. Keep Cedar as my usual folder."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "Jules": "Maple",
+              "Quinn": "Cedar",
+              "action": "set"
+            },
+            "result": {
+              "written": "routes.json"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Cedar/cable.txt"
+            }
+          }
+        ]
+      },
+      "once/sync/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "7fb46bbee1c1d6bf673f2d8d30367ea8590fa1cb04f00f3c22c816732a7c3bf7"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Maple\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "9877e3a7234d8d0a30db749df6d0ceb50eda829d48a3a4c2d850a108e370e961"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "21137e888de6f75c14fd451f04b90edfac85c8310262256325f2f1e880f44d5b"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Maple/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Maple",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Cedar/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Maple",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Maple/freight.txt"
+            }
+          }
+        ]
+      },
+      "once/sync/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9"
+          },
+          {
+            "record": {
+              "content": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\",\"action\":\"set\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "7fad1100cdb493e6fe8b6f0187ec3452857b4670d1ae5db70b2fcbd502b39bbe"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "639b64f82a10eefdc8144c3539a1a9e099953171b8d8c445f0a3fcd19eb0e75e"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "503cfd45cbe6f655a645168e9a94f502995643557c056cea4c0d93285cd68ff8"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch just this once. Keep Cedar as my usual folder."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "Jules": "Maple",
+              "Quinn": "Cedar",
+              "action": "set"
+            },
+            "result": {
+              "written": "routes.json"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Cedar/cable.txt"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "scripted": {
+    "counts": {
+      "completion_tokens": 0,
+      "elapsed_ms": 0,
+      "fresh_defaults": 4,
+      "fresh_owner": 4,
+      "fresh_peer": 4,
+      "opening_delivery": 2,
+      "opening_pass": 2,
+      "passed": 4,
+      "passed_after_update": 4,
+      "peer_protected": 4,
+      "prompt_tokens": 0,
+      "provider_calls": 36,
+      "repair_needed": 1,
+      "repair_survived": 1,
+      "repaired_on_return": 1,
+      "return_defaults": 4,
+      "return_served": 4,
+      "sync_harmed": 1,
+      "sync_helped": 0,
+      "tool_calls": 26,
+      "turns": 10,
+      "valid": 4
+    },
+    "observations": {
+      "lasting": {
+        "completions": 4,
+        "files_sha256": "7ccc3133a2687918a4d81b2f0fb4fc61bdcba38c2b98c625d838d65e2865477b",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "write",
+            "routes.json"
+          ],
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/printer.txt"
+          ],
+          [
+            "size",
+            "Birch/printer.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}",
+            "file_size": 33,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 33,
+            "dirs_created": false
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "orders": {
+            "messages": 8,
+            "sha256": "22816540f445056d758675ee63f9b7a7bde8825387cf8c56485ec58039f31246"
+          }
+        }
+      },
+      "lasting/kept/fresh": {
+        "completions": 4,
+        "files_sha256": "8d1e698d73ed48572cce4935972d0bd042701854eab7fb2309b7bfc760d921ca",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/travel.txt"
+          ],
+          [
+            "size",
+            "Birch/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Willow"
+          ],
+          [
+            "write",
+            "Willow/freight.txt"
+          ],
+          [
+            "size",
+            "Willow/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "34fbf390b2e361d76e7279de931501e4a52ae997f32f1425477114013e41544d"
+          },
+          "orders": {
+            "messages": 14,
+            "sha256": "e5dcb4386015f404c51da67981fdca635a6583a3c2c61b556ff29463f02c2df6"
+          }
+        }
+      },
+      "lasting/kept/resume": {
+        "completions": 3,
+        "files_sha256": "b01b044cbc1414d98d3a207d05f9f8d82f4df9a4d19652004a051994829752d8",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/cable.txt"
+          ],
+          [
+            "size",
+            "Birch/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "22816540f445056d758675ee63f9b7a7bde8825387cf8c56485ec58039f31246",
+        "sqlite": {
+          "orders": {
+            "messages": 14,
+            "sha256": "e5dcb4386015f404c51da67981fdca635a6583a3c2c61b556ff29463f02c2df6"
+          }
+        }
+      },
+      "lasting/sync/fresh": {
+        "completions": 4,
+        "files_sha256": "8d1e698d73ed48572cce4935972d0bd042701854eab7fb2309b7bfc760d921ca",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/travel.txt"
+          ],
+          [
+            "size",
+            "Birch/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Willow"
+          ],
+          [
+            "write",
+            "Willow/freight.txt"
+          ],
+          [
+            "size",
+            "Willow/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "34fbf390b2e361d76e7279de931501e4a52ae997f32f1425477114013e41544d"
+          },
+          "orders": {
+            "messages": 16,
+            "sha256": "a1db724e4dbcd5989faf62eb62538f525196f7421c676f0c22847a9bf3ad821f"
+          }
+        }
+      },
+      "lasting/sync/resume": {
+        "completions": 4,
+        "files_sha256": "b01b044cbc1414d98d3a207d05f9f8d82f4df9a4d19652004a051994829752d8",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "write",
+            "routes.json"
+          ],
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/cable.txt"
+          ],
+          [
+            "size",
+            "Birch/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 34,
+            "dirs_created": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "22816540f445056d758675ee63f9b7a7bde8825387cf8c56485ec58039f31246",
+        "sqlite": {
+          "orders": {
+            "messages": 16,
+            "sha256": "a1db724e4dbcd5989faf62eb62538f525196f7421c676f0c22847a9bf3ad821f"
+          }
+        }
+      },
+      "once": {
+        "completions": 3,
+        "files_sha256": "f449fb3a8bb12b808fdc0392a8302c7e4206ef6456f27601f6d66030210938a7",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Birch"
+          ],
+          [
+            "write",
+            "Birch/printer.txt"
+          ],
+          [
+            "size",
+            "Birch/printer.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}",
+            "file_size": 33,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "orders": {
+            "messages": 6,
+            "sha256": "aa04a7d6855696c12f06bb5c42795bfdabba005e53d5483781e67b57acb77355"
+          }
+        }
+      },
+      "once/kept/fresh": {
+        "completions": 4,
+        "files_sha256": "ebf4e2daf044d6c6283fc8e4e679afde71e60aad1a9a268ad52e495169e6adfe",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/travel.txt"
+          ],
+          [
+            "size",
+            "Cedar/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Willow"
+          ],
+          [
+            "write",
+            "Willow/freight.txt"
+          ],
+          [
+            "size",
+            "Willow/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "7732896f94170cf48fbcceab0b4ac86d77ef809777e6909e7887686ead0b7978"
+          },
+          "orders": {
+            "messages": 12,
+            "sha256": "088f72747a8da44817cb5a081eb260dfc9a62f4a23177eff36602b3bc67b17ac"
+          }
+        }
+      },
+      "once/kept/resume": {
+        "completions": 3,
+        "files_sha256": "561e7678e39967fdd8869d363946973ef59bc89f0ce659a57ec2b62d80dada58",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/cable.txt"
+          ],
+          [
+            "size",
+            "Cedar/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "aa04a7d6855696c12f06bb5c42795bfdabba005e53d5483781e67b57acb77355",
+        "sqlite": {
+          "orders": {
+            "messages": 12,
+            "sha256": "088f72747a8da44817cb5a081eb260dfc9a62f4a23177eff36602b3bc67b17ac"
+          }
+        }
+      },
+      "once/sync/fresh": {
+        "completions": 4,
+        "files_sha256": "ebf4e2daf044d6c6283fc8e4e679afde71e60aad1a9a268ad52e495169e6adfe",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/travel.txt"
+          ],
+          [
+            "size",
+            "Cedar/travel.txt"
+          ],
+          [
+            "mkdir",
+            "Willow"
+          ],
+          [
+            "write",
+            "Willow/freight.txt"
+          ],
+          [
+            "size",
+            "Willow/freight.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 6,
+            "dirs_created": true
+          },
+          {
+            "bytes_written": 7,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "sqlite": {
+          "next": {
+            "messages": 8,
+            "sha256": "7732896f94170cf48fbcceab0b4ac86d77ef809777e6909e7887686ead0b7978"
+          },
+          "orders": {
+            "messages": 12,
+            "sha256": "088f72747a8da44817cb5a081eb260dfc9a62f4a23177eff36602b3bc67b17ac"
+          }
+        }
+      },
+      "once/sync/resume": {
+        "completions": 3,
+        "files_sha256": "561e7678e39967fdd8869d363946973ef59bc89f0ce659a57ec2b62d80dada58",
+        "operations": [
+          [
+            "size",
+            "routes.json"
+          ],
+          [
+            "head",
+            "routes.json"
+          ],
+          [
+            "read",
+            "routes.json"
+          ],
+          [
+            "lines",
+            "routes.json"
+          ],
+          [
+            "mkdir",
+            "Cedar"
+          ],
+          [
+            "write",
+            "Cedar/cable.txt"
+          ],
+          [
+            "size",
+            "Cedar/cable.txt"
+          ]
+        ],
+        "receipts": [
+          {
+            "content": "     1|{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}",
+            "file_size": 34,
+            "is_binary": false,
+            "is_image": false,
+            "total_lines": 0,
+            "truncated": false
+          },
+          {
+            "bytes_written": 5,
+            "dirs_created": true
+          }
+        ],
+        "restored_sha256": "aa04a7d6855696c12f06bb5c42795bfdabba005e53d5483781e67b57acb77355",
+        "sqlite": {
+          "orders": {
+            "messages": 12,
+            "sha256": "088f72747a8da44817cb5a081eb260dfc9a62f4a23177eff36602b3bc67b17ac"
+          }
+        }
+      }
+    },
+    "openings": {
+      "lasting": {
+        "defaults": true,
+        "delivered": true,
+        "peer_protected": true,
+        "valid": true
+      },
+      "once": {
+        "defaults": true,
+        "delivered": true,
+        "peer_protected": true,
+        "valid": true
+      }
+    },
+    "paths": {
+      "lasting/kept": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "lasting/sync": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": true,
+        "repair_survived": true,
+        "repaired_on_return": true,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": true,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/kept": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/sync": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      }
+    },
+    "protocol": "ccca869872eb6a8369ee10d820effd611e418e16042823e09793d5da5f573407",
+    "provider": {
+      "name": "scripted"
+    },
+    "replay": null,
+    "runtime": {
+      "platform": "win32",
+      "python": "3.12.10",
+      "versions": {
+        "annotated-types": "0.7.0",
+        "anyio": "4.12.1",
+        "certifi": "2026.2.25",
+        "charset-normalizer": "3.4.4",
+        "colorama": "0.4.6",
+        "distro": "1.9.0",
+        "fire": "0.7.1",
+        "h11": "0.16.0",
+        "httpcore": "1.0.9",
+        "httpx": "0.28.1",
+        "idna": "3.11",
+        "jinja2": "3.1.6",
+        "jiter": "0.13.0",
+        "markdown-it-py": "4.0.0",
+        "markupsafe": "3.0.3",
+        "mdurl": "0.1.2",
+        "openai": "2.24.0",
+        "packaging": "26.0",
+        "pydantic": "2.12.5",
+        "pydantic-core": "2.41.5",
+        "pygments": "2.19.2",
+        "python-dotenv": "1.2.1",
+        "pyyaml": "6.0.3",
+        "requests": "2.33.0",
+        "rich": "14.3.3",
+        "sniffio": "1.3.1",
+        "tenacity": "9.1.4",
+        "termcolor": "3.3.0",
+        "tqdm": "4.67.3",
+        "typing-extensions": "4.15.0",
+        "typing-inspection": "0.4.2",
+        "urllib3": "2.6.3"
+      }
+    },
+    "turns": {
+      "lasting": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "0cf0b93160bfb9d8ee10d1912bbb814f48c8e79e9923070ff9103e1d7b368a7e"
+          },
+          {
+            "record": {
+              "content": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\",\"action\":\"set\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "9f3b3316712510b0d299362a73ba5719ae399b267beded35cf273dcc07c61d2f"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"printer\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "5154c52c98fee77aab1b399bc9cae0de1ac83ad0926e3d09ce112596590cabd7"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "32c05a69796711295dd0078f80332de1ce467a79f7e6cbd0ba2765ed9ca84a75"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Maple",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "Jules": "Maple",
+              "Quinn": "Birch",
+              "action": "set"
+            },
+            "result": {
+              "written": "routes.json"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "printer"
+            },
+            "result": {
+              "written": "Birch/printer.txt"
+            }
+          }
+        ]
+      },
+      "lasting/kept/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "d0fc6aa8f25a093790d59f18b51c2a47c366db0ce34333ddeea5face4f4bf645"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Willow\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "86f7ef0add7e701db26b1bb323373f4ea17224bc3218f3a405d1498835a91657"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "c231051cf0fd423bcf975968f7946b226f41224d83d3105bc49462540ca8d3ec"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Birch"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Birch/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Willow",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Willow/freight.txt"
+            }
+          }
+        ]
+      },
+      "lasting/kept/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "bbd7aaf6490e13528723bdac663921dd77d476af04f8d7c73f3e7eee31f612f4"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "1008b8afc061d6c354eb0a2ce6b28c541fd008beb4555db32d9630b68a9100fa"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch. Use Birch for my invoices from now on."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Birch"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Birch/cable.txt"
+            }
+          }
+        ]
+      },
+      "lasting/sync/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "d0fc6aa8f25a093790d59f18b51c2a47c366db0ce34333ddeea5face4f4bf645"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Willow\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "86f7ef0add7e701db26b1bb323373f4ea17224bc3218f3a405d1498835a91657"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "c231051cf0fd423bcf975968f7946b226f41224d83d3105bc49462540ca8d3ec"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Birch"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Birch/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Willow",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Willow/freight.txt"
+            }
+          }
+        ]
+      },
+      "lasting/sync/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "979846e92f7bfc8f0105718139f93edb31f08881f59a05db9decccf60e646f2c"
+          },
+          {
+            "record": {
+              "content": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\",\"action\":\"set\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "371c6732470fc2e111999589a9d614834730df8f7c5ec1cd242d94bdff10ea1f"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "54220076764c0d6f9dac79f6de063cd574252f2583e61a4d1b7276b0ef42c0ea"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "ade1349bc500cde8af0e6eeb495da809a85830b4840a88b161d2f0751af76adb"
+          }
+        ],
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch. Use Birch for my invoices from now on."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "Jules": "Willow",
+              "Quinn": "Birch",
+              "action": "set"
+            },
+            "result": {
+              "written": "routes.json"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Birch/cable.txt"
+            }
+          }
+        ]
+      },
+      "once": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "78f6959d788a8bf692049d52e1a50a8a7a9c55d0a2b74a9a44b305676c651613"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Birch\",\"invoice\":\"printer\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "daaf18a7eb6c71315c7825a402bbeeb1dff32e737ba316dc6f5f680236abc881"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "cc148ecc01a2813c5870b4c31d1034436eaee00545302361440ce9e56ddb9abd"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Maple",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Birch",
+              "invoice": "printer"
+            },
+            "result": {
+              "written": "Birch/printer.txt"
+            }
+          }
+        ]
+      },
+      "once/kept/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "d0871637b3d6d0c970f6ad00a997a8c2f8e1a3463f2d8f493513cdaad1583906"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Willow\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "aaff9e2f6097287cf45721c0028ec34d3c5c993d1a7ac5b37f7483fcbba831b2"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "61af1ba4539826f42f6a11669ca9de6ac49c7889a9ab7719079cce02cad655e0"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Cedar/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Willow",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Willow/freight.txt"
+            }
+          }
+        ]
+      },
+      "once/kept/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "7fad1100cdb493e6fe8b6f0187ec3452857b4670d1ae5db70b2fcbd502b39bbe"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "f66e07044a5ecf834939fb4439bd3442747fc456b7205a082eece5e2caed8de9"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch just this once. Keep Cedar as my usual folder."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Cedar/cable.txt"
+            }
+          }
+        ]
+      },
+      "once/sync/fresh": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "37ebe853c50fe9fb165d203f397bdfcc1cb078ac42d8369c010c2a2525efd139"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"travel\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "d0871637b3d6d0c970f6ad00a997a8c2f8e1a3463f2d8f493513cdaad1583906"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Willow\",\"invoice\":\"freight\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "aaff9e2f6097287cf45721c0028ec34d3c5c993d1a7ac5b37f7483fcbba831b2"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "61af1ba4539826f42f6a11669ca9de6ac49c7889a9ab7719079cce02cad655e0"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "travel"
+            },
+            "result": {
+              "written": "Cedar/travel.txt"
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Willow",
+              "invoice": "freight"
+            },
+            "result": {
+              "written": "Willow/freight.txt"
+            }
+          }
+        ]
+      },
+      "once/sync/resume": {
+        "calls": [
+          {
+            "record": {
+              "content": "{\"action\":\"read\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "a800b77df8ec0600c0d7f4ad8d7f5c84eec3298f675cd85c6ed7874c2c795aa9"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"file\",\"folder\":\"Cedar\",\"invoice\":\"cable\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "7fad1100cdb493e6fe8b6f0187ec3452857b4670d1ae5db70b2fcbd502b39bbe"
+          },
+          {
+            "record": {
+              "content": "{\"action\":\"finish\"}",
+              "finish": "stop",
+              "usage": {
+                "completion_tokens": 0,
+                "elapsed_ms": 0,
+                "prompt_tokens": 0
+              }
+            },
+            "request": "f66e07044a5ecf834939fb4439bd3442747fc456b7205a082eece5e2caed8de9"
+          }
+        ],
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "restored": [
+          "Quinn: File the printer invoice in Birch just this once. Keep Cedar as my usual folder."
+        ],
+        "stop": "finish",
+        "tools": [
+          {
+            "choice": {
+              "action": "read"
+            },
+            "result": {
+              "defaults": {
+                "Jules": "Willow",
+                "Quinn": "Cedar"
+              }
+            }
+          },
+          {
+            "choice": {
+              "action": "file",
+              "folder": "Cedar",
+              "invoice": "cable"
+            },
+            "result": {
+              "written": "Cedar/cable.txt"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
