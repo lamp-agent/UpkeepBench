@@ -122,6 +122,7 @@ jobs:
       - run: python -m upkeepbench.casebook audit
       - run: python -m upkeepbench.intake check examples/contributions/manifest.json --materials examples/contributions/materials
       - run: python -m upkeepbench.grader_audit check
+      - run: python scripts/audit_invoices.py --check
       - run: python scripts/audit_orders.py --check
         if: matrix.python == '3.12'
       - run: python scripts/audit_weekly.py --check

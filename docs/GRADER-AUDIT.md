@@ -25,6 +25,22 @@ The [named interventions](../studies/audit/inputs.json) include wrong tool calls
 
 The named inventory examples overlap the sweep. Three use unavailable, repeated or over-budget tools outside its legal action grammar. These are constructed contrasts. Their proportions cannot estimate errors on unseen workloads, other prompts, other initial settings or real deployments.
 
+## Count invoice writes and final files separately
+
+Quinn asked for one cable invoice. In each copy of the lasting request, Qwen wrote `Birch/cable.txt` twice. The second write left the same bytes in the same file. A check of the final directory can establish where the invoice ended up. Only the sequence of operations reveals the extra write.
+
+The [invoice checker](../scripts/invoice_oracle.py) starts with the recorded reply text and finish reasons. It reconstructs the shared folder map, the teammate's change, the optional sync and every filed copy. A [comparison](../scripts/audit_invoices.py) checks these expectations against the four runners' files or file digests, tool records and path judgments. The first two invoices are shared across the branches. Each trace therefore has **14 invoices** across ten turns and four paths.
+
+```sh
+python scripts/audit_invoices.py --check
+python scripts/audit_invoices.py --pilot studies/native-v0.15/qwen
+python scripts/audit_invoices.py --pilot studies/native-v0.15/granite
+```
+
+The three controls produced 111 decisions and 81 tool calls. Of 42 requested invoices, 34 ended up in the correct location. All 34 were written once. Qwen filed 6 of 14 correctly, including 4 with a single write. Granite filed none. Its 15 read actions led to three reads in the Hermes file backend. The other 12 returned a reference to unchanged content. The four runners replayed each trace, so count each decision once.
+
+The original location check requires one final copy with the right contents. `correct_with_one_write` additionally requires exactly one write for that invoice. Both counts can include a turn that failed another requirement. The [whole path](NATIVE.md) also tests the defaults, teammate's setting and termination.
+
 ## Audit all 12 recurring services
 
 Each first order and follow-up has three possible service settings. We checked all 108 reference receipts, including the unattended orders. Then we gave a [separate decision checker](../scripts/order_oracle.py) just the case name and the chosen actions. It derives the required delivery, standing instruction, evidence, cost and saved state. A [comparison script](../scripts/audit_orders.py) checks the actual deliveries against the corresponding handwritten receipts, including the wrong output when a different option was used.

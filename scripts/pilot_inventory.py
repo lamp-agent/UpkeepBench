@@ -11,11 +11,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from scripts import audit_invoices
 from upkeepbench.autonomy import pilot as autonomy
 from upkeepbench.autonomy import results
 from upkeepbench.joint import pilot as joint
 from upkeepbench.lab.guest import canonical, parse
-from upkeepbench.native import transfer
 
 STUDIES = Path(__file__).resolve().parents[1] / "studies"
 MODELS = {
@@ -114,7 +114,7 @@ def verify_panel(root, model, study, expected):
         total = len(FILES[study])
         raise Missing(", ".join(absent) + f" ({total - len(absent)}/{total} files present)")
     if study == "native":
-        matched = transfer.read(folder)
+        matched, _ = audit_invoices.read(folder)
         if matched["provider"]["name"] != "local":
             raise ValueError("expected a local model, received a scripted control")
         _check_weights(matched["provider"], expected)

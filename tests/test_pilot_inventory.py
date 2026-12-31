@@ -28,7 +28,7 @@ def small_replays():
     # every input, match the saved summaries and enforce the assigned model.
     with (
         patch.object(
-            inventory.transfer, "read", side_effect=lambda path: read(path / "nanobot.json")
+            inventory.audit_invoices, "read", side_effect=lambda path: (read(path / "nanobot.json"), {})
         ),
         patch.object(inventory.results, "verify", side_effect=lambda path: read(path / "all.json")),
         patch.object(

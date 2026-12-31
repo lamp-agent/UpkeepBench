@@ -61,6 +61,8 @@ python scripts/pilot_tables.py --check
 
 Qwen 的两次长期变更回访都把 `Birch/cable.txt` 写了两遍。归档位置都对，但合计多写了两次。[发票表](paper/local-models.md#shared-invoices)将最终文件和重复写入分开统计。相同请求也会实际调用模型，每次都计入用量。
 
+[逐次核对归档操作](GRADER-AUDIT.zh-CN.md#一张发票写了几次)可以分清同一路径多写一次和两个目录各留一份，还能查看 Hermes 复用了多少次读取结果。
+
 ## 复验自己的模型
 
 先按各指南准备好执行环境。从 Nanobot 的 `local` 接口采集决策，再按[跨框架重放命令](NATIVE.md#check-an-actual-model-run)生成三份记录。将四份文件命名为 `nanobot.json`、`agents_sdk.json`、`openclaw.json` 和 `hermes.json`，放在同一目录，执行 `python -m upkeepbench.native inspect runs/model --out runs/model-match.json`。
