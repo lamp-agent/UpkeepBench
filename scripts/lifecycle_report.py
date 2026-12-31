@@ -620,6 +620,7 @@ article.problem{border-top-color:var(--rust)}
 footer code{font-size:.78rem}
 @media(max-width:1080px){#timeline.weekly{grid-template-columns:repeat(7,minmax(0,1fr))}}
 @media(max-width:620px){
+h1,thead th{text-wrap:balance}
 .picker{padding:12px 8px}
 th,td,thead th{font-size:.8rem;padding:6px 2px}
 th button{padding:0;font-size:.8rem}
@@ -635,7 +636,7 @@ HTML = """<!doctype html>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-{style_hash}'; script-src 'sha256-{script_hash}'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} · UpkeepBench</title><style>{style}</style></head>
-<body><main><div class="brand"><b>UpkeepBench</b> · {schema} · {source}</div>
+<body><main><div class="brand"><b>UpkeepBench</b> · {source}</div>
 <h1>{title}</h1><p>{intro}</p>
 <div class="picker">
 <div class="head"><label>{case}<select id="case"></select></label><p id="summary"></p></div>
@@ -648,7 +649,7 @@ HTML = """<!doctype html>
 <div class="pair"><article class="current"><h3>{expected}</h3><pre id="expected"></pre></article>
 <article id="result"><h3>{actual}</h3><pre id="actual"></pre></article></div>
 <details><summary>{proof}</summary><pre id="evidence"></pre></details>
-<footer>{mode}<br><code>{protocol}</code></footer></main>
+<footer>{mode}<br><code>{schema} · {protocol}</code></footer></main>
 <script type="application/json" id="data">{data}</script><script>{script}</script></body></html>
 """
 

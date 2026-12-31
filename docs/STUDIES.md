@@ -1,8 +1,42 @@
-# Earlier agent studies
+# Study index
 
 [UpkeepBench](../README.md) · [中文研究计划](PLAN.zh-CN.md) · [Memory maintenance](../studies/memory-v0.12/README.md) · [Historical fixes](../studies/incidents-v0.12/README.md) · [When to ask](../studies/memory-v0.12/clarify/README.md)
 
 Use Python 3.10 or newer from a source checkout. Run all examples from the repository root. Each study has its own dataset, protocol and unit of analysis.
+
+## Find an experiment
+
+| Start with this question | Method and records |
+|---|---|
+| What is the smallest reproducible example? | [Two-reader demonstration](../examples/weekly.html) · [Technical report](paper/README.md) · [PDF](paper/upkeepbench.pdf) · [Reproduce the checks](REPRODUCTION.md) |
+| What survives a restart? | [Skill installations](SKILLS.md) · [Queue and timers](ENVIRONMENT.md) · [Ninety days of weekly reporting](JOINT.md) |
+| Does the assistant look before it acts? | [Ordinary requests](../studies/autonomy-v0.14/README.md) · [Matched model design](../studies/autonomy-v0.16/README.md) · [Weekly model interface](JOINT-PILOT.md) |
+| What can a real agent runtime verify? | [Invoice study](NATIVE.md) · [Nanobot](NANOBOT.md) · [OpenAI Agents SDK](AGENTS-SDK.md) · [OpenClaw](OPENCLAW.md) · [Hermes](HERMES.md) |
+| Did a profile write cause the next error? | [Memory controls](../studies/memory-v0.12/README.md) · [Clarification](../studies/memory-v0.12/clarify/README.md) · [Wording](../studies/memory-v0.12/variation/README.md) · [Later jobs](../studies/followup-v0.13/README.md) |
+| Did an upstream fix change behavior? | [Incidents](../studies/incidents-v0.12/README.md) · [Nanobot impact](../studies/memory-v0.12/impact/README.md) · [Later Hermes](HERMES-CHECK.md) · [Later OpenClaw](CLAW-CHECK.md) |
+| What is the evidence for the score? | [Benchmark card](CARD.md) · [Casebook](CASEBOOK.md) · [Grader audit](GRADER-AUDIT.md) · [Paired analysis](ANALYSIS.md) · [Related work](RELATED_WORK.md) |
+| How can I contribute or evaluate a new system? | [SDK](SDK.md) · [Regression checks](COMPARE.md) · [Case intake](INTAKE.md) · [Held-out evaluation](BLIND.md) · [Outcome validation](VALIDATION.md) · [Release checks](RELEASE.md) |
+
+Use `python scripts/report_tables.py --check` to regenerate the fixed-policy results in memory and `python scripts/check_paper.py` to compare the four numerical tables in sections 3 through 6 with the evidence. The latter checks 24 rows. To typeset the English report in a separate environment with ReportLab 4.4.9, run `python scripts/paper_pdf.py --out runs/report.pdf`. The benchmark itself uses no PDF library.
+
+### A lost instruction
+
+Quinn asks for one invoice in Birch. Only the current file should move. If the agent saves Birch as the default, the next automatic invoice is at risk. An update to the [Nanobot store](https://github.com/HKUDS/nanobot/commit/7fd28c9f061a3f8d57ccc1b173588e136224321f) changes whether a pending instruction remains visible after compaction.
+
+![With a limit of two, pending events three and four are lost on the earlier store. Both versions retain the last two when all five events have been processed.](images/pending-history.png)
+
+A scripted controller that consults history on return recovered **0/8** damaged defaults on the earlier store and **8/8** on the updated store. Earlier mistakes still count. Only **32/48** paths passed from beginning to end. In the [clarification experiment](../studies/memory-v0.12/clarify/README.md) two policies each asked 108 questions. One justified 162 releases and the other 198. Both left 18 impossible batches untouched.
+
+```sh
+python -m upkeepbench.memory demo
+python scripts/memory_report.py runs/memory.html --lang en
+python scripts/speaker_report.py runs/speakers.html --lang en
+python scripts/followup_report.py runs/followup.html --lang en
+```
+
+The [connection guide](../studies/memory-v0.12/GUIDE.md) explains the local model, process client and Docker worker. Use a new output file on each run. Inspect [the same profile write on four later dates](../studies/followup-v0.13/README.md) before attributing a later loss to it.
+
+## Earlier service and configuration studies
 
 **Start with Relay.** Two services will change workers on the same day. The assistant can publish one Python program per shift, pass a 192-character note and recover from a partial rollback. Does the next shift have enough information to honor the owner's decisions without undoing a colleague's move?
 
