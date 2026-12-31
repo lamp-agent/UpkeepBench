@@ -26,7 +26,7 @@ jobs:
       - run: python scripts/weekly_demo.py --check
       - run: python scripts/invoice_report.py --check
       - run: python scripts/check_paper.py
-      - run: python scripts/pilot_inventory.py --require qwen/native granite/native
+      - run: python scripts/pilot_inventory.py --require qwen/native granite/native qwen/joint
       - run: python scripts/pilot_tables.py --check
         if: matrix.python == '3.12'
       - run: python scripts/report_tables.py --check

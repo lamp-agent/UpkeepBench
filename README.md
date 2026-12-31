@@ -53,6 +53,8 @@ Read the [recomputed tables](docs/paper/tables.md), [source inventory](docs/CASE
 
 Qwen2.5-Coder 1.5B filed both opening invoices correctly. In a fresh session, it sent the teammate’s invoice to the wrong folder on all four paths, even though the saved directory was correct. Granite 3.3 2B used its turn budget reading the map or reached the reply limit. It filed no invoices. Open the [invoice viewer](examples/invoices.html) locally, [inspect the records](studies/native-v0.15/README.md) or [replay the results and costs](docs/paper/local-models.md).
 
+The [weekly recording](studies/joint-v0.20/README.md) shows the cost of storing an exception. Qwen omitted a handwritten note on the one day it was requested. A week later the scheduled job added a note without another model call.
+
 ## Release status
 
 **0.23.0.dev2** is a public development preview. Task definitions, answers and recorded decisions are available for inspection. Workflows share components and measure different decisions. Keep the study results separate. The [release checks](docs/RELEASE.md) distinguish a reproducible public package from the outside execution, unseen cases and real [follow-up evidence](docs/VALIDATION.md) needed for v1.0.

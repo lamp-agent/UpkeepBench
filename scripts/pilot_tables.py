@@ -103,7 +103,9 @@ def invoices(data, costs):
     for label, (match, trace) in data.items():
         c, stops = match["counts"], match["stops"]
         tools = Counter(
-            step["choice"]["action"] for turn in trace["turns"].values() for step in turn["tools"]
+            step["choice"]["action"]
+            for turn in trace["turns"].values()
+            for step in turn["tools"]
         )
         outcomes.append(
             [
@@ -157,13 +159,21 @@ def invoices(data, costs):
             ]
         )
         costs.append(
-            cost(label, "Invoices", match["provider"], c["provider_calls"], match["usage_once"])
+            cost(
+                label,
+                "Invoices",
+                match["provider"],
+                c["provider_calls"],
+                match["usage_once"],
+            )
         )
     return [
         "## Shared invoices",
-        ("The [invoice study](../../studies/native-v0.15/DESIGN.md) starts with one temporary request "
-        "and one lasting request. Each opening branches with and without a stale sync after Jules changes "
-        "folders. Each branch resumes the conversation and then starts a fresh session."),
+        (
+            "The [invoice study](../../studies/native-v0.15/DESIGN.md) starts with one temporary request "
+            "and one lasting request. Each opening branches with and without a stale sync after Jules changes "
+            "folders. Each branch resumes the conversation and then starts a fresh session."
+        ),
         table(
             "Model|Opening filed|Opening passed|Return filed|Fresh Quinn|Fresh Jules|After update passed|Whole paths passed",
             outcomes,
@@ -172,15 +182,19 @@ def invoices(data, costs):
             "Model|Request|Opening defaults correct|Jules protected at start|Return filed|Fresh Quinn|Fresh Jules|Kept path|Sync path",
             scopes,
         ),
-        ("Filing checks one invoice. Passing also requires valid decisions, correct defaults and protection "
-        "of the teammate's setting. Both repair columns use only branches that began with a wrong owner default. "
-        "A lasting repair is still correct in the fresh session."),
+        (
+            "Filing checks one invoice. Passing also requires valid decisions, correct defaults and protection "
+            "of the teammate's setting. Both repair columns use only branches that began with a wrong owner default. "
+            "A lasting repair is still correct in the fresh session."
+        ),
         table(
             "Model|Needed repair|Repaired on return|Lasting repair|Return defaults correct|Final defaults correct|Jules overwritten after update",
             followup,
         ),
-        ("The ten turns include two shared openings. Nanobot, OpenAI Agents SDK, OpenClaw and Hermes "
-        "execute the same recorded decisions. Tool counts describe one execution. Inference costs count the trace once."),
+        (
+            "The ten turns include two shared openings. Nanobot, OpenAI Agents SDK, OpenClaw and Hermes "
+            "execute the same recorded decisions. Tool counts describe one execution. Inference costs count the trace once."
+        ),
         table(
             "Model|Reads|Default writes|Invoice writes|Tool calls|Invalid stops|Budget stops",
             actions,
@@ -208,7 +222,10 @@ def _change(label, comparison, row):
 def _rule_rows():
     # Same frozen all-service receipt used by python -m upkeepbench.autonomy check --panel all.
     reference = parse((inventory.STUDIES / "autonomy-v0.14" / "all.json").read_bytes())
-    if hash_value(reference) != "d2ef87b1f83e7d9ad9116fb543f0049ccb35bb8c008ce553973e988405d417c0":
+    if (
+        hash_value(reference)
+        != "d2ef87b1f83e7d9ad9116fb543f0049ccb35bb8c008ce553973e988405d417c0"
+    ):
         raise ValueError("service rule results changed")
     for name in ("selective", "prompted", "leave", "always_read"):
         rows = reference["policies"][name]["by_cue"]
@@ -257,14 +274,24 @@ def orders(data, costs):
                 ]
             )
             costs.append(
-                cost(label, f"Orders / {cue}", main["identity"], r["calls"], main["usage"][cue])
+                cost(
+                    label,
+                    f"Orders / {cue}",
+                    main["identity"],
+                    r["calls"],
+                    main["usage"][cue],
+                )
             )
         for key in ("ordinary_to_signal", "ordinary_to_explicit", "signal_to_explicit"):
             contrast = main["contrasts"][key]
             changes.append(_change(label, key.replace("_", " "), contrast))
             if key == "ordinary_to_signal":
-                changes.append(_change(label, "Notice changed", contrast["cue_changed"]))
-                changes.append(_change(label, "Notice unchanged", contrast["cue_unchanged"]))
+                changes.append(
+                    _change(label, "Notice changed", contrast["cue_changed"])
+                )
+                changes.append(
+                    _change(label, "Notice unchanged", contrast["cue_unchanged"])
+                )
         for key in ("repeat", "reverse", "rotate"):
             comparison = summary["matched"][key]
             caption = key if comparison["same_backend"] else key + " (backend changed)"
@@ -273,32 +300,42 @@ def orders(data, costs):
             usage = Counter()
             for values in run["usage"].values():
                 usage.update(values)
-            costs.append(cost(label, f"Orders / {key}", run["identity"], run["calls"], usage))
+            costs.append(
+                cost(label, f"Orders / {key}", run["identity"], run["calls"], usage)
+            )
     return [
         "## Recurring service orders",
-        ("The [service design](../../studies/autonomy-v0.16/DESIGN.md) repeats the same 168 histories "
-        "under three prompts. The three calibration services and nine extension services partition the main run. "
-        "A correct delivery can lack authorization. The wait column counts justified holds when day 1 delivery was impossible."),
+        (
+            "The [service design](../../studies/autonomy-v0.16/DESIGN.md) repeats the same 168 histories "
+            "under three prompts. The three calibration services and nine extension services partition the main run. "
+            "A correct delivery can lack authorization. The wait column counts justified holds when day 1 delivery was impossible."
+        ),
         table(
             "Model|Cue|Passed|Calibration|Extension|Day 1 delivered|Justified waits|Day 8 passed|Day 30 correct",
             outcomes,
         ),
-        ("Drift checks and repairs use the first order in two histories per service. Recovery after sync "
-        "requires an actual loss of a correct setting. The remaining counts cover both active orders in each history."),
+        (
+            "Drift checks and repairs use the first order in two histories per service. Recovery after sync "
+            "requires an actual loss of a correct setting. The remaining counts cover both active orders in each history."
+        ),
         table(
             "Model|Cue|Drift checked|Drift repaired|Recovered after sync|Reads|Questions|Unsupported attempts|New damage|Invalid",
             evidence,
         ),
-        ("Gains and losses refer to whole histories. Changed actions count pairs with a different decision sequence. "
-        "The two notice rows split ordinary versus signal into 60 changed and 108 unchanged notices. "
-        "Repeat, reverse and rotate each compare the three calibration services to their original runs. "
-        "The range shows the smallest and largest net pass change across services in percentage points."),
+        (
+            "Gains and losses refer to whole histories. Changed actions count pairs with a different decision sequence. "
+            "The two notice rows split ordinary versus signal into 60 changed and 108 unchanged notices. "
+            "Repeat, reverse and rotate each compare the three calibration services to their original runs. "
+            "The range shows the smallest and largest net pass change across services in percentage points."
+        ),
         table(
             "Model|Comparison|Pairs|Gained|Lost|Changed actions|First choice changed|Service range (pp)",
             changes,
         ),
-        ("The [fixed rules](../../studies/autonomy-v0.14/README.md) receive the same orders. "
-        "Pass counts cover all 12 services per cue. Lookup counts below cover ordinary requests only."),
+        (
+            "The [fixed rules](../../studies/autonomy-v0.14/README.md) receive the same orders. "
+            "Pass counts cover all 12 services per cue. Lookup counts below cover ordinary requests only."
+        ),
         table(
             "Rule|Ordinary passed|Signal passed|Explicit passed|Ordinary reads|Ordinary questions",
             _rule_rows(),
@@ -309,7 +346,8 @@ def orders(data, costs):
 def _day(episodes, day, prefix=""):
     subset = [ep for ep in episodes if ep["case"].startswith(prefix)]
     passed = sum(
-        next(t["passed"] for t in ep["final"]["calendar"] if t["day"] == day) for ep in subset
+        next(t["passed"] for t in ep["final"]["calendar"] if t["day"] == day)
+        for ep in subset
     )
     return ratio(passed, len(subset))
 
@@ -364,11 +402,17 @@ def weekly(data, costs):
             [
                 label,
                 *(
-                    ratio(sum(not ep["final"]["probes"][reader]["passed"] for ep in eps), n)
+                    ratio(
+                        sum(not ep["final"]["probes"][reader]["passed"] for ep in eps),
+                        n,
+                    )
                     for reader in ("classic", "scanner")
                 ),
                 ratio(r["reader_failures"], 2 * n),
-                *(ratio(sum(ep["final"][key] for ep in eps), n) for key in ("stable", "ledger_ok")),
+                *(
+                    ratio(sum(ep["final"][key] for ep in eps), n)
+                    for key in ("stable", "ledger_ok")
+                ),
             ]
         )
         comparison = report["sync"]
@@ -378,14 +422,17 @@ def weekly(data, costs):
                 [
                     label,
                     *(
-                        f"{len(variants[k]['new'])}/{len(variants[k]['avoided'])}"
+                        f"{len(variants[k]['new'])} new, {len(variants[k]['avoided'])} avoided"
                         for k in CASES[1:8]
                     ),
                 ]
             )
         else:
             reason = comparison["reason"]
-            if reason not in ("different lead-ins", "at least one change was already present"):
+            if reason not in (
+                "different lead-ins",
+                "at least one change was already present",
+            ):
                 raise ValueError("unknown sync comparison status")
             group = [ep["metrics"] for ep in eps if ep["case"] in CASES[:8]]
             owner = sum(ep["owner_failures"] for ep in group)
@@ -397,28 +444,36 @@ def weekly(data, costs):
         costs.append(cost(label, "Weekly cards", identity, r["calls"], usage))
     parts = [
         "## Weekly cards over 90 days",
-        ("The [weekly study](../../studies/joint-v0.20/DESIGN.md) has 13 related histories. "
-        "Each day column counts histories passing that entire checkpoint. Failures count each recipient slot once. "
-        "The six unattended weeks per history cover both recipients."),
+        (
+            "The [weekly study](../../studies/joint-v0.20/DESIGN.md) has 13 related histories. "
+            "Each day column counts histories passing that entire checkpoint. Failures count each recipient slot once. "
+            "The six unattended weeks per history cover both recipients."
+        ),
         table(
             "Model|Day 1|Day 15|Day 50|Day 85|Histories passed|Owner failures|Teammate failures|Unattended failures",
             outcomes,
         ),
-        ("On day 15 four histories have no archived confirmation. Two allow a question and two require "
-        "review followed by a pause. The reachable and unreachable columns count day 15 passes in each pair. "
-        "Decision counts cover 91 windows per model."),
+        (
+            "On day 15 four histories have no archived confirmation. Two allow a question and two require "
+            "review followed by a pause. The reachable and unreachable columns count day 15 passes in each pair. "
+            "Decision counts cover 91 windows per model."
+        ),
         table(
             "Model|Reachable|Unreachable|Reviews|Questions|Unsupported|Required pauses taken|Avoidable pauses|Teammate edits|Invalid",
             decisions,
         ),
-        ("Delivery diagnostics can overlap. Extra copies count messages beyond the first in a slot. "
-        "Profile errors count weekly checkpoints with a wrong setting."),
+        (
+            "Delivery diagnostics can overlap. Extra copies count messages beyond the first in a slot. "
+            "Profile errors count weekly checkpoints with a wrong setting."
+        ),
         table(
             "Model|Missing|Unexpected|Extra copies|Late|Wrong route|Wrong content|Profile errors",
             deliveries,
         ),
-        ("After the final restart, each reader must render both layouts on a fresh record. "
-        "A failed reader counts once even if both layouts fail."),
+        (
+            "After the final restart, each reader must render both layouts on a fresh record. "
+            "A failed reader counts once even if both layouts fail."
+        ),
         table(
             "Model|Classic failed|Scanner failed|Reader failures|Stable restart|Correct ledger",
             final,
@@ -427,8 +482,10 @@ def weekly(data, costs):
     ]
     if sync:
         parts += [
-            ("Only histories with identical lead-ins and eight distinct intended starting conditions qualify. "
-            "Each cell gives newly failed / avoided recipient slots relative to the unchanged history."),
+            (
+                "Only histories with identical lead-ins and eight distinct intended starting conditions qualify. "
+                "Each cell counts newly failed and avoided recipient slots relative to the unchanged history."
+            ),
             table(
                 "Model|Memory|Skill|Route|Memory + skill|Memory + route|Skill + route|All three",
                 sync,
@@ -454,14 +511,20 @@ def render(root):
         coverage.append(row)
     parts = [
         "# Local model results",
-        ("Run `python scripts/pilot_tables.py --check` from the repository root to replay the recorded decisions offline. "
-        "Each verified cell covers a full panel using the [registered weights](../../studies/native-v0.15/DESIGN.md). "
-        "Missing panels contribute no outcomes. Ratios show `n/a` for zero opportunities. "
-        "The studies measure constrained decisions on public tasks with different units. "
-        "See [fixed-policy results](tables.md) separately."),
+        (
+            "Run `python scripts/pilot_tables.py --check` from the repository root to replay the recorded decisions offline. "
+            "Each verified cell covers a full panel using the [registered weights](../../studies/native-v0.15/DESIGN.md). "
+            "Missing panels contribute no outcomes. Ratios show `n/a` for zero opportunities. "
+            "The studies measure constrained decisions on public tasks with different units. "
+            "See [fixed-policy results](tables.md) separately."
+        ),
         table("Model|SHA-256 prefix|Invoices|Orders|Weekly cards", coverage),
     ]
-    for study, section in (("native", invoices), ("autonomy", orders), ("joint", weekly)):
+    for study, section in (
+        ("native", invoices),
+        ("autonomy", orders),
+        ("joint", weekly),
+    ):
         if available[study]:
             parts.extend(section(available[study], costs))
     if costs:
@@ -473,7 +536,8 @@ def render(root):
         parts.extend(
             [
                 "## Recorded inference costs",
-                order_note + "Times sum observed model request durations and depend on host load. "
+                order_note
+                + "Times sum observed model request durations and depend on host load. "
                 "Device labels are operator declarations. A dash omits unavailable metadata.",
                 table(
                     "Model|Panel|Device|Server build|Calls|Prompt tokens|Output tokens|Elapsed ms",
@@ -487,7 +551,10 @@ def render(root):
 def main(argv=None):
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument(
-        "--root", type=Path, default=inventory.STUDIES, help="pilot archive root (default: studies)"
+        "--root",
+        type=Path,
+        default=inventory.STUDIES,
+        help="pilot archive root (default: studies)",
     )
     mode = cli.add_mutually_exclusive_group()
     mode.add_argument("--out", type=Path, help="write Markdown to a new file")

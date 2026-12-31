@@ -4,6 +4,22 @@
 
 模型可以把今天的外勤卡片发对，却给下周的无人任务留下一份失效的技能。它可以修改两人共用的 CSV 取值规则、本人的默认偏好和投递排期。系统在连续 90 个模拟日里核对两位收件人实际收到的邮件，重启后还要验证两种采集格式。
 
+## 本地实测
+
+[Qwen2.5-Coder 1.5B](../studies/joint-v0.20/qwen.json) 在第一个工作区里把两个选择弄反了。用户只想本周加上手写备注。模型选了 `today=plain` 和 `mode=notes`。第一天收到的卡片漏掉了 `Ask Bea`。第八天没有助手参与，定时任务沿用保存的设置，又多发了 `Take boots`。同事这两次都收到了正确的卡片。
+
+13 条历史的 91 个决策窗口中，它每次都选择发送，没有查档、提问或暂缓。动作格式全部有效，全程通过数为 0/13。本人 169 个时点有 160 个失败，同事 169 个时点有 99 个失败。合计 259 个失败的时点中，126 个发生在没有助手参与的周次。两次应暂停的任务也被发了出去。[另一套日历程序](GRADER-AUDIT.zh-CN.md)给出了相同的投递判定。
+
+这次 CPU 采集分别在完成 75 和 86 次回复后因内存不足暂停。两次恢复均先校验此前全部请求和答复，再继续原实验。[用量表](paper/local-models.md#recorded-inference-costs)只计收到回复的 91 次请求。另两次中断时没有取得回复与用量，因此总数也不含这两次已消耗的资源。
+
+在源码目录执行以下命令，可在浏览器打开 `runs/qwen-weekly.html`，对照第一天和第八天。
+
+```sh
+python -m upkeepbench.joint.pilot inspect studies/joint-v0.20/qwen.json --export runs/qwen-weekly.json
+python scripts/lifecycle_report.py runs/qwen-weekly.html --run runs/qwen-weekly.json --lang zh
+python scripts/audit_weekly.py --pilot studies/joint-v0.20/qwen.json
+```
+
 ## 采集一次运行
 
 使用 Python 3.10 或以上版本。先查看调用预算，这一步无需模型。

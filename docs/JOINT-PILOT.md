@@ -4,6 +4,10 @@
 
 A model can send today's visit cards correctly and still leave a broken recipe for next week's unattended job. This pilot gives it control of a shared CSV recipe, the owner's saved preferences and the delivery schedule. The same service checks both recipients' actual mail over 90 simulated days.
 
+## Inspect a local run
+
+In the [Qwen recording](../studies/joint-v0.20/README.md), the assistant leaves out this week's handwritten note and enables it for future weeks. Compare the first two deliveries. The second happens without another model decision. All 91 actions were valid. The [recorded outcomes](paper/local-models.md#weekly-cards-over-90-days) and [separate calendar check](GRADER-AUDIT.md) agree on 259 failed recipient slots out of 338.
+
 ## Collect one run
 
 Use Python 3.10 or later. Check the budget without a model.
