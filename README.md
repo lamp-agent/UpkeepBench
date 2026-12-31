@@ -55,6 +55,6 @@ Qwen2.5-Coder 1.5B filed both opening invoices correctly. In a fresh session, it
 
 ## Release status
 
-**0.23.0.dev1** is a public development preview. Task definitions, answers and recorded decisions are available for inspection. Workflows share components and measure different decisions. Keep the study results separate. The [release checks](docs/RELEASE.md) distinguish a reproducible public package from the outside execution, unseen cases and real [follow-up evidence](docs/VALIDATION.md) needed for v1.0.
+**0.23.0.dev2** is a public development preview. Task definitions, answers and recorded decisions are available for inspection. Workflows share components and measure different decisions. Keep the study results separate. The [release checks](docs/RELEASE.md) distinguish a reproducible public package from the outside execution, unseen cases and real [follow-up evidence](docs/VALIDATION.md) needed for v1.0.
 
 Original code, documentation and fixtures use [Apache-2.0](LICENSE). Upstream software and model weights have their own terms. See [Contributing](CONTRIBUTING.md) for public examples and [citation metadata](CITATION.cff) for reuse.

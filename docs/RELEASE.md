@@ -4,6 +4,12 @@
 
 The public development version includes the tasks, answers, software and evidence used in development. Anyone can check the published files and rerun the controls. A decision about v1.0 additionally needs an outside reproduction, a privately held evaluation, permission to use the material and observations after real maintenance events.
 
+## What changed in 0.23.0.dev2
+
+The public checks now compare related success rates with actual branch costs and check whether composite and component risks can agree under missing follow-up. A replay also checks for changed review records. These changes give the distribution a new `protocol_id`. Generate new receipts with the matching package. Keep older receipts with [their source](https://github.com/lamp-agent/UpkeepBench/tree/f075cb8518fd76e8c40da239f4258293025534ec).
+
+The [invoice](../studies/native-v0.15/DESIGN.md), [order](../studies/autonomy-v0.16/DESIGN.md) and [weekly](../studies/joint-v0.20/DESIGN.md) experiments retain their original study identifiers, prompts, budgets, tasks and grading rules. Their archived replies are checked using those identifiers.
+
 ## Check a checkout or installation
 
 Use a trusted commit or source archive. From its root with Python 3.10 or later, run

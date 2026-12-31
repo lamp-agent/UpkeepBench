@@ -4,7 +4,7 @@ title: "UpkeepBench"
 type: software
 authors:
   - name: "UpkeepBench contributors"
-version: "0.23.0.dev1"
+version: "0.23.0.dev2"
 repository-code: "https://github.com/lamp-agent/UpkeepBench"
 license: "Apache-2.0"
 keywords:
