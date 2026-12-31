@@ -15,6 +15,8 @@ python -m upkeepbench.autonomy check --panel all
 
 The demo starts with a mail digest, meeting times and stock counts. The larger panel spans six domains and 12 workflows. The [office services](../../upkeepbench/services/office.py) and [operations services](../../upkeepbench/services/operations.py) transform 36 inputs. Each has three independently specified expected receipts, one per setting. A job can change the saved default independently of today's choice.
 
+Run `python scripts/autonomy_report.py runs/autonomy.html --lang en` from the repository root to browse the three cues side by side. Add `--run path/to/run.json` to replay one result and inspect calls, deliveries and side effects. The page works offline.
+
 ## Same pass rate, different number of interruptions
 
 Each rule starts from the same 168 histories per cue. This table uses ordinary requests only. There are 36 cases where the first job must wait. Reading an empty record and holding without a guess is correct in those cases. A subsequent confirmation allows service to resume.

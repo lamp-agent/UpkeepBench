@@ -14,10 +14,13 @@
 python -m upkeepbench.autonomy demo
 python -m upkeepbench.autonomy run --panel stock-count --history drift-a --policy prompted --out runs/stock.json
 python -m upkeepbench.autonomy inspect runs/stock.json
+python scripts/autonomy_report.py runs/stock.html --run runs/stock.json --lang zh
 python -m upkeepbench.autonomy check --panel all
 ```
 
 `demo` 从邮件摘要、会议安排和库存盘点三项服务开始。`--panel all` 包含六个领域的 12 项服务，覆盖邮件整理、日程安排、文档、文件、提醒和数据处理。每项服务的 3 个任务都有 3 个可选设置。执行器处理真实格式的小样本，逐一核对单独写出的 108 份预期输出。
+
+用浏览器打开 `runs/stock.html`，对照同一任务在三种提示下的输入、选择和交付内容。去掉 `--run runs/stock.json` 可以浏览三项服务上的全部规则，按未核查、误改和额外打扰等条件筛选。
 
 ## 相同的通过数，打扰用户的次数不同
 
