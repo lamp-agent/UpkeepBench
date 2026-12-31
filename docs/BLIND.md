@@ -72,4 +72,12 @@ Review small-group disclosure risk before sharing even aggregate counts. Publish
 
 `group_sizes` lists only the number of groups of each size. For `[[1,1],[2,1]]` a single case weighs one half, and each member of the pair weighs one quarter. Rates can only be 0, 250000, 500000, 750000 or 1000000 ppm. A public check uses the least common multiple of group sizes to express each case weight as an integer. For each reported rate or cost it checks whether a weighted sum of integer observations falls in the correct rounding interval. It also checks the overrun count against its weighted rate, the full-pass bounds and distinct execution and review digests. No scores by size or group are disclosed.
 
-`upkeepbench.blind.check_plan(plan)`, `check_summary(summary)` and `check_pair(plan, summary)` accept parsed dictionaries and raise `ValueError` on inconsistency. The last returns the checked summary. Public checks assess individual metrics and shared bounds. Only the holder can check how all outcomes and costs coincide on the same cases. Independent custody, authorization, trace authenticity and release acceptance require separate evidence.
+## Which numbers can coexist?
+
+In that example, suppose first delivery, follow-up and controls each score 75%, with no harm or overspending. All three successes must include the half-weight case. Complete passes must therefore cover at least 50%. A reported 25% is impossible even though each rate is possible on its own.
+
+If only one case exceeds budget and its weight is 50%, all its overrun branches carry that same weight. Three calls-only overruns require at least six calls each, so the mean must be at least nine calls, or 9000 milli-calls. The check uses the exact rounding intervals and requires each overrun to exceed at least one individual meter.
+
+The verifier always checks bounds by group size and minimum weighted spend. When there are at most 4,096 possible vectors of case counts by size, it also checks minimum spend for each possible allocation of affected cases. For up to eight overrun branches it tries assigning each branch's minimum charge to one meter. For at most 20,000 combinations of the remaining vectors, it checks whether the union of the five failure sets can give the reported complete rate. Larger searches retain the necessary bounds. Exceeding a search limit never counts as a failure.
+
+`upkeepbench.blind.check_plan(plan)`, `check_summary(summary)` and `check_pair(plan, summary)` accept parsed dictionaries and raise `ValueError` on inconsistency. The last returns the checked summary. Only the holder can check where all outcomes and costs actually coincided. Independent custody, authorization, trace authenticity and release acceptance require separate evidence.

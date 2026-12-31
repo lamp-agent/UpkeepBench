@@ -149,12 +149,7 @@ def check_summary(doc):
         grid.check(rate, PPM, count=bad if name == "over_budget" else None)
     for name, amount in costs.items():
         grid.check(amount, 1000, cap=None if bad else len(BRANCHES) * BUDGET[name])
-    # Each overrun uses at least cap + 1 units on one meter. Allow half a
-    # milli-unit of upward rounding uncertainty on the reported cost means.
-    possible = sum(Fraction(2 * costs[k] + 1, 2000 * (cap + 1)) for k, cap in BUDGET.items())
-    denominator = doc["groups"] * doc["group_sizes"][-1][0]
-    if possible < max(Fraction(branches, denominator), Fraction(2 * rates["over_budget"] - 1, 2 * PPM)):
-        raise ValueError("insufficient costs for reported overruns")
+    grid.check_joint(rates, PPM, costs, BUDGET, bad, branches, len(BRANCHES))
     return doc
 
 

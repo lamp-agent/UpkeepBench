@@ -3,7 +3,14 @@
 from __future__ import annotations
 
 from functools import lru_cache
-from math import gcd, lcm
+from itertools import product
+from math import gcd, lcm, prod
+
+# Work bounds affect only how many extra contradictions we can establish.
+# Large histograms still receive the individual grid and joint bound checks.
+_MAX_VECTORS = 4096
+_MAX_COMBINATIONS = 20000
+_MAX_PACKED_BRANCHES = 8
 
 
 def interval(value, denominator, scale):
@@ -11,6 +18,50 @@ def interval(value, denominator, scale):
     lower = (2 * value - 1) * denominator + value % 2
     upper = (2 * value + 1) * denominator - value % 2
     return max(0, -(-lower // (2 * scale))), upper // (2 * scale)
+
+
+def _can_charge(weights, affected, branches, per_case, capacity):
+    """Necessary lower bounds for one possible distribution of affected cases."""
+    # Charge one branch per affected case. Moving any additional overrun to a
+    # cheaper case with a free branch can only reduce the required cost.
+    counts = list(affected)
+    extra = branches - sum(affected)
+    for i in reversed(range(len(weights))):
+        moved = min(extra, (per_case - 1) * affected[i])
+        counts[i] += moved
+        extra -= moved
+
+    # Each branch must fit on at least one meter. For every prefix from
+    # heaviest to lightest, each meter pays a multiple of the prefix gcd.
+    items = mass = step = 0
+    for w, count in zip(weights, counts):
+        if not count:
+            continue
+        items += count
+        mass += count * w
+        step = gcd(step, w)
+        if items > sum(v // w for v in capacity) or mass > sum(v // step * step for v in capacity):
+            return False
+    if items > _MAX_PACKED_BRANCHES:
+        return True
+
+    # A single event cannot pay for a fraction of an overrun on two meters.
+    # Try the heaviest branches first, with at most three choices per branch.
+    charges = [w for w, n in zip(weights, counts) for _ in range(n)]
+
+    def fits(index, remaining):
+        if index == len(charges):
+            return True
+        cost = charges[index]
+        for j, available in enumerate(remaining):
+            if available >= cost:
+                rest = remaining.copy()
+                rest[j] -= cost
+                if fits(index + 1, rest):
+                    return True
+        return False
+
+    return fits(0, capacity)
 
 
 def _possible(weights, limits, lo, hi, count):
@@ -93,3 +144,66 @@ class Grid:
             ]
         if not _possible(self.weights, limits, lo, hi, count):
             raise ValueError("value cannot arise from this group-size histogram")
+
+    def check_joint(self, rates, scale, costs, budget, bad, branches, per_case):
+        """A non-complete case belongs to the union of five failure sets."""
+        d = self.denominator
+
+        def bounds(name, complement=False):
+            low, high = interval(rates[name], d, scale)
+            high = min(high, d)
+            return (d - high, d - low) if complement else (low, high)
+
+        failures = [bounds(k, True) for k in ("first", "followup", "controls")]
+        failures.extend((bounds("peer_harm"), bounds("over_budget")))
+        union = bounds("complete", True)
+        # Each overrun needs cap + 1 integer units on at least one meter.
+        # Use the upper endpoint for costs and the lower one for affected cases.
+        capacity = [interval(costs[k], d, 1000)[1] // (cap + 1) for k, cap in budget.items()]
+        least, most = self.weights[-1], self.weights[0]
+        affected = failures[-1][0]
+        minimum = max(
+            affected + (branches - bad) * least,
+            per_case * affected - (per_case * bad - branches) * most,
+        )
+        if minimum > sum(capacity) or branches > sum(v // least for v in capacity):
+            raise ValueError("insufficient costs for the affected cases and branches")
+
+        # Every failure count in a size class is bounded by the weighted
+        # total and by how much could have happened outside that class.
+        lower = upper = 0
+        for w, n in zip(self.weights, self.cases):
+            outside = d - w * n
+            lower += w * max(0, max(-((outside - low) // w) for low, _ in failures))
+            upper += w * min(n, sum(high // w for _, high in failures))
+        if upper < union[0] or lower > union[1]:
+            raise ValueError("complete rate conflicts with group-size bounds")
+
+        if prod(n + 1 for n in self.cases) > _MAX_VECTORS:
+            return
+        # Enumerate anonymous counts by size, never case identifiers or
+        # assignments to individual groups. A single distribution must explain
+        # the overrun rate, case count, branch spend and intersection together.
+        targets = [*failures, union]
+        options = [[] for _ in targets]
+        for counts in product(*(range(n + 1) for n in self.cases)):
+            total = sum(w * n for w, n in zip(self.weights, counts))
+            for i, (low, high) in enumerate(targets):
+                if not low <= total <= high:
+                    continue
+                if i == len(failures) - 1 and (
+                    sum(counts) != bad
+                    or not _can_charge(self.weights, counts, branches, per_case, capacity)
+                ):
+                    continue
+                options[i].append(counts)
+        if not all(options):
+            raise ValueError("no feasible distribution of failures and overrun costs")
+        if prod(map(len, options)) > _MAX_COMBINATIONS:
+            return
+        for *sets, combined in product(*options):
+            # Within each size class every union cardinality from the largest
+            # set up to the sum (capped at class size) is attainable.
+            if all(max(sizes) <= count <= sum(sizes) for sizes, count in zip(zip(*sets), combined)):
+                return
+        raise ValueError("failure sets cannot explain the complete rate")

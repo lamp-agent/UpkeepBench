@@ -320,6 +320,43 @@ class Holder(TestCase):
         with self.assertRaises(ValueError):
             self.collect("replaced")
 
+    def test_complete_requires_a_common_placement_of_the_five_failure_sets(self):
+        result = self.collect()
+        rates = result["rates_ppm"]
+        # All three 75% successes include the only half-weight case.
+        rates.update(first=750000, followup=750000, controls=750000, complete=250000)
+        with self.assertRaises(ValueError):
+            blind.check_summary(reseal(result))
+        for complete in (500000, 750000):
+            rates.update(complete=complete)
+            blind.check_summary(reseal(result))
+
+        # Each 50% set contains either the singleton or the whole pair.
+        # Their intersection cannot consist of a single quarter-weight case.
+        rates.update(first=500000, followup=500000, controls=1000000, complete=250000)
+        with self.assertRaises(ValueError):
+            blind.check_summary(reseal(result))
+        for complete in (0, 500000):
+            rates.update(complete=complete)
+            blind.check_summary(reseal(result))
+
+    def test_charging_every_overrun_on_the_unique_half_weight_case(self):
+        result = self.collect()
+        result["rates_ppm"].update(over_budget=500000, complete=500000)
+        result.update(over_budget_cases=1, over_budget_branches=3)
+        costs = result["cost_milli"]
+        costs.update(calls=4500, tokens=0, elapsed_ms=0)
+        with self.assertRaises(ValueError):
+            blind.check_summary(reseal(result))
+        costs.update(calls=9000)
+        blind.check_summary(reseal(result))
+        # Pooling partial charge units from two different meters is invalid.
+        costs.update(calls=1500, tokens=10241250)
+        with self.assertRaises(ValueError):
+            blind.check_summary(reseal(result))
+        costs.update(calls=3000, tokens=8193000)
+        blind.check_summary(reseal(result))
+
     def test_duplicate_json_key_rejected_without_path_or_identifier_in_cli_output(self):
         path = self.root / "private-execution"
         path.write_text('{"case_id":"private-a","case_id":"private-b"}', encoding="utf8")
