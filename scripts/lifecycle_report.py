@@ -774,10 +774,17 @@ def build(output: Path, run: Path | None = None, lang="zh", study=None):
     else:
         options = {} if study == "skills" else {"cold": False}
         reports = [module.run(policy=name, **options) for name in STUDIES[study][2]]
-    page = _payload(study, reports, lang)
+    html = render(_payload(study, reports, lang), lang)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("x", encoding="utf-8", newline="\n") as f:
+        f.write(html)
+
+
+def render(page, lang):
+    """Serialize an offline report without depending on its file name or location."""
     data = json.dumps(page, ensure_ascii=True, allow_nan=False, separators=(",", ":"))
     data = data.replace("<", r"\u003c").replace(">", r"\u003e").replace("&", r"\u0026")
-    html = HTML.format(
+    return HTML.format(
         **{k: escape(v) for k, v in page.items() if isinstance(v, str)},
         lang=("zh-CN", "en")[LANGUAGES[lang]],
         data=data,
@@ -786,9 +793,6 @@ def build(output: Path, run: Path | None = None, lang="zh", study=None):
         style_hash=_digest(CSS),
         script_hash=_digest(JS),
     )
-    output.parent.mkdir(parents=True, exist_ok=True)
-    with output.open("x", encoding="utf-8", newline="\n") as f:
-        f.write(html)
 
 
 def main():

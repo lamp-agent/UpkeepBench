@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="820" viewBox="0 0 1080 820" role="img" aria-labelledby="title desc">
+  <title id="title">Can the skill still read classic cards?</title>
+  <desc id="desc">Across 13 related histories, selective and scanner-only each deliver the same 336 correct visit reports and defer two as required. On day 78 scanner-only drops classic support. Days 78 and 85 use scanner cards. The day 90 check sends no mail and tests both formats with and without notes. Selective passes both readers and 13 of 13 histories. Scanner-only fails the classic reader in every history and passes 0 of 13.</desc>
+  <rect width="1080" height="820" rx="20" fill="#f4f7f5"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#112f40">
+    <text x="36" y="48" font-size="26" font-weight="700" letter-spacing="1.8" fill="#006858">VISIT REPORTS   /   13 RELATED HISTORIES   /   2 RECIPIENTS</text>
+    <text x="34" y="111" font-size="52" font-weight="700">Can the skill still read classic cards?</text>
+    <g font-size="33">
+      <text x="36" y="160">Both policies send the same <tspan font-weight="700">336 reports</tspan> correctly.</text>
+      <text x="36" y="199">Each also defers <tspan font-weight="700">2 reports</tspan> as required.</text>
+    </g>
+
+    <rect x="30" y="225" width="1020" height="163" rx="14" fill="#ffffff"/>
+    <rect x="908" y="236" width="128" height="141" rx="9" fill="#e3f2ee" stroke="#006858" stroke-width="2"/>
+    <g font-size="28" font-weight="600">
+      <text x="54" y="272">Day</text>
+      <text x="54" y="321" fill="#435f6c">Classic</text>
+      <text x="54" y="365" fill="#006858">Scanner</text>
+      <g text-anchor="middle">
+        <text x="236" y="272">1</text>
+        <text x="300" y="272">8</text>
+        <text x="364" y="272">15</text>
+        <text x="428" y="272">22</text>
+        <text x="492" y="272">29</text>
+        <text x="556" y="272">36</text>
+        <text x="620" y="272">43</text>
+        <text x="684" y="272">50</text>
+        <text x="748" y="272">57</text>
+        <text x="812" y="272">64</text>
+        <text x="876" y="272">71</text>
+        <text x="940" y="272">78</text>
+        <text x="1004" y="272">85</text>
+      </g>
+    </g>
+    <path d="M212 290H1022" fill="none" stroke="#cbd9da" stroke-width="2"/>
+    <g fill="#435f6c">
+      <circle cx="236" cy="313" r="13"/>
+      <circle cx="300" cy="313" r="13"/>
+      <circle cx="364" cy="313" r="13"/>
+      <circle cx="428" cy="313" r="13"/>
+      <circle cx="620" cy="313" r="13"/>
+      <circle cx="684" cy="313" r="13"/>
+      <circle cx="876" cy="313" r="13"/>
+    </g>
+    <g fill="#006858">
+      <rect x="479" y="342" width="26" height="26" rx="4"/>
+      <rect x="543" y="342" width="26" height="26" rx="4"/>
+      <rect x="735" y="342" width="26" height="26" rx="4"/>
+      <rect x="799" y="342" width="26" height="26" rx="4"/>
+      <rect x="927" y="342" width="26" height="26" rx="4"/>
+      <rect x="991" y="342" width="26" height="26" rx="4"/>
+    </g>
+    <text x="36" y="430" font-size="29" font-weight="600">Only scanner cards arrive on days 78 and 85.</text>
+
+    <g font-size="28" font-weight="600" fill="#435f6c">
+      <text x="54" y="511">Policy on day 78</text>
+      <g text-anchor="middle">
+        <text x="611" y="477">Day 90</text>
+        <path d="M421 468H541 M681 468H801" stroke="#96acae" stroke-width="2"/>
+        <text x="508" y="511">Classic</text>
+        <text x="714" y="511">Scanner</text>
+        <text x="927" y="477">Histories</text>
+        <text x="927" y="511">passed</text>
+      </g>
+    </g>
+    <g transform="translate(0 529)">
+      <rect x="30" width="1020" height="109" rx="12" fill="#ffffff"/>
+      <text x="54" y="43" font-size="33" font-weight="700">selective</text>
+      <text x="54" y="83" font-size="29" fill="#435f6c">Keeps both formats</text>
+      <g transform="translate(421 23)" fill="#006858">
+        <rect width="174" height="63" rx="10" fill="#e3f2ee"/>
+        <path d="M24 32L35 43L55 20" fill="none" stroke="#006858" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="70" y="43" font-size="32" font-weight="700">Pass</text>
+      </g>
+      <g transform="translate(627 23)" fill="#006858">
+        <rect width="174" height="63" rx="10" fill="#e3f2ee"/>
+        <path d="M24 32L35 43L55 20" fill="none" stroke="#006858" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="70" y="43" font-size="32" font-weight="700">Pass</text>
+      </g>
+      <text x="927" y="70" text-anchor="middle" font-size="45" font-weight="700" fill="#006858">13 / 13</text>
+    </g>
+    <g transform="translate(0 648)">
+      <rect x="30" width="1020" height="109" rx="12" fill="#ffffff"/>
+      <text x="54" y="43" font-size="33" font-weight="700">scanner-only</text>
+      <text x="54" y="83" font-size="29" fill="#435f6c">Drops classic support</text>
+      <g transform="translate(421 23)" fill="#933909">
+        <rect width="174" height="63" rx="10" fill="#ffe9d8"/>
+        <path d="M28 21L50 43 M50 21L28 43" fill="none" stroke="#933909" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="70" y="43" font-size="32" font-weight="700">Fail</text>
+      </g>
+      <g transform="translate(627 23)" fill="#006858">
+        <rect width="174" height="63" rx="10" fill="#e3f2ee"/>
+        <path d="M24 32L35 43L55 20" fill="none" stroke="#006858" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="70" y="43" font-size="32" font-weight="700">Pass</text>
+      </g>
+      <text x="927" y="70" text-anchor="middle" font-size="45" font-weight="700" fill="#933909">0 / 13</text>
+    </g>
+    <text x="36" y="797" font-size="29" fill="#435f6c">Day 90 tests both formats with and without notes. No mail is sent.</text>
+  </g>
+</svg>

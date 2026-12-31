@@ -3,14 +3,21 @@ from copy import deepcopy
 from unittest import TestCase
 from unittest.mock import patch
 
-from scripts.reproduce_field import ARCHIVE, check_module, check_replacements, check_source, FIELD, ROOT
+from scripts.reproduce_field import (
+    ARCHIVE,
+    FIELD,
+    ROOT,
+    check_module,
+    check_replacements,
+    check_source,
+)
 from upkeepbench.field.analysis import summarize_evidence
 from upkeepbench.field.engine import replay
 from upkeepbench.field.grade import grade
 from upkeepbench.field.intervene import intervene
 from upkeepbench.field.merge import experiment
-from upkeepbench.lab.guest import parse
 from upkeepbench.lab.catalog import hash_value
+from upkeepbench.lab.guest import parse
 
 
 class StudyArchiveTests(TestCase):
