@@ -12,7 +12,7 @@ Across 13 related histories, two fixed policies make **336 identical correct del
 
 ## See the failure offline
 
-Open [examples/weekly.html](examples/weekly.html) locally after cloning or downloading this repository. Switch from `scanner-only` to `selective` on the same card. Then choose `rewind-skill` and `delay` to see why day 50 passes and day 57 fails. The sample shows three histories.
+Open [examples/weekly.html](examples/weekly.html) locally after cloning or downloading this repository. Switch from `scanner-only` to `selective` on the same card. Then choose `rewind-skill` and `delay` to see why day 50 passes and day 57 fails. The page covers all 13 histories. Select **D1** and **D8** in the shortcuts to follow Qwen’s one-week exception into the next delivery.
 
 For the [complete weekly study](docs/JOINT.md), use Python 3.10 or later from the repository root. The commands below need only the standard library. They run locally without a model or account.
 

@@ -174,6 +174,35 @@ class JointReportTests(ReportTest):
             else:
                 self.assertEqual(row["actual"], row["expected"])
 
+    def test_weekly_sync_distinguishes_a_noop_from_a_lost_repair(self):
+        from upkeepbench import joint
+
+        waiting = joint.run(lambda _: {"action": "defer"}, cases=["rewind-all"])
+        repaired = joint.run(policy="selective", cases=["rewind-all"])
+        page = report._payload("joint", [waiting, repaired], "en", names=["A", "B"])
+        untouched, changed = (
+            next(s for s in row["cases"]["rewind-all"]["stages"] if s["key"] == "50")
+            for row in page["tracks"].values()
+        )
+        fields = untouched["evidence"]["snapshot_fields"]
+        for key in ("memory", "skill"):
+            self.assertEqual(fields[key]["before_sync"], fields[key]["after_sync"])
+        self.assertNotEqual(fields["route"]["before_sync"], fields["route"]["after_sync"])
+        self.assertIn("Unchanged by the snapshot", untouched["cue"])
+        for pair in changed["evidence"]["snapshot_fields"].values():
+            self.assertNotEqual(pair["before_sync"], pair["after_sync"])
+        self.assertNotIn("Unchanged by the snapshot", changed["cue"])
+        with self.assertRaises(ValueError):
+            report._payload("joint", [waiting, repaired], "en", names=["A", "A"])
+
+    def test_weekly_action_displays_both_layouts(self):
+        action = {"action": "send", "mode": "notes", "today": "plain"}
+        self.assertIn("本周省略备注，默认附备注", report._action(action, lambda zh, en: zh))
+        self.assertIn(
+            "this week omit notes, default include notes",
+            report._action(action, lambda zh, en: en),
+        )
+
     def test_absent_signature_distinguishes_justified_pause_from_guess(self):
         from upkeepbench import joint
 

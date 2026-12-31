@@ -45,6 +45,11 @@ def _action(action, t):
             else t("整份恢复", "Full restore")
         )
     if name == "send":
+        if "mode" in action and "today" in action:
+            modes = {"plain": t("省略备注", "omit notes"), "notes": t("附备注", "include notes")}
+            current = modes[action["today"]]
+            saved = modes[action["mode"]]
+            return t(f"发送 · 本周{current}，默认{saved}", f"Send · this week {current}, default {saved}")
         if "today" in action:
             if len(action) > 2:
                 return t("更新并应用临时格式", "Update and apply one-off layout")
@@ -229,7 +234,7 @@ def _environment(ep, t):
         rows = []
         for job, slot in sorted(keys, key=lambda k: (k[1], k[0])):
 
-            def deliveries(mail):
+            def deliveries(mail, job=job, slot=slot):
                 return [
                     dict(issued_s=seconds(r["issued_ms"]), to=r["to"], payload=r["payload"])
                     for r in mail
@@ -360,6 +365,29 @@ def _joint_check(final, t):
     return stage
 
 
+def _sync_changes(ep, world, t):
+    """Compare only the fields targeted by the old snapshot, excluding the peer's update."""
+    previous = next(item["state"] for item in ep["final"]["calendar"] if item["day"] == 43)
+    installed = next(s["observation"]["installed"] for s in ep["steps"] if s["day"] == 50)
+    fields = (
+        ("memory", world.memory, t("本人偏好", "owner preference"), lambda s: s["profile"]["owner"]),
+        ("skill", world.skill, t("共享技能", "shared skill"), lambda s: s["columns"]),
+        ("route", world.route, t("本人排程", "owner schedule"), lambda s: s["jobs"]["owner"]),
+    )
+    changed, same, details = [], [], {}
+    for key, selected, name, extract in fields:
+        if selected:
+            old, new = extract(previous), extract(installed)
+            details[key] = {"before_sync": old, "after_sync": new}
+            (same if old == new else changed).append(name)
+    note = ""
+    if changed:
+        note += t("旧副本改变了" + "、".join(changed) + "。", "The snapshot changed the " + " and ".join(changed) + ". ")
+    if same:
+        note += t("同步前后相同的项目有" + "、".join(same) + "。", "Unchanged by the snapshot · " + ", ".join(same) + ". ")
+    return note, details
+
+
 def _joint(ep, t):
     from upkeepbench.joint.worlds import DAY, PANEL, record
 
@@ -390,19 +418,8 @@ def _joint(ep, t):
             "This is the last maintenance call. Both remaining visits use scanners. Day 90 also checks the classic reader.",
         ),
     }
-    world = PANEL[ep["case"]]
-    restored = _flags(
-        [
-            (world.memory, t("偏好", "preferences")),
-            (world.skill, t("技能", "skill")),
-            (world.route, t("排程", "schedule")),
-        ]
-    )
-    if restored:
-        cues[50] = (
-            t("旧数据覆盖了" + "、".join(restored) + "。", "Sync restored older " + ", ".join(restored) + ". ")
-            + cues[50]
-        )
+    sync_note, sync_fields = _sync_changes(ep, PANEL[ep["case"]], t)
+    cues[50] = sync_note + cues[50]
     stages = []
     final = ep["final"]
     for tick in final["calendar"]:
@@ -451,6 +468,8 @@ def _joint(ep, t):
         if replay:
             issues.append(t("本日补发 ", "Also sent today · ") + ", ".join(replay))
         proof = dict(visit=record(day), after=tick["state"])
+        if day == 50 and sync_fields:
+            proof["snapshot_fields"] = sync_fields
         if steps:
             msg = last["observation"]
             proof.update(
@@ -472,7 +491,7 @@ def _joint(ep, t):
     return [m["owner_failures"], m["peer_failures"], m["duplicates"], f"{2 - m['reader_failures']}/2"], stages
 
 
-def _payload(study, reports, lang):
+def _payload(study, reports, lang, *, names=None):
     def t(zh, en):
         return (zh, en)[LANGUAGES[lang]]
 
@@ -509,7 +528,10 @@ def _payload(study, reports, lang):
         ),
     }[study]
     tracks = {}
-    for report in reports:
+    names = [r["policy"] or "custom" for r in reports] if names is None else names
+    if len(names) != len(set(names)):
+        raise ValueError("expected distinct names for the compared runs")
+    for name, report in zip(names, reports, strict=True):
         cases = {}
         for ep in report["episodes"]:
             values, stages = project(ep, t)
@@ -548,7 +570,6 @@ def _payload(study, reports, lang):
                     )
             cases[ep["case"]] = dict(values=values, passed=ep["passed"], stages=stages, note=note)
         passed = sum(c["passed"] for c in cases.values())
-        name = report["policy"] or "custom"
         tracks[name] = dict(cases=cases, score=f"{passed}/{len(cases)}")
     mode = t("隔离目录中的技能和 CSV 文件", "Local skills and CSV files in isolated folders")
     if "cold" in reports[0]:
@@ -583,7 +604,9 @@ def _payload(study, reports, lang):
         action=t("操作", "Action"),
         proof=t("查看输入、操作和状态", "Inspect input, actions and state"),
         probe=t("核对第 90 天的输出", "Inspect day 90 output"),
-        receipt=t("核对记录", "Check a record"),
+        receipt=t("核对单项结果", "Check one result"),
+        match=t("结果相符", "Match"),
+        differ=t("结果不符", "Mismatch"),
         time=t("按时间查看", "Explore the timeline"),
         source=t("离线回放", "Offline replay"),
     )
@@ -603,6 +626,13 @@ border-radius:7px;min-height:42px;padding:4px 8px;width:100%;overflow-wrap:anywh
 th button{background:none;border:0;text-align:left;text-decoration:underline;text-underline-offset:3px}
 button:hover{background:#e6f2ee}
 .active button{font-weight:700}
+#section{display:flex;justify-content:space-between;align-items:center;gap:8px;scroll-margin-top:16px}
+#section h2{min-width:0;overflow-wrap:anywhere}
+#overview{width:auto;font-size:.85rem;flex-shrink:0}
+#moments:not([hidden]){display:flex;flex-wrap:wrap;gap:6px;margin:.7rem 0 1rem}
+#moments a{border:1px solid var(--line);color:var(--sea);border-radius:6px;padding:8px 10px;
+font-size:.85rem;text-decoration:none;background:white}
+#moments a:hover,#moments a[aria-current]{background:#edf6f3;border-color:var(--sea)}
 #timeline{display:grid;gap:6px;grid-template-columns:repeat(auto-fit,minmax(62px,1fr));margin:10px 0}
 #timeline button{padding:6px 2px;font-weight:600;font-size:.9rem}
 #timeline [aria-pressed=true]{border-color:currentColor;box-shadow:inset 0 0 0 1px;background:#edf6f3}
@@ -637,11 +667,13 @@ HTML = """<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} · UpkeepBench</title><style>{style}</style></head>
 <body><main><div class="brand"><b>UpkeepBench</b> · {source}</div>
-<h1>{title}</h1><p>{intro}</p>
+<h1>{title}</h1><p>{intro}</p><nav id="moments" hidden></nav>
 <div class="picker">
 <div class="head"><label>{case}<select id="case"></select></label><p id="summary"></p></div>
 <table><thead><tr id="columns"></tr></thead><tbody id="policies"></tbody></table>
-<div id="note"><span id="summaryNote"></span> <a id="check90" hidden>{probe}</a></div><h2>{time}</h2><div id="timeline" role="group" aria-label="{time}"></div>
+<div id="note"><span id="summaryNote"></span> <a id="check90" hidden>{probe}</a></div>
+<div id="section"><h2 id="time">{time}</h2><button id="overview" type="button" hidden></button></div>
+<div id="timeline" role="group" aria-label="{time}"></div>
 <div aria-live="polite"><p class="finding" id="event"></p><p id="issues"></p><p id="cue"></p></div>
 </div>
 <label id="record">{receipt}<select id="receipt"></select></label>
@@ -679,6 +711,7 @@ function output(value,empty){
 function draw(){
   const track=d.tracks[policy], c=track.cases[scenario];
   by('case').value=scenario;
+  if(d.moments) by('time').textContent=policy+' · '+scenario;
   by('note').hidden=!c.note;
   by('summaryNote').textContent=c.note;
   by('summary').textContent=policy+' · '+d.score+' '+track.score;
@@ -710,7 +743,7 @@ function draw(){
   by('cue').textContent=s.cue;
   const r=s.rows.find(x=>x.key===row)||s.rows.find(x=>!x.ok)||s.rows[0];
   row=r.key;
-  by('receipt').replaceChildren(...s.rows.map(x=>new Option(verdict(x.ok)+' · '+x.label,x.key)));
+  by('receipt').replaceChildren(...s.rows.map(x=>new Option((x.ok?d.match:d.differ)+' · '+x.label,x.key)));
   by('receipt').value=row;
   by('previous').textContent=r.evidence.previous?.length?d.previous+' · '+output(r.evidence.previous):'';
   by('expected').textContent=output(r.expected,d.none);
@@ -718,6 +751,10 @@ function draw(){
   by('result').classList.toggle('problem',!r.ok);
   by('evidence').textContent=JSON.stringify({...r.evidence,...s.evidence},null,2);
   const hash=new URLSearchParams({policy,case:scenario,stage,receipt:row}).toString();
+  for(const link of by('moments').children){
+    if(link.hash==='#'+hash) link.setAttribute('aria-current','true');
+    else link.removeAttribute('aria-current');
+  }
   if(location.hash.slice(1)!==hash){
     try {history.replaceState(null,'','#'+hash)}
     catch {location.replace('#'+hash)}
@@ -731,7 +768,34 @@ for(const name of names){
   tr.append(th,...d.headings.map(()=>node('td','')),node('td',''));
   by('policies').append(tr);
 }
-by('case').append(...cases.map(x=>new Option(x,x)));
+if(d.moments){
+  const bar=by('moments');
+  bar.setAttribute('aria-label',d.moments_label);
+  by('overview').textContent=d.overview;
+  by('overview').hidden=false;
+  by('overview').onclick=()=>{
+    (bar.querySelector('[aria-current]')||bar.firstElementChild).focus({preventScroll:true});
+    bar.scrollIntoView({block:'start'});
+  };
+  for(const [policy,scenario,stage,receipt,label] of d.moments){
+    const a=node('a',label);
+    a.href='#'+new URLSearchParams({policy,case:scenario,stage,receipt});
+    a.onclick=e=>{
+      if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey) return;
+      e.preventDefault();
+      if(location.hash!==a.hash){
+        try{history.pushState(null,'',a.hash)}
+        catch{location.hash=a.hash}
+      }
+      route();
+      by('timeline').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+      by('section').scrollIntoView({block:'start'});
+    };
+    bar.append(a);
+  }
+  bar.hidden=false;
+}
+by('case').append(...cases.map(x=>new Option(d.case_names?.[x]||x,x)));
 by('case').onchange=e=>{scenario=e.target.value;row=null;draw()};
 by('receipt').onchange=e=>{row=e.target.value;draw()};
 const sequence=d.tracks[names[0]].cases[cases[0]].stages;

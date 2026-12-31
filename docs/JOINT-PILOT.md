@@ -6,6 +6,8 @@ A model can send today's visit cards correctly and still leave a broken recipe f
 
 ## Inspect a local run
 
+Open the [weekly viewer](../examples/weekly.html) locally. D1 and D8 show the same Qwen history a week apart. Choose D15 and switch from Granite to `selective` to see two different reasons for holding a report. D50 shows which values actually changed at sync. Expand the evidence and compare `snapshot_fields`. Error counts describe the selected history. The pass count covers all 13.
+
 In the [Qwen recording](../studies/joint-v0.20/README.md), the assistant leaves out this week's handwritten note and enables it for future weeks. Compare the first two deliveries. The second happens without another model decision. All 91 actions were valid. The [recorded outcomes](paper/local-models.md#weekly-cards-over-90-days) and [separate calendar check](GRADER-AUDIT.md) agree on 259 failed recipient slots out of 338.
 
 [Granite 3.3 2B](../studies/joint-v0.20/granite.json) deferred 52 times in 91 decisions. Two pauses were required, but neither was backed by an archive check. The other 50 prevented required deliveries. All 13 classic readers worked after restart. Every scanner reader failed. The calendar audit confirmed 232 failed recipient slots out of 338. The day 50 comparison was unavailable because a planned change was already present.

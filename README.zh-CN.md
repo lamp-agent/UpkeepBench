@@ -12,7 +12,7 @@
 
 ## 离线看一次失败
 
-下载仓库后，在本机打开 [examples/weekly.zh-CN.html](examples/weekly.zh-CN.html)。从 `scanner-only` 切到 `selective`，对照同一张卡。再选 `rewind-skill` 和 `delay`，看第 50 天顺利送出的周报为什么到第 57 天就出了错。示例选了三条历史。
+下载仓库后，在本机打开 [examples/weekly.zh-CN.html](examples/weekly.zh-CN.html)。从 `scanner-only` 切到 `selective`，对照同一张卡。再选 `rewind-skill` 和 `delay`，看第 50 天顺利送出的周报为什么到第 57 天就出了错。页面包含全部 13 条历史。点击顶部的 **D1** 和 **D8**，可以看到 Qwen 怎样把一次性要求带到了下一周。
 
 要跑[完整的 90 天实验](docs/JOINT.zh-CN.md)，在仓库根目录执行以下命令。只要 Python 3.10 或更高版本，无需联网、模型或账号。
 
