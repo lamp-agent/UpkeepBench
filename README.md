@@ -50,6 +50,8 @@ Quinn used Birch for a single printer invoice and asked to keep Cedar as the def
 
 [Compare the messages and saved values](studies/memory-v0.12/variation/README.md) or run `python scripts/speaker_report.py runs/speakers.html --lang en` to open this case offline.
 
+What happens to the next four jobs? [Follow the same write across two workspaces](studies/followup-v0.13/README.md). A one-time repair fixes the next invoice, then a stale copy undoes it. Try `python scripts/followup_report.py runs/followup.html --lang en`.
+
 ## Run your own controller
 
 ```sh
@@ -96,6 +98,6 @@ A deliberately partial repair delivered all **16 visible first orders** but pass
 
 ## Scope and reuse
 
-This is a public development preview, **0.12.0.dev1**. The tasks and answers are public. Studies reuse some applications and measure different decisions. Their counts should stay separate. There is no aggregate model ranking.
+This is a public development preview, **0.13.0.dev1**. The tasks and answers are public. Studies reuse some applications and measure different decisions. Their counts should stay separate. There is no aggregate model ranking.
 
 Original code, documentation and fixtures use [Apache-2.0](LICENSE). Upstream modules and model weights are fetched separately. Third-party materials retain their own terms. Read [Contributing](CONTRIBUTING.md) before proposing an incident.

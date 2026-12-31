@@ -1,6 +1,6 @@
 # UpkeepBench 项目与开源计划
 
-公开开发预览版 0.12.0.dev1 · [开源项目历史故障](INCIDENTS.zh-CN.md) · [双服务交接实测](RELAY.zh-CN.md) · [多服务维护与时间分配](ATTENTION.zh-CN.md) · [日常订单与长期维护](ROUNDS.zh-CN.md) · [选信与恢复](DISPATCH.zh-CN.md) · [交接与恢复](CONTINUITY.zh-CN.md) · [方法对照](METHODS.zh-CN.md) · [长期维护实测](WATCH.zh-CN.md) · [接入说明](BRIDGE.md)
+公开开发预览版 0.13.0.dev1 · [开源项目历史故障](INCIDENTS.zh-CN.md) · [双服务交接实测](RELAY.zh-CN.md) · [多服务维护与时间分配](ATTENTION.zh-CN.md) · [日常订单与长期维护](ROUNDS.zh-CN.md) · [选信与恢复](DISPATCH.zh-CN.md) · [交接与恢复](CONTINUITY.zh-CN.md) · [方法对照](METHODS.zh-CN.md) · [长期维护实测](WATCH.zh-CN.md) · [接入说明](BRIDGE.md)
 
 项目主页为 [lamp-agent/UpkeepBench](https://github.com/lamp-agent/UpkeepBench)。当前开放开发题、评分器、历史实验与复现工具。先解决误写的归因、真实存储的复验和不同人独立授权的判分，再考虑正式盲测。
 
@@ -15,6 +15,8 @@
 组织内建议将 [DaymarkBench](https://github.com/lamp-agent/DaymarkBench) 的长期用户服务评测与本项目分开。前者关注用户的需求和偏好如何变化。本项目追踪助手自身的配置何时需要维护、哪些更新会导致后续退化。在有独立基线后，可把 [lampos](https://github.com/lamp-agent/lampos) 当作外部被测系统之一，使用相同适配器协议和预算，不让评分依赖某一产品。
 
 ## 新版已实现的部分
+
+[跨任务追踪](FOLLOWUP.zh-CN.md)让保留写入和只拦一个字段的工作区都继续运行，检查后续交付、其他人的授权、有限修复与再次同步。
 
 [措辞与存档对照](VARIATION.zh-CN.md)固定任务、授权和初始档案，先比较 432 对原话和改写，再挑出 72 个指令齐全、无需提问的场景，每次只改一人的说法。分别记录另一人原本正确的设置被改错了几次、避免了几次误写，以及两次是否都能完成任务。
 

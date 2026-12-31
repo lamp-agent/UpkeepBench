@@ -60,6 +60,8 @@ jobs:
       - run: python -m upkeepbench.memory.variation check --speakers --csv runs/speakers.csv
       - run: python scripts/variation_report.py runs/pairs.html --lang en
       - run: python scripts/speaker_report.py runs/speakers.html
+      - run: python -m upkeepbench.followup check
+      - run: python scripts/followup_report.py runs/followup.html --lang en
       - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html
       - run: python scripts/attention_report.py runs/attention.html

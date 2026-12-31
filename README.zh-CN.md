@@ -50,6 +50,8 @@ Quinn 说，只有那张打印机发票放到 Birch，以后照常用 Cedar。�
 
 [逐条对照原话与存档](docs/VARIATION.zh-CN.md)，或运行 `python scripts/speaker_report.py runs/speakers.html` 查看这组例子。
 
+这次误写会影响下一张发票吗？[沿两份工作区追踪四次后续任务](docs/FOLLOWUP.zh-CN.md)。第 7 天已经修好，第 14 天旧副本又带回了错误。可运行 `python scripts/followup_report.py runs/followup.html` 逐日核对。
+
 ## 接入自己的助手
 
 ```sh
@@ -85,4 +87,4 @@ python -m upkeepbench.relay check
 python scripts/relay_report.py runs/relay.html
 ```
 
-当前为公开开发预览版 **0.12.0.dev1**。任务和答案均已公开。不同实验有复用的应用和变更，计数不合并。组件复现率不能换算成 Agent 自主修复率。项目原创代码、文档和样例采用 [Apache-2.0](LICENSE) 许可，上游模块和模型权重单独获取。
+当前为公开开发预览版 **0.13.0.dev1**。任务和答案均已公开。不同实验有复用的应用和变更，计数不合并。组件复现率不能换算成 Agent 自主修复率。项目原创代码、文档和样例采用 [Apache-2.0](LICENSE) 许可，上游模块和模型权重单独获取。

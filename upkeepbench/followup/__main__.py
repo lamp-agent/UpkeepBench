@@ -14,6 +14,7 @@ from . import source, study
 
 EXAMPLE = "first-11-invoices-1111-after-none/Quinn"
 RESULTS = source.ROOT / "results.json"
+AUDIT_DIGEST = "e5a313e6977471fd02bdbd84169282119cdbffe33534a57dac98ebf2a181ea23"
 
 
 def comparison(name, policy, *, cold=True):
@@ -116,11 +117,12 @@ def main(argv=None):
             source.load()
             print(source.digest())
         elif args.command == "check":
-            from ..lab.guest import canonical
+            from ..lab.catalog import hash_value
 
             source.load(upstream=args.upstream)
-            recorded = parse(RESULTS.read_bytes())
-            if canonical(recorded) != canonical(audit()):
+            if RESULTS.is_file() and hash_value(parse(RESULTS.read_bytes())) != AUDIT_DIGEST:
+                raise ValueError("published totals changed")
+            if hash_value(audit()) != AUDIT_DIGEST:
                 raise ValueError("follow-up results have changed")
             print("16 comparisons reproduced from scheduled jobs and fresh SQLite stores")
         else:
