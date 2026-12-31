@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from fractions import Fraction
 
 from ..analysis.paired import MIN_ROOTS, _inference
-from .records import ENDPOINTS, PUBLIC, REPORT, coverage, match, seal
+from .records import ENDPOINTS, PUBLIC, REPORT, commitment, coverage, match, seal
 
 COUNTS = ("known", "positive", "known_first", "known_full", "paired", "paired_positive", "paired_roots")
 SCORES = ("first_brier", "full_brier", "baseline_brier", "weighted_rate", "delta")
@@ -96,6 +96,7 @@ def evaluate(plan, outcomes, *, receipt, nonce):
             "schema": REPORT,
             "freeze_sha256": receipt["sha256"],
             "outcome_sha256": link,
+            "evidence_commitment": commitment(nonce, "adjudication", outcomes["evidence_sha256"]),
             "review_required": True,
             "coverage": {**receipt["coverage"], **states},
             "endpoints": {k: _score(k, rows, labels, receipt) for k in ENDPOINTS},

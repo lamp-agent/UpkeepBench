@@ -10,11 +10,14 @@ from contextlib import redirect_stderr, redirect_stdout
 from copy import deepcopy
 from itertools import product
 from pathlib import Path
+from unittest import mock
 
 from upkeepbench import __version__
 from upkeepbench import validation as v
 from upkeepbench.analysis.paired import MIN_ROOTS
+from upkeepbench.validation import records
 from upkeepbench.validation.__main__ import main
+from upkeepbench.validation.public import _interval
 from upkeepbench.validation.records import ENDPOINTS, seal
 from upkeepbench.validation.scoring import exclusion
 
@@ -30,6 +33,7 @@ def plan(*items):
         "schema": v.PLAN,
         "kind": "constructed",
         "benchmark_version": __version__,
+        "protocol_id": records.current_protocol(),
         "cohort_sha256": "a" * 64,
         "rules_sha256": "b" * 64,
         "permission_sha256": None,
@@ -63,6 +67,13 @@ def reseal(doc):
 
 
 class ValidationTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        # Hash the installed code once for this fixed checkout.
+        pinned = mock.patch.object(records, "current_protocol", return_value=records.current_protocol())
+        pinned.start()
+        cls.addClassCleanup(pinned.stop)
+
     def setUp(self):
         self.plan = plan(
             ("case-a", "family-x", 0, 1), ("case-b", "family-x", 0, 1), ("case-c", "family-y", 0, 1)
@@ -218,6 +229,108 @@ class ValidationTests(unittest.TestCase):
         v.check_summary(different, receipt=self.receipt)
         with self.assertRaises(ValueError):
             v.verify(self.plan, self.results, report=different, **self.args)
+
+    def test_protocol_and_future_review_dates(self):
+        self.assertEqual(self.receipt["protocol_id"], records.current_protocol())
+        with mock.patch.object(records, "current_protocol", return_value="e" * 64):
+            with self.assertRaisesRegex(ValueError, "protocol"):
+                v.freeze(self.plan, nonce=NONCE)
+            with self.assertRaisesRegex(ValueError, "protocol"):
+                v.check_summary(self.report, receipt=self.receipt)
+        clock = {"cutoff": "2099-01-01", "horizon_days": 7, "kind": "constructed"}
+        records._check_window(clock, "2099-01-08")
+        with self.assertRaisesRegex(ValueError, "future"):
+            records._check_window({**clock, "kind": "followup"}, "2099-01-08")
+
+    def test_constructed_pair_cannot_be_relabelled_by_changing_both_kinds(self):
+        receipt = reseal({**self.receipt, "kind": "followup"})
+        report = reseal({**self.report, "kind": "followup", "freeze_sha256": receipt["sha256"]})
+        with self.assertRaises(ValueError):
+            v.check_summary(report, receipt=receipt)
+
+    def test_impossible_unequal_root_rate_or_rounded_rate(self):
+        data = deepcopy(self.results)
+        data["observations"][1]["rework"] = False
+        original = v.evaluate(self.plan, data, **self.args)
+        self.assertEqual(original["endpoints"]["any"]["weighted_rate"], 0.25)
+        v.check_summary(original, receipt=self.receipt)
+        for value in (0.999, 0.4, 0.249999999999):
+            doc = deepcopy(original)
+            delta = 2 * value - 1
+            doc["endpoints"]["any"].update(
+                weighted_rate=value,
+                first_brier=value,
+                full_brier=1 - value,
+                delta=delta,
+                bounds=[delta, delta],
+            )
+            with self.assertRaises(ValueError):
+                v.check_summary(reseal(doc), receipt=self.receipt)
+
+    def test_unattainable_composite_and_missing_outcome_bounds(self):
+        p = plan(("a", "x", 0, 1))
+        receipt = v.freeze(p, nonce=NONCE)
+        result = outcomes(receipt, ("a", "complete", True, False, False))
+        doc = v.evaluate(p, result, receipt=receipt, nonce=NONCE)
+        doc["endpoints"]["any"].update(full_brier=1, delta=0, bounds=[0, 0])
+        with self.assertRaisesRegex(ValueError, "composite loss"):
+            v.check_summary(reseal(doc), receipt=receipt)
+        doc = v.evaluate(p, outcomes(receipt), receipt=receipt, nonce=NONCE)
+        doc["endpoints"]["any"]["bounds"] = [0, 1]
+        with self.assertRaisesRegex(ValueError, "missing-label"):
+            v.check_summary(reseal(doc), receipt=receipt)
+        with self.assertRaisesRegex(ValueError, "composite probability"):
+            v.freeze({**p, "baseline": {**risk(0), "any": 1e-15}}, nonce=NONCE)
+
+    def test_report_preserves_rounding_even_when_display_scores_tie(self):
+        p = plan(("a", "x", 0.5000000000000001, 0.5))
+        receipt = v.freeze(p, nonce=NONCE)
+        result = outcomes(receipt, ("a", "complete", False, False, False))
+        doc = v.evaluate(p, result, receipt=receipt, nonce=NONCE)
+        v.check_summary(doc, receipt=receipt)
+        # A fixed 0.5 reference yields exactly 0.25 for either label.
+        doc["endpoints"]["any"]["baseline_brier"] = 0.2500000000000001
+        with self.assertRaisesRegex(ValueError, "baseline loss"):
+            v.check_summary(reseal(doc), receipt=receipt)
+
+    def test_bootstrap_endpoints_respect_root_support(self):
+        # Only arithmetic constraints on aggregates. No field cohort is created.
+        row = {
+            "paired_roots": 20,
+            "delta": 1,
+            "first_brier": 1,
+            "full_brier": 0,
+            "inference": {"interval": [-1, -1]},
+        }
+        with self.assertRaisesRegex(ValueError, "bootstrap"):
+            _interval(row)
+        row.update(delta=-1, first_brier=0, full_brier=1, inference={"interval": [0.1, 0.2]})
+        with self.assertRaisesRegex(ValueError, "bootstrap"):
+            _interval(row)
+        # A percentile interval need not include the point estimate.
+        row.update(delta=0, first_brier=0.5, full_brier=0.5)
+        _interval(row)
+
+    def test_composite_cannot_move_between_unpaired_forecast_arms(self):
+        p = plan(("a", "x", 0, None), ("b", "y", None, 1))
+        receipt = v.freeze(p, nonce=NONCE)
+        result = outcomes(receipt, ("a", "complete", False, False, False))
+        doc = v.evaluate(p, result, receipt=receipt, nonce=NONCE)
+        v.check_summary(doc, receipt=receipt)
+        doc["endpoints"]["any"].update(known_first=0, known_full=1)
+        with self.assertRaises(ValueError):
+            v.check_summary(reseal(doc), receipt=receipt)
+
+    def test_one_root_bound_retains_missing_event_weight(self):
+        p = plan(("a", "x", 0, 1), ("b", "x", 0.5, 0.5))
+        receipt = v.freeze(p, nonce=NONCE)
+        result = outcomes(receipt, ("a", "complete", True, False, False))
+        doc = v.evaluate(p, result, receipt=receipt, nonce=NONCE)
+        v.check_summary(doc, receipt=receipt)
+        self.assertEqual(doc["endpoints"]["any"]["bounds"], [0.5, 0.5])
+        doc["endpoints"]["any"]["bounds"] = [1, 1]
+        with self.assertRaisesRegex(ValueError, "missing-label"):
+            v.check_summary(reseal(doc), receipt=receipt)
 
     def test_inference_gate_on_counts_only(self):
         declaration = {"kind": "followup", "independence_declared": True, "events": 100}

@@ -12,6 +12,22 @@ The archived model responses provide evidence for reproducing the studies.
 The repository does not bundle third-party packages or model weights.
 For adapted material, identify its source and explain your right to share it.
 
+## Check a change locally
+
+Use Python 3.10 or later from the checkout. Keep generated reports in `runs/`.
+Run `python -m unittest discover -s tests` and the affected study's replay.
+If the change affects archived work, preserve the historical design and receipts.
+Give the new protocol its own record. Link measured differences to a business
+outcome such as a later duplicate or a teammate's overwritten setting.
+
+The [release inventory](docs/RELEASE.md) tracks code, examples and public
+evidence. Stage the reviewed changes, then generate a proposed inventory with
+`python scripts/protocol_lock.py --out runs/proposed.json`. Compare it with
+`upkeepbench/release/protocol.json`. Include the reviewed inventory in the
+same pull request and run `python scripts/protocol_lock.py --check`.
+The two identifiers separate changes to the evaluation from changes to the
+public distribution. No private case or review material belongs in the lock.
+
 ## Decide which evidence can be public
 
 Start with the [source inventory](docs/CASEBOOK.md) to check whether a proposed

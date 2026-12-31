@@ -112,4 +112,4 @@ python -m upkeepbench.relay check
 python scripts/relay_report.py runs/relay.html
 ```
 
-当前为公开开发预览版 **0.22.0.dev1**。任务和答案均已公开。不同实验有复用的应用和变更，计数不合并。组件复现率不能换算成 Agent 自主修复率。项目原创代码、文档和样例采用 [Apache-2.0](LICENSE) 许可，上游模块和模型权重单独获取。
+当前为公开开发预览版 **0.23.0.dev1**。任务和答案均已公开。不同实验有复用的应用和变更，计数不合并。组件复现率不能换算成 Agent 自主修复率。项目原创代码、文档和样例采用 [Apache-2.0](LICENSE) 许可，上游模块和模型权重单独获取。

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite UpkeepBench and identify the commit, study and protocol used."
+title: "UpkeepBench"
+type: software
+authors:
+  - name: "UpkeepBench contributors"
+version: "0.23.0.dev1"
+repository-code: "https://github.com/lamp-agent/UpkeepBench"
+license: "Apache-2.0"
+keywords:
+  - personal agents
+  - maintenance
+  - evaluation
+  - reproducibility

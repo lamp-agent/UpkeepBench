@@ -1,0 +1,60 @@
+# 如何核对一个版本
+
+[项目主页](../README.zh-CN.md) · [English](RELEASE.md) · [复现实验](REPRODUCTION.zh-CN.md) · [案例收集](INTAKE.zh-CN.md) · [盲测对账](BLIND.zh-CN.md) · [回访](VALIDATION.zh-CN.md)
+
+开发版公开了题目、答案、评分程序和实验记录。任何人都可以核对文件、重跑对照。判断是否可以发布 v1.0 还需要项目外团队复现、独立保管的未公开案例、材料使用授权和真实维护事件的回访结果。
+
+## 核对代码与公开材料
+
+从可信来源取得确定的 Git 提交或源码归档。在根目录用 Python 3.10 或更高版本执行以下命令。
+
+```sh
+python -m upkeepbench.release check --source .
+python -m upkeepbench.release status --source .
+python -m upkeepbench.release status --source . --require-evidence
+```
+
+第一条对照[发布清单](../upkeepbench/release/protocol.json)重算文件摘要。第二条列出还缺的证据。只有公开仓库时，第三条会按设计返回 **1**。文件不符或无法读取时返回 **2**。如果安装了 wheel，可以在其他目录用 `python -I -m upkeepbench.release check` 检查安装包，再加 `--source 源码目录` 核对交付的完整材料。安装包不包含研究归档与审阅记录。
+
+| 标识 | 变更范围 |
+|---|---|
+| `protocol_id` | 安装包内的 Python 程序、任务、工具、依赖清单和校准数据。发布工具与包版本声明单列。评分器、模型接口或任务服务发生变化会改变这个标识。 |
+| `release_id` | 整份发布清单，包含实际版本、发布工具、公开证据、示例、插图、测试、CI 和文档。清单文件本身不参与计算。 |
+| 各实验标识 | 当时采集数据所用的任务与推理接口。后续增加实验时，旧实验仍然保留各自的设计和标识。 |
+
+文本统一按 LF 换行计算，二进制图按原始字节计算。临时结果、个人环境与私有记录保存在清单所列目录之外。仓库级校验还会比较 Git 跟踪的文件。摘要可以发现与指定副本的差异，基准提交和预期标识仍需从可信来源取得。
+
+提交修订时，先暂存准备公开的文件。用 `python scripts/protocol_lock.py --out runs/proposed.json` 生成候选清单，审阅文件范围与差异，确认后将它放到 `upkeepbench/release/protocol.json`。暂存新清单并执行 `python scripts/protocol_lock.py --check`。保留旧提交中的清单。评测规则改变时，应另定实验设计，重采受影响的数据，并把协议变动与单纯补充文档或证据分开记录。
+
+## 在私有目录整理证据
+
+持有人在公开仓库外操作，连汇总数据也要先评估披露风险。授权书、原题、随机数、开启文件、私有计划、逐条记录与执行过程由各自的负责人保管。下面的专用目录只接受批准使用的 JSON 摘要，每个文件最多 1 MiB。
+
+| 文件 | 需要的记录 |
+|---|---|
+| `reproduction.json` | 项目外操作者按[独立安装步骤](REPRODUCTION.zh-CN.md)生成的收据。工具会另跑五项检查，核对实测值、评测协议和包版本。 |
+| `inventory.json` | 提前留存的[案例清单承诺](INTAKE.zh-CN.md)，同时含有开发组和候选组，且没有待排除的组。 |
+| `plan.json` 和 `evaluation.json` | 事前留存的公开计划与[盲测对账汇总](BLIND.zh-CN.md)。两者须覆盖同一批候选组、同一评测协议、规则和预算。正式评估使用 `candidate` 模式。公开示例有单独的演练标识。 |
+| `forecast.json` 和 `followup.json` | 本协议、本版本下的[预测收据与回访汇总](VALIDATION.zh-CN.md)，须为 `followup`，并有实际观察到的复合终点配对。构造示例和全部失访都不达标。 |
+
+文件可以逐步到齐。每一类资料收全后再核对，未齐的类别标为待补。回访可以使用另一批获授权的事件。审阅者须交代队列重叠、失访、样本选择、相关性与结论范围。单个配对能验证文件之间的对应关系，判断分数能否预测实际故障还需要足够的来源和数据。
+
+## 形成审阅索引
+
+另行保管以下四项原始记录。在证据目录之外准备 `references.json`，其中只包含下表四个字段。每个值是对应记录的 SHA-256，使用 64 个小写十六进制字符。
+
+| 字段 | 审阅时需要回答的问题 |
+|---|---|
+| `independent_execution` | 谁安装、执行了指定代码？是否独立于开发团队？原始收据、重跑差异和分享许可在哪里？ |
+| `custody_and_exposure` | 谁保管未公开案例？与开发数据有多少重叠？参评者见过什么？何时登记、提交、运行？尝试次数、预算和复核分歧如何处理？ |
+| `rights_and_redaction` | 各来源允许怎么使用和留存？敏感字段如何去除？小样本是否仍能识别个人？允许公开到什么程度？ |
+| `outcome_review` | 预测在何时确定？何时回访？观察者如何在不看预测的情况下判定结果？失访和不确定性对结论有什么影响？ |
+
+从已安装的包执行以下命令。将 `SOURCE` 和 `PACKET` 分别换成源码目录、专用证据目录。
+
+```sh
+python -I -m upkeepbench.release index --source SOURCE --packet PACKET --references references.json
+python -I -m upkeepbench.release status --source SOURCE --packet PACKET --require-evidence
+```
+
+`index` 核对六份收据后新建 `review.json`。它绑定两种清单标识、六份解析后的文档摘要和四项外部记录摘要，拒绝覆盖旧索引。返回 **0** 且状态为 `human_review_required` 时，材料已可以一起审阅。所有命令均在本地运行，没有批准、上传或发布功能。能查看原始记录的负责人还需核实身份、先后次序、授权和证据充分性。若效果不明确或没有观察到优势，就公开该结果并相应收窄结论。

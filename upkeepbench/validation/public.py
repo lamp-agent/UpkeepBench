@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+from fractions import Fraction
+from math import lcm, sqrt, ulp
+
 from ..intake.manifest import canonical
 from .records import (
     COVERAGE,
@@ -36,8 +39,103 @@ def _sealed(data):
     require(data["sha256"] == expected, "public digest mismatch")
 
 
-def _close(left, right):
-    require(abs(left - right) <= 2e-12, "inconsistent aggregate score")
+def _scores(row, baseline):
+    # The producer rounds each rational estimate once, independently. Compare
+    # the exact binary64 values allowing at most half a step per input.
+    def error(x):
+        return Fraction(ulp(x)) / 2
+
+    a, b, d = (row[key] for key in ("first_brier", "full_brier", "delta"))
+    diff = abs(Fraction(a) - Fraction(b) - Fraction(d))
+    require(diff <= error(a) + error(b) + error(d), "inconsistent Brier difference")
+    p = Fraction(str(baseline))
+    mean, loss = row["weighted_rate"], row["baseline_brier"]
+    diff = abs(p**2 + Fraction(mean) * (1 - 2 * p) - Fraction(loss))
+    require(diff <= error(loss) + error(mean) * abs(1 - 2 * p), "inconsistent baseline loss")
+
+
+def _upper_rate(n, p, roots):
+    # A positive event contributes at most 1/roots. A negative event contributes
+    # at least 1/(roots * largest possible root size) to the complementary rate.
+    return min(Fraction(p, roots), 1 - Fraction(n - p, roots * (n - roots + 1)))
+
+
+def _rate(n, p, roots, value):
+    low, high = 1 - _upper_rate(n, n - p, roots), _upper_rate(n, p, roots)
+    require(float(low) <= value <= float(high), "impossible equal-root outcome rate")
+    if low == high:
+        return
+    if p == 1 or n - p == 1:
+        # The sole minority event is in a root of some integer size s.
+        # Its weight must round to 1/(roots*s), or to its complement.
+        share = Fraction(value) if p == 1 else 1 - Fraction(value)
+        if share:
+            largest = n - roots + 1
+            nearest = min(largest, max(1, int(1 / (roots * share))))
+            for size in (nearest, min(nearest + 1, largest)):
+                weight = Fraction(1, roots * size)
+                if float(weight if p == 1 else 1 - weight) == value:
+                    return
+            raise ValueError("impossible singleton outcome weight")
+        return
+    # Root means are rational. Keep the exact lattice test only while the
+    # spacing can be distinguished after the public conversion to binary64.
+    common = 1
+    unit = Fraction(ulp(value))
+    for size in range(1, n - roots + 2):
+        common = lcm(common, size)
+        divisor = roots * common
+        if unit * divisor >= 1:
+            return
+    nearest = Fraction(round(Fraction(value) * divisor), divisor)
+    require(float(nearest) == value, "outcome rate off the attainable grid")
+
+
+def _bounds(row, cov):
+    n, r = row["paired"], row["paired_roots"]
+    total, groups = cov["both"], cov["both_roots"]
+    bounds = row["bounds"]
+    if not total:
+        require(bounds is None, "bounds without common predictions")
+        return
+    _range(bounds)
+    if n == total:
+        require(bounds[0] == row["delta"] == bounds[1], "bounds differ without missing labels")
+        return
+    # Missing rows can reduce each observed root's weight. Count wholly
+    # missing roots before allowing for that shift among the observed roots.
+    unknown = float(_upper_rate(total, total - n, groups))
+    dilution = unknown - (groups - r) / groups
+    center = (row["delta"] or 0) * (r / groups)
+    if groups == 1:
+        center *= n / total
+        dilution = 0
+    low, high = bounds
+    half_width = (high - low) / 2
+    tol = 8 * ulp(1.0)
+    require(half_width <= unknown + tol, "impossible missing-label width")
+    # An unresolved row with probabilities a,b contributes half-width t=|a-b|
+    # and a midpoint of magnitude at most t*(1-t). Apply concavity across rows.
+    shift = half_width * max(0, 1 - half_width / unknown) if unknown else 0
+    require(abs((high + low) / 2 - center) <= dilution + shift + tol, "impossible missing-label bounds")
+
+
+def _interval(row):
+    values = row["inference"]["interval"]
+    _range(values)
+    groups, delta = row["paired_roots"], row["delta"]
+    for edge in values:
+        # The other g-1 roots each contribute between -1 and 1. Every
+        # bootstrap draw must also stay in the feasible range of one root.
+        upper = float(Fraction(1 + edge) / groups)
+        lower = float(Fraction(1 - edge) / groups)
+        tol = 8 * ulp(1.0)
+        require(upper <= 1 + delta + tol and lower <= 1 - delta + tol, "impossible bootstrap interval")
+        share = float(Fraction(edge) / groups)
+        require(
+            -row["full_brier"] - tol <= share <= row["first_brier"] + tol,
+            "interval outside loss support",
+        )
 
 
 def _range(value):
@@ -48,7 +146,18 @@ def _range(value):
 
 
 def _coverage(report, receipt):
-    fields(receipt, ("schema", *PUBLIC, "predictions_sha256", "coverage", "sha256"))
+    fields(
+        receipt,
+        (
+            "schema",
+            *PUBLIC,
+            "predictions_sha256",
+            "coverage",
+            "sha256",
+            "permission_commitment",
+            "review_commitment",
+        ),
+    )
     fields(
         report,
         (
@@ -59,6 +168,7 @@ def _coverage(report, receipt):
             "review_required",
             "freeze_sha256",
             "outcome_sha256",
+            "evidence_commitment",
             "sha256",
         ),
     )
@@ -72,6 +182,16 @@ def _coverage(report, receipt):
     require(type(receipt["independence_declared"]) is bool, "invalid review status")
     if receipt["kind"] == "constructed":
         require(not receipt["independence_declared"], "constructed review claim")
+    followup = receipt["kind"] == "followup"
+    for present, value in (
+        (followup, receipt["permission_commitment"]),
+        (followup, report["evidence_commitment"]),
+        (receipt["independence_declared"], receipt["review_commitment"]),
+    ):
+        if present:
+            check_hash(value)
+        else:
+            require(value is None, "unexpected evidence commitment")
     check_hash(receipt["predictions_sha256"])
     check_hash(report["outcome_sha256"])
     _sealed(receipt)
@@ -112,35 +232,103 @@ def _endpoint(target, row, doc):
     if n:
         for key in SCORES:
             number(row[key], -1 if key == "delta" else 0)
-        _close(row["delta"], row["first_brier"] - row["full_brier"])
-        mean = row["weighted_rate"]
-        if p in (0, n) or row["paired_roots"] in (1, n):
-            _close(mean, p / n)
-        else:
-            require(0 < mean < 1, "inconsistent event rate")
-        baseline = doc["baseline"][target]
-        _close(row["baseline_brier"], baseline**2 + mean * (1 - 2 * baseline))
+        _rate(n, p, row["paired_roots"], row["weighted_rate"])
+        _scores(row, doc["baseline"][target])
     else:
         require(all(row[k] is None for k in SCORES), "score without a matched event")
 
-    if c["both"]:
-        _range(row["bounds"])
-        if n == c["both"]:
-            for value in row["bounds"]:
-                _close(value, row["delta"])
-    else:
-        require(row["bounds"] is None, "bounds without common predictions")
+    _bounds(row, c)
 
     info = row["inference"]
     fields(info, ("reason", "interval"))
     reason = exclusion(target, doc, row)
     if reason is None and info["reason"] == "independence_declared":
-        _range(info["interval"])
+        _interval(row)
     else:
         require(
             info["reason"] == (reason or "constant_root_deltas") and info["interval"] is None,
             "unsupported inference",
         )
+
+
+def _composite(rows, coverage):
+    primary = rows["any"]
+    parts = [rows[t] for t in TARGETS]
+    total = sum(coverage[k] for k in COVERAGE)
+    both = coverage["both"]
+
+    # A fully observed triple is known as a composite in the very same
+    # prediction bucket. Moving it between the arms can hide selection.
+    def known(row):
+        first = row["known_first"] - row["paired"]
+        full = row["known_full"] - row["paired"]
+        return (row["known"] - row["paired"] - first - full, first, full, row["paired"])
+
+    minimum, maximum = 0, 0
+    for index, key in enumerate(COVERAGE):
+        sizes = [known(part)[index] for part in parts]
+        common = max(0, sum(sizes) - 2 * coverage[key])
+        _count(known(primary)[index], common, sum(sizes))
+        minimum += common
+        maximum += min(*sizes, known(primary)[index])
+    _count(coverage["complete"], minimum, maximum)
+    # Check the paired and unpaired partitions separately. A positive on
+    # one side cannot explain a composite positive on the other side.
+    for paired, size in ((True, both), (False, total - both)):
+
+        def counts(row):
+            n, p = row["paired"], row["paired_positive"]
+            if not paired:
+                n, p = row["known"] - n, row["positive"] - p
+            return p, n - p
+
+        positive, negative = counts(primary)
+        positives, negatives = zip(*(counts(row) for row in parts))
+        _count(positive, max(positives), sum(positives))
+        _count(negative, max(0, sum(negatives) - 2 * size), min(negatives))
+
+    _count(primary["known"] - primary["positive"], 0, coverage["complete"])
+    observed = sum(row["known"] for row in parts)
+    complete = 3 * coverage["complete"]
+    _count(
+        observed, complete + coverage["partial"], complete + 2 * (coverage["partial"] + coverage["lost"])
+    )
+    if not both or primary["paired"] != both:
+        return
+    tol = 8 * ulp(1.0)
+    rate = primary["weighted_rate"]
+    for part in parts:
+        if part["paired"] != both:
+            continue
+        # Both losses use the same event and root weights. A component
+        # positive implies a composite positive, with at least as high risk.
+        sub_rate = part["weighted_rate"]
+        positives = primary["paired_positive"] - part["paired_positive"]
+        roots = primary["paired_roots"]
+        low = 1 - _upper_rate(both, both - positives, roots)
+        high = _upper_rate(both, positives, roots)
+        require(float(low) - tol <= rate - sub_rate <= float(high) + tol, "incompatible positive rates")
+        for arm in ("first_brier", "full_brier"):
+            gap = primary[arm] - part[arm]
+            require(-rate - tol <= gap <= 1 - sub_rate + tol, "incoherent composite loss")
+    if all(row["paired"] == both for row in parts):
+        require(rate <= sum(row["weighted_rate"] for row in parts) + tol, "composite rate too high")
+        for arm in ("first_brier", "full_brier"):
+            if both == 1:
+
+                def probability(row):
+                    error = sqrt(row[arm])
+                    return 1 - error if row["paired_positive"] else error
+
+                require(
+                    probability(primary) <= sum(map(probability, parts)) + tol,
+                    "single-event risk exceeds the sum of its components",
+                )
+            elif rate == 0:
+                require(
+                    sqrt(primary[arm]) <= sum(sqrt(row[arm]) for row in parts) + tol,
+                    "composite risk exceeds the sum of its components",
+                )
 
 
 def check_summary(report, *, receipt):
@@ -150,17 +338,7 @@ def check_summary(report, *, receipt):
     fields(endpoints, ENDPOINTS)
     for target, row in endpoints.items():
         _endpoint(target, row, report)
-    composite = endpoints["any"]
-    for count, pos in (("known", "positive"), ("paired", "paired_positive")):
-        parts = [endpoints[t][pos] for t in TARGETS]
-        _count(composite[pos], max(parts), sum(parts))
-        negatives = [endpoints[t][count] - endpoints[t][pos] for t in TARGETS]
-        _count(composite[count] - composite[pos], 0, min(report["coverage"]["complete"], *negatives))
-    c = report["coverage"]
-    observed = sum(endpoints[t]["known"] for t in TARGETS)
-    _count(
-        observed, 3 * c["complete"] + c["partial"], 3 * c["complete"] + 2 * (c["partial"] + c["lost"])
-    )
+    _composite(endpoints, report["coverage"])
     _sealed(report)
     return report
 

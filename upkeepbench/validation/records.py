@@ -4,11 +4,13 @@ from __future__ import annotations
 
 import re
 from collections import Counter
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
+from fractions import Fraction
 from hashlib import sha256
 
 from .. import __version__
 from ..intake.manifest import canonical
+from ..release import current_protocol
 
 PLAN = "upkeepbench.validation.predictions/1"
 OUTCOMES = "upkeepbench.validation.outcomes/1"
@@ -18,7 +20,7 @@ TARGETS = ("recurrence", "rollback", "rework")
 ENDPOINTS = ("any", *TARGETS)
 COVERAGE = ("neither", "first_only", "full_only", "both")
 STATUS = ("complete", "partial", "lost", "unknown", "unreported")
-META = ("kind", "benchmark_version", "cohort_sha256", "horizon_days", "baseline")
+META = ("kind", "benchmark_version", "protocol_id", "cohort_sha256", "horizon_days", "baseline")
 PUBLIC = (*META, "events", "roots", "independence_declared")
 
 
@@ -66,17 +68,26 @@ def _end(plan):
         raise ValueError("follow-up window outside supported dates") from None
 
 
+def _check_window(plan, as_of):
+    day = _date(as_of)
+    require(day >= _end(plan), "follow-up horizon has not elapsed")
+    if plan["kind"] == "followup":
+        require(day <= datetime.now(timezone.utc).date(), "future follow-up review date")
+
+
 def risks(row):
     fields(row, ENDPOINTS)
     for value in row.values():
         number(value)
-    values = [row[key] for key in TARGETS]
-    require(max(values) <= row["any"] <= sum(values) + 1e-12, "incoherent composite probability")
+    values = [Fraction(str(row[key])) for key in TARGETS]
+    require(max(values) <= Fraction(str(row["any"])) <= sum(values), "incoherent composite probability")
 
 
 def metadata(plan):
     require(plan["kind"] in ("constructed", "followup"), "unknown study kind")
     require(plan["benchmark_version"] == __version__, "different benchmark version")
+    check_hash(plan["protocol_id"])
+    require(plan["protocol_id"] == current_protocol(), "different benchmark protocol")
     check_hash(plan["cohort_sha256"])
     days = plan["horizon_days"]
     require(type(days) is int and 0 < days < date.max.toordinal(), "invalid horizon")
@@ -107,6 +118,10 @@ def _index(rows):
 
 def seal(data):
     return {**data, "sha256": digest(data)}
+
+
+def commitment(nonce, purpose, value):
+    return digest([purpose, nonce, value]) if value is not None else None
 
 
 def freeze(plan, *, nonce):
@@ -153,6 +168,8 @@ def freeze(plan, *, nonce):
             "events": len(rows),
             "roots": len({r["root"] for r in rows.values()}),
             "independence_declared": reviewed,
+            "permission_commitment": commitment(nonce, "permission", plan["permission_sha256"]),
+            "review_commitment": commitment(nonce, "sampling", plan["independence_review_sha256"]),
             "coverage": {**{key: counts[key] for key in COVERAGE}, "both_roots": len(paired)},
             "predictions_sha256": digest([nonce, {**plan, "predictions": list(rows.values())}]),
         }
@@ -167,7 +184,7 @@ def match(plan, outcomes, receipt, nonce):
         outcomes["schema"] == OUTCOMES and outcomes["kind"] == plan["kind"], "different outcome source"
     )
     require(outcomes["freeze_sha256"] == expected["sha256"], "outcomes refer to another forecast")
-    require(_date(outcomes["as_of"]) >= _end(plan), "follow-up horizon has not elapsed")
+    _check_window(plan, outcomes["as_of"])
     _evidence(outcomes["evidence_sha256"], plan["kind"])
     rows = _index(outcomes["observations"])
     require(rows.keys() <= {r["event"] for r in plan["predictions"]}, "unknown event")

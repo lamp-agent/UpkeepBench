@@ -123,6 +123,6 @@ A deliberately partial repair delivered all **16 visible first orders** but pass
 
 ## Scope and reuse
 
-This is a public development preview, **0.22.0.dev1**. The tasks and answers are public. Studies reuse some applications and measure different decisions. Their counts should stay separate. There is no aggregate model ranking.
+This is a public development preview, **0.23.0.dev1**. The tasks and answers are public. Studies reuse some applications and measure different decisions. Their counts should stay separate. There is no aggregate model ranking.
 
 Original code, documentation and fixtures use [Apache-2.0](LICENSE). Upstream modules and model weights are fetched separately. Third-party materials retain their own terms. Read [Contributing](CONTRIBUTING.md) before proposing an incident.
