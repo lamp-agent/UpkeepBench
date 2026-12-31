@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 from fractions import Fraction
+from itertools import product
 from math import lcm, sqrt, ulp
+from typing import NamedTuple
 
 from ..intake.manifest import canonical
 from .records import (
@@ -111,6 +113,8 @@ def _bounds(row, cov):
         center *= n / total
         dilution = 0
     low, high = bounds
+    if not n:
+        require(low <= 0 <= high, "unresolved differences must span zero")
     half_width = (high - low) / 2
     tol = 8 * ulp(1.0)
     require(half_width <= unknown + tol, "impossible missing-label width")
@@ -251,6 +255,117 @@ def _endpoint(target, row, doc):
         )
 
 
+def _single_options(row):
+    """Possible (first, full) risks of one event, including an unresolved label."""
+    if row["paired"]:
+        errors = (sqrt(row["first_brier"]), sqrt(row["full_brier"]))
+        return (tuple(1 - e for e in errors) if row["paired_positive"] else errors,)
+
+    # With risks a,b, the two possible Brier differences have half-width
+    # |a-b| and midpoint (a-b)*(a+b-1). Their order is unobserved.
+    low, high = row["bounds"]
+    width = high - low
+    if width <= ulp(1.0):
+        return (None,)  # The two arms agree to rounding precision.
+    total = 1 + (high + low) / width
+    first, full = (total + width / 2) / 2, (total - width / 2) / 2
+    return ((first, full), (1 - first, 1 - full))
+
+
+def _single_consistent(primary, *parts):
+    tol = 32 * ulp(1.0)
+    fixed = [pair for pair in parts if pair is not None]
+    if primary is None:
+        # Smallest common risk that dominates every fixed component.
+        peak = max((max(pair) for pair in fixed), default=0)
+        primary = (peak, peak)
+    # A free component must use the same risk for both arms. Its largest
+    # feasible value maximizes the available sum simultaneously on both.
+    extra = (len(parts) - len(fixed)) * min(primary)
+    for arm, risk in enumerate(primary):
+        values = [pair[arm] for pair in fixed]
+        if not -tol <= risk <= 1 + tol or min(values, default=0) < -tol:
+            return False
+        if not max(values, default=0) - tol <= risk <= sum(values) + extra + tol:
+            return False
+    return True
+
+
+class _Moments(NamedTuple):
+    min_loss: float
+    max_loss: float
+    min_risk: float
+    max_risk: float
+
+
+def _moments(row, arm, total, groups):
+    """Bound losses and risks on a common population despite different missing labels."""
+    n, roots = row["paired"], row["paired_roots"]
+    if not n:
+        return _Moments(0, 0, 0, 1)
+    # When missing labels rejoin a root, every observed row's relative
+    # weight changes by (roots/groups) * (observed size / original size).
+    extra = total - n - (groups - roots)
+    large = roots / groups
+    small = large * float(Fraction(1, 1 + extra))
+    if groups == 1:
+        small = large = n / total
+    lost = float(_upper_rate(total, total - n, groups))
+
+    loss, rate = row[arm], row["weighted_rate"]
+    # On positives, probability = 1 - absolute error. On negatives it is
+    # absolute error. Bound each mean error using e² <= e and Cauchy-Schwarz.
+    lower = rate + max(0, loss - rate) - sqrt(rate * min(rate, loss))
+    upper = rate - max(0, loss - (1 - rate)) + sqrt((1 - rate) * min(1 - rate, loss))
+    return _Moments(small * loss, large * loss, small * lower, min(1, large * upper + lost))
+
+
+def _losses(primary, parts, total, groups, *, include_bounds=True):
+    tol = 32 * ulp(1.0)
+    width_limits = [[0, 0] for _ in range(1 + len(parts))]
+    negatives = primary["paired"] - primary["paired_positive"]
+    negative_mass = (
+        1 - primary["weighted_rate"]
+        if primary["paired"] == total
+        else float(_upper_rate(total, negatives, groups))
+    )
+    for arm in ("first_brier", "full_brier"):
+        main = _moments(primary, arm, total, groups)
+        sub = [_moments(row, arm, total, groups) for row in parts]
+        # A known positive composite has at least one positive witness.
+        # For a negative composite, its risk cannot exceed the sum of the
+        # component risks. Treat unobserved losses as zero on both sides.
+        require(
+            sqrt(main.min_loss) <= sum(sqrt(s.max_loss) for s in sub) + tol
+            and main.min_loss <= sum(s.max_loss for s in sub) + negative_mass + tol,
+            "incoherent composite loss",
+        )
+        for row, part in zip(parts, sub):
+            # If the composite is positive and this component is negative,
+            # their absolute errors sum to at most one. Else each is <= 1.
+            positives = row["paired_positive"]
+            same = float(_upper_rate(total, negatives + positives, groups))
+            if row["paired"] == primary["paired"] == total:
+                same = negative_mass + row["weighted_rate"]
+            require(main.min_loss + part.min_loss <= 1 + same + tol, "incoherent composite loss")
+
+        low = max(main.min_risk, *(s.min_risk for s in sub))
+        high = min(main.max_risk, sum(s.max_risk for s in sub))
+        require(low <= high + tol, "incoherent composite loss and risk")
+        spans = [(low, high)] + [(s.min_risk, min(s.max_risk, high)) for s in sub]
+        for limits, (a, b) in zip(width_limits, spans):
+            limits[0] += b
+            limits[1] += 1 - a
+
+    if not include_bounds:
+        return
+    # For an unknown outcome, |first-full| cannot exceed either the sum
+    # of the two probabilities or the sum of their complements.
+    for row, limits in zip([primary, *parts], width_limits):
+        low, high = row["bounds"]
+        require((high - low) / 2 <= min(limits) + tol, "incompatible missing-label risks")
+
+
 def _composite(rows, coverage):
     primary = rows["any"]
     parts = [rows[t] for t in TARGETS]
@@ -264,26 +379,28 @@ def _composite(rows, coverage):
         full = row["known_full"] - row["paired"]
         return (row["known"] - row["paired"] - first - full, first, full, row["paired"])
 
-    minimum, maximum = 0, 0
+    minimum, maximum, unpaired_max = 0, 0, 0
     for index, key in enumerate(COVERAGE):
         sizes = [known(part)[index] for part in parts]
         common = max(0, sum(sizes) - 2 * coverage[key])
         _count(known(primary)[index], common, sum(sizes))
         minimum += common
-        maximum += min(*sizes, known(primary)[index])
+        limit = min(*sizes, known(primary)[index])
+        maximum += limit
+        if key != "both":
+            unpaired_max += limit
     _count(coverage["complete"], minimum, maximum)
     # Check the paired and unpaired partitions separately. A positive on
     # one side cannot explain a composite positive on the other side.
+    def counts(row, paired):
+        n, p = row["paired"], row["paired_positive"]
+        if not paired:
+            n, p = row["known"] - n, row["positive"] - p
+        return p, n - p
+
     for paired, size in ((True, both), (False, total - both)):
-
-        def counts(row):
-            n, p = row["paired"], row["paired_positive"]
-            if not paired:
-                n, p = row["known"] - n, row["positive"] - p
-            return p, n - p
-
-        positive, negative = counts(primary)
-        positives, negatives = zip(*(counts(row) for row in parts))
+        positive, negative = counts(primary, paired)
+        positives, negatives = zip(*(counts(row, paired) for row in parts))
         _count(positive, max(positives), sum(positives))
         _count(negative, max(0, sum(negatives) - 2 * size), min(negatives))
 
@@ -293,42 +410,58 @@ def _composite(rows, coverage):
     _count(
         observed, complete + coverage["partial"], complete + 2 * (coverage["partial"] + coverage["lost"])
     )
-    if not both or primary["paired"] != both:
+    if not both:
         return
+    if both == 1:
+        options = [_single_options(row) for row in (primary, *parts)]
+        require(
+            any(_single_consistent(*choice) for choice in product(*options)),
+            "incoherent composite loss for a single paired event",
+        )
+        return
+    _losses(primary, parts, both, coverage["both_roots"])
+    n = primary["paired"]
+    if not n:
+        return
+    # Some paired events may be entirely unreported. Identical positive
+    # and negative counts also force identical sets because of the OR rule.
+    forced = coverage["complete"] - unpaired_max
+    aligned = [
+        part
+        for part in parts
+        if part["paired"] == n
+        and (n == both or forced == n or primary["paired_positive"] == part["paired_positive"])
+    ]
     tol = 8 * ulp(1.0)
     rate = primary["weighted_rate"]
-    for part in parts:
-        if part["paired"] != both:
-            continue
+    roots = primary["paired_roots"]
+    for part in aligned:
+        require(part["paired_roots"] == roots, "different root counts on the same labels")
         # Both losses use the same event and root weights. A component
         # positive implies a composite positive, with at least as high risk.
         sub_rate = part["weighted_rate"]
         positives = primary["paired_positive"] - part["paired_positive"]
-        roots = primary["paired_roots"]
-        low = 1 - _upper_rate(both, both - positives, roots)
-        high = _upper_rate(both, positives, roots)
+        low = 1 - _upper_rate(n, n - positives, roots)
+        high = _upper_rate(n, positives, roots)
         require(float(low) - tol <= rate - sub_rate <= float(high) + tol, "incompatible positive rates")
         for arm in ("first_brier", "full_brier"):
             gap = primary[arm] - part[arm]
             require(-rate - tol <= gap <= 1 - sub_rate + tol, "incoherent composite loss")
-    if all(row["paired"] == both for row in parts):
+            require(primary[arm] + part[arm] <= 2 - rate + sub_rate + tol, "incoherent composite loss")
+        if n == 1:
+            require(
+                all(a + tol >= b for a, b in zip(_single_options(primary)[0], _single_options(part)[0])),
+                "incoherent composite loss for a single observed event",
+            )
+    if len(aligned) == len(parts):
         require(rate <= sum(row["weighted_rate"] for row in parts) + tol, "composite rate too high")
-        for arm in ("first_brier", "full_brier"):
-            if both == 1:
-
-                def probability(row):
-                    error = sqrt(row[arm])
-                    return 1 - error if row["paired_positive"] else error
-
-                require(
-                    probability(primary) <= sum(map(probability, parts)) + tol,
-                    "single-event risk exceeds the sum of its components",
-                )
-            elif rate == 0:
-                require(
-                    sqrt(primary[arm]) <= sum(sqrt(row[arm]) for row in parts) + tol,
-                    "composite risk exceeds the sum of its components",
-                )
+        if n == 1:
+            require(
+                _single_consistent(*(_single_options(row)[0] for row in (primary, *parts))),
+                "incoherent composite loss for a single observed event",
+            )
+        elif n != both:
+            _losses(primary, parts, n, roots, include_bounds=False)
 
 
 def check_summary(report, *, receipt):

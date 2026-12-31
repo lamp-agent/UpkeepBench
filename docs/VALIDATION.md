@@ -60,6 +60,10 @@ The three component endpoints are descriptive. For `any`, a statistical interval
 
 ## Public and local verification
 
+For one observed event, the Brier loss reveals the forecast up to rounding. The probability equals the square root of the loss for a negative label, and one minus that root for a positive label. In each arm the risk of `any` must be at least the highest component risk and no greater than their sum. For example, a rollback risk of one cannot coexist with zero risk of any problem. Missing labels can still constrain the two forecasts through the width and midpoint of `bounds`. Consider this disclosure risk before sharing a small report.
+
+Across events the checker uses bounds on mean losses and risks. It accounts for how missing labels change the weight of a root. Two endpoints can have the same number of observations on different events, so their counts alone cannot establish that the forecasts are comparable event by event.
+
 `check_summary(report, receipt=receipt)` checks the schemas, digests, version, protocol, coverage, composite labels and score constraints. Keep JSON numbers at their original precision. Round only for display. With one positive among three events in two roots, the equal-root rate must be 0.25 or 0.5, depending on the size of the positive event's root. Bounds on root sizes also constrain interval endpoints. A percentile interval can exclude its point estimate.
 
 The public checks are necessary conditions. They cannot reconstruct individual root sizes or bootstrap draws. Follow-up receipts carry salted commitments to permission and any declared independence review, and the report commits to the adjudication evidence. These fields are null for constructed exercises. Dates and source references stay local. `verify(plan, outcomes, receipt=receipt, nonce=nonce, report=report)` reopens the commitments and reconstructs the results. A sender can recompute a self-consistent summary. Reviewers still need to establish authorization, prior registration, sampling, event identity, independence, outcome quality and applicability. Every report keeps `review_required` true.

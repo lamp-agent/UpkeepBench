@@ -282,6 +282,123 @@ class ValidationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "composite probability"):
             v.freeze({**p, "baseline": {**risk(0), "any": 1e-15}}, nonce=NONCE)
 
+    def test_mixed_labels_respect_each_arm_on_complete_and_partial_rows(self):
+        for roots in (("x",), ("x", "x", "y")):
+            p = plan(*[(str(i), root, 0, 0) for i, root in enumerate(roots)])
+            receipt = v.freeze(p, nonce=NONCE)
+            for status, other in (("complete", False), ("partial", None)):
+                data = outcomes(
+                    receipt, *[(str(i), status, True, False, other) for i in range(len(roots))]
+                )
+                original = v.evaluate(p, data, receipt=receipt, nonce=NONCE)
+                v.check_summary(original, receipt=receipt)
+                for arm, delta in (("full_brier", -1), ("first_brier", 1)):
+                    with self.subTest(roots=roots, status=status, arm=arm):
+                        # The recurrence failed, so the all-zero forecast has composite loss 1.
+                        # Changing just this negative component would force its risk above any.
+                        doc = deepcopy(original)
+                        doc["endpoints"]["rollback"].update(
+                            {arm: 1, "delta": delta, "bounds": [delta, delta]}
+                        )
+                        with self.assertRaisesRegex(ValueError, "composite loss"):
+                            v.check_summary(reseal(doc), receipt=receipt)
+
+    def test_composite_risk_cannot_exceed_sum_even_for_positive_outcomes(self):
+        for count, recurrence in product((1, 3), (True, False)):
+            p = plan(*[(str(i), str(i % 2), 0, 0) for i in range(count)])
+            receipt = v.freeze(p, nonce=NONCE)
+            data = outcomes(
+                receipt, *[(str(i), "complete", recurrence, False, False) for i in range(count)]
+            )
+            doc = v.evaluate(p, data, receipt=receipt, nonce=NONCE)
+            # Every component risk is zero. Changing any to one is impossible
+            # whether the observed composite label was positive or negative.
+            delta = 1 if recurrence else -1
+            doc["endpoints"]["any"].update(
+                full_brier=int(not recurrence), delta=delta, bounds=[delta, delta]
+            )
+            with self.assertRaisesRegex(ValueError, "composite loss"):
+                v.check_summary(reseal(doc), receipt=receipt)
+
+    def test_unreported_event_cannot_hide_single_complete_contradiction(self):
+        p = plan(("a", "x", 0, 0), ("b", "y", 0, 0))
+        receipt = v.freeze(p, nonce=NONCE)
+        data = outcomes(receipt, ("a", "complete", True, False, False))
+        doc = v.evaluate(p, data, receipt=receipt, nonce=NONCE)
+        v.check_summary(doc, receipt=receipt)
+        doc["endpoints"]["rollback"].update(full_brier=1, delta=-1, bounds=[-0.5, -0.5])
+        with self.assertRaisesRegex(ValueError, "composite loss"):
+            v.check_summary(reseal(doc), receipt=receipt)
+
+    def test_equal_sample_sizes_alone_do_not_align_partial_observations(self):
+        p = plan(("a", "x", 0, 0), ("b", "y", 1, 1))
+        receipt = v.freeze(p, nonce=NONCE)
+        data = outcomes(
+            receipt, ("a", "partial", True, None, None), ("b", "partial", None, False, False)
+        )
+        doc = v.evaluate(p, data, receipt=receipt, nonce=NONCE)
+        # Each endpoint has one observed event. The composite and rollback
+        # belong to different events and can legitimately have opposite risks.
+        self.assertEqual({r["paired"] for r in doc["endpoints"].values()}, {1})
+        v.check_summary(doc, receipt=receipt)
+
+    def test_unknown_component_cannot_exceed_known_zero_composite_risk(self):
+        for count in (1, 2):
+            p = plan(*[(str(i), "x", 0, 0) for i in range(count)])
+            receipt = v.freeze(p, nonce=NONCE)
+            data = outcomes(receipt, *[(str(i), "lost", True, None, None) for i in range(count)])
+            doc = v.evaluate(p, data, receipt=receipt, nonce=NONCE)
+            v.check_summary(doc, receipt=receipt)
+            # This width would require opposing forecasts of 0 and 1.
+            doc["endpoints"]["rollback"]["bounds"] = [-1, 1]
+            with self.assertRaises(ValueError):
+                v.check_summary(reseal(doc), receipt=receipt)
+
+    def test_unknown_singleton_is_shared_between_the_two_arms(self):
+        p = plan(("a", "x", 0, 0), ("other", "y", None, 1))
+        receipt = v.freeze(p, nonce=NONCE)
+        data = outcomes(receipt, ("a", "partial", True, False, None))
+        doc = v.evaluate(p, data, receipt=receipt, nonce=NONCE)
+        # The unobserved rework label gives a zero-width contrast, so both
+        # risks for that label must agree. They cannot explain a jump from 0 to 1.
+        doc["endpoints"]["any"].update(full_brier=0, delta=1, bounds=[1, 1])
+        with self.assertRaises(ValueError):
+            v.check_summary(reseal(doc), receipt=receipt)
+
+    def test_joint_bounds_preserve_valid_ambiguous_and_near_boundary_inputs(self):
+        for left, right in (
+            ((0.75, 0.1, 0.3, 0.35), (0.9, 0.2, 0.75, 0.35)),
+            ((1, 1, 0, 1), (0, 0, 0, 0)),
+            ((1e-16, 0, 1e-16, 0), (1, 1, 0, 0)),
+            ((1, 1, 1, 1), (0.9999999999999999, 0.9999999999999999, 0.5, 0.5)),
+        ):
+            p = plan(("a", "x", 0, 0))
+            p["predictions"][0].update(
+                first=dict(zip(ENDPOINTS, left)), full=dict(zip(ENDPOINTS, right))
+            )
+            receipt = v.freeze(p, nonce=NONCE)
+            for labels in (
+                ("unknown", None, None, None),
+                ("partial", None, False, None),
+                ("lost", None, True, None),
+                ("complete", False, False, False),
+            ):
+                data = outcomes(receipt, ("a", *labels))
+                doc = v.evaluate(p, data, receipt=receipt, nonce=NONCE)
+                v.check_summary(doc, receipt=receipt)
+
+    def test_opposite_forecasts_can_legitimately_average_to_half_loss(self):
+        # The square root of an average loss is not the risk of a single event.
+        p = plan(("a", "x", 0, 1), ("b", "x", 1, 0))
+        receipt = v.freeze(p, nonce=NONCE)
+        data = outcomes(
+            receipt, ("a", "complete", True, False, False), ("b", "complete", True, False, False)
+        )
+        doc = v.evaluate(p, data, receipt=receipt, nonce=NONCE)
+        v.check_summary(doc, receipt=receipt)
+        self.assertEqual(doc["endpoints"]["any"]["full_brier"], 0.5)
+        self.assertEqual(doc["endpoints"]["rollback"]["full_brier"], 0.5)
+
     def test_report_preserves_rounding_even_when_display_scores_tie(self):
         p = plan(("a", "x", 0.5000000000000001, 0.5))
         receipt = v.freeze(p, nonce=NONCE)
