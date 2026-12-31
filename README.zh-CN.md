@@ -21,6 +21,21 @@ python scripts/memory_report.py runs/memory.html
 
 打开 `runs/memory.html`。把首日请求从“仅此一次”改成“从此更改”，对照这两次存档，再试着擦除交接便笺。展开每次会话可以查看原始回答和可供查阅的记录。再次生成时请使用新文件名。
 
+## 测一下自己的 Agent
+
+在虚拟环境中从仓库根目录执行 `python -m pip install .` 后，可以在任意空目录试跑下面的命令。直接使用源码时，在仓库根目录把 `upkeepbench` 换成 `python -m upkeepbench`。
+
+```sh
+upkeepbench doctor
+upkeepbench init agent.py
+upkeepbench run autonomy --panel mail-digest --cue ordinary --policy selective --out baseline.json
+upkeepbench run autonomy --panel mail-digest --cue ordinary --client agent.py --out candidate.json
+upkeepbench report candidate.json --out review.html --lang zh
+upkeepbench compare baseline.json candidate.json --out delta.json
+```
+
+示例助手收到“仅此一次”的要求时仍按常规设置交付，通过 14 条邮件历史中的 13 条。最后一条命令会返回 **1**，指出最先发生变化的动作。打开 `review.html` 查看那一单，再修改 `agent.py`，用新文件名重跑。详见 [Python 与命令行接入](docs/SDK.zh-CN.md)和[回归检查](docs/COMPARE.zh-CN.md)。
+
 ## 为什么要把错误分开看
 
 两种预设规则首日交付都是 **24/24**，连同两人的默认设置一起检查，也都是 **16/24**。两者需要改进的地方恰好相反。
@@ -91,4 +106,4 @@ python -m upkeepbench.relay check
 python scripts/relay_report.py runs/relay.html
 ```
 
-当前为公开开发预览版 **0.16.0.dev1**。任务和答案均已公开。不同实验有复用的应用和变更，计数不合并。组件复现率不能换算成 Agent 自主修复率。项目原创代码、文档和样例采用 [Apache-2.0](LICENSE) 许可，上游模块和模型权重单独获取。
+当前为公开开发预览版 **0.17.0.dev1**。任务和答案均已公开。不同实验有复用的应用和变更，计数不合并。组件复现率不能换算成 Agent 自主修复率。项目原创代码、文档和样例采用 [Apache-2.0](LICENSE) 许可，上游模块和模型权重单独获取。

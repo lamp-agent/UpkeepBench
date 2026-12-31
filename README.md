@@ -21,6 +21,21 @@ python scripts/memory_report.py runs/memory.html --lang en
 
 Open `runs/memory.html`. Switch the request to a permanent change, inspect the original decisions and see what changes when the handoff note disappears. Use a new filename for each report.
 
+## Test your own agent
+
+Install the current checkout with `python -m pip install .` in a virtual environment or use `python -m upkeepbench` in place of `upkeepbench`. Run these commands once in a new directory with the installed CLI.
+
+```sh
+upkeepbench doctor
+upkeepbench init agent.py
+upkeepbench run autonomy --panel mail-digest --cue ordinary --policy selective --out baseline.json
+upkeepbench run autonomy --panel mail-digest --cue ordinary --client agent.py --out candidate.json
+upkeepbench report candidate.json --out review.html
+upkeepbench compare baseline.json candidate.json --out delta.json
+```
+
+The example agent follows the standing instruction even for a one-time exception. It passes 13 of 14 mail histories. The comparison exits with **1** and identifies the first changed action. Open `review.html`, change `agent.py` and rerun with new filenames. See the [Python and command-line guide](docs/SDK.md) and [regression checks](docs/COMPARE.md).
+
 ## What went wrong?
 
 Two simple policies delivered **24 of 24** first jobs correctly. Both passed **16 of 24** checks that included the saved settings.
@@ -102,6 +117,6 @@ A deliberately partial repair delivered all **16 visible first orders** but pass
 
 ## Scope and reuse
 
-This is a public development preview, **0.16.0.dev1**. The tasks and answers are public. Studies reuse some applications and measure different decisions. Their counts should stay separate. There is no aggregate model ranking.
+This is a public development preview, **0.17.0.dev1**. The tasks and answers are public. Studies reuse some applications and measure different decisions. Their counts should stay separate. There is no aggregate model ranking.
 
 Original code, documentation and fixtures use [Apache-2.0](LICENSE). Upstream modules and model weights are fetched separately. Third-party materials retain their own terms. Read [Contributing](CONTRIBUTING.md) before proposing an incident.

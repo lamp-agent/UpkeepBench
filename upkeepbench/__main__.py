@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
 
 from . import __version__
@@ -42,12 +43,38 @@ def show(label: str, report: dict) -> None:
           + f"{row['edits_per_case']:>9.2f}")
 
 
-def main() -> None:
-    ap = argparse.ArgumentParser(prog="python -m upkeepbench")
+def main(argv=None) -> int | None:
+    argv = list(sys.argv[1:] if argv is None else argv)
+    sdk = {
+        "doctor": "check local engines and run a small offline trial",
+        "init": "write a starter Python agent",
+        "run": "run a trusted agent or a built-in policy",
+        "inspect": "recompute outcomes from recorded decisions",
+        "report": "render a verified run as offline HTML",
+    }
+    if argv and argv[0] in sdk:
+        from .sdk import main as sdk_main
+
+        return sdk_main(argv)
+    if argv and argv[0] == "compare":
+        from .compare.__main__ import main as compare_main
+
+        return compare_main(argv[1:])
+    ap = argparse.ArgumentParser(
+        prog="upkeepbench",
+        description="Evaluate whether an assistant keeps shared work in order across restarts.",
+    )
     ap.add_argument("--version", action="version", version=__version__)
     subs = ap.add_subparsers(dest="command", required=True)
-    for name in ("demo", "export", "score"):
-        p = subs.add_parser(name)
+    for name, help_text in {**sdk, "compare": "detect regressions between two verified runs"}.items():
+        subs.add_parser(name, help=help_text)
+    legacy = {
+        "demo": "run the original patch controls",
+        "export": "write patch observations and a blank submission",
+        "score": "grade a patch submission",
+    }
+    for name, help_text in legacy.items():
+        p = subs.add_parser(name, help=help_text)
         p.add_argument("--seed", type=int, default=42)
         if name == "score":
             p.add_argument("submission", type=Path)
@@ -55,7 +82,7 @@ def main() -> None:
             p.add_argument("destination", type=Path)
         else:
             p.add_argument("--report", type=Path, help="write a JSON report including probe outcomes")
-    args = ap.parse_args()
+    args = ap.parse_args(argv)
     try:
         cases = catalogue(args.seed)
         if args.command == "export":
@@ -92,4 +119,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

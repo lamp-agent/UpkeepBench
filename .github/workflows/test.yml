@@ -19,6 +19,12 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -m unittest discover -s tests -v
       - run: python -m upkeepbench demo
+      - run: python -m upkeepbench doctor
+      - run: python -m upkeepbench init runs/agent.py
+      - run: python -m upkeepbench run autonomy --client runs/agent.py --panel mail-digest --cue ordinary --out runs/candidate.json
+      - run: python -m upkeepbench inspect runs/candidate.json
+      - run: python -m upkeepbench compare runs/candidate.json runs/candidate.json
+      - run: python -m upkeepbench report runs/candidate.json --out runs/review.html --lang zh
       - run: python -m upkeepbench.timeline demo
       - run: python -m upkeepbench.lab manifest --stress
       - run: python -m upkeepbench.field manifest
