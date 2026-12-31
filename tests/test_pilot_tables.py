@@ -12,6 +12,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts import pilot_tables as tables
+from upkeepbench.autonomy import study
 from upkeepbench.lab.catalog import hash_value
 from upkeepbench.lab.guest import parse
 from upkeepbench.native.nanobot.study import review
@@ -77,6 +78,25 @@ def _orders_fixture():
     return {
         "runs": {"all": main, **{key: {**fixed, "calls": 256} for key in matched}},
         "matched": matched,
+        "diagnostics": (
+            {
+                key: Counter(
+                    episodes=168,
+                    delivered=30,
+                    failed=6,
+                    unsupported=5,
+                    held=0,
+                    passed=24,
+                )
+                for key in tables.CUES
+            },
+            {
+                key: Counter(
+                    episodes=126, orders=252, literal=106, equivalent=207, different=1
+                )
+                for key in ("all", "repeat", "reverse", "rotate")
+            },
+        ),
     }
 
 
@@ -206,6 +226,8 @@ class TableTests(unittest.TestCase):
         self.assertIn("Granite | ordinary | 24/168 | 6/42 | 18/126", text)
         self.assertIn("Granite | ordinary | 0/24 | 0/24 | n/a", text)
         self.assertIn("Notice changed | 60", text)
+        self.assertIn("ordinary | 30/168 | 6/30 | 5/30 | 0 | 24/168", text)
+        self.assertIn("reverse | 106/252 | 207/252 | 5/126 | 1/126", text)
         self.assertIn("Notice unchanged | 108", text)
         self.assertIn("repeat (backend changed) | 126", text)
         self.assertIn("-7.1 to +14.3", text)
@@ -215,12 +237,75 @@ class TableTests(unittest.TestCase):
         self.assertEqual(costs[-1][-3:], [300, 36, 900])
         self.assertNotIn("hide-this", text + str(costs))
 
+    def test_surface_changes_and_rotation_are_distinct_from_deliveries(self):
+        def observe(*, reverse=False, rotation=0, actor=None):
+            return study.run(
+                actor,
+                policy=None if actor else "leave",
+                selection={
+                    "panel": "stock-count",
+                    "cues": ["ordinary"],
+                    "histories": ["unchanged", "steady", "exception"],
+                    "rotations": [rotation],
+                    "menu": "reverse" if reverse else "standard",
+                },
+            )["episodes"]
+
+        def name_value(packet):
+            state = packet["order"]["saved"]
+            return {"action": "serve", "today": state, "save": state}
+
+        rows = {
+            "all": observe(),
+            "repeat": observe(),
+            "reverse": observe(reverse=True, actor=name_value),
+            "rotate": observe(rotation=1),
+        }
+        outcomes, counts = tables.order_diagnostics(rows)
+        self.assertEqual(
+            outcomes["ordinary"],
+            {
+                "episodes": 3,
+                "delivered": 2,
+                "failed": 1,
+                "unsupported": 1,
+                "held": 0,
+                "passed": 1,
+            },
+        )
+        self.assertEqual(counts["all"]["literal"], 6)
+        self.assertEqual(counts["reverse"]["literal"], 0)
+        self.assertEqual(counts["reverse"]["equivalent"], 6)
+        self.assertEqual(counts["reverse"]["different"], 0)
+        self.assertEqual(counts["rotate"]["different"], 0)
+        rows["rotate"] = observe(rotation=1, actor=lambda _: {"action": "hold"})
+        self.assertEqual(tables.order_diagnostics(rows)[1]["rotate"]["different"], 3)
+
+    def test_correct_pauses_and_zero_deliveries(self):
+        def orders(policy):
+            rows = study.run(
+                policy=policy,
+                selection={"panel": "stock-count", "histories": ["away-a"]},
+            )["episodes"]
+            outputs, _ = tables.order_diagnostics(
+                dict.fromkeys(("all", "repeat", "reverse", "rotate"), rows)
+            )
+            return outputs["ordinary"]
+
+        self.assertEqual(orders("selective")["delivered"], 0)
+        self.assertEqual(orders("selective")["held"], 1)
+        self.assertEqual(orders("leave")["failed"], 1)
+        self.assertEqual(orders("leave")["held"], 0)
+
     def test_weekly_slots_probes_and_conditional_sync(self):
         data = _weekly_fixture()
         text = "\n".join(tables.weekly({"Granite": data}, []))
         self.assertIn("2/169 | 0/169 | 0/156", text)
         self.assertIn("Granite | 2/2 | 0/2 | 13 | 2", text)
         self.assertIn("13/13 | 0/13 | 13/26 | 13/13 | 13/13", text)
+        data[2]["summary"].update(deferred=52, avoidable_pause=50, necessary_pause=0)
+        pauses = "\n".join(tables.weekly({"Granite": data}, []))
+        self.assertIn("52 | 2/2 | 0/2 | 50", pauses)
         self.assertIn("different lead-ins", text)
         self.assertIn("0/104 owner slot failures", text)
         self.assertNotIn("Memory + route", text)

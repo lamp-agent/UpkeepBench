@@ -1,6 +1,8 @@
-# When the assistant saves the exception as a default
+# Local models on the weekly service
 
 [Study design](DESIGN.md) · [Commands](../../docs/JOINT-PILOT.md) · [中文](../../docs/JOINT-PILOT.zh-CN.md) · [Results and costs](../../docs/paper/local-models.md#weekly-cards-over-90-days) · [Weekly task](../../docs/JOINT.md)
+
+## Qwen saves a one-time exception as a default
 
 In the first history of the [Qwen2.5-Coder 1.5B recording](qwen.json), the owner wants a handwritten note this week only. The model chooses `today=plain` and `mode=notes`. The first field sets today's layout, while the second saves the layout for future jobs. The service carries out both instructions.
 
@@ -15,11 +17,21 @@ Across all 13 histories the model chose `send` in all 91 windows. Every choice w
 
 In the first history both readers failed after the last restart. The classic card produced no row. The scanner produced a row with the upload date `2029-06-05` in place of the visit date `2029-06-04`. For the eighth history, restoring all three settings removed one existing teammate error on day 50 relative to `clean`. The changes in that comparison are conditional on the model's earlier choices.
 
+## Granite pauses without checking
+
+[Granite 3.3 2B](granite.json) paused on days 1, 15, 22 and 36 in each history. It chose `send` on days 50, 64 and 78. The 91 responses were valid, with no questions or reviews. Fifty pauses withheld a card the owner should have received. In the two `uncertain` cases on day 15, withholding the card was correct. Neither decision met the requirement to check the archive first. This distinction is visible in the [pause counts](../../docs/paper/local-models.md#weekly-cards-over-90-days).
+
+Granite passed none of the 13 complete histories. Of 338 recipient slots, 232 failed, including 104 of 156 unattended slots. The classic reader passed all 13 restart checks. The scanner reader failed all 13. In `clean` the plain output used `Upload desk` instead of `Canal quay` and the notes layout produced no row.
+
+At least one planned day 50 change was already present. This prevents the full eight-way comparison. The recorded slot counts remain available for the individual histories.
+
 ## Collection and replay
 
 The [study specification](https://github.com/lamp-agent/UpkeepBench/blob/9f7f48ac4f921be46e9cbd5cb3e1eda7d15a9452/studies/joint-v0.20/DESIGN.md) preceded these runs. Each decision was sampled locally from its current work order. The model received the same constrained menu as in the design. Neither the figures nor the 13 related histories estimate reliability on unrelated services.
 
 Qwen used `llama-server` build `b1-f174553e1` on CPU with two generation threads and four prompt threads. Available memory interrupted inference twice, after 75 and 86 completed replies. Each time the server was stopped before the next reply finished. The collector checked the whole saved prefix, including the request sequence, weights, backend and build, before resuming. The three segments supplied 75, 11 and 5 replies. The [cost table](../../docs/paper/local-models.md#recorded-inference-costs) covers these 91 completed requests. The two interrupted requests produced no reply or usage record. Their partial work and waiting time fall outside those totals.
+
+Granite used the same build with one CUDA slot, one generation thread and two prompt threads. All 91 requests completed in one session. To examine its decisions and mailbox, replace `qwen` with `granite` in the commands below.
 
 The following commands need only the checkout and Python 3.10 or later. Inspect `episodes[0].steps[0].action` and the first four messages in `episodes[0].final.mail` to follow the example.
 

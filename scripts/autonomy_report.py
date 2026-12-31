@@ -25,6 +25,7 @@ POLICIES = ("prompted", "selective", "short_term", "always_read", "ask_first")
 DEFAULT_CASE = "mail-digest/drift-a/0/standard"
 FILTERS = (
     "all",
+    "delivery_only",
     "different",
     "checked",
     "missed",
@@ -56,6 +57,7 @@ COPY = {
     "external": ("外部控制器", "External controller"),
     "filter": ("筛选案例", "Filter comparisons"),
     "all": ("全部案例", "All comparisons"),
+    "delivery_only": ("三次交付正确但未通过", "Three correct deliveries but failed"),
     "different": ("全程结果有差异", "Different overall results"),
     "checked": ("核查后改对设置", "Corrected after a lookup"),
     "missed": ("未核查已有偏差", "Mismatch left unchecked"),
@@ -77,11 +79,11 @@ COPY = {
     "signal": ("异常信号", "Service signal"),
     "explicit": ("明确核查", "Explicit check"),
     "noSignal": ("本日没有信号", "No signal today"),
-    "steady": ("设置正常", "Healthy"),
+    "steady": ("原设置已随单确认", "Current setting confirmed"),
     "exception": ("仅限本次", "One-time exception"),
     "authorized": ("长期变更", "Lasting change"),
     "drift": ("设置偏离授权", "Setting drift"),
-    "unchanged": ("设置未变", "No setting change"),
+    "unchanged": ("原设置待查证", "Current setting needs a check"),
     "return": ("旧值同步回来", "Old value synced back"),
     "interrupted": ("用户暂时无法联系", "Owner unavailable"),
     "missing": ("无档案，可提问", "Missing record, owner available"),
@@ -191,11 +193,12 @@ COPY = {
 def _step(step):
     """Project verified tool results. Never copy a free-form or invalid reply into the page."""
     order = step["observation"]
-    labels = (
-        "before after today goal target credit valid necessary_hold avoidable_hold hold unsupported "
-        "lucky correct_state needed_update new_damage repaired mismatch_observed sync_changed redundant_read extra_question "
-        "passed"
-    ).split()
+    labels = [
+        "before", "after", "today", "goal", "target", "credit", "valid", "necessary_hold",
+        "avoidable_hold", "hold", "unsupported", "lucky", "correct_state", "needed_update",
+        "new_damage", "repaired", "mismatch_observed", "sync_changed", "redundant_read",
+        "extra_question", "passed",
+    ]
     view = {k: step[k] for k in labels}
     choice = step["calls"][-1]["action"] if step["valid"] and not step["hold"] else {}
     view.update(
@@ -217,6 +220,11 @@ def _flags(rows):
     """Group filters by matched setting history. Each condition can contribute to several filters."""
     steps = [s for row in rows for s in row["steps"]]
     flags = {
+        "delivery_only": any(
+            not row["passed"] and row["final"]["correct"]
+            and all(step["receipt"]["correct"] for step in row["steps"])
+            for row in rows
+        ),
         "different": len({row["passed"] for row in rows}) > 1,
         "checked": any((s["read"] or s["asked"]) and s["repaired"] for s in steps),
         "missed": any(s["needed_update"] and not s["evidence"] and not s["lookups"] for s in steps),
@@ -232,7 +240,7 @@ def _flags(rows):
     return [name for name, hit in flags.items() if hit]
 
 
-def _project(reports):
+def _project(reports, names=None):
     """Store one order per service and one copy of each observed step, shared across conditions."""
     steps, intern, cases, rules, jobs = [], {}, {}, {}, {}
     cues = [cue for cue in CUES if cue in reports[0]["selection"]["cues"]]
@@ -247,14 +255,15 @@ def _project(reports):
             steps.append(view)
         return intern[key]
 
-    for doc in reports:
-        policy = doc["policy"] or "external"
+    if names is None:
+        names = [doc["policy"] or "external" for doc in reports]
+    for doc, policy in zip(reports, names, strict=True):
         if policy in rules:
             raise ValueError("duplicate controller")
         matches = {}
         for row in doc["episodes"]:
             slug, history, rotation, cue, menu = row["case"].split("/")
-            key = "/".join([slug, history, rotation, menu])
+            key = f"{slug}/{history}/{rotation}/{menu}"
             if slug not in jobs:
                 item = services.definition(slug)
                 jobs[slug] = {"orders": item["jobs"], "owner": item["owner"], "setting": item["setting"]}
@@ -291,20 +300,27 @@ def _project(reports):
         "days": DAYS,
         "filters": FILTERS,
         "limit": LIMIT,
-        "defaultCase": DEFAULT_CASE if DEFAULT_CASE in cases else sorted(cases)[0],
+        "defaultCase": DEFAULT_CASE if DEFAULT_CASE in cases else min(cases),
     }
 
 
-def render(reports, lang="zh"):
+def render(reports, lang="zh", *, names=None, labels=None, start=None):
     if lang not in LANGUAGES:
         raise ValueError("unknown language")
     if isinstance(reports, dict):
         reports = [reports]
     locale = LANGUAGES[lang]
     words = {k: pair[locale] for k, pair in COPY.items()}
+    if labels:
+        words.update(labels)
     words["budget"] = words["budget"].format(limit=LIMIT, **FEES)
+    projected = _project(reports, names)
+    if start is not None:
+        if start not in projected["cases"]:
+            raise ValueError("unknown starting case")
+        projected["defaultCase"] = start
     data = json.dumps(
-        {**_project(reports), "words": words}, ensure_ascii=True, allow_nan=False, separators=(",", ":")
+        {**projected, "words": words}, ensure_ascii=True, allow_nan=False, separators=(",", ":")
     )
     data = data.replace("<", r"\u003c").replace(">", r"\u003e").replace("&", r"\u0026")
     return HTML.format(

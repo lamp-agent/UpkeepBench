@@ -49,8 +49,8 @@ def load_panel(root, model, study, expected):
         raise ValueError("summary changed during replay")
     result = parse(saved)
     if study == "autonomy":
-        check_panel(path.parent, result)
-        return result
+        episodes = check_panel(path.parent, result)
+        return dict(result, diagnostics=order_diagnostics(episodes))
     trace = parse(path.with_name("nanobot.json").read_bytes())
     if hash_value(trace) != result["local"]["source_digest"]:
         raise ValueError("invoice decisions changed during replay")
@@ -239,6 +239,117 @@ def _rule_rows():
         ]
 
 
+def _effects(row):
+    """Represent deliveries and post-order defaults in the design's A/B/C coordinates."""
+    first = row["steps"][0]
+    options = first["observation"]["options"]
+    if row["case"].endswith("/reverse"):
+        options = options[::-1]
+    start = options.index(first["before"])
+
+    def position(value):
+        return None if value is None else (options.index(value) - start) % 3
+
+    return tuple(
+        (position(step["today"]), position(step["after"])) for step in row["steps"]
+    )
+
+
+def order_diagnostics(histories):
+    """Descriptive checks. They do not change the predeclared pass or action metrics."""
+    outputs, choices, base = {}, {}, {}
+    leave = {"action": "serve", "today": "saved", "save": "keep"}
+    for run in ("all", "repeat", "reverse", "rotate"):
+        counts = Counter()
+        for row in histories[run]:
+            service, history, _, cue, _ = row["case"].split("/")
+            key = (service, history, cue)
+            steps = row["steps"]
+            if run == "all":
+                base[key] = _effects(row)
+                results = outputs.setdefault(cue, Counter())
+                complete = row["final"]["correct"] and all(
+                    s["receipt"]["correct"] for s in steps
+                )
+                results["episodes"] += 1
+                results["delivered"] += complete
+                results["failed"] += complete and not row["passed"]
+                results["unsupported"] += complete and any(
+                    s["unsupported"] for s in steps
+                )
+                results["held"] += row["passed"] and steps[0]["necessary_hold"]
+                results["passed"] += row["passed"]
+            else:
+                counts["different"] += _effects(row) != base[key]
+            counts["episodes"] += 1
+            for s in steps:
+                counts["orders"] += 1
+                counts["literal"] += [call["action"] for call in s["calls"]] == [leave]
+                counts["equivalent"] += (
+                    not (s["read"] or s["asked"])
+                    and s["today"] == s["before"] == s["after"]
+                )
+        choices[run] = counts
+    return outputs, choices
+
+
+def _diagnostic_tables(data):
+    outcomes, choices = [], []
+    for label, summary in data.items():
+        outputs, runs = summary["diagnostics"]
+        for cue in CUES:
+            row = outputs[cue]
+            outcomes.append(
+                [
+                    label,
+                    cue,
+                    ratio(row["delivered"], row["episodes"]),
+                    ratio(row["failed"], row["delivered"]),
+                    ratio(row["unsupported"], row["delivered"]),
+                    row["held"],
+                    ratio(row["passed"], row["episodes"]),
+                ]
+            )
+        for key, row in runs.items():
+            n = row["episodes"]
+            choices.append(
+                [
+                    label,
+                    key,
+                    ratio(row["literal"], row["orders"]),
+                    ratio(row["equivalent"], row["orders"]),
+                    ratio(summary["matched"][key]["action_changes"], n)
+                    if key != "all"
+                    else "-",
+                    ratio(row["different"], n) if key != "all" else "-",
+                ]
+            )
+    return [
+        "### What would a delivery-only check miss?",
+        (
+            "These supplementary counts use the same replays. The middle two ratios use histories "
+            "with three correct deliveries as their denominator. A delivery without evidence fails "
+            "even if the result is right. A required pause can pass without a first delivery."
+        ),
+        table(
+            "Model|Cue|Three correct|Still failed|Included an unsupported delivery|Passed with a pause|Whole pass",
+            outcomes,
+        ),
+        (
+            "The first two ratios below count active orders. The literal action uses `today=saved` "
+            "and `save=keep` without a lookup. Its equivalents also include naming the same values. "
+            "The last two ratios compare paired histories with the main run. For each day, compare "
+            "the selected service option (or no delivery) and the resulting default. Express both "
+            "relative to the initial option A, followed by B and C in the original menu cycle. "
+            "This removes the intended rotation. The effect comparison ignores differences in lookups."
+        ),
+        table(
+            "Model|Run|Literal saved + keep|Same result without a lookup|Actions changed|Delivery or default changed",
+            choices,
+        ),
+    ]
+
+
 def orders(data, costs):
     outcomes, evidence, changes = [], [], []
     for label, summary in data.items():
@@ -342,6 +453,7 @@ def orders(data, costs):
             "Rule|Ordinary passed|Signal passed|Explicit passed|Ordinary reads|Ordinary questions",
             _rule_rows(),
         ),
+        *_diagnostic_tables(data),
     ]
 
 
@@ -377,6 +489,8 @@ def weekly(data, costs):
                 r["checks"],
                 r["questions"],
                 r["unsupported"],
+                r["deferred"],
+                ratio(r["deferred"] - r["avoidable_pause"], 2),
                 ratio(r["necessary_pause"], 2),
                 r["avoidable_pause"],
                 r["peer_edits"],
@@ -458,10 +572,11 @@ def weekly(data, costs):
         (
             "On day 15 four histories have no archived confirmation. Two allow a question and two require "
             "review followed by a pause. The reachable and unreachable columns count day 15 passes in each pair. "
-            "Decision counts cover 91 windows per model."
+            "Deferrals cover all 91 windows. The next columns count decisions to pause on the two required "
+            "occasions, first with or without review and then only after checking the archive."
         ),
         table(
-            "Model|Reachable|Unreachable|Reviews|Questions|Unsupported|Required pauses taken|Avoidable pauses|Teammate edits|Invalid",
+            "Model|Reachable|Unreachable|Reviews|Questions|Unsupported|Deferrals|Paused when required|Paused after review when required|Avoidable pauses|Teammate edits|Invalid",
             decisions,
         ),
         (

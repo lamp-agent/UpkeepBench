@@ -53,6 +53,8 @@ upkeepbench compare baseline.json candidate.json --out delta.json
 
 Qwen2.5-Coder 1.5B 把两张首单都放对了。新会话里同事的目录设置仍然正确，四次归档却都放错了文件夹。Granite 3.3 2B 的十轮中，七轮达到回复长度上限，三轮反复读取直到用完预算，一张发票也没归档。下载后打开[发票记录](examples/invoices.zh-CN.html)，可逐轮对照文件。
 
+在 [12 项服务的普通请求](docs/PILOT.zh-CN.md)中，Qwen 有 60 条历史连续三次交付都正确，其中 48 条首单缺少授权依据。完整通过 12/168 条。明确提醒它检查后，通过数仍为 12/168。Granite 在同一组任务里从 21/168 变为 15/168，查档次数从 99 增至 187。下载后打开[订单对照](examples/orders.zh-CN.html)，可以对比模型和固定策略收到的证据、实际交付与最终设置。
+
 在[周报实验](docs/JOINT-PILOT.zh-CN.md)里，用户要求只在本周加备注。Qwen 当天漏了备注，却把它存成了长期偏好。第八天没有助手参与，定时任务又多发了备注。可查看[分项结果与成本](docs/paper/local-models.md)。
 
 ## 发布状态

@@ -20,6 +20,12 @@ python scripts/lifecycle_report.py runs/qwen-weekly.html --run runs/qwen-weekly.
 python scripts/audit_weekly.py --pilot studies/joint-v0.20/qwen.json
 ```
 
+### 暂缓也要看依据
+
+[Granite 3.3 2B](../studies/joint-v0.20/granite.json) 在每条历史的第 1、15、22、36 天都选择暂缓，第 50、64、78 天发送。91 次回复格式全部有效，没有查档或提问。52 次暂缓中，50 次造成漏发。另外两次应当暂缓，模型也确实没发，但没查档就停下，缺少必要的依据。上面三条命令中的 `qwen` 换成 `granite`，就能检查对应的记录。
+
+全程通过 0/13 条。独立日历核对了 338 个收件时点，232 个失败，其中 104 个发生在无人值守的周次。重启后，旧格式 13 次全对，扫描件 13 次全错。第一个工作区把上传地点 `Upload desk` 当成了走访地点 `Canal quay`。第 50 天的预设变化有一部分在同步前就已出现，无法做八组配对比较。
+
 ## 采集一次运行
 
 使用 Python 3.10 或以上版本。先查看调用预算，这一步无需模型。

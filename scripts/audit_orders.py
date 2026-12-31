@@ -104,13 +104,17 @@ def crosscheck(report):
 
 def check_panel(folder, summary):
     """Audit the exact four recordings used in a paired model table."""
+    histories = {}
     for key in ("all", "repeat", "reverse", "rotate"):
         data = (folder / f"{key}.json").read_bytes()
         _expect(sha256(data).hexdigest(), summary["files"][key], key)
-        audited = crosscheck(pilot.inspect(parse(data)))
+        report = pilot.inspect(parse(data))
+        audited = crosscheck(report)
+        histories[key] = report["episodes"]
         groups = summary["runs"][key]["by_cue"]
         for cue, group in audited.items():
             _fields(groups[cue], group, f"{key}/{cue}")
+    return histories
 
 
 def controls():

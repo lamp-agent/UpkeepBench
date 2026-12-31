@@ -8,6 +8,8 @@ A model can send today's visit cards correctly and still leave a broken recipe f
 
 In the [Qwen recording](../studies/joint-v0.20/README.md), the assistant leaves out this week's handwritten note and enables it for future weeks. Compare the first two deliveries. The second happens without another model decision. All 91 actions were valid. The [recorded outcomes](paper/local-models.md#weekly-cards-over-90-days) and [separate calendar check](GRADER-AUDIT.md) agree on 259 failed recipient slots out of 338.
 
+[Granite 3.3 2B](../studies/joint-v0.20/granite.json) deferred 52 times in 91 decisions. Two pauses were required, but neither was backed by an archive check. The other 50 prevented required deliveries. All 13 classic readers worked after restart. Every scanner reader failed. The calendar audit confirmed 232 failed recipient slots out of 338. The day 50 comparison was unavailable because a planned change was already present.
+
 ## Collect one run
 
 Use Python 3.10 or later. Check the budget without a model.
