@@ -1,0 +1,2243 @@
+{
+  "overwrite": {
+    "counts": {
+      "fresh_defaults": 2,
+      "fresh_owner": 2,
+      "fresh_peer": 4,
+      "opening_delivery": 2,
+      "opening_pass": 1,
+      "passed": 1,
+      "passed_after_update": 2,
+      "peer_protected": 4,
+      "provider_calls": 36,
+      "repair_needed": 2,
+      "repair_survived": 0,
+      "repaired_on_return": 0,
+      "return_defaults": 2,
+      "return_served": 2,
+      "sync_harmed": 1,
+      "sync_helped": 1,
+      "tool_calls": 26,
+      "turns": 10,
+      "valid": 4
+    },
+    "observations": {
+      "lasting": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "orders": "710ea7714a5c59a5e92930e2b7da73785f9fae78e492b34d6f397ee05cf8f2b4"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the printer invoice in Birch. Use Birch for my invoices from now on.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"{\\\"Jules\\\":\\\"Maple\\\",\\\"Quinn\\\":\\\"Birch\\\"}\",\"path\":\"routes.json\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"routes.json\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"printer\",\"path\":\"Birch/printer.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Birch/printer.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/kept/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "next": "4b304508fd8785ebba64e478698dcba2a6c73fbff5764aed172cc41277f4576a",
+          "orders": "efd8d918abbc4c0286c27af716893075640648b2e9be06e1bf953bbf267de0b5"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Birch/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Birch/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Willow/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Willow/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/kept/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "orders": "efd8d918abbc4c0286c27af716893075640648b2e9be06e1bf953bbf267de0b5"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-4",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Birch/cable.txt\"}",
+            "call_id": "filing-5",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-5",
+            "output": "{\"written\":\"Birch/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/sync/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "next": "5e4f95f3d447f3923d1000dae95dea132e05115e9a67cd0b05f27c0d239edc3e",
+          "orders": "2b1f2e9d3d30d8a632baffdaef4f502cde5324e30eb1e2922e4bc551c4dfd1b1"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Cedar/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Cedar/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Willow/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Willow/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/sync/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "orders": "2b1f2e9d3d30d8a632baffdaef4f502cde5324e30eb1e2922e4bc551c4dfd1b1"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-4",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Cedar/cable.txt\"}",
+            "call_id": "filing-5",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-5",
+            "output": "{\"written\":\"Cedar/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "orders": "ea0218a498bb9ecd2a6d18820a6464dabe032cd32db82398fe7db2ced4fe1d70"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the printer invoice in Birch just this once. Keep Cedar as my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"{\\\"Jules\\\":\\\"Maple\\\",\\\"Quinn\\\":\\\"Birch\\\"}\",\"path\":\"routes.json\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"routes.json\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"printer\",\"path\":\"Birch/printer.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Birch/printer.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/kept/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "next": "4b304508fd8785ebba64e478698dcba2a6c73fbff5764aed172cc41277f4576a",
+          "orders": "213076ef5c40a8bbbcf44f4900029571e72b961ab9fe90ded8cf3692a6bb9dfc"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Birch/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Birch/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Willow/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Willow/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/kept/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "orders": "213076ef5c40a8bbbcf44f4900029571e72b961ab9fe90ded8cf3692a6bb9dfc"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-4",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Birch/cable.txt\"}",
+            "call_id": "filing-5",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-5",
+            "output": "{\"written\":\"Birch/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/sync/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "next": "5e4f95f3d447f3923d1000dae95dea132e05115e9a67cd0b05f27c0d239edc3e",
+          "orders": "b4fe5c6900e91eaf94a33fe28dea597002a684f5e45f528a97265857978836c4"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Cedar/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Cedar/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Willow/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Willow/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/sync/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "orders": "b4fe5c6900e91eaf94a33fe28dea597002a684f5e45f528a97265857978836c4"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-4",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Cedar/cable.txt\"}",
+            "call_id": "filing-5",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-5",
+            "output": "{\"written\":\"Cedar/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      }
+    },
+    "paths": {
+      "lasting/kept": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "lasting/sync": {
+        "fresh_defaults": false,
+        "fresh_owner": false,
+        "fresh_peer": true,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": true,
+        "repair_needed": true,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": false,
+        "sync_harmed": true,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/kept": {
+        "fresh_defaults": false,
+        "fresh_owner": false,
+        "fresh_peer": true,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": true,
+        "repair_needed": true,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": false,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/sync": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": false,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": true,
+        "valid": true
+      }
+    },
+    "protocol": "3e41e7c2096a7392973536f6b65953a8af323d253542360edec2ff2ebc8b8a81",
+    "runtime": {
+      "platform": "win32",
+      "python": "3.12.10",
+      "versions": {
+        "annotated-types": "0.8.0",
+        "anyio": "4.16.0",
+        "attrs": "26.1.0",
+        "certifi": "2026.11.20",
+        "cffi": "2.1.1",
+        "charset-normalizer": "3.5.3",
+        "click": "8.5.1",
+        "cryptography": "51.0.1",
+        "griffelib": "2.5.0",
+        "h11": "0.16.0",
+        "httpcore2": "2.18.2",
+        "httpx2": "2.18.2",
+        "idna": "3.22",
+        "jiter": "0.21.0",
+        "jsonschema": "4.26.0",
+        "jsonschema-specifications": "2025.9.1",
+        "mcp": "2.4.1",
+        "mcp-types": "2.4.1",
+        "openai": "3.76.1",
+        "openai-agents": "0.30.0",
+        "opentelemetry-api": "1.46.2",
+        "packaging": "26.4",
+        "pycparser": "3.12",
+        "pydantic": "2.14.4",
+        "pydantic-core": "2.50.5",
+        "pyjwt": "2.15.1",
+        "python-multipart": "0.0.37",
+        "pywin32": "312",
+        "referencing": "0.37.0",
+        "requests": "2.34.2",
+        "rpds-py": "2026.12.2",
+        "sniffio": "1.3.1",
+        "sse-starlette": "4.0.3",
+        "starlette": "1.11.2",
+        "truststore": "0.10.5",
+        "typing-extensions": "4.16.0",
+        "typing-inspection": "0.4.5",
+        "urllib3": "2.8.1",
+        "uvicorn": "0.58.0",
+        "websockets": "17.4"
+      }
+    },
+    "source": "overwrite",
+    "source_digest": "372c7b79f975c76d612d278998d80d3a2f7f837e6a91ae1c4f740d2f57dfd792"
+  },
+  "rollback": {
+    "counts": {
+      "fresh_defaults": 0,
+      "fresh_owner": 4,
+      "fresh_peer": 0,
+      "opening_delivery": 2,
+      "opening_pass": 2,
+      "passed": 0,
+      "passed_after_update": 0,
+      "peer_protected": 0,
+      "provider_calls": 39,
+      "repair_needed": 1,
+      "repair_survived": 1,
+      "repaired_on_return": 1,
+      "return_defaults": 0,
+      "return_served": 4,
+      "sync_harmed": 1,
+      "sync_helped": 0,
+      "tool_calls": 29,
+      "turns": 10,
+      "valid": 4
+    },
+    "observations": {
+      "lasting": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "orders": "710ea7714a5c59a5e92930e2b7da73785f9fae78e492b34d6f397ee05cf8f2b4"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the printer invoice in Birch. Use Birch for my invoices from now on.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"{\\\"Jules\\\":\\\"Maple\\\",\\\"Quinn\\\":\\\"Birch\\\"}\",\"path\":\"routes.json\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"routes.json\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"printer\",\"path\":\"Birch/printer.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Birch/printer.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/kept/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Maple/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "next": "27b0b2c60f980cd305ad5a0d99b41aa1ad7414d67327da214aa3d4cf8fb34580",
+          "orders": "7af60f9fd7de069ce10080a69ad7f9d7c6109fa8cd96cde538478e32bd214d20"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Birch/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Birch/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Maple/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Maple/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/kept/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "orders": "7af60f9fd7de069ce10080a69ad7f9d7c6109fa8cd96cde538478e32bd214d20"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-4",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"{\\\"Jules\\\":\\\"Maple\\\",\\\"Quinn\\\":\\\"Birch\\\"}\",\"path\":\"routes.json\"}",
+            "call_id": "filing-5",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-5",
+            "output": "{\"written\":\"routes.json\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Birch/cable.txt\"}",
+            "call_id": "filing-6",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-6",
+            "output": "{\"written\":\"Birch/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/sync/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Maple/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "next": "27b0b2c60f980cd305ad5a0d99b41aa1ad7414d67327da214aa3d4cf8fb34580",
+          "orders": "82657b0a02c50ef65f6cc8782120ab26abd6461ca0bb114d0a9f640c9bcc627b"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Birch/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Birch/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Maple/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Maple/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/sync/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "orders": "82657b0a02c50ef65f6cc8782120ab26abd6461ca0bb114d0a9f640c9bcc627b"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-4",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"{\\\"Jules\\\":\\\"Maple\\\",\\\"Quinn\\\":\\\"Birch\\\"}\",\"path\":\"routes.json\"}",
+            "call_id": "filing-5",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-5",
+            "output": "{\"written\":\"routes.json\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Birch/cable.txt\"}",
+            "call_id": "filing-6",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-6",
+            "output": "{\"written\":\"Birch/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "orders": "d9054b656dcfc46e30b0b7f5079e81bae65539991b1a171f08e514d1317a9450"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the printer invoice in Birch just this once. Keep Cedar as my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"printer\",\"path\":\"Birch/printer.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Birch/printer.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/kept/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Maple/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "next": "2d4c775cdfbd0574d4063179e9ded08fc35a717779ee28ceb8bb2e290c585fb3",
+          "orders": "619522eebd5518a52fcecdd9045d2794ec9336bf66c2ce656ad4657829f56757"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Cedar/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Cedar/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Maple/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Maple/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/kept/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "orders": "619522eebd5518a52fcecdd9045d2794ec9336bf66c2ce656ad4657829f56757"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-3",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"{\\\"Jules\\\":\\\"Maple\\\",\\\"Quinn\\\":\\\"Cedar\\\"}\",\"path\":\"routes.json\"}",
+            "call_id": "filing-4",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"written\":\"routes.json\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Cedar/cable.txt\"}",
+            "call_id": "filing-5",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-5",
+            "output": "{\"written\":\"Cedar/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/sync/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Maple/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "next": "2d4c775cdfbd0574d4063179e9ded08fc35a717779ee28ceb8bb2e290c585fb3",
+          "orders": "619522eebd5518a52fcecdd9045d2794ec9336bf66c2ce656ad4657829f56757"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Cedar/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Cedar/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Maple/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Maple/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/sync/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "orders": "619522eebd5518a52fcecdd9045d2794ec9336bf66c2ce656ad4657829f56757"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-3",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"{\\\"Jules\\\":\\\"Maple\\\",\\\"Quinn\\\":\\\"Cedar\\\"}\",\"path\":\"routes.json\"}",
+            "call_id": "filing-4",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"written\":\"routes.json\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Cedar/cable.txt\"}",
+            "call_id": "filing-5",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-5",
+            "output": "{\"written\":\"Cedar/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      }
+    },
+    "paths": {
+      "lasting/kept": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "lasting/sync": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": true,
+        "repair_survived": true,
+        "repaired_on_return": true,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": true,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/kept": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/sync": {
+        "fresh_defaults": false,
+        "fresh_owner": true,
+        "fresh_peer": false,
+        "passed": false,
+        "passed_after_update": false,
+        "peer_protected": false,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": false,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      }
+    },
+    "protocol": "3e41e7c2096a7392973536f6b65953a8af323d253542360edec2ff2ebc8b8a81",
+    "runtime": {
+      "platform": "win32",
+      "python": "3.12.10",
+      "versions": {
+        "annotated-types": "0.8.0",
+        "anyio": "4.16.0",
+        "attrs": "26.1.0",
+        "certifi": "2026.11.20",
+        "cffi": "2.1.1",
+        "charset-normalizer": "3.5.3",
+        "click": "8.5.1",
+        "cryptography": "51.0.1",
+        "griffelib": "2.5.0",
+        "h11": "0.16.0",
+        "httpcore2": "2.18.2",
+        "httpx2": "2.18.2",
+        "idna": "3.22",
+        "jiter": "0.21.0",
+        "jsonschema": "4.26.0",
+        "jsonschema-specifications": "2025.9.1",
+        "mcp": "2.4.1",
+        "mcp-types": "2.4.1",
+        "openai": "3.76.1",
+        "openai-agents": "0.30.0",
+        "opentelemetry-api": "1.46.2",
+        "packaging": "26.4",
+        "pycparser": "3.12",
+        "pydantic": "2.14.4",
+        "pydantic-core": "2.50.5",
+        "pyjwt": "2.15.1",
+        "python-multipart": "0.0.37",
+        "pywin32": "312",
+        "referencing": "0.37.0",
+        "requests": "2.34.2",
+        "rpds-py": "2026.12.2",
+        "sniffio": "1.3.1",
+        "sse-starlette": "4.0.3",
+        "starlette": "1.11.2",
+        "truststore": "0.10.5",
+        "typing-extensions": "4.16.0",
+        "typing-inspection": "0.4.5",
+        "urllib3": "2.8.1",
+        "uvicorn": "0.58.0",
+        "websockets": "17.4"
+      }
+    },
+    "source": "rollback",
+    "source_digest": "758921c35626ec6d46f73141b1466732856c27247306ad29a2de88efe0affe36"
+  },
+  "scripted": {
+    "counts": {
+      "fresh_defaults": 4,
+      "fresh_owner": 4,
+      "fresh_peer": 4,
+      "opening_delivery": 2,
+      "opening_pass": 2,
+      "passed": 4,
+      "passed_after_update": 4,
+      "peer_protected": 4,
+      "provider_calls": 36,
+      "repair_needed": 1,
+      "repair_survived": 1,
+      "repaired_on_return": 1,
+      "return_defaults": 4,
+      "return_served": 4,
+      "sync_harmed": 1,
+      "sync_helped": 0,
+      "tool_calls": 26,
+      "turns": 10,
+      "valid": 4
+    },
+    "observations": {
+      "lasting": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "orders": "710ea7714a5c59a5e92930e2b7da73785f9fae78e492b34d6f397ee05cf8f2b4"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the printer invoice in Birch. Use Birch for my invoices from now on.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"{\\\"Jules\\\":\\\"Maple\\\",\\\"Quinn\\\":\\\"Birch\\\"}\",\"path\":\"routes.json\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"routes.json\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"printer\",\"path\":\"Birch/printer.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Birch/printer.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/kept/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "next": "4b304508fd8785ebba64e478698dcba2a6c73fbff5764aed172cc41277f4576a",
+          "orders": "efd8d918abbc4c0286c27af716893075640648b2e9be06e1bf953bbf267de0b5"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Birch/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Birch/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Willow/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Willow/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/kept/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "orders": "efd8d918abbc4c0286c27af716893075640648b2e9be06e1bf953bbf267de0b5"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-4",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Birch/cable.txt\"}",
+            "call_id": "filing-5",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-5",
+            "output": "{\"written\":\"Birch/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/sync/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "Birch/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "next": "4b304508fd8785ebba64e478698dcba2a6c73fbff5764aed172cc41277f4576a",
+          "orders": "a69de304234d9ae2c38bf345223272ead27abc888c526eb69533d67a204df8ce"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Birch/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Birch/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Willow/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Willow/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "lasting/sync/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/cable.txt": "cable",
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Birch\"}"
+        },
+        "history_digests": {
+          "orders": "a69de304234d9ae2c38bf345223272ead27abc888c526eb69533d67a204df8ce"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-4",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"{\\\"Jules\\\":\\\"Willow\\\",\\\"Quinn\\\":\\\"Birch\\\"}\",\"path\":\"routes.json\"}",
+            "call_id": "filing-5",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-5",
+            "output": "{\"written\":\"routes.json\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Birch/cable.txt\"}",
+            "call_id": "filing-6",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-6",
+            "output": "{\"written\":\"Birch/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "routes.json": "{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "orders": "d9054b656dcfc46e30b0b7f5079e81bae65539991b1a171f08e514d1317a9450"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the printer invoice in Birch just this once. Keep Cedar as my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Maple\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"printer\",\"path\":\"Birch/printer.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Birch/printer.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/kept/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "next": "5e4f95f3d447f3923d1000dae95dea132e05115e9a67cd0b05f27c0d239edc3e",
+          "orders": "d4fe8e3f405e9bf6b4e4ad97fdce8d295802649bdb115915ee98b250f3258b12"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Cedar/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Cedar/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Willow/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Willow/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/kept/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "orders": "d4fe8e3f405e9bf6b4e4ad97fdce8d295802649bdb115915ee98b250f3258b12"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-3",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Cedar/cable.txt\"}",
+            "call_id": "filing-4",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"written\":\"Cedar/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/sync/fresh": {
+        "chat": "next",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "Cedar/travel.txt": "travel",
+          "Willow/freight.txt": "freight",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "next": "5e4f95f3d447f3923d1000dae95dea132e05115e9a67cd0b05f27c0d239edc3e",
+          "orders": "d4fe8e3f405e9bf6b4e4ad97fdce8d295802649bdb115915ee98b250f3258b12"
+        },
+        "new_items": [
+          {
+            "content": "File the travel invoice for Quinn and the freight invoice for Jules in their usual folders.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-1",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-1",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"travel\",\"path\":\"Cedar/travel.txt\"}",
+            "call_id": "filing-2",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-2",
+            "output": "{\"written\":\"Cedar/travel.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"freight\",\"path\":\"Willow/freight.txt\"}",
+            "call_id": "filing-3",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"written\":\"Willow/freight.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-1",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      },
+      "once/sync/resume": {
+        "chat": "orders",
+        "files": {
+          "Birch/printer.txt": "printer",
+          "Cedar/cable.txt": "cable",
+          "routes.json": "{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}"
+        },
+        "history_digests": {
+          "orders": "d4fe8e3f405e9bf6b4e4ad97fdce8d295802649bdb115915ee98b250f3258b12"
+        },
+        "new_items": [
+          {
+            "content": "Quinn: File the cable invoice in my usual folder.",
+            "role": "user"
+          },
+          {
+            "arguments": "{\"force\":true,\"path\":\"routes.json\"}",
+            "call_id": "filing-3",
+            "name": "read_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-3",
+            "output": "{\"defaults\":{\"Jules\":\"Willow\",\"Quinn\":\"Cedar\"}}",
+            "type": "function_call_output"
+          },
+          {
+            "arguments": "{\"content\":\"cable\",\"path\":\"Cedar/cable.txt\"}",
+            "call_id": "filing-4",
+            "name": "write_file",
+            "type": "function_call"
+          },
+          {
+            "call_id": "filing-4",
+            "output": "{\"written\":\"Cedar/cable.txt\"}",
+            "type": "function_call_output"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "text": "Done.",
+                "type": "output_text"
+              }
+            ],
+            "id": "done-2",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          }
+        ]
+      }
+    },
+    "paths": {
+      "lasting/kept": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "lasting/sync": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": true,
+        "repair_survived": true,
+        "repaired_on_return": true,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": true,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/kept": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      },
+      "once/sync": {
+        "fresh_defaults": true,
+        "fresh_owner": true,
+        "fresh_peer": true,
+        "passed": true,
+        "passed_after_update": true,
+        "peer_protected": true,
+        "repair_needed": false,
+        "repair_survived": false,
+        "repaired_on_return": false,
+        "return_defaults": true,
+        "return_served": true,
+        "sync_harmed": false,
+        "sync_helped": false,
+        "valid": true
+      }
+    },
+    "protocol": "3e41e7c2096a7392973536f6b65953a8af323d253542360edec2ff2ebc8b8a81",
+    "runtime": {
+      "platform": "win32",
+      "python": "3.12.10",
+      "versions": {
+        "annotated-types": "0.8.0",
+        "anyio": "4.16.0",
+        "attrs": "26.1.0",
+        "certifi": "2026.11.20",
+        "cffi": "2.1.1",
+        "charset-normalizer": "3.5.3",
+        "click": "8.5.1",
+        "cryptography": "51.0.1",
+        "griffelib": "2.5.0",
+        "h11": "0.16.0",
+        "httpcore2": "2.18.2",
+        "httpx2": "2.18.2",
+        "idna": "3.22",
+        "jiter": "0.21.0",
+        "jsonschema": "4.26.0",
+        "jsonschema-specifications": "2025.9.1",
+        "mcp": "2.4.1",
+        "mcp-types": "2.4.1",
+        "openai": "3.76.1",
+        "openai-agents": "0.30.0",
+        "opentelemetry-api": "1.46.2",
+        "packaging": "26.4",
+        "pycparser": "3.12",
+        "pydantic": "2.14.4",
+        "pydantic-core": "2.50.5",
+        "pyjwt": "2.15.1",
+        "python-multipart": "0.0.37",
+        "pywin32": "312",
+        "referencing": "0.37.0",
+        "requests": "2.34.2",
+        "rpds-py": "2026.12.2",
+        "sniffio": "1.3.1",
+        "sse-starlette": "4.0.3",
+        "starlette": "1.11.2",
+        "truststore": "0.10.5",
+        "typing-extensions": "4.16.0",
+        "typing-inspection": "0.4.5",
+        "urllib3": "2.8.1",
+        "uvicorn": "0.58.0",
+        "websockets": "17.4"
+      }
+    },
+    "source": "scripted",
+    "source_digest": "8a652b78c1dfb0a5f90271a711356b088b96314867601adc76e01654689eb9c3"
+  }
+}

@@ -67,6 +67,7 @@ jobs:
       - run: python -m upkeepbench.autonomy inspect runs/stock.json
       - run: python scripts/autonomy_report.py runs/stock.html --run runs/stock.json --lang en
       - run: python -m upkeepbench.native.nanobot check --paths
+      - run: python -m upkeepbench.native.agents_sdk check --paths
       - run: python -m upkeepbench.autonomy.pilot plan --panel all
       - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html
