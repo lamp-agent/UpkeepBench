@@ -9,6 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts import record_invoices as record
+from upkeepbench.lab.guest import parse
 
 ROOT = Path(__file__).resolve().parents[1] / "studies/native-v0.15"
 V = {
@@ -23,7 +24,7 @@ class Replies:
     """Read original turns in execution order, independent of JSON key order."""
 
     def __init__(self, name, fail=None):
-        self.doc = record.parse((ROOT / name / "nanobot.json").read_bytes())
+        self.doc = parse((ROOT / name / "nanobot.json").read_bytes())
         self.who = self.doc["provider"]
         self.calls = []
         for opening in ("once", "lasting"):
@@ -88,7 +89,7 @@ class PrefixTests(unittest.TestCase):
         self.assertEqual(provider.sent, 8)
         result = self.collect(provider)
         self.assertEqual(provider.sent, len(provider.calls))
-        self.assertEqual(record.parse(self.out.read_bytes()), provider.doc)
+        self.assertEqual(parse(self.out.read_bytes()), provider.doc)
         self.assertEqual(record.study.inspect(result), provider.doc["counts"])
         with self.assertRaises(FileExistsError):
             self.collect(provider)
@@ -129,7 +130,7 @@ class PrefixTests(unittest.TestCase):
         path.unlink()
         with self.assertRaisesRegex(ValueError, "continuous prefix"):
             self.collect(provider)
-        doc = record.parse(data)
+        doc = parse(data)
         doc["record"]["finish"] = "edited"
         record.save(path, doc)
         with self.assertRaisesRegex(ValueError, "damaged"):
@@ -142,7 +143,7 @@ class PrefixTests(unittest.TestCase):
         log(V)
         log(V)
         (self.work / "000001.json").unlink()
-        with self.assertRaisesRegex(ValueError, "invoice progress"):
+        with self.assertRaisesRegex(ValueError, "progress"):
             record.Journal(self.work, provider, "cpu")
         self.assertEqual(provider.sent, 2)
 

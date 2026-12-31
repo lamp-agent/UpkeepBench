@@ -60,6 +60,14 @@ python -m upkeepbench.autonomy.pilot run --rotation 1 --weights model.gguf --por
 
 Each call has a separate file under `--work`. Reuse a work directory only to resume the same interrupted run. A new experiment needs a new directory. The engine rejects gaps, source changes and changed requests. Equal requests in independent conditions both reach the model. The full panel and its three checks contain 882 related paths in total. The 504 primary paths cover the same 168 histories under three prompts.
 
+For new runs from a checkout, `scripts/record_services.py` also tracks the last saved reply in SQLite and prevents two collectors from requesting the next reply at once. Use the same server settings as above. Choose `all`, `repeat`, `reverse` or `rotate` and change both paths for each run.
+
+```sh
+python scripts/record_services.py all --weights model.gguf --port 8118 --device cpu --work runs/logs/all --out runs/checked/all.json
+```
+
+The output has the same format. Keep the entire work directory, including `progress.sqlite`. Resume with the original command. The two collectors use different work layouts. If a reply file or its progress record is lost, preserve the directory for review. Interrupted calls that returned no saved reply can consume compute again.
+
 ## Verify and inspect
 
 No model or server is needed for replay. The four-run comparison pairs the three smaller controls to the corresponding services in the main run. It separates the 60 histories with at least one different notice between ordinary and signal conditions from the 108 with identical notices on both days.

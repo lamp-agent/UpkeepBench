@@ -35,6 +35,12 @@ A full run covers 13 histories, each with seven decision windows. A history allo
 
 The collector checks the model path, server alias, build, slot count and context, and hashes the weights at both ends of the run. Supply the device you actually use. Give every independent run a fresh work directory and output file. After a connection failure, repeat the same command to resume from the verified prefix. An invalid model choice consumes its window and stays in the record.
 
+For a new 13-history run from a checkout, the command below adds a separate SQLite progress record and allows one writer at a time. The result works with the same inspection commands. Keep the whole directory to resume. The two collectors use different work layouts. If the progress record and replies disagree, the script stops for review. A request interrupted before its reply was saved can consume compute again.
+
+```sh
+python scripts/record_services.py weekly --weights /absolute/model.gguf --port 8118 --device cpu --work runs/logs/weekly --out runs/checked/weekly.json
+```
+
 ## What the model decides
 
 Each request contains a fixed interface guide and a current work order from `Session.observe()`. The model sees its installed files as structured state, current reader formats, available evidence and exact tool choices. Every call starts with this view. The collector sends no previous conversation, history name, expected delivery or scripted action.

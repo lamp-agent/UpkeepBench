@@ -51,6 +51,12 @@ python -m upkeepbench.joint.pilot run --weights /absolute/model.gguf --port 8118
 
 采集程序核对模型路径、服务别名、构建版本、单槽设置和上下文长度，并在开始和结束时核对权重摘要。请填写实际执行设备。每次独立运行使用新的工作目录和输出文件。连接中断后可以重复同一条命令，程序会先核对已经采集的连续记录。模型作出无效选择会用掉当次窗口，并留在结果中。
 
+从源码目录开始新的 13 条完整实验时，还可以用下面的命令。它用 SQLite 单独记录已保存的回复数，同一时刻只允许一个进程采集。输出仍可按原方法复核。保留整个工作目录才能续跑，两种命令的工作目录不能混用。若进度与回复不一致，脚本会停下，留待核查。中断时尚未写入的请求可能再次消耗算力。
+
+```sh
+python scripts/record_services.py weekly --weights /absolute/model.gguf --port 8118 --device cpu --work runs/logs/weekly --out runs/checked/weekly.json
+```
+
 ## 模型能决定什么
 
 每次调用只含固定的操作说明和 `Session.observe()` 返回的当前工作单。模型可以看到已安装的配置、已公布的采集格式、当前取得的证据和可选工具。请求中不带前几轮对话、历史名称、预期投递结果或预设策略的动作。

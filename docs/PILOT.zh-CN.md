@@ -49,6 +49,14 @@ python -m upkeepbench.autonomy.pilot plan --panel all
 
 另取邮件摘要、会议时段和库存清点三项服务，各跑三组对照。第一组原样重跑，第二组反转可选项的顺序，第三组只轮换初始值及其配套的授权。每组都与主测中对应的 126 条路径逐一对照。新一组需要新的 `--work` 目录。再次执行原命令可以从已校验的中断位置继续。
 
+从源码目录开始一组新实验时，也可以用下面的命令。先按[本机运行说明](../studies/autonomy-v0.16/README.md#run-a-paired-local-panel)启动服务。把 `all` 换成 `repeat`、`reverse` 或 `rotate` 就能跑三组对照。每组都要换新的工作目录和输出文件。
+
+```sh
+python scripts/record_services.py all --weights model.gguf --port 8118 --device cpu --work runs/logs/all --out runs/checked/all.json
+```
+
+脚本用 SQLite 单独记录已保存的回复数，避免两个采集进程同时请求下一条。结果文件格式相同，工作目录与模块命令不能混用。恢复时保留整个目录，原样重跑命令。若回复文件和进度不符，脚本会停下，留待核查。中断时尚未写入的请求可能再次消耗算力。
+
 ## 怎么读结果
 
 - 先看普通请求下的完整通过数。把当单交付、查档后暂缓、依据不足也继续做、保存了错误的新值分开看。
