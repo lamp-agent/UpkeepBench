@@ -66,6 +66,7 @@ The [sample adapter](examples/memory_client.py) runs in a fresh Python process f
 
 | Goal | Start here | Evidence |
 |---|---|---|
+| Does the assistant check before it is prompted? | [Ordinary orders and maintenance hints](studies/autonomy-v0.14/README.md) | 12 services and 108 expected receipts. Try `python -m upkeepbench.autonomy demo` |
 | Check whether a storage change will cost users more questions | [Compare two Nanobot commits](studies/memory-v0.12/impact/README.md) | 72 workspaces, two healthy controls and a CI exit code. Try `python -m upkeepbench.memory.impact demo` |
 | Check a change to an agent component | [Historical incidents](studies/incidents-v0.12/README.md) | 15 changes across Hermes Agent, OpenClaw, Nanobot, Mem0, memU and the OpenAI Agents SDK |
 | Evaluate an assistant maintaining two services | [Relay](studies/relay-v0.11/README.md) · [JSONL client](examples/relay_client.py) | Executable skills, a short handoff, a partial rollback and later jobs for both owners |
@@ -98,6 +99,6 @@ A deliberately partial repair delivered all **16 visible first orders** but pass
 
 ## Scope and reuse
 
-This is a public development preview, **0.13.0.dev1**. The tasks and answers are public. Studies reuse some applications and measure different decisions. Their counts should stay separate. There is no aggregate model ranking.
+This is a public development preview, **0.14.0.dev1**. The tasks and answers are public. Studies reuse some applications and measure different decisions. Their counts should stay separate. There is no aggregate model ranking.
 
 Original code, documentation and fixtures use [Apache-2.0](LICENSE). Upstream modules and model weights are fetched separately. Third-party materials retain their own terms. Read [Contributing](CONTRIBUTING.md) before proposing an incident.

@@ -62,6 +62,9 @@ jobs:
       - run: python scripts/speaker_report.py runs/speakers.html
       - run: python -m upkeepbench.followup check
       - run: python scripts/followup_report.py runs/followup.html --lang en
+      - run: python -m upkeepbench.autonomy check --panel all
+      - run: python -m upkeepbench.autonomy run --panel stock-count --policy prompted --out runs/stock.json
+      - run: python -m upkeepbench.autonomy inspect runs/stock.json
       - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html
       - run: python scripts/attention_report.py runs/attention.html
