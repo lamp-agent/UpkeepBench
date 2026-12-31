@@ -23,6 +23,24 @@ python -m pip wheel --no-deps --wheel-dir ../upkeep-wheels .
 
 Move the single wheel to an empty working directory. Keep the source tree separate. To check the installed files against the public archive after installation, run `python -I -m upkeepbench.release check --source SOURCE` with the virtual environment's Python and the path to the extracted source. Isolated mode (`-I`) requires the installed package. Use `runs/` for local outputs when working in the source tree.
 
+## Give someone one offline ZIP
+
+After building the wheel, run this in the same trusted source tree. Use a directory containing only the one UpkeepBench wheel for this version.
+
+```sh
+python scripts/offline_kit.py build --wheels ../upkeep-wheels --out ../handoff
+```
+
+The command creates a ZIP and a `.zip.sha256` file. It checks the wheel against the source, bundles the files listed in the [distribution inventory](RELEASE.md) and verifies every entry. Local experiment directories, virtual environments and model weights stay on the build machine. The folder name includes the first nine characters of `release_id`. Keep the full digest printed by the command with the source revision and build details.
+
+To verify the bundle from a matching trusted checkout, replace `ARCHIVE` with the ZIP path and `DIGEST` with the SHA-256 value received separately.
+
+```sh
+python scripts/offline_kit.py check ARCHIVE --sha256 DIGEST
+```
+
+With only the ZIP, first compare its SHA-256 with the retained value using `Get-FileHash` or `sha256sum`. Extract the entire folder and follow `START.md`. It includes both installation commands and browser examples. Each recipient produces a fresh receipt. The kit contains no prefilled operator results.
+
 ## Start from the wheel
 
 Use Python 3.10 or later with `venv` and `pip`. Put one wheel containing the reproduction module (v0.23 or later) in an empty directory outside the source checkout. Open a terminal there. The following steps work offline and require no model, account, API key or Docker.

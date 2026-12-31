@@ -23,6 +23,24 @@ python -m pip wheel --no-deps --wheel-dir ../upkeep-wheels .
 
 把生成的一个 wheel 放到空目录，按下节安装。安装后要和原始材料比对，用虚拟环境的 Python 执行 `python -I -m upkeepbench.release check --source SOURCE`，将 `SOURCE` 换成完整源码所在目录。`-I` 使用已安装的包。在源码目录直接运行时省略它，将本地输出写到 `runs/` 下。
 
+## 打包交给另一位操作者
+
+构建完 wheel 后，在同一份可信源码的根目录执行以下命令。指定的目录中只放这一个版本的 UpkeepBench wheel。
+
+```sh
+python scripts/offline_kit.py build --wheels ../upkeep-wheels --out ../handoff
+```
+
+命令会生成 ZIP 和 `.zip.sha256` 文件。脚本先核对 wheel 和源码，再按[发布清单](RELEASE.zh-CN.md)收集文件，逐项复核压缩包。工作目录里的实验日志、虚拟环境和模型权重不参与打包。文件夹名包含 `release_id` 的前九位。把命令打印的完整摘要与源码提交号、构建环境一起留存。
+
+接收方有同版本可信源码时，可以在其根目录运行下列命令。将 `ARCHIVE` 换成 ZIP 路径，`DIGEST` 换成另行取得的 ZIP 文件 SHA-256。
+
+```sh
+python scripts/offline_kit.py check ARCHIVE --sha256 DIGEST
+```
+
+只有 ZIP 时，先用 `Get-FileHash` 或 `sha256sum` 对照留存的摘要，再完整解压，按 `START.md` 的命令安装和复跑。里面还有三个可直接打开的浏览器示例。复现收据由接收方实际运行后生成。
+
 ## 从 wheel 安装
 
 使用带有 `venv` 和 `pip` 的 Python 3.10 或更新版本。在源码目录外新建一个空目录，放入一个包含复现模块的 wheel（v0.23 起），在该目录打开终端。以下步骤可断网执行，无需模型、账号、API 密钥或 Docker。

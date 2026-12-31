@@ -36,6 +36,9 @@ jobs:
       - name: Build the public wheel from source
         if: matrix.python == '3.12'
         run: python -m pip wheel --no-deps --wheel-dir runs/wheels .
+      - name: Bundle the checked wheel with its public sources and local examples
+        if: matrix.python == '3.12'
+        run: python scripts/offline_kit.py build --wheels runs/wheels --out runs/kit
       - name: Install the wheel offline and verify outside the source import path
         if: matrix.python == '3.12'
         run: >-
