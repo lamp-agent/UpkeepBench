@@ -11,6 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from scripts import pilot_inventory as inventory
+from scripts.audit_weekly import crosscheck
 from upkeepbench.autonomy.worlds import CUES
 from upkeepbench.joint import pilot as joint
 from upkeepbench.joint.worlds import CASES
@@ -37,6 +38,7 @@ def load_panel(root, model, study, expected):
             or len(report["episodes"]) != plan["episodes"]
         ):
             raise inventory.Missing()
+        crosscheck(report)
         return doc["identity"], doc["usage"], report
 
     path = folder / model / ("match.json" if study == "native" else "summary.json")

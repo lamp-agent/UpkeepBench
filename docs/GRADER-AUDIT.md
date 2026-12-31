@@ -25,6 +25,30 @@ The [named interventions](../studies/audit/inputs.json) include wrong tool calls
 
 The named inventory examples overlap the sweep. Three use unavailable, repeated or over-budget tools outside its legal action grammar. These are constructed contrasts. Their proportions cannot estimate errors on unseen workloads, other prompts, other initial settings or real deployments.
 
+## Recheck the 90-day service from the mailbox
+
+A [second calendar implementation](../scripts/weekly_oracle.py) uses a transcribed list of dates, visits, delivery preferences and authorized changes. It reads only the messages, end-of-week settings and schedules, local receipts and actual output cells for two fresh cards. It receives no verdicts, targets or policy choices. The [comparison script](../scripts/audit_weekly.py) then checks those predictions against the recorded targets and decisions.
+
+Across eight fixed policies on the same 13 histories, both implementations agreed on all **2,704 recipient slots**. There were 2,300 correct slots and 404 failures. The 2,742 actual messages include duplicates and exclude pauses. A message can have several defects, while its slot can fail only once.
+
+| Observation | Checked | Failed |
+| --- | ---: | ---: |
+| Recipient slots | 2,704 | 404 |
+| End-of-week profiles | 1,352 | 247 |
+| End-of-week schedules | 1,352 | 190 |
+| Final receipt sets | 104 | 6 |
+| Readers after restart | 208 | 26 |
+
+The [recorded totals](../studies/audit/weekly.json) show why a count of sent messages is insufficient. For example, `rollback` has all expected local receipt sets and still produces 52 duplicate copies. `scanner-only` gets every slot right but fails 13 reader checks. The unit tests also change the address, contents, issue time, copy count or presence of a message at each of the 26 positions in one calendar.
+
+```sh
+python scripts/audit_weekly.py --check
+python -m upkeepbench.joint run --cold --policy rollback --case rewind-all --out runs/calendar.json
+python scripts/audit_weekly.py --run runs/calendar.json
+```
+
+Use `--pilot FILE` for a compact [model recording](JOINT-PILOT.md). The same audit runs when building the weekly [model tables](paper/local-models.md). Agreement here covers observable results. The service separately checks permission, access to evidence and restart stability. This project-internal comparison reuses the same public business facts.
+
 ## Where simpler checks fail
 
 Seven deliberately simpler rules show what the examples distinguish. These errors belong to the alternative rules only.
