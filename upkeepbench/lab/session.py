@@ -111,9 +111,11 @@ class Session:
                 raise ValueError("read-only or unknown file")
             if op == "replace":
                 old = action["old"]
-                if not old or self.draft[name].count(old) != 1:
+                source = self.draft[name]
+                # str.count skips overlapping matches.
+                if not old or old not in source or source.find(old) != source.rfind(old):
                     raise ValueError("old text must match exactly once")
-                text = self.draft[name].replace(old, action["new"], 1)
+                text = source.replace(old, action["new"], 1)
             else:
                 text = action["text"]
             new = {**self.draft, name: clean(name, text)}
