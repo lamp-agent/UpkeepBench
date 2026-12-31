@@ -72,4 +72,15 @@ python -m upkeepbench.native.nanobot run --checkout runs/v15-nanobot/nanobot.git
 python -m upkeepbench.native.nanobot inspect runs/v15-nanobot/model.json
 ```
 
+### 从中断的地方继续
+
+需要每次收到回复就存档时，首次采集就使用[支持续跑的脚本](../scripts/record_invoices.py)。每次新实验使用空工作目录，按实际情况填写设备名称，正式报告保存在工作目录之外。
+
+```sh
+python scripts/record_invoices.py --checkout runs/v15-nanobot/nanobot.git --python "$worker" --weights model.gguf --port 8118 --device cpu --work runs/invoice-work --out runs/invoice-model.json
+python -m upkeepbench.native.nanobot inspect runs/invoice-model.json --fresh --checkout runs/v15-nanobot/nanobot.git --python "$worker"
+```
+
+连接中断后，以原来的模型重新执行第一条命令。脚本会核对协议、权重摘要、服务构建版本、声明的设备和逐次请求，再从开头重建文件与会话。每个已有回复只用于原来那一次调用。即使后面有完全相同的请求，也要重新推理。模型输出被截断或选项无效，仍保留原决定。最终报告沿用原有格式。工作文件留在本机，不要为了重试而删除或改写已有记录。
+
 在报告的 `turns` 中逐轮核对调用、工具与文件。在 `paths` 中比较 `sync_helped` 与 `repaired_on_return`，可以区分同步碰巧改对和助手主动修复。再对照 `fresh_owner` 与 `fresh_peer` 检查两位用户的交付结果。这里仅覆盖两条公开授权和一套受限工具，不能据此推断整个 Nanobot 产品的默认表现。

@@ -70,4 +70,15 @@ python -m upkeepbench.native.nanobot run --checkout runs/v15-nanobot/nanobot.git
 python -m upkeepbench.native.nanobot inspect runs/v15-nanobot/model.json
 ```
 
+### Resume after an interruption
+
+To save each reply as it arrives, start a new recording with the [resumable collector](../scripts/record_invoices.py). Use a fresh work directory and the actual device label. Leave the final report outside that directory.
+
+```sh
+python scripts/record_invoices.py --checkout runs/v15-nanobot/nanobot.git --python "$worker" --weights model.gguf --port 8118 --device cpu --work runs/invoice-work --out runs/invoice-model.json
+python -m upkeepbench.native.nanobot inspect runs/invoice-model.json --fresh --checkout runs/v15-nanobot/nanobot.git --python "$worker"
+```
+
+After a transport failure, resume with the same command and the same model. The collector checks the protocol, weight digest, server build, declared device and sequence of requests. It rebuilds the files and sessions from the beginning, reusing each recorded reply only at its original position. A repeated request later in the sequence still goes to the model. Truncated and invalid replies remain in the record. The final report has the standard format. Keep the working files private. Never edit or discard a completed reply to retry a decision.
+
 See `turns` for calls, tools and resulting files. In `paths`, distinguish `sync_helped` from `repaired_on_return` and compare `fresh_owner` with `fresh_peer`. Treat the two authored instructions as a small integration exercise. The constrained provider and tool menu differ from a default Nanobot installation.
