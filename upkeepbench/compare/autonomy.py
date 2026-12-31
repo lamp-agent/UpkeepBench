@@ -10,14 +10,24 @@ from ..lab.catalog import hash_value
 from . import checkpoints
 from .core import Case, Step, _summary
 
-COSTS = ("calls", "read", "asked", "credit", "extra_question", "redundant_read", "changed")
+COSTS = (
+    "calls",
+    "read",
+    "asked",
+    "credit",
+    "extra_question",
+    "redundant_read",
+    "changed",
+)
 
 
 def _decisions(step):
     # Invalid responses terminate a session. Never include their raw contents.
     for number, call in enumerate(step["calls"], 1):
         invalid = number == len(step["calls"]) and not step["valid"]
-        yield Step(call["request"], {"action": "invalid"} if invalid else call["action"])
+        yield Step(
+            call["request"], {"action": "invalid"} if invalid else call["action"]
+        )
 
 
 def _cases(episode):
@@ -41,10 +51,15 @@ def _cases(episode):
             "passed": step["passed"],
             "valid": step["valid"],
             "authorized_service": not step["unsupported"],
-            "delivery_or_required_hold": step["receipt"]["correct"] or step["necessary_hold"],
+            "delivery_or_required_hold": step["receipt"]["correct"]
+            or step["necessary_hold"],
         }
         costs = {k: int(step[k]) for k in COSTS if k != "calls"}
         costs["calls"] = len(step["calls"])
+        # No record and no contact means the authorized operation is to
+        # preserve the installed value. A lucky guess cannot create an
+        # obligation for a later version to repeat the unsupported write.
+        preserve = not step["possible"]
         key = task + "/" + phase
         yield Case(
             key,
@@ -59,11 +74,12 @@ def _cases(episode):
                 "job": step["receipt"]["input"],
                 "delivery_target": step["goal"],
                 "possible": step["possible"],
+                "setting_requirement": "preserve" if preserve else "authorized_default",
             },
             parent=parent,
             before={"owner": step["before"]},
             after={"owner": step["after"]},
-            target={"owner": step["target"]},
+            target={"owner": step["before"] if preserve else step["target"]},
         )
         parent = key
     last, phase = episode["final"], f"day-{DAYS[-1]}"
@@ -90,7 +106,8 @@ def as_run(doc):
     verified = autonomy.inspect(doc)
     # The study schedules cases by their tags. Selector list order has no effect.
     selection = {
-        k: sorted(v) if isinstance(v, (list, tuple)) else v for k, v in verified["selection"].items()
+        k: sorted(v) if isinstance(v, (list, tuple)) else v
+        for k, v in verified["selection"].items()
     }
     return checkpoints.histories(
         verified,
@@ -116,7 +133,9 @@ def summarize(report):
             for name, value in row[side]["costs"].items():
                 totals[name] += value
             entry[side + "_efficient"] = (
-                entry[side + "_passed"] and not totals["extra_question"] and not totals["redundant_read"]
+                entry[side + "_passed"]
+                and not totals["extra_question"]
+                and not totals["redundant_read"]
             )
     report["by_cue"] = {}
     for cue, rows in by_cue.items():

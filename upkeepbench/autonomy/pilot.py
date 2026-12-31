@@ -97,6 +97,13 @@ def assemble(design, identity, take, progress=None):
         ):
             raise ValueError("request differs from service history")
         action = prompts.decode(pair["reply"], packet)
+        usage = pair["reply"]["usage"]
+        if (
+            not usage["prompt_tokens"]
+            or (pair["reply"]["content"] and not usage["completion_tokens"])
+            or usage["prompt_tokens"] + usage["completion_tokens"] > 8192
+        ):
+            raise ValueError("inconsistent token counts for a local model reply")
         records.append(pair)
         return action
 

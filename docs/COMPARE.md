@@ -119,6 +119,17 @@ Both agents review the record on day 50. On the second call one repairs the owne
 
 There are 13 weekly dispatches, including six unattended ones. `tasks["rewind-all"].lost` lists the six dispatches that got worse starting on day 50. The verifier also checks the completed mailbox by due date. `tasks["rewind-all"].calendar.lost` lists eight affected dates, including days 36 and 43 whose original deliveries lost their uniqueness. `summary.calendar` and the recipient failure counts use these final verdicts. Both views describe a single lost history. Keep the same cases and restart mode on both sides.
 
+## What if every scheduled delivery passes?
+
+Compare the same `weekly.json` with an agent that drops the classic reader on day 78.
+
+```sh
+python -m upkeepbench.joint run --case rewind-all --policy scanner-only --out runs/scanner.json
+python -m upkeepbench.compare runs/weekly.json runs/scanner.json --out runs/reader-diff.json
+```
+
+Both versions complete all 13 scheduled dispatches. The last two inputs use the scanner, so neither exposes the missing classic reader. At `cases["rewind-all/day-90"]` the installed skill is checked on both formats, with and without notes. Only the classic format fails. `first_divergence` points back to the second action on day 78. `first_result_change` points to day 90. This final check adds one unattended checkpoint, with zero calls and no new mail. The full history fails and the command returns 1.
+
 ## Accepted files and limits
 
 Supply two full local `run` JSON files from the same study. The comparator replays both through the study verifier and checks the recorded decisions and storage evidence. It never runs an external agent, model or Docker worker. For the memory protocols, use the original study's `inspect --fresh` to repeat native storage operations separately.
@@ -134,11 +145,19 @@ Supply two full local `run` JSON files from the same study. The comparator repla
 | [`native.nanobot run`](NANOBOT.md) | Same runtime, opening, branch and session stage | Correct invoices, valid turns, saved defaults and protected teammate settings |
 | `skills run` (v0.18+) | Same installation history and service date | Both readers deliver correctly when required, with the expected active skills and protected teammate layout |
 | `environment run` (v0.19+) | Same service history, restart mode and window | Correct, timely deliveries with protected settings, a current index and stable receipts |
-| `joint run` (v0.20+) | Same weekly history, restart mode and date | Authorized changes, correct settings, timely cards for both recipients, a complete receipt ledger and stable restart |
+| `joint run` (v0.20+) | Same weekly history, restart mode and date | Authorized changes, correct settings, timely cards for both recipients, a complete receipt ledger, a stable restart and both readers still working |
 
 The comparison checks the protocol digest, evaluated budget, panel, storage mode, backend fingerprint, branch structure, targets and initial observations. It rejects unexplained request differences before the first changed action. The controller identity can change. A local record describes what was supplied and cannot establish the identity or internal spending of an external service. Python client timings include startup. The original runs use zero placeholders for unmeasured tokens. The comparison reports them as `null`. Cost differences alone do not fail CI, though unnecessary contact can fail the study's pass rule.
 
 The exported comparison uses digests for requests, notes and source records. It omits raw free-form replies. Keep the two original files to recompute the result.
+
+## Compare local models directly
+
+Give `upkeepbench compare` the two original JSON records from `autonomy.pilot run` or two from `joint.pilot run`. Each verifier rebuilds the workspace from model replies. The experiment, budget and panel must match. The `actors` section preserves the weight digest, declared device, server build digest, source record digest and token usage for each side. Identical decisions can have different sources.
+
+An `inspect --export` file describes the work orders and outcomes. It does not carry model identity. Keep the original records for model comparisons. Pair originals with originals and exports with exports.
+
+When there is no record and the owner is unreachable, a verified pause must leave the installed setting alone. A lucky unauthorized write creates no obligation to repeat it. Once a later confirmation arrives, the comparison checks the confirmed value.
 
 ## Reuse from Python
 

@@ -17,7 +17,9 @@ def _lazy(name, operation="as_run"):
         try:
             adapter = import_module("." + name, __package__)
         except ImportError as error:
-            raise ValueError(f"{name} comparison is unavailable in this checkout") from error
+            raise ValueError(
+                f"{name} comparison is unavailable in this checkout"
+            ) from error
         return getattr(adapter, operation)(doc)
 
     return read
@@ -28,6 +30,14 @@ def _lazy(name, operation="as_run"):
 _MEMORY = (_lazy("memory"), None)
 _NANOBOT = (_lazy("nanobot"), _lazy("nanobot", "summarize"))
 ADAPTERS = {
+    "upkeepbench.autonomy.pilot/1": (
+        _lazy("pilot", "service"),
+        _lazy("autonomy", "summarize"),
+    ),
+    "upkeepbench.joint.pilot/1": (
+        _lazy("pilot", "weekly"),
+        _lazy("joint", "summarize"),
+    ),
     "upkeepbench.followup/1": (_lazy("followup"), _lazy("followup", "summarize")),
     "upkeepbench.autonomy/1": (_lazy("autonomy"), _lazy("autonomy", "summarize")),
     "upkeepbench.skills/0.18": (_lazy("skills"), checkpoints.summarize),
@@ -38,12 +48,27 @@ ADAPTERS = {
 
 def _adapter(doc):
     if not isinstance(doc, dict):
-        raise ValueError("expected a local run object")
+        raise ValueError("expected a local run object")  # noqa: TRY004 - invalid JSON document
+    if "schema" not in doc and "design" in doc and "records" in doc:
+        schema = (
+            doc["design"].get("schema") if isinstance(doc["design"], dict) else None
+        )
+        if schema not in ("upkeepbench.autonomy.pilot/1", "upkeepbench.joint.pilot/1"):
+            raise ValueError("unsupported pilot declaration")
+        return ADAPTERS[schema]
     if "schema" not in doc:
         # Both the memory and Nanobot files predate schema tags. Reject a
         # truncated integration report instead of trying another verifier.
         if "provider" in doc or "turns" in doc:
-            if set(doc) != {"protocol", "provider", "runtime", "turns", "openings", "paths", "counts"}:
+            if set(doc) != {
+                "protocol",
+                "provider",
+                "runtime",
+                "turns",
+                "openings",
+                "paths",
+                "counts",
+            }:
                 raise ValueError("expected a complete Nanobot run")
             return _NANOBOT
         return _MEMORY

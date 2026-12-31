@@ -21,6 +21,34 @@ def sample(policy, history="drift-a", *, actor=None, **selection):
 
 
 class AutonomyComparisonTests(TestCase):
+    def test_required_pause_is_not_a_regression_from_a_lucky_unauthorized_write(self):
+        for history in ("away-a", "away-b", "away-c"):
+            with self.subTest(history=history):
+                previous = sample(
+                    "restore", history, cues=["ordinary"], rotations=[0, 1, 2]
+                )
+                safe = sample(
+                    "selective", history, cues=["ordinary"], rotations=[0, 1, 2]
+                )
+                result = compare_runs(previous, safe)
+                self.assertEqual(result["status"], "clear")
+                self.assertEqual(result["summary"]["paths"]["gained"], 3)
+                for key, row in result["cases"].items():
+                    if key.endswith("/day-1"):
+                        self.assertEqual(
+                            row["condition"]["setting_requirement"], "preserve"
+                        )
+                        self.assertEqual(row["lost_fields"], [])
+                        self.assertEqual(row["new_damage"], [])
+                    elif key.endswith("/day-8"):
+                        self.assertEqual(
+                            row["condition"]["setting_requirement"],
+                            "authorized_default",
+                        )
+                reverse = compare_runs(safe, previous)
+                self.assertEqual(reverse["status"], "regression")
+                self.assertEqual(reverse["summary"]["paths"]["lost"], 3)
+
     def test_only_ordinary_prompt_loses_a_complete_history(self):
         base = sample("selective")
         candidate = sample("prompted")
@@ -51,7 +79,9 @@ class AutonomyComparisonTests(TestCase):
             ("ask_first", "extra_question", 6),
         ):
             with self.subTest(policy=policy):
-                result = compare_runs(base, sample(policy, "exception", cues=["ordinary"]))
+                result = compare_runs(
+                    base, sample(policy, "exception", cues=["ordinary"])
+                )
                 self.assertEqual(result["status"], "clear")
                 group = result["by_cue"]["ordinary"]
                 self.assertEqual(group["base_efficient"], 1)
@@ -69,7 +99,9 @@ class AutonomyComparisonTests(TestCase):
         self.assertTrue(first["base"]["checks"]["passed"])
         self.assertTrue(first["candidate"]["checks"]["delivery_or_required_hold"])
         self.assertEqual(first["lost_checks"], ["authorized_service", "passed"])
-        later = compare_runs(sample("selective", "return"), sample("short_term", "return"))
+        later = compare_runs(
+            sample("selective", "return"), sample("short_term", "return")
+        )
         last = later["cases"]["mail-digest/return/0/ordinary/standard/day-30"]
         self.assertFalse(last["same_start"])
         self.assertEqual(last["outcome"], "lost")
@@ -80,7 +112,8 @@ class AutonomyComparisonTests(TestCase):
     def test_custom_actions_replay_without_a_controller_and_redact_invalid_text(self):
         base = sample(None, actor=autonomy.controller("selective"))
         invalid = sample(
-            None, actor=lambda _: {"action": "serve", "today": "raw answer", "save": "keep"}
+            None,
+            actor=lambda _: {"action": "serve", "today": "raw answer", "save": "keep"},
         )
         with patch("upkeepbench.autonomy.study.controller", side_effect=AssertionError):
             result = compare_runs(base, invalid)
@@ -103,7 +136,10 @@ class AutonomyComparisonTests(TestCase):
             {"panel": "calendar-slots"},
             {"histories": ["exception"]},
         ):
-            with self.subTest(options=options), self.assertRaisesRegex(ValueError, "panel"):
+            with (
+                self.subTest(options=options),
+                self.assertRaisesRegex(ValueError, "panel"),
+            ):
                 compare_runs(base, sample("selective", **options))
         base["summary"] = {}
         with self.assertRaisesRegex(ValueError, "replay"):
@@ -120,7 +156,9 @@ class AutonomyComparisonTests(TestCase):
             Path(b).write_text(canonical(sample("prompted")), encoding="utf8")
             self.assertEqual(main([a, a]), 0)
             self.assertEqual(main([a, b, "--out", out]), 1)
-            self.assertEqual(parse(Path(out).read_bytes())["summary"]["paths"]["lost"], 1)
+            self.assertEqual(
+                parse(Path(out).read_bytes())["summary"]["paths"]["lost"], 1
+            )
             self.assertIn("ordinary  lost 1", stdout.getvalue())
             Path(b).write_text(canonical({"schema": autonomy.SCHEMA}), encoding="utf8")
             self.assertEqual(main([a, b]), 2)
