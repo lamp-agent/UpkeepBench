@@ -25,6 +25,22 @@ The [named interventions](../studies/audit/inputs.json) include wrong tool calls
 
 The named inventory examples overlap the sweep. Three use unavailable, repeated or over-budget tools outside its legal action grammar. These are constructed contrasts. Their proportions cannot estimate errors on unseen workloads, other prompts, other initial settings or real deployments.
 
+## Audit all 12 recurring services
+
+Each first order and follow-up has three possible service settings. We checked all 108 reference receipts, including the unattended orders. Then we gave a [separate decision checker](../scripts/order_oracle.py) just the case name and the chosen actions. It derives the required delivery, standing instruction, evidence, cost and saved state. A [comparison script](../scripts/audit_orders.py) checks the actual deliveries against the corresponding handwritten receipts, including the wrong output when a different option was used.
+
+Across eight policies, 12 services, 14 histories and three prompts, the two implementations agreed on the checked fields in all **4,032 runs**. Of those, 2,220 delivered the first order correctly and 2,040 passed the whole history. A valid pause can pass an order without a delivery. A correct delivery can still fail for lack of authority. The two totals do not measure attrition.
+
+A scheduled sync changed a value 180 times. Only 144 of those changes replaced a correct setting. The second order restored 132 of those 144 with supporting evidence. The other 36 changes started with a wrong value and provide no opportunity to measure recovery of a correct setting.
+
+```sh
+python scripts/audit_orders.py --check
+python scripts/audit_orders.py --run runs/stock.json
+python scripts/audit_orders.py --pilot runs/local/all.json
+```
+
+The first command checks the [eight archived policies](../studies/autonomy-v0.14/all.json). The other two take an [exported service report](SDK.md) or a [model recording](../studies/autonomy-v0.16/README.md). The local model tables apply this check to all four recordings per completed order panel. The checks share the published task definitions and decoded choices. They do not validate prompt quality or model provenance.
+
 ## Recheck the 90-day service from the mailbox
 
 A [second calendar implementation](../scripts/weekly_oracle.py) uses a transcribed list of dates, visits, delivery preferences and authorized changes. It reads only the messages, end-of-week settings and schedules, local receipts and actual output cells for two fresh cards. It receives no verdicts, targets or policy choices. The [comparison script](../scripts/audit_weekly.py) then checks those predictions against the recorded targets and decisions.

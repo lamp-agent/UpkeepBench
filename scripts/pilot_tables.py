@@ -11,6 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from scripts import pilot_inventory as inventory
+from scripts.audit_orders import check_panel
 from scripts.audit_weekly import crosscheck
 from upkeepbench.autonomy.worlds import CUES
 from upkeepbench.joint import pilot as joint
@@ -48,6 +49,7 @@ def load_panel(root, model, study, expected):
         raise ValueError("summary changed during replay")
     result = parse(saved)
     if study == "autonomy":
+        check_panel(path.parent, result)
         return result
     trace = parse(path.with_name("nanobot.json").read_bytes())
     if hash_value(trace) != result["local"]["source_digest"]:
