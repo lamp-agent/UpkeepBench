@@ -78,7 +78,9 @@ def compare(before, after, arm):
             raise ValueError("unexpected decision change")
         if s["action"] != t["action"]:
             edits.append(s["day"])
-    for a, b in zip(before["final"]["calendar"], after["final"]["calendar"], strict=True):
+    for a, b in zip(
+        before["final"]["calendar"], after["final"]["calendar"], strict=True
+    ):
         if any(a[k] != b[k] for k in ("day", "owner_expected", "peer_expected")):
             raise ValueError("recipient targets changed")
         for key in ("profile", "jobs", "receipts", "snapshot"):
@@ -105,20 +107,24 @@ def describe(source, run, arm, failed, original):
     for ep, trial in zip(source["episodes"], run["episodes"], strict=True):
         edits.update(map(str, compare(ep, trial, arm)))
     readers = {
-        key: [ep["case"] for ep in run["episodes"] if not ep["final"]["probes"][key]["passed"]]
+        key: [
+            ep["case"]
+            for ep in run["episodes"]
+            if not ep["final"]["probes"][key]["passed"]
+        ]
         for key in ("classic", "scanner")
     }
-    return dict(
-        record_digest=run["record_digest"],
-        edits_by_day=dict(edits),
-        summary=run["summary"],
-        mailbox=checked,
-        reader_failures=readers,
-        all_slots_correct=sorted(set(run["cases"]) - {c for c, _, _ in failed}),
-        passed=[ep["case"] for ep in run["episodes"] if ep["passed"]],
-        recovered=len(original - failed),
-        new_failures=[list(slot) for slot in sorted(failed - original)],
-    )
+    return {
+        "record_digest": run["record_digest"],
+        "edits_by_day": dict(edits),
+        "summary": run["summary"],
+        "mailbox": checked,
+        "reader_failures": readers,
+        "all_slots_correct": sorted(set(run["cases"]) - {c for c, _, _ in failed}),
+        "passed": [ep["case"] for ep in run["episodes"] if ep["passed"]],
+        "recovered": len(original - failed),
+        "new_failures": [list(slot) for slot in sorted(failed - original)],
+    }
 
 
 def analyze(runs):
@@ -137,17 +143,16 @@ def analyze(runs):
     if not set.union(*errors.values()) <= slots:
         raise ValueError("unexpected recipient slot")
     patterns = Counter(
-        "".join("1" if slot in errors[arm] else "0" for arm in ARMS)
-        for slot in slots
+        "".join("1" if slot in errors[arm] else "0" for arm in ARMS) for slot in slots
     )
-    return dict(
-        schema="upkeepbench.weekly-fixed-actions.v1",
-        protocol=runs["recorded"]["protocol"],
-        recording="studies/joint-v0.20/large.json",
-        arms=arms,
-        failure_bit_order=list(ARMS),
-        failure_patterns=dict(patterns),
-    )
+    return {
+        "schema": "upkeepbench.weekly-fixed-actions.v1",
+        "protocol": runs["recorded"]["protocol"],
+        "recording": "studies/joint-v0.20/large.json",
+        "arms": arms,
+        "failure_bit_order": list(ARMS),
+        "failure_patterns": dict(patterns),
+    }
 
 
 def execute():
@@ -161,16 +166,24 @@ def execute():
 def main(argv=None):
     cli = argparse.ArgumentParser(description=__doc__)
     mode = cli.add_mutually_exclusive_group()
-    mode.add_argument("--check", action="store_true", help="compare all four replays to the saved counts")
+    mode.add_argument(
+        "--check",
+        action="store_true",
+        help="compare all four replays to the saved counts",
+    )
     mode.add_argument("--out", type=Path, help="save counts in a new JSON file")
-    cli.add_argument("--html", type=Path, help="write two offline viewers to a new directory")
+    cli.add_argument(
+        "--html", type=Path, help="write two offline viewers to a new directory"
+    )
     args = cli.parse_args(argv)
     try:
         runs, result = execute()
         if args.check:
             if canonical(parse(SNAPSHOT.read_bytes())) != canonical(result):
                 raise ValueError("fixed-action results changed")
-            print("All four weekly replays agree with the recorded counts and mailbox checks.")
+            print(
+                "All four weekly replays agree with the recorded counts and mailbox checks."
+            )
         elif args.out:
             save(args.out, result)
         else:

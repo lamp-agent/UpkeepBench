@@ -90,17 +90,41 @@ def changes_pages(runs):
             if lang == "zh"
             else ("Recorded", "Visit first", "Keep skill", "Both")
         )
-        labels = {"recorded": recorded, "visit-first": visit, "keep-skill": keep, "both": both}
+        labels = {
+            "recorded": recorded,
+            "visit-first": visit,
+            "keep-skill": keep,
+            "both": both,
+        }
         shortcuts = (
             (recorded, "clean", "29", "owner", "误读上传信息", "Upload data"),
             (visit, "clean", "29", "owner", "优先读走访信息", "Visit fields"),
             (both, "clean", "64", "peer", "两项缺一不可", "Both edits needed"),
             (keep, "clean", "71", "peer", "同事找回备注", "Note restored"),
             (both, "uncertain-plain", "71", "owner", "本人多收备注", "Unwanted note"),
-            (both, "lost-plain", "15", "owner", "投递对了，依据呢？", "Missing evidence"),
-            (both, "rewind-skill", "90", "scanner-notes", "同步旧技能", "Old skill after sync"),
+            (
+                both,
+                "lost-plain",
+                "15",
+                "owner",
+                "投递对了，依据呢？",
+                "Missing evidence",
+            ),
+            (
+                both,
+                "rewind-skill",
+                "90",
+                "scanner-notes",
+                "同步旧技能",
+                "Old skill after sync",
+            ),
         )
-        page = layout({name: runs[key] for key, name in labels.items()}, lang, shortcuts, ("clean", "29"))
+        page = layout(
+            {name: runs[key] for key, name in labels.items()},
+            lang,
+            shortcuts,
+            ("clean", "29"),
+        )
         page["policy"] = "重放方式" if lang == "zh" else "Replay"
         if lang == "zh":
             page["title"] = "改动两处，哪几份周报会变？"
