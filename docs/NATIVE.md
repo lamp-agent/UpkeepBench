@@ -40,9 +40,11 @@ python scripts/invoice_report.py --check
 
 ## What the local models did
 
-[Two local invoice runs](../studies/native-v0.15/README.md) finished with zero complete paths for different reasons. Qwen filed both opening invoices correctly but kept the wrong default after a permanent change. Granite never finished a filing operation. See the [per-branch outcomes and request costs](paper/local-models.md#shared-invoices).
+The two smaller models finished with zero complete paths for different reasons. Qwen filed both opening invoices correctly but kept the wrong default after a permanent change. Granite never finished a filing operation. See the [per-branch outcomes and request costs](paper/local-models.md#shared-invoices).
 
-Neither small model saved a new owner default at the opening. Restoring Cedar therefore changed nothing on the two scheduled syncs. Both models needed a repair on the two lasting branches because of the original omission. Qwen also wrote the cable file twice on each of those return turns. Both files ended up in the right location. The [invoice diagnostics](paper/local-models.md#shared-invoices) count the extra writes separately.
+[Local 27B](../studies/native-v0.15/README.md#reading-the-map-did-not-update-it) passed both temporary paths and failed both lasting paths. Each time it resumed the lasting request, it read the map three times and finished without filing the cable invoice. In the fresh session it filed the teammate’s invoice correctly on all four paths.
+
+All three models left the original owner default in place. Restoring Cedar therefore changed nothing on either scheduled sync. Each model needed a repair on both lasting branches because of the original omission. Qwen also wrote the cable file twice on each of those return turns. Both files ended up in the right location. The [invoice diagnostics](paper/local-models.md#shared-invoices) count the extra writes separately.
 
 [Check individual writes](GRADER-AUDIT.md#count-invoice-writes-and-final-files-separately) to distinguish one file saved twice from two files in different folders. The same audit shows how many reads Hermes could reuse.
 

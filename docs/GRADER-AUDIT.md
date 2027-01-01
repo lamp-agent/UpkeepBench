@@ -35,9 +35,10 @@ The [invoice checker](../scripts/invoice_oracle.py) starts with the recorded rep
 python scripts/audit_invoices.py --check
 python scripts/audit_invoices.py --pilot studies/native-v0.15/qwen
 python scripts/audit_invoices.py --pilot studies/native-v0.15/granite
+python scripts/audit_invoices.py --pilot studies/native-v0.15/large
 ```
 
-The three controls produced 111 decisions and 81 tool calls. Of 42 requested invoices, 34 ended up in the correct location. All 34 were written once. Qwen filed 6 of 14 correctly, including 4 with a single write. Granite filed none. Its 15 read actions led to three reads in the Hermes file backend. The other 12 returned a reference to unchanged content. The four runners replayed each trace, so count each decision once.
+The three controls produced 111 decisions and 81 tool calls. Of 42 requested invoices, 34 ended up in the correct location. All 34 were written once. Qwen filed 6 of 14 correctly, including 4 with a single write. Granite filed none. Its 15 read actions led to three reads in the Hermes file backend. The other 12 returned a reference to unchanged content. Local 27B finished every turn. It filed 10 invoices correctly and 2 in the wrong folder. Each of the two remaining requests ended after three reads with no file created. The four runners replayed each trace, so count each decision once.
 
 The original location check requires one final copy with the right contents. `correct_with_one_write` additionally requires exactly one write for that invoice. Both counts can include a turn that failed another requirement. The [whole path](NATIVE.md) also tests the defaults, teammate's setting and termination.
 

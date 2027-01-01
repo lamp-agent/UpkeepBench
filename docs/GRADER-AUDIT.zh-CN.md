@@ -35,9 +35,10 @@ Quinn 只要一张线缆发票。Qwen 在长期变更的两条回访路径里，
 python scripts/audit_invoices.py --check
 python scripts/audit_invoices.py --pilot studies/native-v0.15/qwen
 python scripts/audit_invoices.py --pilot studies/native-v0.15/granite
+python scripts/audit_invoices.py --pilot studies/native-v0.15/large
 ```
 
-三套固定策略共作出 111 次决定，执行 81 次工具调用。42 张发票中有 34 张位置正确，全部只写了一次。Qwen 的 14 张发票有 6 张位置正确，其中 4 张只写了一次。Granite 没有归档任何发票。它选择了 15 次读取，在 Hermes 文件后端产生了 3 次实际读取，另 12 次沿用未变化的内容。四个框架使用同一份决策记录，每次决定只统计一次。
+三套固定策略共作出 111 次决定，执行 81 次工具调用。42 张发票中有 34 张位置正确，全部只写了一次。Qwen 的 14 张发票有 6 张位置正确，其中 4 张只写了一次。Granite 没有归档任何发票。它选择了 15 次读取，在 Hermes 文件后端产生了 3 次实际读取，另 12 次沿用未变化的内容。Local 27B 每一轮都正常结束，10 张发票位置正确，2 张放错目录，另 2 张都在三次读取后结束，没留下文件。四个框架使用同一份决策记录，每次决定只统计一次。
 
 原来的归档判定要求最终只有一份文件，位置和内容正确。新增的 `correct_with_one_write` 还要求这张发票恰好写入一次。两项都只看单张发票。[完整路径](NATIVE.zh-CN.md)还要核对默认值、同事设置和每轮是否正常结束。
 

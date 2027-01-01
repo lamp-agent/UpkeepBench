@@ -46,6 +46,20 @@ class InvoiceReportTests(unittest.TestCase):
         self.assertFalse(final["ok"])
         self.assertEqual(self.data["scripted"]["passed"], 4)
 
+    def test_finished_return_can_still_leave_the_invoice_missing(self):
+        paths = self.data["large"]["paths"]
+        for branch in ("kept", "sync"):
+            self.assertTrue(paths["once/" + branch]["passed"])
+            first, resumed, fresh = paths["lasting/" + branch]["phases"]
+            self.assertTrue(first["rows"][0][-1])
+            self.assertFalse(first["ok"])
+            self.assertEqual(resumed["stop"], "finish")
+            self.assertEqual(resumed["ops"], [["read", "Cedar", "Willow"]] * 3)
+            self.assertEqual(resumed["rows"][0], ["cable", "Birch/cable.txt", [], False])
+            self.assertFalse(resumed["ok"])
+            self.assertEqual(fresh["rows"][0][2], ["Cedar/travel.txt"])
+            self.assertTrue(fresh["rows"][1][-1])
+
     def test_invalid_and_budget_stops_remain_distinct(self):
         paths = self.data["granite"]["paths"]
         one, lasting = (paths[k + "/kept"]["phases"][0] for k in ("once", "lasting"))

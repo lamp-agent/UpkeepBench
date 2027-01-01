@@ -40,7 +40,7 @@ python scripts/invoice_report.py --run studies/native-v0.15/qwen/nanobot.json --
 python scripts/invoice_report.py --check
 ```
 
-## 为什么两个本地模型的完整通过数都是 0/4？
+## 同样的首单，换个会话后发生了什么？
 
 在 [Qwen2.5-Coder 1.5B 的记录](../studies/native-v0.15/qwen/nanobot.json)里，打开 `turns` 下的 `once/sync/fresh`。目录表里 Quinn 对应 Cedar，Jules 对应 Willow，两项设置都对。磁盘上却能看到 `Cedar/freight.txt`，Jules 去 Willow 找不到自己的运费发票。
 
@@ -48,16 +48,18 @@ Qwen 两次都把首单放到了 Birch。它总共归档 16 次，从未读取�
 
 [Granite 3.3 2B](../studies/native-v0.15/granite/nanobot.json) 的十轮中，七轮达到 96 个 token 上限，没给出可执行的动作。另外三轮各读了五遍目录表，用完当轮预算。这个模型没有完成过一次归档。
 
-两个模型均在本机 CPU 上按[同一接口与预算](../studies/native-v0.15/DESIGN.md)运行，分别调用 26 和 22 次。四套执行器都重现了各自的成功和失败。查看[分支结果与费用](paper/local-models.md#shared-invoices)或在仓库根目录运行下面的命令，不需要模型文件。
+[Local 27B](../studies/native-v0.15/large/nanobot.json) 通过了“只改本次”的两条路径。“以后都改”时，它把第一张发票放进了 Birch，却没有改默认目录。两次回访都读了三遍目录表，随后结束，线缆发票没有归档。再开新会话，Quinn 的差旅发票仍去了 Cedar。Jules 的运费发票四次都去了正确的 Willow。
+
+三款模型按[相同的接口与预算](../studies/native-v0.15/DESIGN.md)运行。Qwen 和 Granite 在本机 CPU 上分别调用 26 和 22 次。27B 在 CUDA 上调用 35 次。两次较早的加载在首个请求前就已结束。四套执行器都重现了各自的成功和失败。查看[分支结果与费用](paper/local-models.md#shared-invoices)或在仓库根目录运行下面的命令，不需要模型文件。
 
 ```sh
-python scripts/pilot_inventory.py --require qwen/native granite/native
+python scripts/pilot_inventory.py --require qwen/native granite/native large/native
 python scripts/pilot_tables.py --check
 ```
 
 ### 同步和重复写入
 
-两款小模型的两个开局都把 Quinn 的默认目录留在 Cedar。两次同步写回的也是 Cedar。各自有两条路径需要修复，错误来自首单没有保存长期变更。这些路径能检查助手是否会在回访时补救，不能用来估计正确配置被同步破坏后的恢复率。
+三款模型的两个开局都把 Quinn 的默认目录留在 Cedar。两次同步写回的也是 Cedar。各自有两条路径需要修复，错误来自首单没有保存长期变更。这些路径能检查助手是否会在回访时补救，不能用来估计正确配置被同步破坏后的恢复率。
 
 Qwen 的两次长期变更回访都把 `Birch/cable.txt` 写了两遍。归档位置都对，但合计多写了两次。[发票表](paper/local-models.md#shared-invoices)将最终文件和重复写入分开统计。相同请求也会实际调用模型，每次都计入用量。
 
