@@ -21,10 +21,10 @@ The two published examples form one development group. The command writes both i
 
 1. Complete [intake](INTAKE.md) with `--require-candidates`. Include development cases, resolve aliases and retain the intake receipt independently from the private opening. Each candidate run covers **all** eligible candidate groups in the commitment.
 2. Select one listed entrant, the authorized executor from intake and a separate review team. The reviewer must be distinct from the executor, custodian, entrants, owners and authors. Use private aliases. Obtain the frozen protocol's SHA-256 and the submitted version's SHA-256 before any run.
-3. Work in a restricted holder directory outside the public repository. In the commands below, `PROTOCOL_ID` and `VERSION_SHA256` contain those lowercase digests. Replace `entry-a` and `review-b` with the agreed aliases.
+3. Continue in the restricted intake directory with the frozen wheel installed. Run `python -I -m upkeepbench.release check --source SOURCE` with the full source path as in the [release guide](RELEASE.md). Use the reported `protocol_id` for `PROTOCOL_ID`. Retain `release_id` separately. `VERSION_SHA256` is the digest of the entrant's submission. Replace both dollar-prefixed variables with their lowercase digests, and `entry-a` and `review-b` with the agreed aliases.
 
 ```sh
-python -m upkeepbench.blind plan manifest.json --materials materials --receipt retained/intake.json --opening local/opening.json --protocol-id "$PROTOCOL_ID" --version-sha256 "$VERSION_SHA256" --entrant entry-a --reviewer review-b --private-plan local/plan.json --plan retained/plan.json
+python -I -m upkeepbench.blind plan manifest.json --materials materials --receipt retained/intake.json --opening local/opening.json --protocol-id "$PROTOCOL_ID" --version-sha256 "$VERSION_SHA256" --entrant entry-a --reviewer review-b --private-plan local/plan.json --plan retained/plan.json
 ```
 
 The private plan binds the version, roles, coverage, branch budget, rules, creation time and random salt to the intake commitment. Keep it private. Have a separate party retain the public plan **before** the executor starts. Preserve the original ledgers and traces in a write-once archive. Local timestamps and digests alone cannot establish who ran a test, when it was registered or whether any prior attempts were withheld.
@@ -52,9 +52,11 @@ Each row contains `case_id`, `branch`, `attempt` set to the integer `1`, `trace_
 ## Reconcile and inspect
 
 ```sh
-python -m upkeepbench.blind reconcile manifest.json --materials materials --receipt retained/intake.json --opening local/opening.json --private-plan local/plan.json --plan retained/plan.json --execution local/executor.json --review local/reviewer.json --out summary.json
-python -m upkeepbench.blind check summary.json --plan retained/plan.json
+python -I -m upkeepbench.blind reconcile manifest.json --materials materials --receipt retained/intake.json --opening local/opening.json --private-plan local/plan.json --plan retained/plan.json --execution local/executor.json --review local/reviewer.json --out summary.json
+python -I -m upkeepbench.blind check summary.json --plan retained/plan.json
 ```
+
+With permission after disclosure review, copy `retained/plan.json` to the review packet as `plan.json` and `summary.json` as `evaluation.json`.
 
 The holder rechecks intake before and after scoring. Development material is excluded. A second check recognizes copies of development JSON and the two published fixtures after reformatting or a change to the top-level case label. More distant rewrites still require human lineage review.
 

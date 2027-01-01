@@ -50,6 +50,9 @@ jobs:
         if: matrix.python == '3.12'
       - run: python -I -m upkeepbench.reproduction verify runs/receipt.json
         if: matrix.python == '3.12'
+      - name: Verify that six local example files still leave outside evidence pending
+        if: matrix.python == '3.12'
+        run: python -I scripts/rehearse_handoff.py --receipt runs/receipt.json
       - run: python -m upkeepbench demo
       - run: python -m upkeepbench doctor
       - run: python -m upkeepbench init runs/agent.py

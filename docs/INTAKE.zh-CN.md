@@ -60,6 +60,18 @@ python -m upkeepbench.intake verify examples/contributions/manifest.json --mater
 
 退出码 `0` 表示本地检查完成。`1` 表示存在被阻挡的组、要求候选却没有候选，或重新计算的承诺与存档不符。`2` 表示输入结构不合法、授权记录不足、材料过期或文件读写失败。
 
+## 在私有目录核对获授权的候选材料
+
+先按[复现指南](REPRODUCTION.zh-CN.md)安装指定版本的 wheel。保管方在公开仓库之外的受控目录中准备 `manifest.json`、`materials/` 和两个空目录 `local/`、`retained/`。使用虚拟环境的解释器，顺序执行以下命令。先看 `local/groups.json`，确认没有需要处理的关联组，再运行第二条。
+
+```sh
+python -I -m upkeepbench.intake check manifest.json --materials materials --require-candidates --local-plan local/groups.json
+python -I -m upkeepbench.intake commit manifest.json --materials materials --require-candidates --out retained/intake.json --opening local/opening.json
+python -I -m upkeepbench.intake verify manifest.json --materials materials --require-candidates --receipt retained/intake.json --opening local/opening.json
+```
+
+[盲测计划](BLIND.zh-CN.md)沿用这些文件名。只将已获准用于审阅的 `retained/intake.json` 复制为证据目录里的 `inventory.json`。
+
 ## 交给独立执行者
 
 运行前，保管方核实原始依据和历史清单是否完整，离线保管开封文件，提前把公开承诺交给独立一方留存。执行者从该处取得原始承诺，分别在评测前后对同一份冻结清单运行 `verify`。它会重新核对材料、计算分组，再比较完整的承诺文件。清单中的无序列表会被排序，缺省项按上面的约定处理。材料文件逐字节核对。重新运行 `commit` 会生成新的 32 字节随机值，因此得到不同的摘要。

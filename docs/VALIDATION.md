@@ -6,7 +6,7 @@ A first order can succeed even when the assistant leaves a broken default behind
 
 ## Prospective workflow
 
-Use Python 3.10 or later from the repository root. Each cohort has one cutoff and one follow-up window.
+Conduct real follow-up in a **restricted directory outside the public repository**. Install the frozen wheel as in the [reproduction guide](REPRODUCTION.md) and use its virtual environment's Python below. Keep predictions, individual outcomes and the opening in this restricted directory. Each cohort has one cutoff and one follow-up window. The [public handoff exercise](RELEASE.md) needs no private data.
 
 1. The custodian records permission, removes identifying details and assigns stable event and root tokens. Group related events under the same root before looking at results. Use a single event for retries or multiple reports of the same incident.
 2. Freeze the cohort, probability mappings and a constant reference forecast for each endpoint. Retain the public receipt with an independent party before observing outcomes. A local date or digest cannot certify the time of that handoff. A follow-up cohort may differ from a blind evaluation cohort. Review event and root overlap with development, calibration and blind evaluation separately.
@@ -14,13 +14,13 @@ Use Python 3.10 or later from the repository root. Each cohort has one cutoff an
 4. Review small-cell disclosure risk before sharing any aggregates. The recipient needs only the original receipt and summary for `check`.
 
 ```sh
-python -m upkeepbench.validation freeze predictions.json --receipt forecast.json --opening opening.json
-python -m upkeepbench.validation evaluate predictions.json outcomes.json --receipt forecast.json --opening opening.json --out summary.json
-python -m upkeepbench.validation verify predictions.json outcomes.json summary.json --receipt forecast.json --opening opening.json
-python -m upkeepbench.validation check summary.json --receipt forecast.json
+python -I -m upkeepbench.validation freeze predictions.json --receipt forecast.json --opening opening.json
+python -I -m upkeepbench.validation evaluate predictions.json outcomes.json --receipt forecast.json --opening opening.json --out followup.json
+python -I -m upkeepbench.validation verify predictions.json outcomes.json followup.json --receipt forecast.json --opening opening.json
+python -I -m upkeepbench.validation check followup.json --receipt forecast.json
 ```
 
-The two output commands create new files. `opening.json` contains a private random nonce. Public files contain aggregate counts, scores and digests. The command line prints a short aggregate receipt.
+The two output commands create new files. `opening.json` contains a private random nonce. Public files contain aggregate counts, scores and digests. The command line prints a short aggregate receipt. Only `forecast.json` and `followup.json` belong in the review packet after disclosure review and permission.
 
 ## Input contract
 

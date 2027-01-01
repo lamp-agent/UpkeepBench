@@ -39,7 +39,7 @@ To verify the bundle from a matching trusted checkout, replace `ARCHIVE` with th
 python scripts/offline_kit.py check ARCHIVE --sha256 DIGEST
 ```
 
-With only the ZIP, first compare its SHA-256 with the retained value using `Get-FileHash` or `sha256sum`. Extract the entire folder and follow `START.md`. It includes both installation commands and browser examples. Each recipient produces a fresh receipt. The kit contains no prefilled operator results.
+With only the ZIP, first compare its SHA-256 with the retained value using `Get-FileHash` or `sha256sum`. Extract the entire folder and follow `START.md`. It includes both installation commands and browser examples. Each recipient produces a fresh receipt. The kit contains no prefilled operator results. To see how the public examples are handled during review, run the optional [handoff rehearsal](RELEASE.md#rehearse-a-handoff-with-public-data) in the same environment.
 
 ## Start from the wheel
 

@@ -32,6 +32,24 @@ Text uses LF line endings for hashing. Binary figures are compared byte for byte
 
 To propose a revision, stage the public changes, then run `python scripts/protocol_lock.py --out runs/proposed.json`. Inspect the path and digest changes. After accepting the proposal as `upkeepbench/release/protocol.json`, stage it and run `python scripts/protocol_lock.py --check`. Keep changes to the protocol distinct from later documentation or results. Retain historical locks through the commit history. Recollect affected studies under a new design when their scientific contract changes.
 
+## Rehearse a handoff with public data
+
+Install the matching wheel as in the [reproduction guide](REPRODUCTION.md). From the source root run the command below using that virtual environment's Python. The extracted offline kit also gives the paths in `START.md`.
+
+```sh
+python -I scripts/rehearse_handoff.py
+```
+
+The script checks the installation against the source, then assembles six temporary documents. One comes from running the controls locally, three from the two public cases and two from a constructed follow-up. Supply `--receipt PATH` to reuse an existing local reproduction receipt for this version. The release command still runs all five controls. The temporary directory is cleaned up on exit. The exercise needs no model, network, private cases or outside references.
+
+**A successful rehearsal exits 0 after the release check exits 1.** Look for `mode=local_rehearsal` and `state=evidence_missing`. The public run remains a rehearsal, the constructed observations remain examples and the review index is missing. `receipt_replayed` establishes that the local results agree. A reviewer still needs to establish who performed the work and their independence. The script creates no `review.json`.
+
+## Freeze the build under review
+
+Before registration, retain the candidate commit, source, offline kit, package version, `protocol_id`, `release_id` and archive digest. RC1 and RC2 are review stages for the same build. The package version stays fixed.
+
+Reproduction and follow-up require that exact version even when the protocol stays the same. If the version changes, retain earlier evidence with its original build and repeat reproduction. Register any new forecasts before observing outcomes. Preserve the original predictions. A documentation edit also changes `release_id`, so reassess which distribution a review index covers.
+
 ## Prepare the evidence privately
 
 The custodian works outside the public repository. Review disclosure risk even for aggregate results. Keep authorization records, case text, keys, salts, openings, private plans, event-level records and traces with their owners. Only approved summaries go into a dedicated directory, one JSON document per file, each at most 1 MiB.

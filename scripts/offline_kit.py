@@ -158,6 +158,16 @@ python3 -m venv .venv
 Check the [expected outcomes](src/docs/REPRODUCTION.md) and review your local receipt before sharing it.
 请对照[预期结果](src/docs/REPRODUCTION.zh-CN.md)，分享前先审阅本地生成的收据。
 
+## Optional handoff rehearsal · 可选交接演练
+
+Use the same virtual environment. The [rehearsal](src/docs/RELEASE.md) succeeds when the release check still reports missing evidence.
+使用相同的虚拟环境。[演练](src/docs/RELEASE.zh-CN.md)成功时，发布检查仍会列出缺少的外部材料。
+
+- Windows · `.\.venv\Scripts\python.exe -I src\scripts\rehearse_handoff.py --receipt receipt.json`
+- Linux / macOS · `.venv/bin/python -I src/scripts/rehearse_handoff.py --receipt receipt.json`
+
+## Identifiers · 标识
+
 - Protocol `{lock["protocol_id"]}`
 - Distribution `{lock["release_id"]}`
 - Wheel SHA-256 `{digest}`

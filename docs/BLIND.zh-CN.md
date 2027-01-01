@@ -21,10 +21,10 @@ python -m upkeepbench.blind check runs/blind/example/summary.json --plan runs/bl
 
 1. 按照[案例收集流程](INTAKE.zh-CN.md)使用 `--require-candidates` 核对材料。清单中要包含开发记录、统一后的别名和关联关系。公开的材料承诺与私有的 opening 文件分开保存。每次候选评测必须覆盖该承诺里的**全部候选组**。
 2. 选定清单中的一个参评方、已获授权的执行方和另一个复核团队。复核方要与执行方、保管方、所有参评方、材料所有者和作者分开。均使用内部代号。执行前取得冻结协议与参评版本各自的 SHA-256 摘要。
-3. 进入公开仓库之外、限制访问的保管目录。下面的 `PROTOCOL_ID` 和 `VERSION_SHA256` 分别代表上述两个小写摘要。把 `entry-a` 和 `review-b` 替换为约定的代号。
+3. 在案例收集时的受控目录继续操作，用虚拟环境中安装的冻结版本。按[发布核对](RELEASE.zh-CN.md)运行 `python -I -m upkeepbench.release check --source SOURCE`，将 `SOURCE` 换成完整源码路径。下面的 `PROTOCOL_ID` 取输出的 `protocol_id`，`release_id` 另行留存。`VERSION_SHA256` 填参评程序的摘要。将下方两个以 `$` 开头的变量换成实际的小写摘要，`entry-a` 和 `review-b` 换成约定的代号。
 
 ```sh
-python -m upkeepbench.blind plan manifest.json --materials materials --receipt retained/intake.json --opening local/opening.json --protocol-id "$PROTOCOL_ID" --version-sha256 "$VERSION_SHA256" --entrant entry-a --reviewer review-b --private-plan local/plan.json --plan retained/plan.json
+python -I -m upkeepbench.blind plan manifest.json --materials materials --receipt retained/intake.json --opening local/opening.json --protocol-id "$PROTOCOL_ID" --version-sha256 "$VERSION_SHA256" --entrant entry-a --reviewer review-b --private-plan local/plan.json --plan retained/plan.json
 ```
 
 私有计划将版本、角色、覆盖范围、分支预算、评分规则、创建时间和随机值与材料承诺绑定。**执行前**请另一方独立留存公开计划。原始账目和过程证据要放在不可覆盖的存储中。本地文件的时间和摘要无法单独证明执行身份、登记时点，也无法排除有更早的尝试未被上报。
@@ -52,11 +52,11 @@ python -m upkeepbench.blind plan manifest.json --materials materials --receipt r
 ## 对账并查看汇总
 
 ```sh
-python -m upkeepbench.blind reconcile manifest.json --materials materials --receipt retained/intake.json --opening local/opening.json --private-plan local/plan.json --plan retained/plan.json --execution local/executor.json --review local/reviewer.json --out summary.json
-python -m upkeepbench.blind check summary.json --plan retained/plan.json
+python -I -m upkeepbench.blind reconcile manifest.json --materials materials --receipt retained/intake.json --opening local/opening.json --private-plan local/plan.json --plan retained/plan.json --execution local/executor.json --review local/reviewer.json --out summary.json
+python -I -m upkeepbench.blind check summary.json --plan retained/plan.json
 ```
 
-保管方在计分前后重新核对材料承诺。开发组不进入候选评测。额外的内容检查可以识别调整格式、调换键顺序或更改顶层案例代号的开发 JSON 副本，包括上述两个公开样例。改写幅度更大的材料仍需人工追溯来源。
+经授权和披露审查后，把 `retained/plan.json` 原样复制为证据目录里的 `plan.json`，把 `summary.json` 复制为 `evaluation.json`。保管方在计分前后重新核对材料承诺。开发组不进入候选评测。额外的内容检查可以识别调整格式、调换键顺序或更改顶层案例代号的开发 JSON 副本，包括上述两个公开样例。改写幅度更大的材料仍需人工追溯来源。
 
 **协议无效时不出汇总。** 重复键、缺失或额外分支、重复尝试、复用过程记录、角色冲突、承诺变更、两方账目不一致都属于这种情况。工具核对每份账的计划和角色等头部信息后，会先将首份账保存在私有计划旁的 `first-ROLE-PLANHASH.json` 中，再核对各行。换行序不影响结果。即使首次对账失败，也不能给同一计划的同一角色换账。保留原始尝试与争议材料，交由外部流程处理。
 

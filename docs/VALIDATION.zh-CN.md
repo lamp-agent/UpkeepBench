@@ -6,7 +6,7 @@
 
 ## 如何组织一次回访
 
-在仓库根目录使用 Python 3.10 或更高版本运行。同一批事件共用一个预测截止日和一个回访窗口。
+真实回访由材料保管人在**公开仓库外的受控目录**中完成。按[复现指南](REPRODUCTION.zh-CN.md)安装冻结版本的 wheel，以下 `python` 使用该虚拟环境的解释器。预测、原始结果、开启文件都留在这个目录。每批事件共用一个预测截止日和一个回访窗口。先熟悉流程可用[公开交接演练](RELEASE.zh-CN.md)，无需任何私人数据。
 
 1. 保管人核实授权，去除身份信息，为每个事件和来源组指定稳定的代号。相关事件提前归入同一组。同一事件的重试或多次上报只留一条。
 2. 冻结回访对象、分数到概率的换算方式，以及每个结果的固定基线预测。观察后续结果前，将公开收据交给独立保管人留存。本地日期和摘要无法证明实际交接时间。回访对象可以与盲测对象不同。负责人需分别核对回访与开发、校准、盲测材料在事件和来源组上有多少重合。
@@ -14,13 +14,13 @@
 4. 对外分享前，先审查小组汇总是否可能暴露个人信息。接收方仅凭原先保存的收据和汇总文件就能运行 `check`。
 
 ```sh
-python -m upkeepbench.validation freeze predictions.json --receipt forecast.json --opening opening.json
-python -m upkeepbench.validation evaluate predictions.json outcomes.json --receipt forecast.json --opening opening.json --out summary.json
-python -m upkeepbench.validation verify predictions.json outcomes.json summary.json --receipt forecast.json --opening opening.json
-python -m upkeepbench.validation check summary.json --receipt forecast.json
+python -I -m upkeepbench.validation freeze predictions.json --receipt forecast.json --opening opening.json
+python -I -m upkeepbench.validation evaluate predictions.json outcomes.json --receipt forecast.json --opening opening.json --out followup.json
+python -I -m upkeepbench.validation verify predictions.json outcomes.json followup.json --receipt forecast.json --opening opening.json
+python -I -m upkeepbench.validation check followup.json --receipt forecast.json
 ```
 
-生成收据和汇总时只会新建文件。`opening.json` 保存私密随机数。公开文件仅含汇总计数、分数和摘要等研究信息。命令行仅打印简要收据。
+生成收据和汇总时只会新建文件。`opening.json` 保存私密随机数。公开文件仅含汇总计数、分数和摘要等研究信息。命令行仅打印简要收据。经授权和披露审查后，只有 `forecast.json` 和 `followup.json` 供整理审阅材料时使用。
 
 ## 输入约定
 

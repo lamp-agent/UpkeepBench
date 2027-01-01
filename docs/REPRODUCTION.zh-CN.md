@@ -39,7 +39,7 @@ python scripts/offline_kit.py build --wheels ../upkeep-wheels --out ../handoff
 python scripts/offline_kit.py check ARCHIVE --sha256 DIGEST
 ```
 
-只有 ZIP 时，先用 `Get-FileHash` 或 `sha256sum` 对照留存的摘要，再完整解压，按 `START.md` 的命令安装和复跑。里面还有三个可直接打开的浏览器示例。复现收据由接收方实际运行后生成。
+只有 ZIP 时，先用 `Get-FileHash` 或 `sha256sum` 对照留存的摘要，再完整解压，按 `START.md` 的命令安装和复跑。里面还有三个可直接打开的浏览器示例。复现收据由接收方实际运行后生成。用相同环境运行可选的[交接演练](RELEASE.zh-CN.md#用公开材料演练一次交接)，可以查看六份本机材料还缺哪些外部证据。
 
 ## 从 wheel 安装
 

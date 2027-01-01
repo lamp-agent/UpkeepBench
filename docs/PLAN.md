@@ -37,7 +37,7 @@ The next research question is whether the complete maintenance result predicts r
 | 1.0 RC2 | A prior commitment to private cases, exposure history, the first attempt under the agreed budget, separate judgments on the same traces, disagreements and overruns. | An authorized custodian, executor and independent reviewer following the [blind protocol](BLIND.md). |
 | 1.0 | Forecasts retained before observation, actual later outcomes, permission and redaction records, missing data analysis and an explicit review decision. | People with permission to observe real events, assess outcomes without seeing predictions, and decide which claims the evidence supports. |
 
-These are review stages. Begin prospective follow-up early enough to observe the agreed window. Reassess comparability if a prompt, task, budget, sample or scoring rule changes. The [release command](RELEASE.md) can identify missing materials and prepare an index for review. Authority to publish remains with the responsible people.
+RC1 and RC2 are review stages of the same frozen build. Retain the package version, commit and offline kit before registering the study. Reproduction and follow-up require the exact package version even if the `protocol_id` stays the same. Start prospective follow-up early enough to observe the agreed window once the build is fixed and permission is in place. Reassess comparability if a prompt, task, budget, sample or scoring rule changes. The [release command](RELEASE.md) can identify missing materials and prepare an index for review. Authority to publish remains with the responsible people.
 
 ## What to add next
 

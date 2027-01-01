@@ -60,6 +60,18 @@ For a candidate inventory add a top-level `custody` object. Its `entrants` field
 
 Exit code `0` means the requested local check completed. Code `1` indicates a blocked group, no required candidate or a receipt mismatch. Code `2` indicates invalid input, insufficient permission records, stale materials or a file error.
 
+## Check authorized candidates privately
+
+Install the agreed wheel using the [reproduction guide](REPRODUCTION.md). In a restricted location outside the public checkout, the custodian prepares `manifest.json`, `materials/` and two empty directories, `local/` and `retained/`. Use the virtual environment's Python. Inspect `local/groups.json` and resolve blocked groups before the second command.
+
+```sh
+python -I -m upkeepbench.intake check manifest.json --materials materials --require-candidates --local-plan local/groups.json
+python -I -m upkeepbench.intake commit manifest.json --materials materials --require-candidates --out retained/intake.json --opening local/opening.json
+python -I -m upkeepbench.intake verify manifest.json --materials materials --require-candidates --receipt retained/intake.json --opening local/opening.json
+```
+
+The [evaluation plan](BLIND.md) uses these file names. Only the approved `retained/intake.json` is copied to the review packet as `inventory.json`.
+
 ## Independent verification
 
 Before a run, the custodian checks the underlying documents and inventory coverage, then keeps the opening offline and deposits the public receipt with an independent party. The executor obtains that original receipt separately. Run `verify` before and after evaluation against the same frozen inputs. It checks the material files again, recomputes the split and compares the whole receipt. It sorts unordered lists and fills the documented defaults in the manifest. Material bytes must match exactly. A fresh commitment uses a new 32-byte random opening and produces a different digest.
