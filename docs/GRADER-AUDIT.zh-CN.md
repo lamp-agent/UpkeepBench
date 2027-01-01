@@ -77,9 +77,12 @@ python scripts/audit_orders.py --run runs/qwen-audit.json
 
 ```sh
 python scripts/audit_weekly.py --check
+python scripts/weekly_changes.py --check
 python -m upkeepbench.joint run --cold --policy rollback --case rewind-all --out runs/calendar.json
 python scripts/audit_weekly.py --run runs/calendar.json
 ```
+
+第二条命令核对[同一份周报决策的四种重放](JOINT-PILOT.zh-CN.md)，逐个比较两位收件人的 338 个时点，检查动作改写范围、投递时间、地址、排程和回执。各次重放的统计只用于分析改动后果。
 
 复核[模型精简记录](JOINT-PILOT.zh-CN.md)可用 `--pilot 文件名`。生成[模型数据表](paper/local-models.md)时，周报也会经过这套核对。这次比较覆盖看得见的业务结果。授权、查阅依据和重启稳定性由原服务另行检查。两套程序使用相同的公开业务事实，属于项目内部核对。
 

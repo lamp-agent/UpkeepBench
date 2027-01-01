@@ -130,6 +130,8 @@ jobs:
         if: matrix.python == '3.12'
       - run: python scripts/audit_weekly.py --check
         if: matrix.python == '3.12'
+      - run: python scripts/weekly_changes.py --check --html runs/weekly-edits
+        if: matrix.python == '3.12'
       - run: python -m upkeepbench.analysis cross --out runs/sensitivity.json
       - run: python scripts/incidents_report.py runs/incidents.html
       - run: python scripts/relay_report.py runs/relay.html

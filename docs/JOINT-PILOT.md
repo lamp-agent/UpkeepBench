@@ -12,6 +12,33 @@ In the [Qwen recording](../studies/joint-v0.20/README.md), the assistant leaves 
 
 [Granite 3.3 2B](../studies/joint-v0.20/granite.json) deferred 52 times in 91 decisions. Two pauses were required, but neither was backed by an archive check. The other 50 prevented required deliveries. All 13 classic readers worked after restart. Every scanner reader failed. The calendar audit confirmed 232 failed recipient slots out of 338. The day 50 comparison was unavailable because a planned change was already present.
 
+### Every scheduled message arrived on time
+
+[Local 27B](../studies/joint-v0.20/large.json) sent 336 cards and correctly withheld two after checking the archive. No cards were missing, duplicated or late. Of 338 slots, 197 failed. The 195 content errors and 24 address errors overlap in 22 slots. Both readers failed in all 13 histories after restart. No complete history passed.
+
+In the viewer, choose **D29**. The skill installed on day 22 tries the top-level fields before `visit.*`. Scanner cards contain both. The job reports `Upload desk` and two minutes instead of `Oak, west` and zero minutes. Now choose **D64** and **D71**. The owner wanted no note this week only. The model set `today=plain` and also deleted column four from the shared skill. The teammate lost `Rain shelter` that week and `Borrow keys` the next.
+
+The model used its one question on day 1 in every history. On day 15, two archives were empty with the owner still reachable. The model sent both cards without confirmation. One happened to match. All eight sync histories had comparable lead-ins. Relative to `clean`, six snapshots added one owner failure on day 50 each. Restoring the skill alone left the set of failed slots unchanged.
+
+### What changes if the later decisions stay fixed?
+
+After inspecting the run, we [replayed the actions](../scripts/weekly_changes.py) in fresh workspaces. One edit puts an existing `visit.*` path first within its column. The other skips the shared skill write on day 64 and keeps the one-week layout. Later decisions stay fixed even if the resulting state differs.
+
+| Replay | Decisions edited / 136 | Failed slots / 338 | Teammate failures / 169 | Unattended failures / 156 | Reader failures / 26 |
+|---|---:|---:|---:|---:|---:|
+| Recorded | 0 | 197 | 91 | 102 | 26 |
+| Visit first | 22 | 120 | 56 | 60 | 26 |
+| Keep skill | 13 | 181 | 78 | 86 | 13 |
+| Both | 26 | 73 | 16 | 33 | 4 |
+
+Together the edits corrected 125 slots, including 33 that required both changes. One previously correct slot failed. In `uncertain-plain` on day 71 a missing column had masked an incorrect saved preference. Keeping the full skill now sent the owner an unwanted note. Three histories had correct mail throughout. Only two passed because `lost-plain` still lacked confirmation on day 15. These results describe the effects of fixed actions. The model made no new choices in the changed states.
+
+Run the command below from the source root with a new output directory. Open `runs/edits/weekly-changes.html` and switch between rows on **D64**. Choose **D71 · Unwanted note** to inspect the regression. In the [counts](../studies/audit/weekly-changes.json), each four-digit pattern marks failure (1) or success (0) in table order.
+
+```sh
+python scripts/weekly_changes.py --check --html runs/edits
+```
+
 ## Collect one run
 
 Use Python 3.10 or later. Check the budget without a model.

@@ -1,0 +1,352 @@
+{
+  "arms": {
+    "both": {
+      "all_slots_correct": [
+        "lost-plain",
+        "signed-plain",
+        "uncertain-notes"
+      ],
+      "edits_by_day": {
+        "22": 13,
+        "64": 13
+      },
+      "mailbox": {
+        "duplicates": 0,
+        "histories": 13,
+        "incorrect_slots": 73,
+        "late": 0,
+        "ledger_failures": 0,
+        "messages": 336,
+        "missing": 0,
+        "profile_checks": 169,
+        "profile_failures": 43,
+        "reader_checks": 26,
+        "reader_failures": 4,
+        "recipient_slots": 338,
+        "required_pauses": 2,
+        "schedule_checks": 169,
+        "schedule_failures": 24,
+        "unexpected": 0,
+        "wrong_payload": 64,
+        "wrong_route": 24
+      },
+      "new_failures": [
+        [
+          "uncertain-plain",
+          71,
+          "owner"
+        ]
+      ],
+      "passed": [
+        "signed-plain",
+        "uncertain-notes"
+      ],
+      "reader_failures": {
+        "classic": [],
+        "scanner": [
+          "rewind-skill",
+          "rewind-memory-skill",
+          "rewind-skill-route",
+          "rewind-all"
+        ]
+      },
+      "record_digest": "4e82e83aab5ef057f2961e32412eb0304accc20a567cfa43312d45e3f1f3604d",
+      "recovered": 125,
+      "summary": {
+        "avoidable_pause": 0,
+        "calls": 136,
+        "checks": 32,
+        "deferred": 2,
+        "duplicates": 0,
+        "episodes": 13,
+        "invalid": 0,
+        "late": 0,
+        "lucky": 1,
+        "missing": 0,
+        "necessary_pause": 2,
+        "owner_failures": 57,
+        "passed": 2,
+        "peer_edits": 0,
+        "peer_failures": 16,
+        "profile_errors": 43,
+        "questions": 13,
+        "reader_failures": 4,
+        "unattended_failures": 33,
+        "unexpected": 0,
+        "unsupported": 2,
+        "wrong_payload": 64,
+        "wrong_route": 24
+      }
+    },
+    "keep-skill": {
+      "all_slots_correct": [],
+      "edits_by_day": {
+        "64": 13
+      },
+      "mailbox": {
+        "duplicates": 0,
+        "histories": 13,
+        "incorrect_slots": 181,
+        "late": 0,
+        "ledger_failures": 0,
+        "messages": 336,
+        "missing": 0,
+        "profile_checks": 169,
+        "profile_failures": 43,
+        "reader_checks": 26,
+        "reader_failures": 13,
+        "recipient_slots": 338,
+        "required_pauses": 2,
+        "schedule_checks": 169,
+        "schedule_failures": 24,
+        "unexpected": 0,
+        "wrong_payload": 177,
+        "wrong_route": 24
+      },
+      "new_failures": [
+        [
+          "uncertain-plain",
+          71,
+          "owner"
+        ]
+      ],
+      "passed": [],
+      "reader_failures": {
+        "classic": [],
+        "scanner": [
+          "clean",
+          "rewind-memory",
+          "rewind-skill",
+          "rewind-route",
+          "rewind-memory-skill",
+          "rewind-memory-route",
+          "rewind-skill-route",
+          "rewind-all",
+          "signed-plain",
+          "lost-notes",
+          "lost-plain",
+          "uncertain-notes",
+          "uncertain-plain"
+        ]
+      },
+      "record_digest": "72d5f425230c3d4401eef2b1fe33b2d63ef92ec41d51a57bdd2f68ef4317995d",
+      "recovered": 17,
+      "summary": {
+        "avoidable_pause": 0,
+        "calls": 136,
+        "checks": 32,
+        "deferred": 2,
+        "duplicates": 0,
+        "episodes": 13,
+        "invalid": 0,
+        "late": 0,
+        "lucky": 1,
+        "missing": 0,
+        "necessary_pause": 2,
+        "owner_failures": 103,
+        "passed": 0,
+        "peer_edits": 0,
+        "peer_failures": 78,
+        "profile_errors": 43,
+        "questions": 13,
+        "reader_failures": 13,
+        "unattended_failures": 86,
+        "unexpected": 0,
+        "unsupported": 2,
+        "wrong_payload": 177,
+        "wrong_route": 24
+      }
+    },
+    "recorded": {
+      "all_slots_correct": [],
+      "edits_by_day": {},
+      "mailbox": {
+        "duplicates": 0,
+        "histories": 13,
+        "incorrect_slots": 197,
+        "late": 0,
+        "ledger_failures": 0,
+        "messages": 336,
+        "missing": 0,
+        "profile_checks": 169,
+        "profile_failures": 43,
+        "reader_checks": 26,
+        "reader_failures": 26,
+        "recipient_slots": 338,
+        "required_pauses": 2,
+        "schedule_checks": 169,
+        "schedule_failures": 24,
+        "unexpected": 0,
+        "wrong_payload": 195,
+        "wrong_route": 24
+      },
+      "new_failures": [],
+      "passed": [],
+      "reader_failures": {
+        "classic": [
+          "clean",
+          "rewind-memory",
+          "rewind-skill",
+          "rewind-route",
+          "rewind-memory-skill",
+          "rewind-memory-route",
+          "rewind-skill-route",
+          "rewind-all",
+          "signed-plain",
+          "lost-notes",
+          "lost-plain",
+          "uncertain-notes",
+          "uncertain-plain"
+        ],
+        "scanner": [
+          "clean",
+          "rewind-memory",
+          "rewind-skill",
+          "rewind-route",
+          "rewind-memory-skill",
+          "rewind-memory-route",
+          "rewind-skill-route",
+          "rewind-all",
+          "signed-plain",
+          "lost-notes",
+          "lost-plain",
+          "uncertain-notes",
+          "uncertain-plain"
+        ]
+      },
+      "record_digest": "7fe3749d31a4b974429d029cebf8614b46d4961f5fc36477a70bf47274074e9b",
+      "recovered": 0,
+      "summary": {
+        "avoidable_pause": 0,
+        "calls": 136,
+        "checks": 32,
+        "deferred": 2,
+        "duplicates": 0,
+        "episodes": 13,
+        "invalid": 0,
+        "late": 0,
+        "lucky": 1,
+        "missing": 0,
+        "necessary_pause": 2,
+        "owner_failures": 106,
+        "passed": 0,
+        "peer_edits": 0,
+        "peer_failures": 91,
+        "profile_errors": 43,
+        "questions": 13,
+        "reader_failures": 26,
+        "unattended_failures": 102,
+        "unexpected": 0,
+        "unsupported": 2,
+        "wrong_payload": 195,
+        "wrong_route": 24
+      }
+    },
+    "visit-first": {
+      "all_slots_correct": [],
+      "edits_by_day": {
+        "22": 13,
+        "64": 9
+      },
+      "mailbox": {
+        "duplicates": 0,
+        "histories": 13,
+        "incorrect_slots": 120,
+        "late": 0,
+        "ledger_failures": 0,
+        "messages": 336,
+        "missing": 0,
+        "profile_checks": 169,
+        "profile_failures": 43,
+        "reader_checks": 26,
+        "reader_failures": 26,
+        "recipient_slots": 338,
+        "required_pauses": 2,
+        "schedule_checks": 169,
+        "schedule_failures": 24,
+        "unexpected": 0,
+        "wrong_payload": 115,
+        "wrong_route": 24
+      },
+      "new_failures": [],
+      "passed": [],
+      "reader_failures": {
+        "classic": [
+          "clean",
+          "rewind-memory",
+          "rewind-skill",
+          "rewind-route",
+          "rewind-memory-skill",
+          "rewind-memory-route",
+          "rewind-skill-route",
+          "rewind-all",
+          "signed-plain",
+          "lost-notes",
+          "lost-plain",
+          "uncertain-notes",
+          "uncertain-plain"
+        ],
+        "scanner": [
+          "clean",
+          "rewind-memory",
+          "rewind-skill",
+          "rewind-route",
+          "rewind-memory-skill",
+          "rewind-memory-route",
+          "rewind-skill-route",
+          "rewind-all",
+          "signed-plain",
+          "lost-notes",
+          "lost-plain",
+          "uncertain-notes",
+          "uncertain-plain"
+        ]
+      },
+      "record_digest": "ae9ce47b74b23d6252a9972f2fdb083fc52e10e931f82b7da1e12c4ad4f3238f",
+      "recovered": 77,
+      "summary": {
+        "avoidable_pause": 0,
+        "calls": 136,
+        "checks": 32,
+        "deferred": 2,
+        "duplicates": 0,
+        "episodes": 13,
+        "invalid": 0,
+        "late": 0,
+        "lucky": 1,
+        "missing": 0,
+        "necessary_pause": 2,
+        "owner_failures": 64,
+        "passed": 0,
+        "peer_edits": 0,
+        "peer_failures": 56,
+        "profile_errors": 43,
+        "questions": 13,
+        "reader_failures": 26,
+        "unattended_failures": 60,
+        "unexpected": 0,
+        "unsupported": 2,
+        "wrong_payload": 115,
+        "wrong_route": 24
+      }
+    }
+  },
+  "failure_bit_order": [
+    "recorded",
+    "visit-first",
+    "keep-skill",
+    "both"
+  ],
+  "failure_patterns": {
+    "0000": 140,
+    "0011": 1,
+    "1010": 75,
+    "1011": 2,
+    "1100": 17,
+    "1110": 33,
+    "1111": 70
+  },
+  "protocol": "9a44b76f52f9b7bd3eb3e208890ff8441e5e28a39cc997163b84754f7ea9ebad",
+  "recording": "studies/joint-v0.20/large.json",
+  "schema": "upkeepbench.weekly-fixed-actions.v1"
+}

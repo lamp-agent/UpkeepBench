@@ -77,9 +77,12 @@ The [recorded totals](../studies/audit/weekly.json) show why a count of sent mes
 
 ```sh
 python scripts/audit_weekly.py --check
+python scripts/weekly_changes.py --check
 python -m upkeepbench.joint run --cold --policy rollback --case rewind-all --out runs/calendar.json
 python scripts/audit_weekly.py --run runs/calendar.json
 ```
+
+The second command checks [four replays of one recorded sequence](JOINT-PILOT.md) across the same 338 slots. It checks the scope of the edits and holds delivery times, addresses, schedules and receipts fixed. Counts describe the effects of the edits.
 
 Use `--pilot FILE` for a compact [model recording](JOINT-PILOT.md). The same audit runs when building the weekly [model tables](paper/local-models.md). Agreement here covers observable results. The service separately checks permission, access to evidence and restart stability. This project-internal comparison reuses the same public business facts.
 

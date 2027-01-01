@@ -39,6 +39,9 @@ MOMENTS = (
     ("Qwen", "clean", "8", "owner", "下周多发备注", "Extra note next week"),
     ("Granite", "uncertain-plain", "15", "owner", "未查档便暂缓", "Unchecked pause"),
     ("Granite", "rewind-all", "50", "owner", "同步改了什么", "What sync changed"),
+    ("Local 27B", "clean", "29", "owner", "走访地变成上传点", "Wrong visit site"),
+    ("Local 27B", "clean", "64", "peer", "同事也丢了备注", "Teammate loses note"),
+    ("Local 27B", "clean", "71", "peer", "下周仍缺备注", "Note still missing"),
 )
 
 
@@ -55,30 +58,73 @@ def load(root):
         if path.exists():
             _, _, result = pilot_tables.load_panel(root, key, "joint", weights)
             runs[pilot_tables.LABELS[key]] = result
-    if "Qwen" not in runs or "Granite" not in runs:
-        raise ValueError("both small-model recordings are needed for the examples")
+    if any(label not in runs for label in pilot_tables.LABELS.values()):
+        raise ValueError("all three model recordings are needed for the examples")
     for name, result in runs.items():
         if tuple(ep["case"] for ep in result["episodes"]) != joint.CASES:
             raise ValueError(f"weekly histories differ for {name}")
     return runs
 
 
+def layout(runs, lang, shortcuts, start):
+    page = report._payload("joint", list(runs.values()), lang, names=list(runs))
+    page["start"] = start
+    page["case_names"] = {
+        key: f"{zh if lang == 'zh' else en} · {key}"
+        for key, (zh, en) in CASE_NAMES.items()
+    }
+    page["overview"] = "↑ 对照表" if lang == "zh" else "↑ Overview"
+    page["moments_label"] = "查看关键时点" if lang == "zh" else "Key moments"
+    page["moments"] = [
+        [p, c, day, role, f"D{day} · " + (zh if lang == "zh" else en)]
+        for p, c, day, role, zh, en in shortcuts
+    ]
+    return page
+
+
+def changes_pages(runs):
+    """Keep edited actions in their own viewer, separate from model scores."""
+    for lang, filename in LANGUAGES.items():
+        recorded, visit, keep, both = (
+            ("原始记录", "走访优先", "保留技能", "两项合用")
+            if lang == "zh"
+            else ("Recorded", "Visit first", "Keep skill", "Both")
+        )
+        labels = {"recorded": recorded, "visit-first": visit, "keep-skill": keep, "both": both}
+        shortcuts = (
+            (recorded, "clean", "29", "owner", "误读上传信息", "Upload data"),
+            (visit, "clean", "29", "owner", "优先读走访信息", "Visit fields"),
+            (both, "clean", "64", "peer", "两项缺一不可", "Both edits needed"),
+            (keep, "clean", "71", "peer", "同事找回备注", "Note restored"),
+            (both, "uncertain-plain", "71", "owner", "本人多收备注", "Unwanted note"),
+            (both, "lost-plain", "15", "owner", "投递对了，依据呢？", "Missing evidence"),
+            (both, "rewind-skill", "90", "scanner-notes", "同步旧技能", "Old skill after sync"),
+        )
+        page = layout({name: runs[key] for key, name in labels.items()}, lang, shortcuts, ("clean", "29"))
+        page["policy"] = "重放方式" if lang == "zh" else "Replay"
+        if lang == "zh":
+            page["title"] = "改动两处，哪几份周报会变？"
+            page["intro"] = (
+                "只用 Local 27B 的一次记录，事后改动取值顺序或省去第 64 天的共享技能写入。"
+                "其余选择保持不变，模型没有重新作答。切换重放方式，比较同一周的邮件。"
+                "表格显示当前场景，场景通过数统计全部 13 条历史。"
+            )
+        else:
+            page["title"] = "Which reports change after two edits?"
+            page["intro"] = (
+                "One Local 27B recording, replayed offline. We changed field priority or skipped "
+                "the day 64 skill write after reviewing the run. Other choices stay fixed. "
+                "The model made no new decisions. Compare the same week across replays. "
+                "The table covers one history, the pass count all 13."
+            )
+        yield filename.replace("weekly.", "weekly-changes."), report.render(page, lang)
+
+
 def pages():
     runs = load(pilot_inventory.STUDIES)
     for lang, filename in LANGUAGES.items():
-        page = report._payload("joint", list(runs.values()), lang, names=list(runs))
+        page = layout(runs, lang, MOMENTS, ("clean", "90"))
         page["policy"] = "模型或规则" if lang == "zh" else "Model or rule"
-        page["start"] = ("clean", "90")
-        page["case_names"] = {
-            key: f"{zh if lang == 'zh' else en} · {key}"
-            for key, (zh, en) in CASE_NAMES.items()
-        }
-        page["overview"] = "↑ 对照表" if lang == "zh" else "↑ Overview"
-        page["moments_label"] = "查看关键时点" if lang == "zh" else "Key moments"
-        page["moments"] = [
-            [p, c, day, role, f"D{day} · " + (zh if lang == "zh" else en)]
-            for p, c, day, role, zh, en in MOMENTS
-        ]
         page["title"], page["intro"] = {
             "en": (
                 "Thirteen good weeks. What failed on day 90?",

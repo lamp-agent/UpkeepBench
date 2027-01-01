@@ -51,6 +51,28 @@ class WeeklyViewerTests(unittest.TestCase):
                         note in json.dumps(event["rows"][0][which]), which == contains
                     )
 
+    def test_shared_recipe_and_one_week_exception(self):
+        for page in self.pages.values():
+            name = "Local 27B"
+            self.assertEqual(page["tracks"][name]["score"], "0/13")
+            self.assertEqual(
+                {day for track, _, day, _, _ in page["moments"] if track == name},
+                {"29", "64", "71"},
+            )
+            first = stage(page, name, "clean", 29)["rows"][0]
+            self.assertIn("Oak, west", json.dumps(first["expected"]))
+            self.assertIn("Upload desk", json.dumps(first["actual"]))
+            today = stage(page, name, "clean", 64)
+            later = stage(page, name, "clean", 71)
+            edit = today["evidence"]["actions"][-1]
+            self.assertEqual(edit["today"], "plain")
+            self.assertEqual(len(edit["columns"]), 3)
+            self.assertEqual(later["evidence"]["actions"], [])
+            for event, note in ((today, "Rain shelter"), (later, "Borrow keys")):
+                row = next(r for r in event["rows"] if r["key"] == "peer")
+                self.assertIn(note, json.dumps(row["expected"]))
+                self.assertNotIn(note, json.dumps(row["actual"]))
+
     def test_same_mailbox_different_authority(self):
         for page in self.pages.values():
             wait = stage(page, "Granite", "uncertain-plain", 15)
