@@ -158,6 +158,23 @@ python3 -m venv .venv
 Check the [expected outcomes](src/docs/REPRODUCTION.md) and review your local receipt before sharing it.
 请对照[预期结果](src/docs/REPRODUCTION.zh-CN.md)，分享前先审阅本地生成的收据。
 
+## Explore two more cases · 逐步查看两项实验
+
+Start at the top of the extracted directory with Python 3.10 or later. Use `python3` if necessary. Choose new output paths.
+在解压后的根目录执行以下命令。两项复验都只需 Python 标准库。请使用新的输出路径，必要时把 `python` 换成 `python3`。
+
+```sh
+cd src
+python -I scripts/weekly_changes.py --check --html ../changes
+python -I scripts/relay_27b.py --check --html ../relay.html
+cd ..
+```
+
+- Open `changes/weekly-changes.html` to compare four replays with later decisions held fixed. [Weekly notes](src/docs/JOINT-PILOT.md)
+- 打开 `changes/weekly-changes.zh-CN.html`，比较后续动作相同时，两处改动怎样影响投递。[周报分析](src/docs/JOINT-PILOT.zh-CN.md)
+- Open `relay.html` for the Chinese viewer of two services across 100 days. [Study guide](src/studies/relay-v0.11/README.md)
+- 打开 `relay.html`，对照保留和清空便笺时的交接记录。[双服务交接](src/docs/RELAY.zh-CN.md)
+
 ## Optional handoff rehearsal · 可选交接演练
 
 Use the same virtual environment. The [rehearsal](src/docs/RELEASE.md) succeeds when the release check still reports missing evidence.

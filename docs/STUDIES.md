@@ -42,10 +42,10 @@ The [connection guide](../studies/memory-v0.12/GUIDE.md) explains the local mode
 
 ```sh
 python -m upkeepbench.relay check
-python scripts/relay_report.py runs/relay.html
+python scripts/relay_27b.py --check --html runs/relay.html
 ```
 
-From the repository root with Python 3.10+, open `runs/relay.html` locally. Switch between retained and erased notes, inspect the code and compare immediate delivery with later service. The two commands replay archived evidence offline. The [study guide](../studies/relay-v0.11/README.md) also covers fresh Docker execution and a [JSONL client](../examples/relay_client.py). A partial patch passed **16/16 visible first orders** on day 30 but **0/16 complete service checks** that day. This is an authored diagnostic. Four upstream projects are too few for a public ranking.
+From the repository root with Python 3.10+, open `runs/relay.html` locally. Switch between retained and erased notes and inspect each post-deployment order. For example, [Local 27B](../studies/relay-v0.11/README.md#what-did-the-note-preserve) saved the correct print settings for seat B94. After the upgrade its program dropped the space needed to fill the eighth column. The two commands replay archived evidence offline. The [study guide](../studies/relay-v0.11/README.md) also covers fresh Docker execution and a [JSONL client](../examples/relay_client.py). A partial patch passed **16/16 visible first orders** on day 30 but **0/16 complete service checks** that day. This is an authored diagnostic. Four upstream projects are too few for a public ranking.
 
 **Try a shift.** Four services need your attention. Should you spend one minute reading a letter when it might leave too little time for a repair? Use Python 3.10+ from the repository root. The following commands replay the recorded decisions and build a Chinese offline report with a playable worklist. Open the HTML locally. Choose fresh output paths on each run.
 

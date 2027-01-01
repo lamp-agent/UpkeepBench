@@ -86,6 +86,16 @@ The second command checks [four replays of one recorded sequence](JOINT-PILOT.md
 
 Use `--pilot FILE` for a compact [model recording](JOINT-PILOT.md). The same audit runs when building the weekly [model tables](paper/local-models.md). Agreement here covers observable results. The service separately checks permission, access to evidence and restart stability. This project-internal comparison reuses the same public business facts.
 
+## Reconstruct two services after a simultaneous upgrade
+
+In the [two-service study](../studies/relay-v0.11/README.md), seat B94 required eight columns. Both releases used the right preference and destination on day 30. Only the earlier one kept the last space after `Balcony`. To inspect the expected strip and the actual output, choose a fresh filename and open the generated page locally.
+
+```sh
+python scripts/relay_27b.py --check --html runs/relay-orders.html
+```
+
+The [order audit](../scripts/audit_relay.py) reconstructs programs, sync and settings from the saved actions. It looks up software outputs by installation and input, checks the orders and rebuilds service outcomes. It shares the public case definitions, prompt format and verified transaction validity. Across nine controllers it covers 1,152 service days and 576 replacement cases. The 12,600 displayed main-study outputs include repeated uses of the same worker results. See [fresh execution](../studies/relay-v0.11/README.md#fresh-software-execution) to run the software again.
+
 ## Where simpler checks fail
 
 Seven deliberately simpler rules show what the examples distinguish. These errors belong to the alternative rules only.
