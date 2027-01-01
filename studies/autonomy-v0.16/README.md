@@ -41,6 +41,24 @@ Across the main and three comparison runs Granite used 2,750 replies, all with a
 
 To inspect the example in the [viewer](../../examples/orders.html), choose Granite, Pickup alerts, Setting drift B and the explicit check on day 1. The two later dates show the effect of the saved setting. To replay all four recordings, use `granite` instead of `qwen` in the commands above.
 
+## Local 27B saves a correction and also damages a confirmed default
+
+[Local 27B GGUF](large/summary.json) passed 48/168 ordinary histories, 51/168 with service signals and 72/168 with explicit reminders. The explicit cue gained 31 passes and lost seven relative to ordinary requests. All seven losses involved changing a correct default to a wrong one. In 24 drift histories per cue the first order produced 0, 0 and 17 repairs. Sixteen of the 17 repaired histories passed throughout. In each cue 12 correct updates were overwritten at sync. The model recovered 0, 1 and 7 of them respectively.
+
+Open the [order viewer](../../examples/orders.html) locally. The three Local 27B shortcuts show how to compare the same date across cues.
+
+- **Three missed alerts**. On `quiet-hours/drift-a` the ordinary request led to correct postponement twice. The saved setting remained `mute`. On day 30 the unattended job dropped `snow`, `road` and `ice`. With the explicit cue, saving `postpone` on day 1 preserved all three alerts.
+- **Extra alerts**. On `quiet-hours/unchanged` both conditions read `mute`. It was already correct. With an explicit reminder, the assistant selected `bundle` for today and for later work. The extra `water` and `heat` alerts had already arrived when the assistant corrected the setting on day 8.
+- **Missing headings**. On `document-outline/authorized`, day 1 established `full`. On day 8 both conditions read `full`. With the explicit cue the assistant selected and saved `chapters`. The outline lost `Pigments` and `Water`. The day 30 outline contained only `Rooftop`. Both ordinary outlines were complete.
+
+In the [supplementary lookup analysis](../../docs/paper/local-models.md#which-settings-changed-after-a-lookup) the model changed the saved value during 0 of 122 orders with a read under ordinary instructions and 139 of 213 with explicit prompts. Among those 213 reads, 69 revealed a mismatch and 54 resulted in a correction. Another 72 confirmed the existing value and the model still damaged 11. In the remaining 72 the archive was empty. The model changed 66 settings, including 22 that were correct. It asked no questions and made no justified holds in any main condition.
+
+The 33 newly damaged settings in the explicit condition span 33 histories. Thirty occurred among 72 correct starts on day 1, three among 93 correct starts on day 8. Day 8 also depends on earlier choices and sync. In 31 cases the new value equaled the backup. This match does not reveal why the model chose that value. The model corrected all 30 early mistakes on day 8. The three new mistakes on day 8 affected the stock count, quiet hours and document outline. All three caused a wrong delivery on day 30. A final check alone would miss the 30 earlier changes. Use the two damage filters in the viewer to inspect the cases.
+
+All 2,564 replies stopped normally. The four runs shared one CUDA slot on build `b1-f174553e1` with one generation thread and two prompt threads. Replace `qwen` with `large` in the replay commands above to inspect these runs.
+
+The [repeat](large/repeat.json) matched every action on the same 126 paths and again passed 43. [Reversing the menu](large/reverse.json) changed the action sequence on 64 paths and the delivered or saved option on 33, gaining eight passes and losing one. [Rotating the initial option](large/rotate.json) changed 120 sequences. After aligning each run to its own initial option, 48 paths had a different delivery or saved value. A change from 43 passes to 42 hides eleven reversals, five gains and six losses.
+
 ## Run a paired local panel
 
 From the repository root with Python 3.10 or later, preview the tasks and cost limits. This command needs no model.

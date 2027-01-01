@@ -78,6 +78,7 @@ def _orders_fixture():
     return {
         "runs": {"all": main, **{key: {**fixed, "calls": 256} for key in matched}},
         "matched": matched,
+        "settings": {cue: Counter() for cue in tables.CUES},
         "diagnostics": (
             {
                 key: Counter(
@@ -293,6 +294,57 @@ class TableTests(unittest.TestCase):
         self.assertEqual(counts["rotate"]["different"], 0)
         rows["rotate"] = observe(rotation=1, actor=lambda _: {"action": "hold"})
         self.assertEqual(tables.order_diagnostics(rows)[1]["rotate"]["different"], 3)
+
+    def test_saved_edits_count_real_changes_and_day_specific_starts(self):
+        def step(day, before, after, target, reads):
+            return {
+                "day": day,
+                "before": before,
+                "after": after,
+                "target": target,
+                "observation": {"backup": "B"},
+                "lookups": reads,
+                "read": "read" in reads,
+                "changed": before != after,
+                "new_damage": before == target != after,
+            }
+
+        def history(name, first, second, correct):
+            return {
+                "case": f"mail-digest/{name}/0/ordinary/standard",
+                "steps": [first, second],
+                "final": {"correct": correct},
+            }
+
+        rows = [
+            history(
+                "unchanged",
+                step(1, "A", "B", "A", {"read": "A"}),
+                step(8, "B", "A", "A", {"read": "A"}),
+                True,
+            ),
+            history(
+                "missing-a",
+                step(1, "A", "B", "A", {"read": None}),
+                step(8, "B", "B", "A", {}),
+                False,
+            ),
+            history(
+                "steady",
+                step(1, "A", "A", "A", {"read": "A"}),
+                step(8, "A", "C", "A", {}),
+                False,
+            ),
+        ]
+        metrics = tables.order_settings(rows)
+        self.assertEqual(metrics["ordinary"]["harm"], 3)
+        lines = tables._setting_tables({"Test": {"settings": metrics}})
+        self.assertIn("Test | ordinary | 3/4 | 1/1 | 1/2 | 1/1", lines[2])
+        self.assertIn("Test | ordinary | 2/3 | 1/1 | 1/3 | 2/3 | 2/3", lines[4])
+        self.assertIn("Test | explicit | n/a | n/a | n/a | n/a", lines[2])
+        rows[0]["steps"][0]["lookups"]["read"] = "B"
+        with self.assertRaises(ValueError):
+            tables.order_settings(rows)
 
     def test_correct_pauses_and_zero_deliveries(self):
         def orders(policy):

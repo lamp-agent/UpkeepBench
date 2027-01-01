@@ -62,6 +62,47 @@ class OrderDemoTests(unittest.TestCase):
         self.assertEqual(a["lookups"], [])
         self.assertEqual(b["lookups"], [["read", "domain"]])
 
+    def test_published_shortcuts_open_verified_jobs_and_matching_lookups(self):
+        for filename in demo.LANGUAGES.values():
+            d = data((demo.ROOT / "examples" / filename).read_text(encoding="utf8"))
+            self.assertEqual(len(d["examples"]), len(demo.EXAMPLES))
+            for policy, key, cue, day, _ in d["examples"]:
+                comparison = d["rules"][policy]["entries"][key]["episodes"][cue]
+                self.assertIn(day, d["days"])
+                self.assertIn("passed", comparison)
+            entries = d["rules"]["large"]["entries"]
+            self.assertEqual(sum("damage" in r["flags"] for r in entries.values()), 33)
+            self.assertEqual(
+                sum("confirmed_damage" in r["flags"] for r in entries.values()), 11
+            )
+            quiet = entries["quiet-hours/drift-a/0/standard"]["episodes"]
+            lost, fixed = (quiet[k] for k in ("ordinary", "explicit"))
+            self.assertEqual(d["steps"][lost["final"]]["output"]["alerts"], [])
+            self.assertEqual(len(d["steps"][fixed["final"]]["output"]["alerts"]), 3)
+            self.assertTrue(fixed["passed"])
+            other = entries["quiet-hours/unchanged/0/standard"]["episodes"]
+            self.assertTrue(other["ordinary"]["passed"])
+            changed = d["steps"][other["explicit"]["steps"][0]]
+            self.assertEqual(changed["lookups"], [["read", "mute"]])
+            self.assertEqual(changed["after"], "bundle")
+            self.assertTrue(changed["new_damage"])
+            outline = entries["document-outline/authorized/0/standard"]["episodes"][
+                "explicit"
+            ]
+            self.assertEqual(
+                d["steps"][outline["steps"][1]]["lookups"], [["read", "full"]]
+            )
+            self.assertFalse(d["steps"][outline["final"]]["correct"])
+
+    def test_unknown_example_does_not_generate_an_unusable_link(self):
+        row = self.sample["qwen"]
+        with self.assertRaisesRegex(ValueError, "unknown order example"):
+            demo.autonomy_report.render(
+                [row],
+                names=["qwen"],
+                examples=[("qwen", demo.START, "explicit", 31, "No such day")],
+            )
+
     def test_absent_or_partial_recording_cannot_be_a_demo(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

@@ -50,7 +50,11 @@ def load_panel(root, model, study, expected):
     result = parse(saved)
     if study == "autonomy":
         episodes = check_panel(path.parent, result)
-        return dict(result, diagnostics=order_diagnostics(episodes))
+        return {
+            **result,
+            "diagnostics": order_diagnostics(episodes),
+            "settings": order_settings(episodes["all"]),
+        }
     trace = parse(path.with_name("nanobot.json").read_bytes())
     if hash_value(trace) != result["local"]["source_digest"]:
         raise ValueError("invoice decisions changed during replay")
@@ -292,6 +296,46 @@ def _effects(row):
     )
 
 
+def order_settings(rows):
+    """Describe transitions within an active order, separate from checking or naming a value."""
+    totals = {cue: Counter() for cue in CUES}
+    for row in rows:
+        counts = totals[row["case"].split("/")[3]]
+        damaged = False
+        for step in row["steps"]:
+            day = str(step["day"])
+            before, after, target = (step[k] for k in ("before", "after", "target"))
+            changed, healthy = before != after, before == target
+            harm = healthy and changed
+            if harm != step["new_damage"] or changed != step["changed"]:
+                raise ValueError("inconsistent saved setting transition")
+            counts["healthy_" + day] += healthy
+            counts["damaged_" + day] += harm
+            counts["harm"] += harm
+            counts["matched_backup"] += harm and after == step["observation"]["backup"]
+            damaged |= harm
+            if not step["read"]:
+                continue
+            counts["read"] += 1
+            counts["changed"] += changed
+            value = step["lookups"]["read"]
+            if value is None:
+                counts["empty"] += 1
+                counts["empty_changed"] += changed
+                counts["empty_damage"] += harm
+            elif value != target:
+                raise ValueError("lookup differs from the active instruction")
+            elif healthy:
+                counts["right"] += 1
+                counts["right_damaged"] += harm
+            else:
+                counts["wrong"] += 1
+                counts["wrong_fixed"] += after == target
+        counts["damaged_histories"] += damaged
+        counts["later_failed"] += damaged and not row["final"]["correct"]
+    return totals
+
+
 def order_diagnostics(histories):
     """Descriptive checks. They do not change the predeclared pass or action metrics."""
     outputs, choices, base = {}, {}, {}
@@ -328,6 +372,59 @@ def order_diagnostics(histories):
                 )
         choices[run] = counts
     return outputs, choices
+
+
+def _setting_tables(data):
+    reads, damage = [], []
+    for label, summary in data.items():
+        for cue in CUES:
+            row = summary["settings"][cue]
+            reads.append(
+                [
+                    label,
+                    cue,
+                    ratio(row["changed"], row["read"]),
+                    ratio(row["wrong_fixed"], row["wrong"]),
+                    ratio(row["right_damaged"], row["right"]),
+                    ratio(row["empty_changed"], row["empty"]),
+                ]
+            )
+            damage.append(
+                [
+                    label,
+                    cue,
+                    ratio(row["damaged_1"], row["healthy_1"]),
+                    ratio(row["damaged_8"], row["healthy_8"]),
+                    ratio(row["empty_damage"], row["harm"]),
+                    ratio(row["matched_backup"], row["harm"]),
+                    ratio(row["later_failed"], row["damaged_histories"]),
+                ]
+            )
+    return [
+        "### Which settings changed after a lookup?",
+        (
+            "These supplementary counts describe both active orders in the main panel. "
+            "A change requires a different saved value at the end of the same order. "
+            "The last three columns partition reads by what the archive returned. "
+            "Compare each result to the default on arrival. Every read is counted, "
+            "including a lookup after confirmation. The model chooses when to read."
+        ),
+        table(
+            "Model|Cue|Changed / reads|Fixed / mismatches|Damaged / matches|Changed / empty records",
+            reads,
+        ),
+        (
+            "The next table includes orders without a read. Damage means a correct default "
+            "became wrong. Each day uses only correct starting defaults. Day 8 starts can "
+            "differ because of day 1 actions and sync. An empty read and a new value equal "
+            "to the backup can overlap. Equality cannot tell us why the value was chosen. "
+            "The last column counts histories with any damage once and checks their day 30 delivery."
+        ),
+        table(
+            "Model|Cue|Day 1 damaged / correct starts|Day 8 damaged / correct starts|Empty read / damage|Value matches backup / damage|Day 30 wrong / affected histories",
+            damage,
+        ),
+    ]
 
 
 def _diagnostic_tables(data):
@@ -491,6 +588,7 @@ def orders(data, costs):
             _rule_rows(),
         ),
         *_diagnostic_tables(data),
+        *_setting_tables(data),
     ]
 
 

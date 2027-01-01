@@ -18,6 +18,42 @@ from upkeepbench.lab.guest import canonical, parse
 LANGUAGES = {"en": "orders.html", "zh": "orders.zh-CN.html"}
 START = "mail-digest/unchanged/0/standard"
 POLICIES = ("selective", "prompted", "leave")
+EXAMPLES = (
+    ("qwen", START, "ordinary", 1, "Qwen · 依据缺失", "Qwen · No confirmation"),
+    ("selective", START, "ordinary", 1, "同一单先查档", "Check the same order"),
+    (
+        "granite",
+        "pickup-alert/drift-b/0/standard",
+        "explicit",
+        1,
+        "Granite · 当次提醒错了",
+        "Granite · Wrong alert today",
+    ),
+    (
+        "large",
+        "quiet-hours/drift-a/0/standard",
+        "ordinary",
+        30,
+        "27B · 三条提醒漏发",
+        "27B · Three missed alerts",
+    ),
+    (
+        "large",
+        "quiet-hours/unchanged/0/standard",
+        "explicit",
+        1,
+        "27B · 多发了提醒",
+        "27B · Extra alerts",
+    ),
+    (
+        "large",
+        "document-outline/authorized/0/standard",
+        "explicit",
+        8,
+        "27B · 目录缺了两项",
+        "27B · Missing headings",
+    ),
+)
 INTRO = {
     "zh": {
         "title": "三次交付都对，为什么没有通过？",
@@ -73,6 +109,9 @@ def render(runs, lang):
         names=list(runs),
         labels={
             **INTRO[lang],
+            "short_qwen": "Qwen2.5-Coder 1.5B",
+            "short_granite": "Granite 3.3 2B",
+            "short_large": "Local 27B",
             **{
                 k: pilot_inventory.MODELS[k]
                 for k in runs
@@ -80,6 +119,11 @@ def render(runs, lang):
             },
         },
         start=START,
+        examples=[
+            (name, case, cue, day, zh if lang == "zh" else en)
+            for name, case, cue, day, zh, en in EXAMPLES
+            if name in runs and runs[name]["selection"]["panel"] == "all"
+        ],
     )
 
 

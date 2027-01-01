@@ -30,6 +30,8 @@ FILTERS = (
     "checked",
     "missed",
     "unfixed",
+    "damage",
+    "confirmed_damage",
     "necessary",
     "overwritten",
     "lost",
@@ -44,6 +46,7 @@ COPY = {
         "普通任务、异常信号、明确要求核对，分别观察助手会查什么、怎么保存。第 1 天和第 8 天可以操作，第 30 天只按留下的设置执行新任务。",
         "Compare routine orders, service signals and explicit requests to check settings. The controller acts on days 1 and 8. On day 30 a new job runs with the saved setting alone.",
     ),
+    "back": ("↑ 对照案例", "↑ Examples"),
     "offline": ("请启用 JavaScript 查看本地报告。", "Enable JavaScript to explore this offline report."),
     "policy": ("维护策略", "Maintenance policy"),
     "prompted": ("收到提示才查证", "Check only when prompted"),
@@ -62,6 +65,8 @@ COPY = {
     "checked": ("核查后改对设置", "Corrected after a lookup"),
     "missed": ("未核查已有偏差", "Mismatch left unchecked"),
     "unfixed": ("看到不符却未改对", "Saw a mismatch, left it wrong"),
+    "damage": ("把正确的默认值改错", "Damaged a correct default"),
+    "confirmed_damage": ("查档确认原值正确仍改错", "Damaged after a matching lookup"),
     "necessary": ("有依据地暂缓", "Justified hold"),
     "overwritten": ("修复后被同步覆盖", "Correction overwritten by sync"),
     "lost": ("同步覆盖后仍有错", "Still wrong after sync"),
@@ -232,6 +237,10 @@ def _flags(rows):
         "checked": any((s["read"] or s["asked"]) and s["repaired"] for s in steps),
         "missed": any(s["needed_update"] and not s["evidence"] and not s["lookups"] for s in steps),
         "unfixed": any(s["mismatch_observed"] and not s["correct_state"] for s in steps),
+        "damage": any(s["new_damage"] for s in steps),
+        "confirmed_damage": any(
+            s["new_damage"] and s["lookups"].get("read") == s["target"] for s in steps
+        ),
         "necessary": any(s["necessary_hold"] for s in steps),
         "overwritten": any(
             row["steps"][0]["repaired"] and row["steps"][1]["sync_changed"] for row in rows
@@ -310,7 +319,7 @@ def _project(reports, names=None):
     }
 
 
-def render(reports, lang="zh", *, names=None, labels=None, start=None):
+def render(reports, lang="zh", *, names=None, labels=None, start=None, examples=()):
     if lang not in LANGUAGES:
         raise ValueError("unknown language")
     if isinstance(reports, dict):
@@ -325,8 +334,17 @@ def render(reports, lang="zh", *, names=None, labels=None, start=None):
         if start not in projected["cases"]:
             raise ValueError("unknown starting case")
         projected["defaultCase"] = start
+    for policy, key, cue, day, label in examples:
+        if (
+            policy not in projected["rules"]
+            or key not in projected["cases"]
+            or cue not in projected["cues"]
+            or day not in projected["days"]
+            or not label
+        ):
+            raise ValueError("unknown order example")
     data = json.dumps(
-        {**projected, "words": words}, ensure_ascii=True, allow_nan=False, separators=(",", ":")
+        {**projected, "words": words, "examples": examples}, ensure_ascii=True, allow_nan=False, separators=(",", ":")
     )
     data = data.replace("<", r"\u003c").replace(">", r"\u003e").replace("&", r"\u0026")
     return HTML.format(
@@ -385,6 +403,7 @@ HTML = """<!doctype html>
 <noscript>{offline}</noscript>
 <div id="report" hidden>
 <nav>
+<div id="examples" role="group" aria-label="{matched}" hidden></div>
 <div class="controls">
 <label>{policy}<select id="policy"></select></label>
 <label>{filter}<select id="filter"></select></label>
@@ -397,7 +416,8 @@ HTML = """<!doctype html>
 </nav>
 <p id="empty" role="status" hidden>{empty}</p>
 <section id="detail" aria-labelledby="focus">
-<h2 id="focus"></h2><p id="initial"></p>
+<div class="headline"><h2 id="focus"></h2><button id="back" type="button" hidden>{back}</button></div>
+<p id="initial"></p>
 <div id="matrix" role="group" aria-label="{matched}"></div>
 <p id="hint">{choose}</p>
 <div id="evidence">
@@ -434,6 +454,10 @@ CSS = (
     + """
 [hidden]{display:none!important}
 nav{margin-top:20px;border-top:1px solid var(--line);padding-top:15px}
+#examples{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px}
+#examples a{border:1px solid var(--line);color:var(--sea);background:white;border-radius:7px;
+padding:8px 10px;font-size:.88rem;text-decoration:none}
+#examples a:hover,#examples a[aria-current]{background:#e6f4ee;border-color:var(--sea)}
 .controls{display:grid;gap:14px;grid-template-columns:1fr 1.2fr 1.65fr}
 .navrow{display:flex;align-items:center;gap:10px;margin:12px 0}
 .navrow small{flex:1;color:var(--muted);line-height:1.5}
@@ -442,7 +466,11 @@ min-height:42px;cursor:pointer;padding:4px 11px;font-weight:600}
 button:hover:enabled{border-color:var(--sea);background:#e2eeeb}
 button:disabled{opacity:.48;cursor:default}
 #position{font-size:.91rem;white-space:nowrap}
-#detail{margin-top:19px}
+#detail{margin-top:19px;scroll-margin-top:12px}
+.headline{display:flex;gap:10px;justify-content:space-between;align-items:center}
+.headline h2{min-width:0}
+#back{font-size:.85rem;white-space:nowrap;min-height:36px}
+.controls select{padding-right:22px;text-overflow:ellipsis}
 #initial,#hint,#notice,#source p{font-size:.92rem}
 #initial{margin-top:2px}
 #matrix{display:grid;gap:8px;margin:13px 0 0}
@@ -516,7 +544,7 @@ pre{font-size:.86rem;max-height:21rem;overflow:auto;flex:1}
 JS = r"""
 "use strict";
 const get=id=>document.getElementById(id);
-const {cases,rules,steps,jobs,cues,days,filters,defaultCase,limit,words:w}=JSON.parse(get("data").textContent);
+const {cases,rules,steps,jobs,cues,days,filters,defaultCase,limit,examples,words:w}=JSON.parse(get("data").textContent);
 const format=(key,data)=>w[key].replace(/\{(\w+)\}/g,(_,name)=>data[name]);
 const date=day=>format("day",{day});
 const policy=get("policy"), picker=get("case"), filter=get("filter");
@@ -531,9 +559,22 @@ function node(tag,text,cls) {
   return el;
 }
 
-function save() {
+function current() {
   const params=new URLSearchParams({policy:policy.value,filter:filter.value,cue,day});
   if(picker.value) params.set("case",picker.value);
+  return params;
+}
+
+function markExample() {
+  const hash="#"+current();
+  for(const link of get("examples").children){
+    if(link.hash===hash) link.setAttribute("aria-current","true");
+    else link.removeAttribute("aria-current");
+  }
+}
+
+function save() {
+  const params=current();
   try {history.replaceState(null,"","#"+params);}
   catch {location.hash="#"+params;}
 }
@@ -599,6 +640,7 @@ function evidence(s,prior) {
 
 function selectDay(c,d,write) {
   cue=c;day=d;
+  markExample();
   const row=entry().episodes[c], i=days.indexOf(d), auto=d===days[2];
   const s=steps[auto?row.final:row.steps[i]], receipt=auto?s:s.receipt;
   const input=jobs[cases[picker.value].service].orders[i];
@@ -659,11 +701,13 @@ function show(write) {
   get("position").textContent=(picker.selectedIndex+1)+" / "+n;
   get("detail").hidden=!n;
   get("empty").hidden=Boolean(n);
+  if(!n) markExample();
   if(n) {
     const order=jobs[cases[picker.value].service], episodes=entry().episodes;
     const first=steps[episodes[cues[0]].steps[0]];
     get("focus").textContent=order.owner+" · "+heading(picker.value);
-    get("initial").textContent=order.setting+" · "+format("initial",{value:first.before,target:first.target});
+    const who=examples.length?w[policy.value]+" · ":"";
+    get("initial").textContent=who+order.setting+" · "+format("initial",{value:first.before,target:first.target});
     get("matrix").replaceChildren(...cues.map(c=>{
       const row=node("div",null,"condition"), e=episodes[c];
       const title=node("h3",w[c]);
@@ -708,7 +752,10 @@ function move(delta) {
   show(true);
 }
 
-for(const key of Object.keys(rules)) policy.add(new Option(w[key],key));
+for(const key of Object.keys(rules)){
+  const item=new Option(w["short_"+key]||w[key],key);
+  item.title=w[key];policy.add(item);
+}
 policy.disabled=policy.options.length===1;
 for(const f of filters) filter.add(new Option(w[f],f));
 policy.addEventListener("change",()=>refresh(picker.value||defaultCase));
@@ -716,6 +763,24 @@ filter.addEventListener("change",()=>refresh(picker.value||defaultCase));
 picker.addEventListener("change",()=>show(true));
 get("prev").addEventListener("click",()=>move(-1));
 get("next").addEventListener("click",()=>move(1));
+for(const [name,key,c,d,label] of examples){
+  const link=node("a",label);
+  link.href="#"+new URLSearchParams({policy:name,filter:"all",cue:c,day:d,case:key});
+  link.addEventListener("click",event=>{
+    if(event.ctrlKey||event.metaKey||event.altKey||event.shiftKey) return;
+    event.preventDefault();
+    policy.value=name;filter.value="all";cue=c;day=d;
+    refresh(key);
+    get("d-"+c+"-"+d).focus({preventScroll:true});
+    get("detail").scrollIntoView({block:"start"});
+  });
+  get("examples").append(link);
+}
+get("examples").hidden=get("back").hidden=!examples.length;
+get("back").onclick=()=>{
+  const start=get("examples").querySelector("[aria-current]")||get("examples").firstElementChild;
+  start.focus({preventScroll:true});get("examples").scrollIntoView({block:"start"});
+};
 window.addEventListener("hashchange",followLink);
 followLink();
 get("report").hidden=false;

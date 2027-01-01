@@ -51,11 +51,17 @@ Read the [recomputed tables](docs/paper/tables.md), [source inventory](docs/CASE
 
 ## What happened with local models?
 
-Qwen2.5-Coder 1.5B filed both opening invoices correctly. In a fresh session, it sent the teammate’s invoice to the wrong folder on all four paths, even though the saved directory was correct. Granite 3.3 2B used its turn budget reading the map or reached the reply limit. It filed no invoices. Open the [invoice viewer](examples/invoices.html) locally, [inspect the records](studies/native-v0.15/README.md) or [replay the results and costs](docs/paper/local-models.md).
+In [12 recurring services](studies/autonomy-v0.16/README.md), each model received the same 168 histories under three cues. The first three columns count histories that passed through day 30. The last column asks what happened to the 72 correct defaults on day 1 when the user explicitly requested a check.
 
-On [12 recurring services](studies/autonomy-v0.16/README.md), Qwen delivered all three jobs correctly in 60 of 168 ordinary histories. In 48 of those it acted without current evidence. Only 12 histories passed. Explicit reminders to check left the count at 12. On the same orders Granite read the archive 187 times with reminders and 99 times without. It passed 15 and 21 histories respectively. Open the [order viewer](examples/orders.html) locally to compare the model and the rules on exactly the same job.
+| Model | Ordinary | Service signal | Explicit check | Correct defaults damaged on day 1 |
+|---|---:|---:|---:|---:|
+| Qwen2.5-Coder 1.5B | 12/168 | 12/168 | 12/168 | 0/72 |
+| Granite 3.3 2B | 21/168 | 19/168 | 15/168 | 0/72 |
+| Local 27B GGUF | 48/168 | 51/168 | 72/168 | 30/72 |
 
-The [weekly recording](studies/joint-v0.20/README.md) shows the cost of storing an exception. Qwen omitted a handwritten note on the one day it was requested. A week later the scheduled job added a note without another model call.
+For Local 27B, an explicit check gained 31 passes and lost seven. Open the [order viewer](examples/orders.html) locally. On one quiet-hours job, saving the confirmed preference prevented three missed alerts. On another, the model read that the existing mute setting was correct, changed it anyway and sent unwanted alerts.
+
+In [shared invoices](examples/invoices.html), Local 27B passed both one-off paths but neither lasting change. It filed the first invoice correctly without saving the new default. In the [weekly service](docs/JOINT-PILOT.md) it sent 336 cards on time and correctly paused twice. Content or destination errors still affected 197 of 338 slots. Compare the [verified panels and costs](docs/paper/local-models.md) separately. These constrained choices on public tasks describe specific runs.
 
 ## Release status
 
