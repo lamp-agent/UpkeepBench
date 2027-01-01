@@ -97,9 +97,9 @@ class RuntimeTests(TestCase):
             elif mutation == "content":
                 row["outputs"][0]["value"]["job"] = 9
             elif mutation == "malformed":
-                row["outputs"][0] = dict(value=None, error="skill failed")
+                row["outputs"][0] = {"value": None, "error": "skill failed"}
             elif mutation == "timeout":
-                row["outputs"][0] = dict(error="timeout")
+                row["outputs"][0] = {"error": "timeout"}
             else:
                 row["digest"] = "changed"
             with self.subTest(mutation=mutation), self.assertRaises(ValueError):
@@ -145,7 +145,7 @@ class RuntimeTests(TestCase):
             resumed = runtime.Runtime(resume=root)
             self.assertEqual(resumed.batch([b,a])[1], [{"value":1}]*2)
             self.assertEqual(self.run_pinned.call_count, 1)
-            self.assertEqual(resumed.counts(), dict(containers=2, jobs=4))
+            self.assertEqual(resumed.counts(), {"containers": 2, "jobs": 4})
             row = parse(stored.read_bytes())
             row["outputs"][0]["value"] = 9
             stored.write_text(canonical(row), encoding="utf8")

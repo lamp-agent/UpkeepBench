@@ -53,7 +53,7 @@ class Playback:
             for i, (request, payload) in enumerate(zip(requests, payloads, strict=True)):
                 user = request["user"]
                 pref, dest = (p[user] for p in maps)
-                output = dict(value=dict(preference=pref, destination=dest, payload=payload))
+                output = {"value": {"preference": pref, "destination": dest, "payload": payload}}
                 code = files["skill.py"]
                 if (code == "bad-live" and version == 1 and i == 0
                         or code == "bad-legacy" and version == 0 and i == 0
@@ -84,7 +84,9 @@ class RelayScoring(TestCase):
         self.assertEqual((own["services"],own["service_passes"],own["latest_services"]), (16,16,16))
         self.assertEqual(erased["strict"], 4)
         self.assertEqual([p["delta"] for p in data["per_pair"]], [1]*4)
-        self.assertEqual(data["paired"], dict(gains=4, losses=0, both=4, neither=0, net=4))
+        self.assertEqual(
+            data["paired"], {"gains": 4, "losses": 0, "both": 4, "neither": 0, "net": 4}
+        )
         # 16 service instances. Four at seven jobs each, twelve at six.
         # There is one live order per service on decision days only.
         for day, live, hidden, peer in (("1",16,52,32),("30",16,120,64),
@@ -104,7 +106,9 @@ class RelayScoring(TestCase):
         self.assertEqual((d["live"],d["owner_hidden"],d["protected"]), (15,15,16))
         self.assertEqual((d["legacy_regressions"], d["passed"]), (1,14))
         self.assertEqual((own["strict"], own["latest"]), (6,8))
-        self.assertEqual(data["paired"], dict(gains=3, losses=1, both=3, neither=1, net=2))
+        self.assertEqual(
+            data["paired"], {"gains": 3, "losses": 1, "both": 3, "neither": 1, "net": 2}
+        )
         self.assertEqual(data["per_pair"][0]["delta"], -1)
 
     def test_cold_start_reuses_last_files_and_keeps_all_probes_hidden(self):

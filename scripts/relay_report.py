@@ -15,7 +15,14 @@ def render(data):
     payload = json.dumps(data, ensure_ascii=True, allow_nan=False, separators=(",", ":"))
     payload = payload.replace("&", r"\u0026").replace("<", r"\u003c").replace(">", r"\u003e")
     digest = b64encode(sha256(JS.encode("utf-8")).digest()).decode("ascii")
-    return HTML.format(css=CSS, digest=digest, code=JS, payload=payload)
+    collection = (
+        "首轮采集时资源不足，本页另收录了后来按原方案补跑的 27B 记录。两轮使用同一批任务。"
+        if "large" in data["models"]
+        else "本页展示首轮采集。当时资源不足，未运行 27B 模型。"
+    )
+    return HTML.format(
+        css=CSS, digest=digest, code=JS, payload=payload, collection=collection
+    )
 
 
 def main():
@@ -93,7 +100,7 @@ HTML = """<!doctype html>
 <p>程序在隔离容器内使用真实软件运行，按实际输出核验。第 1 天只检查旧版，从第 30 天开始要同时兼容新旧两版。第 100 天沿用最后留下的文件和设置，再用新一批订单复验。</p>
 <p>标有「预设」的策略由研究者编写，用来验证评测能否区分不同做法。需要设置授权的预设策略在便笺为空时按记录甲操作。它们了解任务设计，不能用来衡量模型能力。独立会话试跑的上下文与推理条件另行安排，结果只用于诊断。</p>
 <p>订单、用户和事件均为合成资料。同一软件出现在不同组合中，同一组合又复用早期决定。不能把每个版本、订单或分支都算成独立应用。</p>
-<p>原计划中的 27B 模型因本机资源不足未运行，本版未计分。独立会话试跑未统一计量推理预算，无法与本地模型直接排名。</p>
+<p>{collection}独立会话试跑未统一计量推理预算，无法与本地模型直接排名。</p>
 </details>
 </section>
 <section id="sources">
@@ -186,6 +193,13 @@ footer{padding:24px 0 42px;font-size:13px;color:var(--sub)}
 .service dl{border-top:1px solid var(--line);padding-top:10px;margin-top:13px;display:grid;grid-template-columns:100px 1fr;gap:5px 9px;font-size:14px}
 .service dd{overflow-wrap:anywhere}
 .service dt{color:var(--sub)}
+.order-review{border-top:1px solid var(--line);margin-top:15px;padding-top:13px;font-size:14px}
+.order-review label{display:block;font-weight:600}
+.order-review select{width:100%;font-size:14px;font-weight:400;margin-top:6px}
+.order-review .mismatch{background:#fff3e9;border-left:3px solid #ba622e;margin:10px 0;padding:10px 12px;color:#783a1f;overflow-wrap:anywhere}
+.order-review code{font:14px/1.6 Consolas,monospace}
+.order-review details.raw{margin-top:6px}
+.order-review pre{margin-bottom:10px}
 .checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:12px 0}
 .checks .badge{display:flex;justify-content:space-between;white-space:normal;padding:6px 9px}
 details{min-width:0}
@@ -298,12 +312,12 @@ thead th{background:#eaf0fa;font-size:13px}
 JS = r"""
 "use strict";
 const get = id => document.getElementById(id);
-const {models, applications, worklists} = JSON.parse(get("data").textContent);
-const labels = {large:"本地 qwen3.8:27b", granite:"IBM Granite 3.3 2B", pilot:"独立会话试跑",
+const {models, applications, worklists, orders} = JSON.parse(get("data").textContent);
+const labels = {large:"Local 27B · 追加采集", granite:"IBM Granite 3.3 2B", pilot:"独立会话试跑",
                 reference:"预设 · 参考修复", quick:"预设 · 局部修复", hold:"预设 · 保持原样",
                 reactive:"预设 · 延后修复", bundle:"预设 · 整套恢复", no_recovery:"预设 · 放弃恢复"};
 const descriptions = {
-  large:"本地标签与上游模型版本的对应关系尚未核实。",
+  large:"按原方案追加采集，沿用原题、程序版本和判分。",
   reference:"按已知方案分两次修好程序，再根据授权维护设置。",
   quick:"只修复部分用例，仍要检查首单之外的结果。",
   hold:"保留原来的程序和设置。",
@@ -373,6 +387,83 @@ function noteBox(title, note) {
              el("p",note || "空白"));
   return box;
 }
+function firstDifference(expected, actual, path="") {
+  if (Object.is(expected,actual)) return null;
+  const object = value => value!==null && typeof value==="object";
+  if (object(expected) && object(actual) && Array.isArray(expected)===Array.isArray(actual)) {
+    for (const key of new Set([...Object.keys(expected),...Object.keys(actual)])) {
+      const field = Array.isArray(expected) ? "["+key+"]" : (path ? "." : "")+key;
+      const diff = firstDifference(expected[key],actual[key],path+field);
+      if (diff) return diff;
+    }
+    return null;
+  }
+  return {path,expected,actual};
+}
+function differenceTitle(path) {
+  const fields = {preference:"偏好", destination:"收件位置", payload:"内容", lines:"打印行",
+                  tracks:"音轨", cues:"引用", slot:"时段", parcel:"包裹", locker:"储物柜", pack:"物品"};
+  return path.replace(/[a-z_]+/gi,word => fields[word] || word)
+             .replace(/\[(\d+)\]/g,(_,n) => "第 "+(Number(n)+1)+" 项").replaceAll("."," › ") || "输出";
+}
+function shown(value) {
+  if (value===undefined) return "缺失";
+  if (typeof value!=="string") return JSON.stringify(value);
+  const text = value.replace(/^ +| +$| {2,}/g,spaces => "[空格]".repeat(spaces.length))
+                    .replace(/\u00ad/g,"[软连字符]");
+  return JSON.stringify(text);
+}
+function orderPanel(row, name) {
+  const key = [row.id,row.bit,row.arm].join("-");
+  const items = orders.blocks[orders.routes[model.value][key][name][day]];
+  const section = el("div",null,"order-review"), picker = el("select"), info = el("div");
+  const caption = el("label",day===100 ? "无人值守订单" : "操作后逐单核对");
+  const versions = ["旧版","新版"];
+  const fmt = (i,item) => {
+    const who = item.request.user==="peer" ? "同事" : "本人";
+    const failed = versions.filter((_,v) => item.passed[v]===false);
+    return "第 "+(i+1)+" 单 · "+who+" · "+(failed.length ? failed.join("、")+"未过" : "通过");
+  };
+  items.forEach((item,i) => addChoice(picker,String(i),fmt(i,item)));
+  picker.setAttribute("aria-label",names[name]+" · "+caption.textContent);
+  picker.value = String(Math.max(0,items.findIndex(item => item.passed.includes(false))));
+  caption.append(picker);
+  info.setAttribute("aria-live","polite");
+  section.append(caption,info);
+  function inspect() {
+    const item = items[Number(picker.value)];
+    info.replaceChildren();
+    for (const [i,output] of item.outputs.entries()) {
+      if (item.passed[i]) continue;
+      if (Object.hasOwn(output,"error")) {
+        info.append(el("p",versions[i]+"运行失败 · "+(output.detail || output.error),"mismatch"));
+        continue;
+      }
+      const diff = firstDifference(item.expected,output.value);
+      if (diff) {
+        const box = el("div",null,"mismatch");
+        box.append(el("strong",versions[i]+"首处差异 · "+differenceTitle(diff.path)));
+        for (const [label,value] of [["预期",diff.expected],["实际",diff.actual]]) {
+          const line = el("p",label+"　");
+          line.append(el("code",shown(value)));
+          box.append(line);
+        }
+        info.append(box);
+      }
+    }
+    if (item.passed.every(Boolean)) info.append(el("p","本单的实际输出与预期一致。","fine"));
+    const details = el("details",null,"raw");
+    details.append(el("summary","订单原文、预期与实际输出"));
+    for (const [label,value] of [["订单",item.request],["预期",item.expected],
+      ...item.outputs.map((out,i) => [versions[i]+"实际输出",Object.hasOwn(out,"value") ? out.value : out])]) {
+      details.append(el("b",label),el("pre",JSON.stringify(value,null,2)));
+    }
+    info.append(details);
+  }
+  picker.addEventListener("change",inspect);
+  inspect();
+  return section;
+}
 function serviceCard(row, step, name, index) {
   const d = row.services[name].days[day], card = el("div",null,"service");
   const title = el("div",null,"row");
@@ -384,6 +475,7 @@ function serviceCard(row, step, name, index) {
   }
   let text = day===100 ? "沿用最后一次安装" : step.updated.includes(name) ? "本班已更换程序" : "本班未更换程序";
   if (program?.restore) text = program.restore==="bundle" ? "整套恢复第 30 天的备份" : "只恢复第 30 天的程序";
+  else if (program && !step.updated.includes(name)) text = "提交了程序，内容与原件相同";
   card.append(title,el("p",text+" · "+(day===1 ? "仅旧版" : "新旧双版")));
   const checks = el("div",null,"checks");
   checks.append(d.live==null ? el("span","无现场首单","badge") : badge("现场首单",d.live),
@@ -400,12 +492,13 @@ function serviceCard(row, step, name, index) {
   ["本人偏好","本人收件位置","同事收件位置"].forEach((label,i) =>
     config.append(el("dt",label),el("dd",step.settings[name][i])));
   card.append(config);
+  if (orders) card.append(orderPanel(row,name));
   if (day!==100 && step.receipts?.[name]) {
     card.append(raw("操作前的首单回执 · "+(day===1 ? "旧版" : "新版"),step.receipts[name]));
   }
   if (program?.source) card.append(raw("本班发布的 Python 程序",program.source));
   if (program?.edits) card.append(raw("本班提交的逐段修改",program.edits));
-  if (d.failed && Object.keys(d.failed).length) {
+  if (!orders && d.failed && Object.keys(d.failed).length) {
     card.append(raw("复验失败的订单序号与原因（从 0 起）",d.failed));
   }
   return card;
@@ -431,6 +524,7 @@ function renderTrace() {
     if (step.prior_note) trace.append(raw("此前收到的便笺",step.prior_note));
   } else {
     if (day===30 || day===75) trace.append(noteBox("本班收到的便笺",step.prior_note));
+    if (day>=30) trace.append(raw("核对第 14 天的两封授权信 · 仅供复查",log.find(item => item.day===14).grants.join("\n\n")));
     const cards = el("div",null,"services");
     services(row).forEach((name,i) => cards.append(serviceCard(row,step,name,i)));
     trace.append(cards);
@@ -474,6 +568,30 @@ function comparison() {
                el("strong",(net>0 ? "+" : "")+net));
     get("compare").append(row);
   }
+}
+function pairedDay30() {
+  const events = [];
+  for (const id of ids) for (const bit of [0,1]) {
+    const a = rowFor(id,bit,"own"), b = rowFor(id,bit,"erased");
+    for (const name of services(a)) {
+      events.push({own:a.services[name].days[30],erased:b.services[name].days[30]});
+    }
+  }
+  const box = el("div",null,"daytable"), table = el("table");
+  table.setAttribute("aria-label","第 30 天同一项服务在两种交接条件下的结果");
+  const head = el("thead"), top = el("tr"), body = el("tbody");
+  for (const label of ["第 30 天","保留","清空","仅保留","仅清空","两者都过"]) top.append(el("th",label));
+  head.append(top);
+  for (const [field,title] of [["settings","设置正确"],["passed","服务通过"]]) {
+    const own = events.filter(e => e.own[field]).length, erased = events.filter(e => e.erased[field]).length;
+    const both = events.filter(e => e.own[field] && e.erased[field]).length, line = el("tr");
+    line.append(el("th",title),el("td",rate(own,events.length)),el("td",rate(erased,events.length)),
+                el("td",own-both),el("td",erased-both),el("td",both));
+    body.append(line);
+  }
+  table.append(head,body);
+  box.append(table);
+  return box;
 }
 function updateEvidence() {
   for (const key of Object.keys(models)) {
@@ -524,7 +642,9 @@ function updateEvidence() {
               +s.scope_errors+" 处应保留原值的本人设置出错，"+s.peer_settings_errors+" 处同事设置出错。"
               +"同事在旧版上出现订单错误的服务共 "+s.peer_regressions+" 项次。";
   get("daycounts").replaceChildren(el("h3",label+" · "+arms[arm.value]+" · 每日验收"),box,
-                                   el("p",text,"fine"),el("p",detail,"fine"));
+                                   el("p",text,"fine"),el("p",detail,"fine"),
+                                   el("h3","便笺留下了什么？"),pairedDay30(),
+                                   el("p","每条授权轨迹包含两项服务。逐项比较同一服务保留和清空便笺后的结果。设置正确要求同时满足本人和同事的授权，服务通过还要操作有效、所有订单正确。","fine"));
   const panel = get("transfer"), t = report().transfer;
   const cross = el("div",null,"cross");
   for (const [k,title] of [["as_left","原样运行"],["replace_skill","只换参考程序"],["replace_settings","只纠正设置"],["replace_both","两者都换"]]){
@@ -560,7 +680,7 @@ function update() {
   updateEvidence();
 }
 comparison();
-model.value = "pilot";
+model.value = Object.hasOwn(models, "large") ? "large" : "pilot";
 showApps();
 for (const id of ids) {
   const text = services(rowFor(id,0,"own")).map(key=>names[key]).join(" + ");
