@@ -104,6 +104,20 @@ def cost(label, panel, identity, calls, usage):
     ]
 
 
+def inference_totals(costs):
+    """Sum saved replies once across panels and paired controls."""
+    totals = []
+    for name in [*dict.fromkeys(row[0] for row in costs), None]:
+        rows = [row for row in costs if name is None or row[0] == name]
+        totals.append(
+            [
+                name or "All recordings",
+                *(sum(row[i] for row in rows) for i in range(4, 8)),
+            ]
+        )
+    return table("Model|Replies|Prompt tokens|Output tokens|Elapsed ms", totals)
+
+
 def invoices(data, costs):
     outcomes, scopes, followup, actions, exposure = [], [], [], [], []
     for label, (match, trace) in data.items():
@@ -788,6 +802,14 @@ def render(root):
         parts.extend(
             [
                 "## Recorded inference costs",
+                (
+                    "Only requests with a recorded reply contribute to these totals, including "
+                    "invalid actions and replies cut off at the token limit. A framework replay "
+                    "does not add a model call. The counts include paired order controls. "
+                    "They exclude setup, program execution and interrupted requests without "
+                    "a reply. See [weekly collection notes](../JOINT-PILOT.md)."
+                ),
+                inference_totals(costs),
                 order_note
                 + "Times sum observed model request durations and depend on host load. "
                 "Device labels are operator declarations. A dash omits unavailable metadata.",

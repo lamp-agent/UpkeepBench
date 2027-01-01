@@ -25,7 +25,7 @@ We follow the change through later work. A result needs evidence of what was del
 | 0.22 | [Grader checks](GRADER-AUDIT.md), [paired analysis](ANALYSIS.md) and [follow-up](VALIDATION.md) | Does judgment agree with actual effects? What can be compared, and which predictions must be fixed first? |
 | 0.23 | [Offline reproduction](REPRODUCTION.md), [blind evaluation](BLIND.md) and [release checks](RELEASE.md) | Do the source, package and evidence match? What still needs outside review? |
 
-From a checkout, `python scripts/pilot_inventory.py` checks each model separately on invoices, orders and weekly reports. The [model tables](paper/local-models.md) distinguish inference calls, framework replays and related synthetic histories. Earlier studies are in the [experiment index](STUDIES.md).
+Three local models completed invoices, recurring orders and weekly reports. From a checkout, `python scripts/pilot_inventory.py --require qwen granite large` checks all nine panels. The [cost table](paper/local-models.md#recorded-inference-costs) counts 7,479 recorded replies including paired controls, invalid actions and length limits. Four runtimes share the same invoice decisions. The totals exclude two interrupted [weekly requests](JOINT-PILOT.md) without a reply. Earlier studies are in the [experiment index](STUDIES.md).
 
 ## Evidence needed for v1.0
 

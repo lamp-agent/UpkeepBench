@@ -25,7 +25,7 @@
 | 0.22 | [评分审计](GRADER-AUDIT.zh-CN.md)、[统计分析](ANALYSIS.zh-CN.md)、[回访](VALIDATION.zh-CN.md) | 从业务结果验证判分，按来源配对，事前固定风险预测。 |
 | 0.23 | [复现实验](REPRODUCTION.zh-CN.md)、[盲测对账](BLIND.zh-CN.md)、[发布清单](RELEASE.zh-CN.md) | 绑定代码、数据和证据版本，区分公开演练与正式评估。 |
 
-实验是否完整可以在源码根目录用 `python scripts/pilot_inventory.py` 核对。每个模型在发票归档、12 服务与周报上的证据分开记录。归档不存在时显示缺失。模型调用数、运行时重放次数、合成历史数分别统计。
+三个本地模型都完成了发票归档、12 项服务订单和周报实验。用 `python scripts/pilot_inventory.py --require qwen granite large` 可以逐项核对 9 组归档。[用量表](paper/local-models.md#recorded-inference-costs)统计了 7,479 次有回复的请求，包含订单对照、无效动作和达到长度上限的回复。四套运行时复用同一批发票决策。两次中途没有收到回复的[周报请求](JOINT-PILOT.zh-CN.md)不在总数中。
 
 ## 走向正式版
 

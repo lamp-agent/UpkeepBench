@@ -384,6 +384,17 @@ class TableTests(unittest.TestCase):
         self.assertIn("Memory + route", matched)
         self.assertNotIn("different lead-ins", matched)
 
+    def test_cost_totals_count_saved_replies_across_interleaved_models(self):
+        rows = [
+            ["First", "Invoices", "cpu", "-", 1, 6, 2, 109],
+            ["Second", "Invoices", "cuda", "-", 2, 3, 5, 75],
+            ["First", "Orders / repeat", "cuda", "-", 3, 1, 7, 100],
+        ]
+        totals = tables.inference_totals(rows)
+        self.assertIn("First | 4 | 7 | 9 | 209", totals)
+        self.assertIn("Second | 2 | 3 | 5 | 75", totals)
+        self.assertIn("All recordings | 6 | 10 | 14 | 284", totals)
+
     def test_combined_report_has_consistent_columns_and_no_local_metadata(self):
         data = {
             "native": _invoice_fixture(),

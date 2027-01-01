@@ -229,6 +229,15 @@ Granite has no matched comparison (at least one change was already present). The
 
 ## Recorded inference costs
 
+Only requests with a recorded reply contribute to these totals, including invalid actions and replies cut off at the token limit. A framework replay does not add a model call. The counts include paired order controls. They exclude setup, program execution and interrupted requests without a reply. See [weekly collection notes](../JOINT-PILOT.md).
+
+| Model | Replies | Prompt tokens | Output tokens | Elapsed ms |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen | 1881 | 581395 | 32354 | 2310952 |
+| Granite | 2863 | 893593 | 42116 | 1015687 |
+| Local 27B | 2735 | 859445 | 38997 | 2008916 |
+| All recordings | 7479 | 2334433 | 113467 | 5335555 |
+
 Each main order row covers one prompt condition. Each paired control row totals its own run. Times sum observed model request durations and depend on host load. Device labels are operator declarations. A dash omits unavailable metadata.
 
 | Model | Panel | Device | Server build | Calls | Prompt tokens | Output tokens | Elapsed ms |
